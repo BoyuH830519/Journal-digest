@@ -1,6 +1,13 @@
 {
-  "run_at": "2026-12-10T02:08:22+08:00",
-  "new_keys": [],
+  "run_at": "2026-12-10T02:49:14+08:00",
+  "new_keys": [
+    "blood",
+    "bone_marrow_transplantation",
+    "haematologica",
+    "lancet_hematology",
+    "leukemia",
+    "nejm"
+  ],
   "status": "OK",
-  "detail": "archived 0 issue(s); data.json lists 0 issue(s)"
+  "detail": "archived 6 issue(s); data.json lists 6 issue(s)"
 }

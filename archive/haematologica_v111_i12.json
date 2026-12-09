@@ -1,0 +1,3012 @@
+{
+  "key": "haematologica",
+  "journal": "Haematologica",
+  "issn": "0390-6078",
+  "volume": "111",
+  "issue": "12",
+  "archived_at": "2026-12-10T02:49:14+08:00",
+  "articles": [
+    {
+      "title": "Donor lymphocyte infusion ...Booster for adoptive immunotherapy.",
+      "authors": [
+        "NM Kröger"
+      ],
+      "authors_struct": [
+        {
+          "family": "Kröger",
+          "given": "Nicolaus Martin"
+        }
+      ],
+      "doi": "10.3324/haematol.2026.301917",
+      "pmid": "43116415",
+      "url": "https://doi.org/10.3324/haematol.2026.301917",
+      "page": "3898-3899",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "toc:Landmark Papers in Hematology"
+      ],
+      "toc_section": "Landmark Papers in Hematology",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Acute heparin-induced thrombocytopenia following aortic dissection repair with platelet count recovery and antiplatelet factor 4/heparin antibody seroreversion despite ongoing device-related heparin exposure.",
+      "authors": [
+        "AR Blankstein",
+        "KP Quinlan",
+        "R Kansara",
+        "L Yang",
+        "DM Arnold",
+        "I Nazy",
+        "TE Warkentin"
+      ],
+      "authors_struct": [
+        {
+          "family": "Blankstein",
+          "given": "Anna R"
+        },
+        {
+          "family": "Quinlan",
+          "given": "Kaitlin P"
+        },
+        {
+          "family": "Kansara",
+          "given": "Roopesh"
+        },
+        {
+          "family": "Yang",
+          "given": "Lin"
+        },
+        {
+          "family": "Arnold",
+          "given": "Donald M"
+        },
+        {
+          "family": "Nazy",
+          "given": "Ishac"
+        },
+        {
+          "family": "Warkentin",
+          "given": "Theodore E"
+        }
+      ],
+      "doi": "10.3324/haematol.2026.301162",
+      "pmid": "42610273",
+      "url": "https://doi.org/10.3324/haematol.2026.301162",
+      "page": "4258-4261",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "toc:Case Reports & Case Series"
+      ],
+      "toc_section": "Case Reports & Case Series",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Safety, feasibility, and efficacy of anti-PD-1 therapy for the treatment of classical Hodgkin lymphoma.",
+      "authors": [
+        "JR Day",
+        "SM Ansell"
+      ],
+      "authors_struct": [
+        {
+          "family": "Day",
+          "given": "Jonathan R"
+        },
+        {
+          "family": "Ansell",
+          "given": "Stephen M"
+        }
+      ],
+      "doi": "10.3324/haematol.2026.301267",
+      "pmid": "42489091",
+      "url": "https://doi.org/10.3324/haematol.2026.301267",
+      "page": "3933-3949",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "toc:Review Articles"
+      ],
+      "toc_section": "Review Articles",
+      "tldr": "This review synthesizes the safety, feasibility, and efficacy of anti-PD-1 therapy in classical Hodgkin lymphoma (cHL), a disease in which near-universal 9p24.1 alterations drive PD-L1/PD-L2 overexpression on Reed-Sternberg cells. Anti-PD-1 monotherapy produces durable remissions in relapsed/refractory (R/R) cHL, with a 5-year OS of approximately 70% in clinical trials, and combination regimens show activity both in salvage before SCT and in R/R disease after SCT. Frontline activity is established by SWOG S1826, which positions Nivo-AVD (nivolumab, doxorubicin, vinblastine, dacarbazine) as an emerging standard for advanced-stage cHL, and the NIVAHL trial shows high efficacy in early-stage unfavorable disease. The main takeaway is that a distinct, non-cytotoxic mechanism may allow treatment of patients ineligible for chemotherapy and may reduce late toxicity from chemotherapy or radiation in adolescents and young adults.",
+      "tags": [
+        "Classical Hodgkin lymphoma",
+        "Anti-PD-1 therapy",
+        "Nivo-AVD",
+        "Frontline cHL treatment",
+        "R/R Hodgkin lymphoma"
+      ],
+      "key_findings": [
+        "Anti-PD-1 monotherapy produces durable remissions in R/R cHL, with a 5-year OS of around 70% in clinical trials. This supports single-agent PD-1 blockade as a benchmark for salvage therapy and for comparison with combination regimens.",
+        "Anti-PD-1 combinations show efficacy in salvage before SCT and in R/R disease after SCT. Practice implication: PD-1-based regimens merit evaluation within pre-transplant salvage and post-transplant relapse strategies, not only as last-line options.",
+        "SWOG S1826 establishes Nivo-AVD as an emerging standard for advanced-stage cHL. Practice implication: Nivo-AVD should be considered in frontline advanced-stage patients, with the efficacy gain weighed against immune-related toxicity for each patient.",
+        "NIVAHL demonstrates remarkable efficacy of Nivo-AVD in early-stage unfavorable cHL. Implication: this raises the question of whether consolidative radiotherapy can be omitted in this group, which requires confirmation with randomized and long-term data.",
+        "The unique mechanism of action makes anti-PD-1 therapy a candidate for patients ineligible for chemotherapy and for adolescents and young adults at risk of late effects. Future trials in these populations should include late-toxicity and fertility or second-malignancy endpoints alongside efficacy."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "TAFRO-like syndrome associated with long-term CAR T-cell persistence after axicabtagene ciloleucel therapy.",
+      "authors": [
+        "PJ Mirete",
+        "M Micó-Cerdá",
+        "R Hernani",
+        "Y El Bouzaydy",
+        "C Gómez-Hernández",
+        "S Ramos-Palao",
+        "L Ventura-López",
+        "A Serrano-Alcalá",
+        "B Ferrer-Lores",
+        "A Pérez-Martínez",
+        "ML Calabuig",
+        "M Tormo",
+        "MJ Terol",
+        "JL Piñana",
+        "C Solano",
+        "JC Hernández-Boluda"
+      ],
+      "authors_struct": [
+        {
+          "family": "Mirete",
+          "given": "Pedro José"
+        },
+        {
+          "family": "Micó-Cerdá",
+          "given": "Mireia"
+        },
+        {
+          "family": "Hernani",
+          "given": "Rafael"
+        },
+        {
+          "family": "El Bouzaydy",
+          "given": "Yassin"
+        },
+        {
+          "family": "Gómez-Hernández",
+          "given": "Claudia"
+        },
+        {
+          "family": "Ramos-Palao",
+          "given": "Soraya"
+        },
+        {
+          "family": "Ventura-López",
+          "given": "Laura"
+        },
+        {
+          "family": "Serrano-Alcalá",
+          "given": "Alicia"
+        },
+        {
+          "family": "Ferrer-Lores",
+          "given": "Blanca"
+        },
+        {
+          "family": "Pérez-Martínez",
+          "given": "Ariadna"
+        },
+        {
+          "family": "Calabuig",
+          "given": "María Luisa"
+        },
+        {
+          "family": "Tormo",
+          "given": "Mar"
+        },
+        {
+          "family": "Terol",
+          "given": "María José"
+        },
+        {
+          "family": "Piñana",
+          "given": "Jose Luis"
+        },
+        {
+          "family": "Solano",
+          "given": "Carlos"
+        },
+        {
+          "family": "Hernández-Boluda",
+          "given": "Juan Carlos"
+        }
+      ],
+      "doi": "10.3324/haematol.2026.301307",
+      "pmid": "42489073",
+      "url": "https://doi.org/10.3324/haematol.2026.301307",
+      "page": "4262-4266",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "toc:Case Reports & Case Series"
+      ],
+      "toc_section": "Case Reports & Case Series",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Mechanisms of blood-induced joint disease in hemophilia and potential novel targets for interventions.",
+      "authors": [
+        "LA Valentino",
+        "Y Dargaud"
+      ],
+      "authors_struct": [
+        {
+          "family": "Valentino",
+          "given": "Leonard A"
+        },
+        {
+          "family": "Dargaud",
+          "given": "Yesim"
+        }
+      ],
+      "doi": "10.3324/haematol.2026.301186",
+      "pmid": "42489065",
+      "url": "https://doi.org/10.3324/haematol.2026.301186",
+      "page": "3922-3932",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "toc:Review Articles"
+      ],
+      "toc_section": "Review Articles",
+      "tldr": "This review synthesizes mechanistic evidence on blood-induced joint disease (BIJD) in hemophilia, framing hemarthrosis as the initiating event and iron-centered inflammation as the driver of chronic synovitis, cartilage loss, and bone erosion. Key pathways include iron-driven c-myc and MDM2 programs in synovial fibroblasts, endothelial ferroptosis with ferritin light chain (FTL)–SCARA5 fibroblast signaling, iRhom2/ADAM17-dependent TNF-α shedding by macrophages, and ROS-mediated chondrocyte apoptosis after brief blood exposure. The authors identify TNXB–AKT signaling as a cartilage-protective pathway lost in hemophilic arthropathy. Because joint bleeding and arthropathy persist despite factor replacement and non-factor therapies, the review argues for joint-directed, mechanism-based interventions beyond hemostasis.",
+      "tags": [
+        "Hemophilic arthropathy",
+        "Blood-induced joint disease",
+        "Iron-mediated synovitis",
+        "Ferroptosis and rebleeding",
+        "Cartilage-protective targets"
+      ],
+      "key_findings": [
+        "Brief exposure of chondrocytes to low-concentration blood induces irreversible apoptosis, reduced proteoglycan synthesis, and ROS- and iron-driven matrix degradation, and TNXB–AKT signaling is lost in hemophilic arthropathy. Implication: cartilage injury begins after a single brief hemarthrosis, so prevention of joint bleeding and early joint-directed intervention matter more than late-stage management, and AKT pathway activation is a candidate cartilage-protective strategy for future trials.",
+        "Repeated bleeding drives endothelial ferroptosis with increased vascular permeability and FTL–SCARA5 signaling to fibroblasts, forming an iron-responsive stromal circuit that predisposes joints to rebleeding. Implication: ferroptosis inhibition and disruption of the FTL–SCARA5 axis are rational targets to break the bleed-inflammation cycle, potentially complementing factor replacement in patients with recurrent hemarthrosis.",
+        "Macrophage iRhom2/ADAM17-dependent TNF-α shedding links hemarthrosis to osteochondral injury and bone loss. Implication: TNF-α pathway blockade or iRhom2/ADAM17 inhibition warrants testing for joint protection, with synovial and bone endpoints (imaging, histology, bone density) reported alongside bleeding rates.",
+        "Iron exposure activates c-myc and MDM2 programs in synovial fibroblasts, promoting proliferation, anti-apoptotic behavior, and villous hypertrophy, while fibroblast, endothelial, and mast cell subsets coordinate iron handling and vascular remodeling. Implication: fibroblast state reprogramming and mast-cell stabilization are biologically plausible add-on targets, and single-cell and histologic readouts should be considered in translational studies.",
+        "Systemic and non-factor therapies have not eliminated joint bleeding or arthropathy, and most mechanistic evidence is preclinical or derived from single-cell profiling. Implication: future trials should consider early joint-level phenotypes, such as subclinical hemarthrosis or synovitis on imaging, in patient selection and endpoints, rather than bleeding frequency alone."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Teclistamab in relapsed/refractory Waldenström macroglobulinemia.",
+      "authors": [
+        "M Kascak",
+        "L Muronova",
+        "O Venglar",
+        "G Kascakova",
+        "E Radova",
+        "L Broskevicova",
+        "T Popkova",
+        "K Karasova",
+        "T Novakova",
+        "J Mihályová",
+        "J Duras",
+        "P Kusnierova",
+        "M Havel",
+        "T Sevcikova",
+        "D Zihala",
+        "R Hajek",
+        "T Jelinek"
+      ],
+      "authors_struct": [
+        {
+          "family": "Kascak",
+          "given": "Michal"
+        },
+        {
+          "family": "Muronova",
+          "given": "Ludmila"
+        },
+        {
+          "family": "Venglar",
+          "given": "Ondrej"
+        },
+        {
+          "family": "Kascakova",
+          "given": "Gabriela"
+        },
+        {
+          "family": "Radova",
+          "given": "Eva"
+        },
+        {
+          "family": "Broskevicova",
+          "given": "Lucie"
+        },
+        {
+          "family": "Popkova",
+          "given": "Tereza"
+        },
+        {
+          "family": "Karasova",
+          "given": "Katerina"
+        },
+        {
+          "family": "Novakova",
+          "given": "Tereza"
+        },
+        {
+          "family": "Mihályová",
+          "given": "Jana"
+        },
+        {
+          "family": "Duras",
+          "given": "Juraj"
+        },
+        {
+          "family": "Kusnierova",
+          "given": "Pavlina"
+        },
+        {
+          "family": "Havel",
+          "given": "Martin"
+        },
+        {
+          "family": "Sevcikova",
+          "given": "Tereza"
+        },
+        {
+          "family": "Zihala",
+          "given": "David"
+        },
+        {
+          "family": "Hajek",
+          "given": "Roman"
+        },
+        {
+          "family": "Jelinek",
+          "given": "Tomas"
+        }
+      ],
+      "doi": "10.3324/haematol.2026.301159",
+      "pmid": "42459128",
+      "url": "https://doi.org/10.3324/haematol.2026.301159",
+      "page": "4253-4257",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "toc:Case Reports & Case Series"
+      ],
+      "toc_section": "Case Reports & Case Series",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Emapalumab and eltrombopag rescue for prolonged immune effector cell-associated hemophagocytic syndrome after CAR T-cell therapy in multiple myeloma.",
+      "authors": [
+        "TH Mouhieddine",
+        "JVD Santos",
+        "H Sehgal",
+        "C Salib",
+        "S Hussein",
+        "A Duffield",
+        "S Richard",
+        "A Aleman",
+        "A Lagana",
+        "S Parekh",
+        "S Jagannath"
+      ],
+      "authors_struct": [
+        {
+          "family": "Mouhieddine",
+          "given": "Tarek H"
+        },
+        {
+          "family": "Santos",
+          "given": "Junia Vieira Dos"
+        },
+        {
+          "family": "Sehgal",
+          "given": "Harshita"
+        },
+        {
+          "family": "Salib",
+          "given": "Christian"
+        },
+        {
+          "family": "Hussein",
+          "given": "Shafinaz"
+        },
+        {
+          "family": "Duffield",
+          "given": "Amy"
+        },
+        {
+          "family": "Richard",
+          "given": "Shambavi"
+        },
+        {
+          "family": "Aleman",
+          "given": "Adolfo"
+        },
+        {
+          "family": "Lagana",
+          "given": "Alessandro"
+        },
+        {
+          "family": "Parekh",
+          "given": "Samir"
+        },
+        {
+          "family": "Jagannath",
+          "given": "Sundar"
+        }
+      ],
+      "doi": "10.3324/haematol.2026.300894",
+      "pmid": "42389839",
+      "url": "https://doi.org/10.3324/haematol.2026.300894",
+      "page": "4248-4252",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "toc:Case Reports & Case Series"
+      ],
+      "toc_section": "Case Reports & Case Series",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Academic point-of-care anti-CD19 CAR T-cell therapy induces durable remission and transient paroxysmal nocturnal hemoglobinuria-type cell expansion in a patient with multi-refractory immune thrombocytopenia.",
+      "authors": [
+        "KA Plümer",
+        "K Hörster",
+        "M Teichert",
+        "HC Reinhardt",
+        "A Tzalavras",
+        "A Röth",
+        "B Von Tresckow"
+      ],
+      "authors_struct": [
+        {
+          "family": "Plümer",
+          "given": "Kai Arne"
+        },
+        {
+          "family": "Hörster",
+          "given": "Keven"
+        },
+        {
+          "family": "Teichert",
+          "given": "Marcel"
+        },
+        {
+          "family": "Reinhardt",
+          "given": "H Christian"
+        },
+        {
+          "family": "Tzalavras",
+          "given": "Asterios"
+        },
+        {
+          "family": "Röth",
+          "given": "Alexander"
+        },
+        {
+          "family": "Von Tresckow",
+          "given": "Bastian"
+        }
+      ],
+      "doi": "10.3324/haematol.2026.300887",
+      "pmid": "42345064",
+      "url": "https://doi.org/10.3324/haematol.2026.300887",
+      "page": "4243-4247",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "toc:Case Reports & Case Series"
+      ],
+      "toc_section": "Case Reports & Case Series",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Clonal expansion of CAR T cells harboring lentivector integration in the PLAAT4 gene following anti-CD19 CAR T-cell therapy in a context of cutaneous T-cell lymphoma.",
+      "authors": [
+        "V Guiraud",
+        "C Bravetti",
+        "A Guihot",
+        "JA Denis",
+        "R Legrand",
+        "F Charlotte",
+        "M Le Garff-Tavernier",
+        "C Parizot",
+        "B Fouquet",
+        "R Houot",
+        "R Dulery",
+        "AG Marcelin",
+        "V Calvez",
+        "S Barete",
+        "E Todesco",
+        "S Choquet"
+      ],
+      "authors_struct": [
+        {
+          "family": "Guiraud",
+          "given": "Vincent"
+        },
+        {
+          "family": "Bravetti",
+          "given": "Clotilde"
+        },
+        {
+          "family": "Guihot",
+          "given": "Amélie"
+        },
+        {
+          "family": "Denis",
+          "given": "Jérôme Alexandre"
+        },
+        {
+          "family": "Legrand",
+          "given": "Ronan"
+        },
+        {
+          "family": "Charlotte",
+          "given": "Frédéric"
+        },
+        {
+          "family": "Le Garff-Tavernier",
+          "given": "Magali"
+        },
+        {
+          "family": "Parizot",
+          "given": "Christophe"
+        },
+        {
+          "family": "Fouquet",
+          "given": "Baptiste"
+        },
+        {
+          "family": "Houot",
+          "given": "Roch"
+        },
+        {
+          "family": "Dulery",
+          "given": "Remy"
+        },
+        {
+          "family": "Marcelin",
+          "given": "Anne-Genevieve"
+        },
+        {
+          "family": "Calvez",
+          "given": "Vincent"
+        },
+        {
+          "family": "Barete",
+          "given": "Stéphane"
+        },
+        {
+          "family": "Todesco",
+          "given": "Eve"
+        },
+        {
+          "family": "Choquet",
+          "given": "Sylvain"
+        }
+      ],
+      "doi": "10.3324/haematol.2026.300851",
+      "pmid": "42273948",
+      "url": "https://doi.org/10.3324/haematol.2026.300851",
+      "page": "4238-4242",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "toc:Case Reports & Case Series"
+      ],
+      "toc_section": "Case Reports & Case Series",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Next-generation sequencing-based measurable residual disease detection predicts outcomes in patients with acute myeloid leukemia undergoing allogeneic stem cell transplantation.",
+      "authors": [
+        "SM Krauß",
+        "T Holloway",
+        "A Weigert",
+        "L Bischof",
+        "D Backhaus",
+        "D Brauer",
+        "J Ussmann",
+        "GN Franke",
+        "V Vučinić",
+        "U Platzbecker",
+        "S Schwind",
+        "M Jentzsch",
+        "KH Metzeler"
+      ],
+      "authors_struct": [
+        {
+          "family": "Krauß",
+          "given": "Simon M"
+        },
+        {
+          "family": "Holloway",
+          "given": "Tara"
+        },
+        {
+          "family": "Weigert",
+          "given": "Anne"
+        },
+        {
+          "family": "Bischof",
+          "given": "Lara"
+        },
+        {
+          "family": "Backhaus",
+          "given": "Donata"
+        },
+        {
+          "family": "Brauer",
+          "given": "Dominic"
+        },
+        {
+          "family": "Ussmann",
+          "given": "Jule"
+        },
+        {
+          "family": "Franke",
+          "given": "Georg-Nikolaus"
+        },
+        {
+          "family": "Vučinić",
+          "given": "Vladan"
+        },
+        {
+          "family": "Platzbecker",
+          "given": "Uwe"
+        },
+        {
+          "family": "Schwind",
+          "given": "Sebastian"
+        },
+        {
+          "family": "Jentzsch",
+          "given": "Madlen"
+        },
+        {
+          "family": "Metzeler",
+          "given": "Klaus H"
+        }
+      ],
+      "doi": "10.3324/haematol.2025.300432",
+      "pmid": "42206448",
+      "url": "https://doi.org/10.3324/haematol.2025.300432",
+      "page": "3989-4000",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "toc:Articles"
+      ],
+      "toc_section": "Articles",
+      "tldr": "In this retrospective cohort of 93 AML patients in remission before allo-SCT, a cost-efficient smMIP-based NGS MRD assay targeting 92 loci in 33 AML driver genes was applied pre-transplant. MRD positivity, defined as at least one non-DTA (non-DNMT3A/TET2/ASXL1) variant at ≥0.5% VAF, was associated with significantly shorter post-transplant OS (P<0.001) and remained an independent predictor of inferior OS on multivariable analysis (HR 4.58; P=0.002). Conditioning intensity did not modify outcome in MRD-positive patients. At approximately €8 per sample for library preparation, pre-transplant NGS-MRD stratification becomes feasible in resource-limited settings, but prospective validation is required before MRD-directed intervention is standardized.",
+      "tags": [
+        "AML MRD monitoring",
+        "NGS-based MRD detection",
+        "Allogeneic HSCT",
+        "Cost-efficient MRD assay",
+        "Pre-transplant risk stratification"
+      ],
+      "key_findings": [
+        "MRD positivity (at least one non-DTA variant at ≥0.5% VAF) before allo-SCT was associated with significantly shorter post-transplant OS (P<0.001) and remained an independent adverse factor on multivariable analysis (HR 4.58; P=0.002). Pre-transplant NGS-MRD can be used for risk stratification at the transplant decision point, and MRD-positive patients are candidates for pre-emptive strategies that need testing in prospective trials, since this is a single retrospective cohort.",
+        "Conditioning intensity did not associate with outcome in MRD-positive patients. Intensifying conditioning alone does not appear to offset MRD-associated relapse risk, which shifts the focus toward post-transplant maintenance or MRD-directed interventions for this group.",
+        "Concordance of mutations between diagnosis and pre-transplant samples varied across genes, with consistently lower VAF at the later time point. A diagnostic mutation profile alone is not a reliable surrogate for residual disease, so paired diagnosis-to-transplant sampling is needed to interpret MRD against the diagnostic clone.",
+        "Three patients had multiple low-VAF clustered RUNX1 and TET2 variants pre-transplant, suggesting treatment-induced mutagenesis. This is hypothesis-generating only; three cases cannot establish a mechanism, but it raises the question of therapy-related clonal evolution in patients receiving repeated cytotoxic or hypomethylating exposure.",
+        "The library preparation cost of approximately €8 per sample lowers the barrier to routine MRD testing in resource-limited centers. Wider adoption would allow more patients to be assessed before allo-SCT and to receive MRD-directed therapy, provided the prognostic findings are confirmed in prospective cohorts."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "A phase I/II study of twice-weekly ixazomib plus pomalidomide and dexamethasone in relapsed and refractory multiple myeloma.",
+      "authors": [
+        "O Nadeem",
+        "RA Redd",
+        "PM Barth",
+        "TJ Bayliss",
+        "JP Laubach",
+        "G Bianchi",
+        "CC Mo",
+        "JL Reagan",
+        "S Midha",
+        "AS Sperling",
+        "Y Liu",
+        "MA Hartley-Brown",
+        "MP Chuma",
+        "T Nicholson",
+        "EJ Benjamin",
+        "A Distaso",
+        "E Regan",
+        "AMV Hof",
+        "AJ Dahill",
+        "R Goldbaum",
+        "K Mohammadi",
+        "A Lewis",
+        "R Poda",
+        "NC Munshi",
+        "KC Anderson",
+        "IM Ghobrial",
+        "PG Richardson"
+      ],
+      "authors_struct": [
+        {
+          "family": "Nadeem",
+          "given": "Omar"
+        },
+        {
+          "family": "Redd",
+          "given": "Robert A"
+        },
+        {
+          "family": "Barth",
+          "given": "Peter M"
+        },
+        {
+          "family": "Bayliss",
+          "given": "Trevor J"
+        },
+        {
+          "family": "Laubach",
+          "given": "Jacob P"
+        },
+        {
+          "family": "Bianchi",
+          "given": "Giada"
+        },
+        {
+          "family": "Mo",
+          "given": "Clifton C"
+        },
+        {
+          "family": "Reagan",
+          "given": "John L"
+        },
+        {
+          "family": "Midha",
+          "given": "Shonali"
+        },
+        {
+          "family": "Sperling",
+          "given": "Adam S"
+        },
+        {
+          "family": "Liu",
+          "given": "Yuxin"
+        },
+        {
+          "family": "Hartley-Brown",
+          "given": "Monique A"
+        },
+        {
+          "family": "Chuma",
+          "given": "Madison P"
+        },
+        {
+          "family": "Nicholson",
+          "given": "Taylor"
+        },
+        {
+          "family": "Benjamin",
+          "given": "Emily J"
+        },
+        {
+          "family": "Distaso",
+          "given": "Alexandra"
+        },
+        {
+          "family": "Regan",
+          "given": "Eileen"
+        },
+        {
+          "family": "Hof",
+          "given": "Ann Marie Van"
+        },
+        {
+          "family": "Dahill",
+          "given": "Adam J"
+        },
+        {
+          "family": "Goldbaum",
+          "given": "Rachel"
+        },
+        {
+          "family": "Mohammadi",
+          "given": "Keemia"
+        },
+        {
+          "family": "Lewis",
+          "given": "Audrey"
+        },
+        {
+          "family": "Poda",
+          "given": "Raja"
+        },
+        {
+          "family": "Munshi",
+          "given": "Nikhil C"
+        },
+        {
+          "family": "Anderson",
+          "given": "Kenneth C"
+        },
+        {
+          "family": "Ghobrial",
+          "given": "Irene M"
+        },
+        {
+          "family": "Richardson",
+          "given": "Paul G"
+        }
+      ],
+      "doi": "10.3324/haematol.2026.300897",
+      "pmid": "42206445",
+      "url": "https://doi.org/10.3324/haematol.2026.300897",
+      "page": "4127-4138",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase I",
+        "Clinical Trial, Phase II",
+        "Multicenter Study",
+        "toc:Articles"
+      ],
+      "toc_section": "Articles",
+      "tldr": "In this phase I/II dose-escalation and expansion study of 50 patients with relapsed/refractory multiple myeloma (median 2 prior lines; 98% prior lenalidomide, 88% prior bortezomib), twice-weekly oral ixazomib (3 or 4 mg, days 1, 4, 8, 11 of 21-day cycles) plus pomalidomide (2–4 mg, days 1–14) and dexamethasone (12 or 8 mg) reached an RP2D of ixazomib 4 mg plus pomalidomide 4 mg. Overall response rate was 60.0% in all patients and 65.8% in the 38 RP2D-treated patients, with 28.9% achieving ≥VGPR, median PFS of 17.8 months, and 3-year OS of 80.3% in the RP2D cohort. Grade 3/4 neutropenia (22.0%/4.0%) and thrombocytopenia (8.0%/8.0%) were the dominant toxicities. The regimen is an all-oral, well-tolerated option with real-world convenience for heavily pretreated RRMM, though it is a single-arm study without a randomized comparator.",
+      "tags": [
+        "relapsed/refractory multiple myeloma",
+        "oral triplet therapy",
+        "ixazomib-pomalidomide-dexamethasone",
+        "phase I/II dose escalation",
+        "RP2D"
+      ],
+      "key_findings": [
+        "ORR was 65.8% (28.9% ≥VGPR) in the 38 RP2D patients versus 60.0% (24.0% ≥VGPR) in all 50, with median DoR 19.3 months and median PFS 17.8 months in the RP2D cohort. This supports the RP2D (ixazomib 4 mg, pomalidomide 4 mg) as an efficacious all-oral option for patients refractory to lenalidomide and bortezomib, though the single-arm design precludes comparison with standard triplets such as IRd or PVd.",
+        "Grade 3/4 neutropenia (22.0%/4.0%) and grade 3 leukopenia (22.0%) were the most frequent hematologic toxicities, with only 2 DLTs during dose escalation (grade 3 URTI, grade 3 neutropenia). Clinicians should plan routine CBC monitoring and early pomalidomide dose modification in this all-oral regimen.",
+        "Median 11 treatment cycles and 3-year OS of 80.3% in the RP2D cohort (85.2% in all patients) indicate durable disease control with manageable toxicity. This positions twice-weekly ixazomib-pomalidomide-dexamethasone as a feasible salvage option where infusion-based or injectable regimens are impractical.",
+        "Patients were heavily pretreated (median 2 prior lines; 98.0% lenalidomide-exposed, 88.0% bortezomib-exposed), so the efficacy signal applies to lenalidomide- and proteasome inhibitor-refractory disease. Future trials should compare this regimen against carfilzomib-based or anti-CD38 triplet/quadruplet regimens and define patient selection by refractoriness and cytogenetic risk."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Autoimmune cytopenias following alemtuzumab-induced renal transplant: clinical features and treatment outcomes.",
+      "authors": [
+        "E Lucchini",
+        "L Kamuriwo",
+        "S Gleeson",
+        "C Ademokun",
+        "M Atta",
+        "A Luqmani",
+        "S Deplano",
+        "M Layton",
+        "A Hart",
+        "M Sohal",
+        "S Okoli",
+        "C Vladescu",
+        "D Paul",
+        "R Saputil",
+        "R Szydlo",
+        "A Kousios",
+        "R Charif",
+        "N Cooper"
+      ],
+      "authors_struct": [
+        {
+          "family": "Lucchini",
+          "given": "Elisa"
+        },
+        {
+          "family": "Kamuriwo",
+          "given": "Lucy"
+        },
+        {
+          "family": "Gleeson",
+          "given": "Sarah"
+        },
+        {
+          "family": "Ademokun",
+          "given": "Christine"
+        },
+        {
+          "family": "Atta",
+          "given": "Maria"
+        },
+        {
+          "family": "Luqmani",
+          "given": "Asad"
+        },
+        {
+          "family": "Deplano",
+          "given": "Simona"
+        },
+        {
+          "family": "Layton",
+          "given": "Mark"
+        },
+        {
+          "family": "Hart",
+          "given": "Alice"
+        },
+        {
+          "family": "Sohal",
+          "given": "Mamta"
+        },
+        {
+          "family": "Okoli",
+          "given": "Steven"
+        },
+        {
+          "family": "Vladescu",
+          "given": "Camelia"
+        },
+        {
+          "family": "Paul",
+          "given": "Deena"
+        },
+        {
+          "family": "Saputil",
+          "given": "Rocel"
+        },
+        {
+          "family": "Szydlo",
+          "given": "Richard"
+        },
+        {
+          "family": "Kousios",
+          "given": "Andreas"
+        },
+        {
+          "family": "Charif",
+          "given": "Rawya"
+        },
+        {
+          "family": "Cooper",
+          "given": "Nichola"
+        }
+      ],
+      "doi": "10.3324/haematol.2025.288549",
+      "pmid": "42206430",
+      "url": "https://doi.org/10.3324/haematol.2025.288549",
+      "page": "4105-4115",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "toc:Articles"
+      ],
+      "toc_section": "Articles",
+      "tldr": "This single-center retrospective series of 40 renal transplant recipients with alemtuzumab-induced autoimmune cytopenias (AIC) over 8 years included ITP (n=28), AIHA (n=7), and Evans syndrome (n=5). Incidence peaked at 18 and 36 months after alemtuzumab, within the 5-year immune reconstitution window. Response and relapse rates to first-line therapy were comparable to primary ITP and AIHA, and about two-thirds of patients required second-line agents. Rituximab achieved a 91.6% response rate with a median response duration of 56 months, and 50% of TPO-RA-treated patients discontinued therapy and stayed in remission. Infections (62.5%), cardiovascular events (27.5%), and DVT (25%) were the main adverse events, which supports antimicrobial supportive care and early re-initiation of antiplatelet or anticoagulant therapy.",
+      "tags": [
+        "Alemtuzumab-induced autoimmune cytopenia",
+        "Renal transplantation",
+        "Rituximab in post-transplant ITP",
+        "TPO-RA discontinuation",
+        "Transplant-associated thrombosis"
+      ],
+      "key_findings": [
+        "AIC occurred in 40 patients (ITP 28, AIHA 7, Evans 5) with two incidence peaks, at 18 and 36 months after alemtuzumab induction. Surveillance with CBC, reticulocyte count, and DAT should extend well beyond the early post-induction period, through the full 5-year reconstitution window.",
+        "Response and relapse rates to standard first-line ITP and AIHA therapy matched those of primary forms, yet about two-thirds needed second-line agents. Plan early escalation and counsel patients that second-line therapy is the expected course, not the exception.",
+        "Rituximab produced a 91.6% response rate with a median response duration of 56 months, higher than reported for primary ITP. Rituximab is a reasonable second-line choice for post-alemtuzumab ITP, though this single-center retrospective series cannot establish superiority over TPO-RA.",
+        "50% of patients who received TPO-RA discontinued it and maintained remission, and a minority developed multi-refractory disease. Consider a planned TPO-RA taper in responders, with close monitoring for relapse after withdrawal.",
+        "Infections (62.5%), cardiovascular events (27.5%), and DVT (25%) were the most common adverse events. The authors recommend antimicrobial prophylaxis, early re-initiation of antiplatelet or anticoagulant therapy in ITP, and added anticoagulation in AIHA; these are expert-level recommendations from non-randomized data and need prospective validation."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Venetoclax and azacytidine in childhood primary advanced myelodysplastic syndromes, refractory/relapsed acute myeloid leukemia and therapy-related myeloid neoplasms.",
+      "authors": [
+        "F Baccelli",
+        "P Merli",
+        "M Pigazzi",
+        "B Buldini",
+        "M Becilli",
+        "K Girardi",
+        "V Paganelli",
+        "G Pagano",
+        "D Leardini",
+        "E Muratore",
+        "F Vendemini",
+        "G Beneduce",
+        "M Tumino",
+        "F Saglio",
+        "E Sieni",
+        "E Mastrodicasa",
+        "M Maffeis",
+        "FP Tambaro",
+        "R Masetti",
+        "F Locatelli"
+      ],
+      "authors_struct": [
+        {
+          "family": "Baccelli",
+          "given": "Francesco"
+        },
+        {
+          "family": "Merli",
+          "given": "Pietro"
+        },
+        {
+          "family": "Pigazzi",
+          "given": "Martina"
+        },
+        {
+          "family": "Buldini",
+          "given": "Barbara"
+        },
+        {
+          "family": "Becilli",
+          "given": "Marco"
+        },
+        {
+          "family": "Girardi",
+          "given": "Katia"
+        },
+        {
+          "family": "Paganelli",
+          "given": "Valeria"
+        },
+        {
+          "family": "Pagano",
+          "given": "Gennaro"
+        },
+        {
+          "family": "Leardini",
+          "given": "Davide"
+        },
+        {
+          "family": "Muratore",
+          "given": "Edoardo"
+        },
+        {
+          "family": "Vendemini",
+          "given": "Francesca"
+        },
+        {
+          "family": "Beneduce",
+          "given": "Giuliana"
+        },
+        {
+          "family": "Tumino",
+          "given": "Manuela"
+        },
+        {
+          "family": "Saglio",
+          "given": "Francesco"
+        },
+        {
+          "family": "Sieni",
+          "given": "Elena"
+        },
+        {
+          "family": "Mastrodicasa",
+          "given": "Elena"
+        },
+        {
+          "family": "Maffeis",
+          "given": "Marianna"
+        },
+        {
+          "family": "Tambaro",
+          "given": "Francesco Paolo"
+        },
+        {
+          "family": "Masetti",
+          "given": "Riccardo"
+        },
+        {
+          "family": "Locatelli",
+          "given": "Franco"
+        }
+      ],
+      "doi": "10.3324/haematol.2026.300775",
+      "pmid": "42163725",
+      "url": "https://doi.org/10.3324/haematol.2026.300775",
+      "page": "4074-4083",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Observational Study",
+        "toc:Articles"
+      ],
+      "toc_section": "Articles",
+      "tldr": "This AIEOP retrospective multicenter cohort of 50 children (median age 11 years) with r/r-AML (n=32), MDS-EB (n=10), or t-MDS/AML (n=8) treated with venetoclax plus azacitidine (ven/aza) achieved a CR rate of 60% (30/50), with 24 CRs MRD-negative. Two-year EFS was 54.5% (95% CI 46.7-62.3), rising to 75.8% in transplanted patients and 77.2% in CR, and 66% (33/50) proceeded to HCT at a median of 97 days from ven/aza start. Grade ≥3 AEs occurred in 34%, and the median treatment duration was two cycles. Ven/aza shows meaningful activity with manageable toxicity in pediatric high-risk myeloid disease, mainly as a bridge to HCT, which supports prospective, genetically guided trials.",
+      "tags": [
+        "Pediatric AML",
+        "Venetoclax and azacitidine",
+        "Relapsed/refractory AML",
+        "Bridge to HCT",
+        "Molecular subgroups"
+      ],
+      "key_findings": [
+        "Overall CR 60% (30/50), with 24 CRs MRD-negative; PR 18% (9/50), NR 22% (11/50); median two cycles (range 1-7). Implication: ven/aza is a credible salvage option in heavily pretreated children, but roughly one in five non-responders argues for early response assessment and a parallel transplant or alternative plan.",
+        "CR 58% in KMT2A-AML, 57% in FLT3-ITD-AML (ven/aza plus FLT3 inhibitor), and 100% in UBTF-TD myeloid neoplasms; subgroup denominators are small and not reported individually in the abstract. Implication: genotype may guide patient selection, and UBTF-TD is a signal worth prospective evaluation, not a basis for routine use.",
+        "MDS-EB: 7 CR and 2 PR of 10 patients; t-MDS/AML: 5 CR and 2 PR of 8 patients. Implication: activity extends beyond de novo AML to MDS-EB and therapy-related disease, although these sample sizes preclude firm conclusions about these entities.",
+        "HCT in 66% (33/50) at a median of 97 days (range 33-933) from ven/aza start; two-year EFS 54.5% overall, 75.8% in transplanted patients, and 77.2% in CR patients, with CR and HCT both associated with better EFS. Implication: ven/aza works best as a bridge, but because transplanted and responding patients were likely selected as fitter, these associations do not establish a transplant benefit; timing-prespecified prospective studies are needed.",
+        "Grade ≥3 AEs in 34% of patients, reported as manageable. Implication: the toxicity profile supports pediatric use, but the abstract does not specify event types (cytopenias, infections, tumor lysis), so protocol-level monitoring and supportive care should be checked against the full report before adoption."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Glofitamab and epcoritamab for large B cell lymphoma: a real-world retrospective UK analysis of efficacy, tolerability, and impact of treatment sequencing.",
+      "authors": [
+        "W Osborne",
+        "E Haynes",
+        "W Wilson",
+        "K Ediriwickrema",
+        "J Paterson",
+        "T Menne",
+        "D El-Sharkawi",
+        "LY Chan",
+        "S Iyengar",
+        "AJ Davies",
+        "HJ Hiew",
+        "E Kanfer",
+        "D Foldes",
+        "S Chaganti",
+        "H Crosland",
+        "M Owen",
+        "G Follows",
+        "A Santarsieri",
+        "S Lawless",
+        "M Wilson",
+        "P McKay",
+        "R Osborn",
+        "D Tucker",
+        "CM Thiebaud",
+        "CP Fox",
+        "H Ambrose",
+        "M Gleeson",
+        "J Lam",
+        "A Broom",
+        "J Smith",
+        "M Wells",
+        "L Oldham",
+        "K Linton",
+        "L Jeffers",
+        "A Kuhnl",
+        "G Collins",
+        "J Qasim",
+        "N Shah",
+        "R McCulloch",
+        "M Baloch",
+        "C Cox",
+        "D Lewis",
+        "A Martin",
+        "KZD Maw",
+        "J Norman",
+        "V Deshani",
+        "V Stables",
+        "G Preston",
+        "D Culligan",
+        "J Willan",
+        "M Ahearne",
+        "R Motiwale",
+        "L Dunning",
+        "J Fawcett",
+        "P Kelsey",
+        "C Besley",
+        "S Lugthart",
+        "J Easton",
+        "S Gurung",
+        "D Ojie",
+        "S Mathew",
+        "R Auer",
+        "W Townsend"
+      ],
+      "authors_struct": [
+        {
+          "family": "Osborne",
+          "given": "Wendy"
+        },
+        {
+          "family": "Haynes",
+          "given": "Euan"
+        },
+        {
+          "family": "Wilson",
+          "given": "William"
+        },
+        {
+          "family": "Ediriwickrema",
+          "given": "Kushani"
+        },
+        {
+          "family": "Paterson",
+          "given": "James"
+        },
+        {
+          "family": "Menne",
+          "given": "Tobias"
+        },
+        {
+          "family": "El-Sharkawi",
+          "given": "Dima"
+        },
+        {
+          "family": "Chan",
+          "given": "Li Yuan"
+        },
+        {
+          "family": "Iyengar",
+          "given": "Sunil"
+        },
+        {
+          "family": "Davies",
+          "given": "Andrew J"
+        },
+        {
+          "family": "Hiew",
+          "given": "Hwai Jing"
+        },
+        {
+          "family": "Kanfer",
+          "given": "Edward"
+        },
+        {
+          "family": "Foldes",
+          "given": "David"
+        },
+        {
+          "family": "Chaganti",
+          "given": "Sridhar"
+        },
+        {
+          "family": "Crosland",
+          "given": "Henry"
+        },
+        {
+          "family": "Owen",
+          "given": "Mary"
+        },
+        {
+          "family": "Follows",
+          "given": "George"
+        },
+        {
+          "family": "Santarsieri",
+          "given": "Anna"
+        },
+        {
+          "family": "Lawless",
+          "given": "Sarah"
+        },
+        {
+          "family": "Wilson",
+          "given": "Matthew"
+        },
+        {
+          "family": "McKay",
+          "given": "Pam"
+        },
+        {
+          "family": "Osborn",
+          "given": "Robert"
+        },
+        {
+          "family": "Tucker",
+          "given": "David"
+        },
+        {
+          "family": "Thiebaud",
+          "given": "Cristina M"
+        },
+        {
+          "family": "Fox",
+          "given": "Christopher P"
+        },
+        {
+          "family": "Ambrose",
+          "given": "Harriet"
+        },
+        {
+          "family": "Gleeson",
+          "given": "Mary"
+        },
+        {
+          "family": "Lam",
+          "given": "Jeff"
+        },
+        {
+          "family": "Broom",
+          "given": "Angus"
+        },
+        {
+          "family": "Smith",
+          "given": "Jeffery"
+        },
+        {
+          "family": "Wells",
+          "given": "Matthew"
+        },
+        {
+          "family": "Oldham",
+          "given": "Laura"
+        },
+        {
+          "family": "Linton",
+          "given": "Kim"
+        },
+        {
+          "family": "Jeffers",
+          "given": "Lisa"
+        },
+        {
+          "family": "Kuhnl",
+          "given": "Andrea"
+        },
+        {
+          "family": "Collins",
+          "given": "Graham"
+        },
+        {
+          "family": "Qasim",
+          "given": "Janine"
+        },
+        {
+          "family": "Shah",
+          "given": "Nimish"
+        },
+        {
+          "family": "McCulloch",
+          "given": "Rory"
+        },
+        {
+          "family": "Baloch",
+          "given": "Mahina"
+        },
+        {
+          "family": "Cox",
+          "given": "Catherine"
+        },
+        {
+          "family": "Lewis",
+          "given": "David"
+        },
+        {
+          "family": "Martin",
+          "given": "Abigail"
+        },
+        {
+          "family": "Maw",
+          "given": "Kyaw Zin Dino"
+        },
+        {
+          "family": "Norman",
+          "given": "Jane"
+        },
+        {
+          "family": "Deshani",
+          "given": "Vismay"
+        },
+        {
+          "family": "Stables",
+          "given": "Victoria"
+        },
+        {
+          "family": "Preston",
+          "given": "Gavin"
+        },
+        {
+          "family": "Culligan",
+          "given": "Dominic"
+        },
+        {
+          "family": "Willan",
+          "given": "John"
+        },
+        {
+          "family": "Ahearne",
+          "given": "Matthew"
+        },
+        {
+          "family": "Motiwale",
+          "given": "Rishabh"
+        },
+        {
+          "family": "Dunning",
+          "given": "Laura"
+        },
+        {
+          "family": "Fawcett",
+          "given": "Joanna"
+        },
+        {
+          "family": "Kelsey",
+          "given": "Philippa"
+        },
+        {
+          "family": "Besley",
+          "given": "Caroline"
+        },
+        {
+          "family": "Lugthart",
+          "given": "Sanne"
+        },
+        {
+          "family": "Easton",
+          "given": "Jack"
+        },
+        {
+          "family": "Gurung",
+          "given": "Sudarshan"
+        },
+        {
+          "family": "Ojie",
+          "given": "Desmond"
+        },
+        {
+          "family": "Mathew",
+          "given": "Susanna"
+        },
+        {
+          "family": "Auer",
+          "given": "Rebecca"
+        },
+        {
+          "family": "Townsend",
+          "given": "William"
+        }
+      ],
+      "doi": "10.3324/haematol.2026.300569",
+      "pmid": "42131938",
+      "url": "https://doi.org/10.3324/haematol.2026.300569",
+      "page": "4092-4104",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Observational Study",
+        "toc:Articles"
+      ],
+      "toc_section": "Articles",
+      "tldr": "In this UK multicenter retrospective cohort of 332 patients with RR LBCL (219 glofitamab, 113 epcoritamab; 34 centers; November 2023 to May 2025), patients were high-risk: median two prior lines, 55% primary refractory, 50% prior CAR-T, and 78% trial-ineligible. Among 324 treated patients, ORR was 43% and CR 24%, rising to a CR of 43% in trial-eligible patients. Median PFS was 3.1 months and median OS 6.9 months at a median follow-up of 10.0 months, and 6-month OS was only 4% in patients who did not complete cycle 2. Primary refractoriness, elevated LDH, bendamustine within 6 months, and ECOG PS 1 or 2 were associated with inferior PFS, so bispecific therapy remains active with durable CRs in real-world RR LBCL, but patient selection and early response assessment need improvement.",
+      "tags": [
+        "RR LBCL",
+        "CD3xCD20 bispecific antibodies",
+        "Glofitamab and epcoritamab",
+        "Real-world outcomes",
+        "Patient selection"
+      ],
+      "key_findings": [
+        "Overall response was 43% with CR 24% across 324 treated patients, and CR reached 43% in trial-eligible patients. Implication: counsel patients on the lower CR rate expected in the trial-ineligible, heavily pretreated majority (78%) rather than extrapolating from pivotal trial results.",
+        "Median PFS was 3.1 months and median OS 6.9 months, and 6-month OS was 4% in patients not completing cycle 2. Implication: cycle 2 functions as an early checkpoint for very poor outcome, which should prompt early reassessment and rapid transition to next-line options or trial enrollment.",
+        "Primary refractoriness (HR 2.89), elevated LDH (HR 2.62), bendamustine within 6 months (HR 1.62), and ECOG PS 1 (HR 2.70) or 2 (HR 6.49) were associated with inferior PFS. Implication: these readily available baseline variables can stratify risk at treatment start, and ECOG PS carries the largest hazard, which supports performance-status-based selection and prospective validation of a simple risk model.",
+        "CRS occurred in 28% of treated patients, predominantly grade 1/2 (82 of 90 events), and half the cohort had prior CAR-T. Implication: CRS was largely manageable in routine UK practice, and bispecific activity after CAR-T failure supports their use in that setting, although the abstract does not report post-CAR-T response rates separately."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Shifting paradigms from myeloablation to immune modulation: pre-transplant immune-suppression and post-transplant cyclophosphamide in human leukocyte antigen-identical related-donor hematopoietic stem cell transplantation for sickle cell disease.",
+      "authors": [
+        "G Kharya",
+        "G Nirmal",
+        "V Chadha",
+        "S Ramalingam",
+        "N Gupta",
+        "E Baby",
+        "A Bakane",
+        "S Mukherjee",
+        "S Verma",
+        "A Jain",
+        "M Chowdhry",
+        "S Sharma",
+        "S Kuttappan",
+        "H Yadav"
+      ],
+      "authors_struct": [
+        {
+          "family": "Kharya",
+          "given": "Gaurav"
+        },
+        {
+          "family": "Nirmal",
+          "given": "Garima"
+        },
+        {
+          "family": "Chadha",
+          "given": "Vaibhav"
+        },
+        {
+          "family": "Ramalingam",
+          "given": "Sivaprakash"
+        },
+        {
+          "family": "Gupta",
+          "given": "Nikhil"
+        },
+        {
+          "family": "Baby",
+          "given": "Eby"
+        },
+        {
+          "family": "Bakane",
+          "given": "Atish"
+        },
+        {
+          "family": "Mukherjee",
+          "given": "Swetlana"
+        },
+        {
+          "family": "Verma",
+          "given": "Shruti"
+        },
+        {
+          "family": "Jain",
+          "given": "Anjali"
+        },
+        {
+          "family": "Chowdhry",
+          "given": "Mohit"
+        },
+        {
+          "family": "Sharma",
+          "given": "Sanjay"
+        },
+        {
+          "family": "Kuttappan",
+          "given": "Swathymon"
+        },
+        {
+          "family": "Yadav",
+          "given": "Himshikha"
+        }
+      ],
+      "doi": "10.3324/haematol.2026.300729",
+      "pmid": "42131937",
+      "url": "https://doi.org/10.3324/haematol.2026.300729",
+      "page": "4043-4051",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "toc:Articles"
+      ],
+      "toc_section": "Articles",
+      "tldr": "This retrospective cohort of 85 pediatric and young adult patients with sickle cell disease (SCD; median age 8 years, range 10 months to 32 years) received matched sibling donor (MSD) HSCT over a decade, with APOLLO-protocol conditioning used from May 2019. Median neutrophil and platelet engraftment occurred on day 13 and day 14, with no primary graft failure, one secondary graft failure, and acute GVHD in 5 patients (4 grade 1/2 skin, 1 grade 4 gut). At a median follow-up of 1,191 days, EFS was 94.11% and OS was 96.47%, and OS was 100% in the APOLLO cohort versus 91.4% with conventional busulfan-cyclophosphamide or thiotepa-treosulfan-fludarabine conditioning. Age >10 years was the only significant risk factor for outcome (100% vs. 89.28%; P=0.007), which supports transplant before 10 years of age; the single-arm retrospective design and small sample limit causal inference.",
+      "tags": [
+        "Sickle cell disease",
+        "Matched sibling donor HSCT",
+        "Post-transplant cyclophosphamide",
+        "Resource-limited settings",
+        "Age-related transplant outcomes"
+      ],
+      "key_findings": [
+        "MSD HSCT achieved EFS 94.11% and OS 96.47% at a median follow-up of 1,191 days, with prompt engraftment (neutrophil day 13, platelet day 14) and no primary graft failure. This supports MSD HSCT as a viable standard option for symptomatic SCD in resource-constrained programs, not only in resource-rich centers.",
+        "The APOLLO-protocol cohort had OS 100% versus 91.4% with conventional busulfan-cyclophosphamide or thiotepa-treosulfan-fludarabine conditioning. The comparison is historical and non-randomized, and the abstract does not detail APOLLO components or report a P value, so it is hypothesis-generating and needs prospective confirmation before the protocol is adopted as the default.",
+        "Age >10 years was the only significant risk factor (100% vs. 89.28%; P=0.007; endpoint not specified in the abstract). This supports referring SCD patients for MSD HSCT before 10 years of age, though the cutoff was derived from this cohort and requires external validation.",
+        "Acute GVHD occurred in 5 of 85 patients (4 grade 1/2 skin, 1 grade 4 gut), and one secondary graft failure occurred. Overall GVHD and rejection risk is low with the current platform, but the grade 4 gut case shows that severe GVHD remains possible and that GVHD monitoring should continue in this population."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Impact of hematopoietic cell transplantation and quizartinib in patients with newly diagnosed FLT3- internal tandem duplication-negative acute myeloid leukemia: results from the QUIWI study.",
+      "authors": [
+        "P Lloret-Madrid",
+        "R Rodríguez-Veiga",
+        "JM Bergua",
+        "JLA Algarra",
+        "C Botella",
+        "E Rodríguez-Arbolí",
+        "T Bernal",
+        "M Tormo",
+        "M Calbacho",
+        "O Salamero",
+        "J Serrano",
+        "V Noriega",
+        "JA López-López",
+        "S Vives",
+        "JL López-Lorenzo",
+        "M Colorado",
+        "MB Vidriales",
+        "RG Boyero",
+        "MT Olave",
+        "P Herrera",
+        "O Arce",
+        "M Barrios",
+        "MJ Sayas",
+        "M Polo",
+        "MI Gómez-Roncero",
+        "E Barragán",
+        "R Ayala",
+        "C Chillón",
+        "MJ Calasanz",
+        "B Paiva",
+        "B Boluda",
+        "I Casas-Avilés",
+        "MJ Sánchez",
+        "C Rodríguez-Medina",
+        "L Cuevas",
+        "JÁ Raposo-Puglia",
+        "MC Mateos",
+        "M Olivares",
+        "C Martínez-Chamorro",
+        "N Alonso",
+        "S Suárez",
+        "I Sánchez-Vadillo",
+        "MS Rodríguez",
+        "BJ González",
+        "A Martínez-Francés",
+        "R Cuello",
+        "A Fernández",
+        "D Martínez-Cuadrón",
+        "J Labrador",
+        "P Montesinos"
+      ],
+      "authors_struct": [
+        {
+          "family": "Lloret-Madrid",
+          "given": "Pilar"
+        },
+        {
+          "family": "Rodríguez-Veiga",
+          "given": "Rebeca"
+        },
+        {
+          "family": "Bergua",
+          "given": "Juan Miguel"
+        },
+        {
+          "family": "Algarra",
+          "given": "Jesús Lorenzo Algarra"
+        },
+        {
+          "family": "Botella",
+          "given": "Carmen"
+        },
+        {
+          "family": "Rodríguez-Arbolí",
+          "given": "Eduardo"
+        },
+        {
+          "family": "Bernal",
+          "given": "Teresa"
+        },
+        {
+          "family": "Tormo",
+          "given": "Mar"
+        },
+        {
+          "family": "Calbacho",
+          "given": "Maria"
+        },
+        {
+          "family": "Salamero",
+          "given": "Olga"
+        },
+        {
+          "family": "Serrano",
+          "given": "Josefina"
+        },
+        {
+          "family": "Noriega",
+          "given": "Victor"
+        },
+        {
+          "family": "López-López",
+          "given": "Juan Antonio"
+        },
+        {
+          "family": "Vives",
+          "given": "Susana"
+        },
+        {
+          "family": "López-Lorenzo",
+          "given": "Jose Luis"
+        },
+        {
+          "family": "Colorado",
+          "given": "Mercedes"
+        },
+        {
+          "family": "Vidriales",
+          "given": "Maria-Belén"
+        },
+        {
+          "family": "Boyero",
+          "given": "Raimundo García"
+        },
+        {
+          "family": "Olave",
+          "given": "Maria Teresa"
+        },
+        {
+          "family": "Herrera",
+          "given": "Pilar"
+        },
+        {
+          "family": "Arce",
+          "given": "Olga"
+        },
+        {
+          "family": "Barrios",
+          "given": "Manuel"
+        },
+        {
+          "family": "Sayas",
+          "given": "Maria Jose"
+        },
+        {
+          "family": "Polo",
+          "given": "Marta"
+        },
+        {
+          "family": "Gómez-Roncero",
+          "given": "Maria Isabel"
+        },
+        {
+          "family": "Barragán",
+          "given": "Eva"
+        },
+        {
+          "family": "Ayala",
+          "given": "Rosa"
+        },
+        {
+          "family": "Chillón",
+          "given": "Carmen"
+        },
+        {
+          "family": "Calasanz",
+          "given": "Maria José"
+        },
+        {
+          "family": "Paiva",
+          "given": "Bruno"
+        },
+        {
+          "family": "Boluda",
+          "given": "Blanca"
+        },
+        {
+          "family": "Casas-Avilés",
+          "given": "Ignacio"
+        },
+        {
+          "family": "Sánchez",
+          "given": "Maria José"
+        },
+        {
+          "family": "Rodríguez-Medina",
+          "given": "Carlos"
+        },
+        {
+          "family": "Cuevas",
+          "given": "Laida"
+        },
+        {
+          "family": "Raposo-Puglia",
+          "given": "José Ángel"
+        },
+        {
+          "family": "Mateos",
+          "given": "M Carmen"
+        },
+        {
+          "family": "Olivares",
+          "given": "Matxalen"
+        },
+        {
+          "family": "Martínez-Chamorro",
+          "given": "Carmen"
+        },
+        {
+          "family": "Alonso",
+          "given": "Natalia"
+        },
+        {
+          "family": "Suárez",
+          "given": "Sandra"
+        },
+        {
+          "family": "Sánchez-Vadillo",
+          "given": "Irene"
+        },
+        {
+          "family": "Rodríguez",
+          "given": "María Solé"
+        },
+        {
+          "family": "González",
+          "given": "Bernardo Javier"
+        },
+        {
+          "family": "Martínez-Francés",
+          "given": "Antonio"
+        },
+        {
+          "family": "Cuello",
+          "given": "Rebeca"
+        },
+        {
+          "family": "Fernández",
+          "given": "Alfonso"
+        },
+        {
+          "family": "Martínez-Cuadrón",
+          "given": "David"
+        },
+        {
+          "family": "Labrador",
+          "given": "Jorge"
+        },
+        {
+          "family": "Montesinos",
+          "given": "Pau"
+        }
+      ],
+      "doi": "10.3324/haematol.2026.300855",
+      "pmid": "42131933",
+      "url": "https://doi.org/10.3324/haematol.2026.300855",
+      "page": "4001-4018",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase II",
+        "Multicenter Study",
+        "toc:Articles"
+      ],
+      "toc_section": "Articles",
+      "tldr": "In this post hoc analysis of the phase II, randomized, double-blind, placebo-controlled QUIWI trial (NCT04107727; n = 273), quizartinib or placebo was added to induction and consolidation chemotherapy and/or alloHCT in newly diagnosed FLT3-ITD-negative AML. Patients were analyzed by alloHCT in first composite complete remission (CRc1), with alloHCT modeled as a time-dependent covariate. In time-dependent Cox models, quizartinib improved OS (HR 0.59; P = 0.008) and DFS (HR 0.67; P = 0.03), whereas alloHCT was not associated with OS (HR 0.91; P = 0.62) and showed only a non-significant DFS trend (HR 0.73; P = 0.08). The quizartinib benefit persisted on multivariable analysis and appeared larger in patients who did not proceed to transplant. Given the post hoc design and limited subgroup sizes, these findings are hypothesis-generating and do not justify omitting alloHCT in eligible patients.",
+      "tags": [
+        "FLT3-ITD-negative AML",
+        "Quizartinib maintenance",
+        "Allogeneic HCT in CRc1",
+        "Post hoc analysis",
+        "Randomized phase II"
+      ],
+      "key_findings": [
+        "Quizartinib improved OS (HR 0.59; P = 0.008) and DFS (HR 0.67; P = 0.03) in CRc1 patients irrespective of alloHCT status, with 32.2% (quizartinib) vs 30.1% (placebo) transplanted in CRc1. Implication: the drug effect is not confined to transplant recipients, which supports including non-transplant candidates in future FLT3-directed trial designs.",
+        "alloHCT in CRc1 was not associated with OS (HR 0.91; P = 0.62) and showed only a numerical DFS benefit (HR 0.73; P = 0.08). Implication: this cohort does not demonstrate a transplant survival advantage, but the analysis is underpowered to exclude one, so transplant decisions should remain anchored to ELN risk, MRD status, and donor availability rather than this analysis alone.",
+        "On multivariable analysis, quizartinib remained an independent favorable factor for OS (HR 0.56; P = 0.046) and DFS (HR 0.60; P = 0.04), with no additional safety concerns. Implication: the signal survives adjustment, but P values near 0.05 in a post hoc analysis are hypothesis-generating; quizartinib is approved only for FLT3-ITD-positive AML, so use in this population remains off-label pending confirmatory data.",
+        "The OS and DFS benefit appeared more evident in patients who did not proceed to alloHCT. Implication: a prospective randomized trial stratified by transplant intent, with a non-transplant arm, is needed to determine whether quizartinib can substitute for alloHCT in selected FLT3-ITD-negative patients."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "The development and preliminary validation of the CTCLPRO- 20: a novel quality of life survey for patients with cutaneous T-cell lymphoma.",
+      "authors": [
+        "N Akkad",
+        "DB Jeffe",
+        "A Krause",
+        "N Al-Hammadi",
+        "M Watkins",
+        "A Musiek",
+        "N Mehta-Shah"
+      ],
+      "authors_struct": [
+        {
+          "family": "Akkad",
+          "given": "Neha"
+        },
+        {
+          "family": "Jeffe",
+          "given": "Donna B"
+        },
+        {
+          "family": "Krause",
+          "given": "Anastasia"
+        },
+        {
+          "family": "Al-Hammadi",
+          "given": "Noor"
+        },
+        {
+          "family": "Watkins",
+          "given": "Marcus"
+        },
+        {
+          "family": "Musiek",
+          "given": "Amy"
+        },
+        {
+          "family": "Mehta-Shah",
+          "given": "Neha"
+        }
+      ],
+      "doi": "10.3324/haematol.2025.300426",
+      "pmid": "42095261",
+      "url": "https://doi.org/10.3324/haematol.2025.300426",
+      "page": "4139-4148",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "Validation Study",
+        "toc:Articles"
+      ],
+      "toc_section": "Articles",
+      "tldr": "This single-center cross-sectional survey of 80 patients with CTCL developed the CTCL-PRO-20, a 20-item, 5-component patient-reported outcome instrument derived by iterative principal components analysis (PCA). The questionnaire showed high internal consistency (Cronbach's α = 0.93) and preliminary construct and convergent validity, correlating more strongly with disease-specific measures (MF/SS-CTCL QoL, Skindex-29) than with generic SF-36 or single-domain sleep measures. Treatment-burden scores were significantly lower in patients with stable or no active disease than in those with progressive disease, and patients on systemic or topical therapy scored significantly worse than untreated patients. Sensitivity to change after treatment has not been tested and needs a prospective, adequately powered validation study.",
+      "tags": [
+        "CTCL quality of life",
+        "Patient-reported outcomes",
+        "Questionnaire validation",
+        "Mycosis fungoides",
+        "Symptom burden"
+      ],
+      "key_findings": [
+        "The CTCL-PRO-20 (20 items, 5 components) had high internal consistency (Cronbach's α = 0.93), with component α values ranging from 0.74 (lack of CTCL resources) to 0.94 (self-consciousness). Implication: a CTCL-specific instrument with acceptable reliability now exists for clinical and research use, but the resource-access subscale is the weakest component and needs refinement before it is interpreted on its own.",
+        "Correlations were higher with MF/SS-CTCL QoL and Skindex-29 than with SF-36 and sleep-disturbance measures. Implication: generic instruments underrepresent the skin-, self-consciousness- and treatment-related burden of CTCL, which supports disease-specific QoL capture in both clinic and trial settings.",
+        "Patients with stable or no active disease reported significantly lower treatment-burden scores than patients with progressive disease. Implication: treatment burden tracks disease activity, so QoL data should be interpreted alongside disease status and response assessment.",
+        "Patients receiving systemic or topical therapy reported significantly higher CTCL-PRO-20 scores (poorer QoL) than untreated patients. Implication: treatment adds a measurable QoL burden, which argues for routine QoL monitoring during therapy and for counseling on the efficacy-burden trade-off; because this is cross-sectional, confounding by disease severity (confounding by indication) cannot be excluded.",
+        "The study is single-center and cross-sectional (n = 80), and sensitivity to change after treatment was not assessed. Implication: the CTCL-PRO-20 should not yet serve as a primary or key secondary endpoint in trials until longitudinal, pre- and post-treatment validation in a larger cohort is completed."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Altered immune and treatment response gene expression signatures among poverty-exposed children with B-cell acute lymphoblastic leukemia.",
+      "authors": [
+        "A Guillaumet-Adkins",
+        "EM Mehrabad",
+        "N Sotudeh",
+        "S Potdar",
+        "T Vijaykumar",
+        "M Nair",
+        "V Dimitrova",
+        "J Frede",
+        "Y Pikman",
+        "M Harris",
+        "AE Place",
+        "LB Silverman",
+        "JG Lohr",
+        "K Bona",
+        "B Knoechel"
+      ],
+      "authors_struct": [
+        {
+          "family": "Guillaumet-Adkins",
+          "given": "Amy"
+        },
+        {
+          "family": "Mehrabad",
+          "given": "Elnaz Mirzaei"
+        },
+        {
+          "family": "Sotudeh",
+          "given": "Noori"
+        },
+        {
+          "family": "Potdar",
+          "given": "Sayalee"
+        },
+        {
+          "family": "Vijaykumar",
+          "given": "Tushara"
+        },
+        {
+          "family": "Nair",
+          "given": "Monica"
+        },
+        {
+          "family": "Dimitrova",
+          "given": "Valeriya"
+        },
+        {
+          "family": "Frede",
+          "given": "Julia"
+        },
+        {
+          "family": "Pikman",
+          "given": "Yana"
+        },
+        {
+          "family": "Harris",
+          "given": "Marian"
+        },
+        {
+          "family": "Place",
+          "given": "Andrew E"
+        },
+        {
+          "family": "Silverman",
+          "given": "Lewis B"
+        },
+        {
+          "family": "Lohr",
+          "given": "Jens G"
+        },
+        {
+          "family": "Bona",
+          "given": "Kira"
+        },
+        {
+          "family": "Knoechel",
+          "given": "Birgit"
+        }
+      ],
+      "doi": "10.3324/haematol.2025.289187",
+      "pmid": "42095251",
+      "url": "https://doi.org/10.3324/haematol.2025.289187",
+      "page": "3963-3976",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "toc:Articles"
+      ],
+      "toc_section": "Articles",
+      "tldr": "Single-cell RNA sequencing of diagnostic samples from children with standard-risk B-cell ALL (B-ALL) compared leukemic blasts and their microenvironment between poverty-exposed and non-exposed patients treated on protocolized regimens. Poverty-exposed patients showed transcriptional signatures of steroid resistance in blasts at diagnosis, along with increased inflammatory programs in myeloid cells and reduced effector signatures in CD8+ T cells. The study links socioeconomic exposure to disease biology present before treatment effects begin. The main takeaway is that poverty may be associated with a distinct biological state at diagnosis, which could inform risk-adapted therapy and mechanistic work aimed at the excess early relapse seen in this group.",
+      "tags": [
+        "B-cell ALL",
+        "Social determinants and pediatric ALL",
+        "Single-cell RNA sequencing",
+        "Glucocorticoid resistance",
+        "Tumor microenvironment"
+      ],
+      "key_findings": [
+        "Poverty-exposed children with standard-risk B-ALL show transcriptional signatures of steroid resistance in leukemic blasts at diagnosis. This suggests that socioeconomic exposure may act through intrinsic glucocorticoid response, and it supports testing whether social risk adds prognostic information beyond current NCI risk groups and early-response stratification.",
+        "Myeloid cells in poverty-exposed patients show increased inflammatory gene expression signatures at diagnosis. This points to a pro-inflammatory marrow niche as a candidate mechanism linking poverty to relapse, and it is a candidate target for adjunctive anti-inflammatory approaches once validated.",
+        "CD8+ T cells in poverty-exposed patients show reduced effector signatures. Impaired antileukemic cytotoxicity could contribute to early relapse, which is relevant to the sequencing and selection of immune-based therapies such as blinatumomab and CAR-T in this population.",
+        "The abstract does not report cohort size, outcome-linked analysis, or functional validation, so these signatures are hypothesis-generating and associational. Prospective validation with relapse and survival endpoints, and mechanistic studies, are needed before any change in therapy or patient selection."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Optimizing bone health in lymphoma survivors: denosumab superiority to alendronate for R-CHOP-like therapy (the DENOSULY phase III randomized controlled trial).",
+      "authors": [
+        "S Kikuchi",
+        "E Negoro",
+        "R Horaguchi",
+        "T Fujihira",
+        "Y Nabe",
+        "T Minemura",
+        "K Ono",
+        "Y Kamihara",
+        "A Wada",
+        "NH Dang",
+        "Y Masaki",
+        "T Miyamoto",
+        "T Yamauchi",
+        "T Sato"
+      ],
+      "authors_struct": [
+        {
+          "family": "Kikuchi",
+          "given": "Shohei"
+        },
+        {
+          "family": "Negoro",
+          "given": "Eiju"
+        },
+        {
+          "family": "Horaguchi",
+          "given": "Ryusuke"
+        },
+        {
+          "family": "Fujihira",
+          "given": "Takuma"
+        },
+        {
+          "family": "Nabe",
+          "given": "Yoshimi"
+        },
+        {
+          "family": "Minemura",
+          "given": "Tomoki"
+        },
+        {
+          "family": "Ono",
+          "given": "Kento"
+        },
+        {
+          "family": "Kamihara",
+          "given": "Yusuke"
+        },
+        {
+          "family": "Wada",
+          "given": "Akinori"
+        },
+        {
+          "family": "Dang",
+          "given": "Nam H"
+        },
+        {
+          "family": "Masaki",
+          "given": "Yasufumi"
+        },
+        {
+          "family": "Miyamoto",
+          "given": "Toshihiro"
+        },
+        {
+          "family": "Yamauchi",
+          "given": "Takahiro"
+        },
+        {
+          "family": "Sato",
+          "given": "Tsutomu"
+        }
+      ],
+      "doi": "10.3324/haematol.2026.300564",
+      "pmid": "42095246",
+      "url": "https://doi.org/10.3324/haematol.2026.300564",
+      "page": "4084-4091",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Clinical Trial, Phase III",
+        "Equivalence Trial",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "toc:Articles"
+      ],
+      "toc_section": "Articles",
+      "tldr": "In this multicenter phase III RCT (DENOSULY, Hokuriku Hematology Oncology Study Group; UMIN000038881), 100 newly diagnosed lymphoma patients (median age 74 years) receiving R-CHOP-like therapy were randomized to denosumab (two SC injections, 6-month interval) or oral alendronate (weekly for 12 months). Denosumab was superior for the primary endpoint, percent change in lumbar spine (L1-L4) BMD at 12 months (+2.8% vs -1.3%; P=0.0010), and also for femoral neck BMD (+2.8% vs -3.6%; P=0.0020), with greater suppression of TRACP-5b (P=0.0003). Denosumab may be the preferred agent for lymphoma therapy-related glucocorticoid-induced osteoporosis (LTR-GIOP), supporting upfront bone-protective prophylaxis at R-CHOP initiation rather than management after fracture. The abstract reports no fracture endpoints, so the benefit is established on BMD and bone turnover surrogates over 12 months.",
+      "tags": [
+        "LTR-GIOP prophylaxis",
+        "Denosumab vs alendronate",
+        "R-CHOP bone protection",
+        "Lymphoma survivorship",
+        "Phase III RCT"
+      ],
+      "key_findings": [
+        "Denosumab beat alendronate on lumbar spine BMD at 12 months (+2.8% ± 4.4% vs -1.3% ± 5.6%; P=0.0010), meeting the primary endpoint. Implication: denosumab is the favored antiresorptive for LTR-GIOP prophylaxis at R-CHOP start, since alendronate produced a mean BMD decline in this population.",
+        "Femoral neck BMD also favored denosumab (+2.8% ± 5.8% vs -3.6% ± 10.3%; P=0.0020), a site where superiority is rarely shown in non-LTR GIOP comparisons. Implication: an oral bisphosphonate should not be assumed to protect the hip in this population, and hip BMD should guide agent choice in high-risk patients.",
+        "TRACP-5b suppression was stronger with denosumab (P=0.0003), consistent with direct RANKL inhibition versus alendronate's osteoclast effect. Implication: this gives a pharmacodynamic rationale for the BMD gap; TRACP-5b is a candidate on-treatment marker but is not validated for fracture prediction in this trial.",
+        "The trial enrolled 100 patients with 12-month BMD and turnover endpoints only, and the abstract reports no fracture outcomes. Implication: the data support denosumab for LTR-GIOP prophylaxis, but fracture reduction, the 6-month dosing interval, and safety after discontinuation (rebound bone loss, hypocalcemia, osteonecrosis of the jaw) need confirmation in larger, longer trials."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "SIRT3 deSUMOylation sustains hematopoietic stem cell activities under stressful conditions via the DHX58-IRF7 axis.",
+      "authors": [
+        "X He",
+        "J Yu",
+        "Y Xu",
+        "T Wang",
+        "Y Lu",
+        "J Wu",
+        "S Dan",
+        "Y Xia",
+        "X Mu",
+        "L Xie",
+        "C Chen",
+        "Z Yu",
+        "J Ye",
+        "E Gilson",
+        "Y Zhang",
+        "J Cheng",
+        "J Zheng"
+      ],
+      "authors_struct": [
+        {
+          "family": "He",
+          "given": "Xiaoxiao"
+        },
+        {
+          "family": "Yu",
+          "given": "Jing"
+        },
+        {
+          "family": "Xu",
+          "given": "Yilu"
+        },
+        {
+          "family": "Wang",
+          "given": "Tianshi"
+        },
+        {
+          "family": "Lu",
+          "given": "Yang"
+        },
+        {
+          "family": "Wu",
+          "given": "Jiaxin"
+        },
+        {
+          "family": "Dan",
+          "given": "Sijia"
+        },
+        {
+          "family": "Xia",
+          "given": "Yiqiu"
+        },
+        {
+          "family": "Mu",
+          "given": "Xingmei"
+        },
+        {
+          "family": "Xie",
+          "given": "Li"
+        },
+        {
+          "family": "Chen",
+          "given": "Chiqi"
+        },
+        {
+          "family": "Yu",
+          "given": "Zhuo"
+        },
+        {
+          "family": "Ye",
+          "given": "Jing"
+        },
+        {
+          "family": "Gilson",
+          "given": "Eric"
+        },
+        {
+          "family": "Zhang",
+          "given": "Yaping"
+        },
+        {
+          "family": "Cheng",
+          "given": "Jinke"
+        },
+        {
+          "family": "Zheng",
+          "given": "Junke"
+        }
+      ],
+      "doi": "10.3324/haematol.2025.300025",
+      "pmid": "42059296",
+      "url": "https://doi.org/10.3324/haematol.2025.300025",
+      "page": "4030-4042",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "toc:Articles"
+      ],
+      "toc_section": "Articles",
+      "tldr": "In this preclinical study, transgenic mice carrying a SUMOylation-resistant SIRT3 variant (K223R, lysine 223 to arginine) were examined under multiple hematopoietic stress conditions. Relative to controls, deSUMOylated SIRT3 enhanced HSC self-renewal, inhibited myeloid differentiation, and delayed HSC senescence, and the mice showed extended lifespan. Mechanistically, SIRT3 regulates mitochondrial metabolic activity and deacetylates H3K9 and H3K27, which down-regulates DHX58 and IRF7 and attenuates RIG-I signaling. The main takeaway is a candidate SIRT3-DHX58-IRF7 axis that preserves HSC function under stress, but it has not been tested in human HSPCs, transplant, or alloHCT settings.",
+      "tags": [
+        "SIRT3 deSUMOylation",
+        "Hematopoietic stem cell aging",
+        "RIG-I signaling",
+        "Epigenetic regulation H3K27",
+        "Murine model"
+      ],
+      "key_findings": [
+        "SIRT3 deSUMOylation (K223R) sustains HSC self-renewal, restrains myeloid differentiation, and delays HSC senescence under multiple stress conditions in mice. This supports SIRT3 as a candidate target for protecting the HSC pool during myelosuppressive injury, but no stress-specific or transplant-setting data are provided in the abstract.",
+        "K223R transgenic mice show extended lifespan, yet the causal link between preserved HSC function and longevity is not established. Until this is resolved, the organismal anti-aging claim should be treated as associative and not as a translational endpoint.",
+        "SIRT3 deacetylates H3K9 and H3K27 and regulates mitochondrial metabolism, which down-regulates DHX58 and IRF7 and attenuates RIG-I signaling. This links chromatin-level control to innate sensing in HSCs and identifies the RIG-I/IRF7 arm as a possible pharmacologic node, although the abstract does not separate epigenetic from metabolic contributions.",
+        "The SIRT3-DHX58-IRF7 axis is proposed as a druggable route to hematopoietic homeostasis and anti-aging. Clinical relevance requires validation in human CD34+ HSPCs and patient-derived samples, and testing whether SIRT3 activation or RIG-I/IRF7 modulation reproduces the effect before any change in transplant or stress-hematopoiesis practice."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Circulating tumor DNA at baseline as a prognostic marker in untreated follicular lymphoma.",
+      "authors": [
+        "C Lutterbeck",
+        "D Kaufman",
+        "CR Bolen",
+        "M Shin",
+        "V Akbari",
+        "H Mirebrahim",
+        "A Davies",
+        "A Knapp",
+        "T Nielsen",
+        "O Weigert",
+        "E Penuel",
+        "PE Bogard",
+        "A Bottos"
+      ],
+      "authors_struct": [
+        {
+          "family": "Lutterbeck",
+          "given": "Corinna"
+        },
+        {
+          "family": "Kaufman",
+          "given": "Derrick"
+        },
+        {
+          "family": "Bolen",
+          "given": "Christopher R"
+        },
+        {
+          "family": "Shin",
+          "given": "Maria"
+        },
+        {
+          "family": "Akbari",
+          "given": "Vahid"
+        },
+        {
+          "family": "Mirebrahim",
+          "given": "Hamid"
+        },
+        {
+          "family": "Davies",
+          "given": "Andrew"
+        },
+        {
+          "family": "Knapp",
+          "given": "Andrea"
+        },
+        {
+          "family": "Nielsen",
+          "given": "Tina"
+        },
+        {
+          "family": "Weigert",
+          "given": "Oliver"
+        },
+        {
+          "family": "Penuel",
+          "given": "Elicia"
+        },
+        {
+          "family": "Bogard",
+          "given": "Patrick E"
+        },
+        {
+          "family": "Bottos",
+          "given": "Alessia"
+        }
+      ],
+      "doi": "10.3324/haematol.2025.289111",
+      "pmid": "42021704",
+      "url": "https://doi.org/10.3324/haematol.2025.289111",
+      "page": "4064-4073",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "toc:Articles"
+      ],
+      "toc_section": "Articles",
+      "tldr": "Post hoc analysis of baseline plasma ctDNA in untreated follicular lymphoma from the phase III GALLIUM trial (obinutuzumab plus chemotherapy vs rituximab plus chemotherapy), with mutant molecules per milliliter (MMPM) as the marker. Baseline MMPM predicted POD24 with AUROC 0.69, outperforming FLIPI (0.57), FLIPI-2 (0.59), and SPD (0.58), and it raised the AUROC of these scores in multivariate models. A cross-validated cutoff of 168.57 MMPM identified high-risk patients with shorter PFS (HR 2.2; 95% CI 1.8-2.6), and the association held across CHOP or CVP and bendamustine regimens. The main takeaway is that baseline ctDNA is a candidate high-risk stratification tool for standard chemoimmunotherapy trials, but it needs prospective validation before it guides treatment selection.",
+      "tags": [
+        "Follicular lymphoma",
+        "ctDNA biomarker",
+        "POD24 risk stratification",
+        "GALLIUM trial",
+        "Prognostic biomarkers"
+      ],
+      "key_findings": [
+        "Baseline MMPM predicted POD24 with AUROC 0.69 in univariate analysis, versus 0.57 for FLIPI, 0.59 for FLIPI-2, and 0.58 for SPD. Implication: baseline ctDNA carries prognostic information that clinicogenetic scores do not capture, so it is a candidate tool to refine early-progression risk in untreated FL.",
+        "Adding MMPM consistently increased the AUROC of FLIPI, FLIPI-2, and SPD in multivariate models. Implication: ctDNA is complementary to established clinical indices, so it is best positioned as an add-on to current risk assessment rather than a replacement.",
+        "A cross-validated cutoff of 168.57 MMPM identified patients with shorter PFS (HR 2.2; 95% CI 1.8-2.6). Implication: this threshold could define high-risk strata for trial stratification or enrichment, but its transferability to other assays and cohorts is not yet established.",
+        "The prognostic association held across CHOP or CVP and bendamustine-based regimens. Implication: ctDNA risk stratification appears applicable across standard chemoimmunotherapy backbones, not only one regimen, which supports its use in future trial design.",
+        "The analysis is an exploratory biomarker study within a single phase III trial cohort, and the data do not show that high-ctDNA patients benefit from alternative therapy. Implication: prospective validation with a predefined cutoff and a treatment-directed design is required before ctDNA guides therapy selection."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Bedaquiline amplifies proteasome inhibitor efficacy and overcomes resistance in multiple myeloma.",
+      "authors": [
+        "M Cumerlato",
+        "M Maccagno",
+        "M Labrador",
+        "B Luciano",
+        "E Mereu",
+        "M Porro",
+        "C Bandini",
+        "M Furlan",
+        "D Maisano",
+        "M D'Agostino",
+        "A Larocca",
+        "F Gay",
+        "A Tamburrini",
+        "F Anselmi",
+        "PE Porporato",
+        "S Oliviero",
+        "B Bruno",
+        "E Morelli",
+        "N Munshi",
+        "R Piva"
+      ],
+      "authors_struct": [
+        {
+          "family": "Cumerlato",
+          "given": "Michela"
+        },
+        {
+          "family": "Maccagno",
+          "given": "Monica"
+        },
+        {
+          "family": "Labrador",
+          "given": "María"
+        },
+        {
+          "family": "Luciano",
+          "given": "Beatrice"
+        },
+        {
+          "family": "Mereu",
+          "given": "Elisabetta"
+        },
+        {
+          "family": "Porro",
+          "given": "Mariangela"
+        },
+        {
+          "family": "Bandini",
+          "given": "Cecilia"
+        },
+        {
+          "family": "Furlan",
+          "given": "Mattia"
+        },
+        {
+          "family": "Maisano",
+          "given": "Domenico"
+        },
+        {
+          "family": "D'Agostino",
+          "given": "Mattia"
+        },
+        {
+          "family": "Larocca",
+          "given": "Alessandra"
+        },
+        {
+          "family": "Gay",
+          "given": "Francesca"
+        },
+        {
+          "family": "Tamburrini",
+          "given": "Annalaura"
+        },
+        {
+          "family": "Anselmi",
+          "given": "Francesca"
+        },
+        {
+          "family": "Porporato",
+          "given": "Paolo Ettore"
+        },
+        {
+          "family": "Oliviero",
+          "given": "Salvatore"
+        },
+        {
+          "family": "Bruno",
+          "given": "Benedetto"
+        },
+        {
+          "family": "Morelli",
+          "given": "Eugenio"
+        },
+        {
+          "family": "Munshi",
+          "given": "Nikhil"
+        },
+        {
+          "family": "Piva",
+          "given": "Roberto"
+        }
+      ],
+      "doi": "10.3324/haematol.2025.300157",
+      "pmid": "42021688",
+      "url": "https://doi.org/10.3324/haematol.2025.300157",
+      "page": "4116-4126",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "toc:Articles"
+      ],
+      "toc_section": "Articles",
+      "tldr": "In a small-molecule chemical screen performed in the presence of carfilzomib (CFZ), the authors identified bedaquiline (BDQ), an FDA-approved antimycobacterial agent, as a synergistic partner of proteasome inhibition in multiple myeloma (MM). BDQ and its fumarate salt (BDQ-F) amplified CFZ-induced cytotoxicity in PI-sensitive and PI-resistant MM cells, in AL amyloidosis, and in other B-cell malignancies, with minimal toxicity to normal cells. Mechanistically, BDQ targets the ATP5F1C subunit of mitochondrial ATP synthase and enhances CFZ inhibition of chymotrypsin-like proteasome activity, driving apoptosis under proteotoxic stress. The combination reduced tumor burden in patient-derived cells and zebrafish xenografts. The main takeaway is a preclinical rationale for repurposing BDQ to re-sensitize PI-refractory disease, with no human efficacy or safety data reported yet.",
+      "tags": [
+        "Multiple myeloma",
+        "Proteasome inhibitor resistance",
+        "Bedaquiline repurposing",
+        "ATP5F1C mitochondrial ATP synthase",
+        "Drug synergy chemical screen"
+      ],
+      "key_findings": [
+        "BDQ and BDQ-F amplified CFZ cytotoxicity in PI-sensitive and PI-resistant MM cells, AL amyloidosis, and other B-cell malignancies, with minimal toxicity to normal cells. This suggests an approved agent could re-sensitize PI-refractory disease, which justifies testing BDQ plus a PI in relapsed or refractory MM, pending human data.",
+        "BDQ targets ATP5F1C and enhances CFZ inhibition of chymotrypsin-like proteasome activity. Synergy was seen with multiple proteasome and ubiquitin-activating enzyme inhibitors but not with standard MM agents, so the interaction is specific to the ubiquitin-proteasome system. Patient selection and partner choice should therefore follow UPS dependence, not MM histology alone.",
+        "BDQ-CFZ co-treatment triggered extensive apoptosis through amplified proteotoxic stress and reduced MM viability and tumor burden in patient-derived cells and zebrafish xenografts. These ex vivo and in vivo data support translation, but dose, schedule, and tolerability in humans are undefined.",
+        "Known BDQ liabilities, including QTc prolongation and increased mortality in the TB setting (boxed warning), and its mitochondrial mechanism make cardiac monitoring and electrolyte management essential in any myeloma trial. A phase 1 study with ECG surveillance would be the required first step before any efficacy assessment."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Brentuximab-vedotin and bendamustine for relapsed or refractory Hodgkin lymphoma: the LYSA real-world experience.",
+      "authors": [
+        "G Basile",
+        "A Neuville",
+        "D Martineau",
+        "B Delapierre",
+        "S Dubois",
+        "R Noel",
+        "E Durot",
+        "A Caillet",
+        "G Labouré",
+        "K Laribi",
+        "FX Gros",
+        "S Bernard",
+        "A Mineur",
+        "C Borel",
+        "L Chartier",
+        "G Damaj",
+        "K Bouabdallah",
+        "J Galtier"
+      ],
+      "authors_struct": [
+        {
+          "family": "Basile",
+          "given": "Gaetan"
+        },
+        {
+          "family": "Neuville",
+          "given": "Arnaud"
+        },
+        {
+          "family": "Martineau",
+          "given": "Delphine"
+        },
+        {
+          "family": "Delapierre",
+          "given": "Baptiste"
+        },
+        {
+          "family": "Dubois",
+          "given": "Sydney"
+        },
+        {
+          "family": "Noel",
+          "given": "Robin"
+        },
+        {
+          "family": "Durot",
+          "given": "Eric"
+        },
+        {
+          "family": "Caillet",
+          "given": "Adrien"
+        },
+        {
+          "family": "Labouré",
+          "given": "Gaelle"
+        },
+        {
+          "family": "Laribi",
+          "given": "Kamel"
+        },
+        {
+          "family": "Gros",
+          "given": "François-Xavier"
+        },
+        {
+          "family": "Bernard",
+          "given": "Sophie"
+        },
+        {
+          "family": "Mineur",
+          "given": "Ariane"
+        },
+        {
+          "family": "Borel",
+          "given": "Cecile"
+        },
+        {
+          "family": "Chartier",
+          "given": "Loïc"
+        },
+        {
+          "family": "Damaj",
+          "given": "Ghandi"
+        },
+        {
+          "family": "Bouabdallah",
+          "given": "Krimo"
+        },
+        {
+          "family": "Galtier",
+          "given": "Jean"
+        }
+      ],
+      "doi": "10.3324/haematol.2025.300289",
+      "pmid": "42021687",
+      "url": "https://doi.org/10.3324/haematol.2025.300289",
+      "page": "4052-4063",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "toc:Articles"
+      ],
+      "toc_section": "Articles",
+      "tldr": "In this LYSA real-world cohort of 222 patients with relapsed or refractory (R/R) classical Hodgkin lymphoma treated in France over ten years, brentuximab vedotin plus bendamustine (B2) achieved an ORR of 82%, a CR rate of 69.8%, and a 2-year PFS of 54.8%. Among the 150 transplant-eligible patients at B2 initiation, 2-year PFS was 64.2%, rising to 79.9% in the 102 who underwent transplantation, despite infrequent BV maintenance. Transplant-ineligible patients reached a CR rate of 69.6% but had a 2-year PFS of only 35%. B2 showed low hematologic toxicity and neuropathy rates and was delivered as outpatient therapy in 80% of cases; it is a valid pre-transplant salvage option, while transplant-ineligible R/R HL remains an unmet need.",
+      "tags": [
+        "Hodgkin lymphoma",
+        "Brentuximab vedotin",
+        "Bendamustine",
+        "Transplant-eligible R/R HL",
+        "Real-world evidence"
+      ],
+      "key_findings": [
+        "B2 (BV plus bendamustine) in 222 R/R cHL patients achieved ORR 82%, CR 69.8%, and 2-year PFS 54.8%. This supports B2 as an active salvage regimen in a heterogeneous real-world population, a setting that randomized trials have rarely addressed.",
+        "Transplant-eligible patients at B2 start (n=150) had 2-year PFS 64.2%, rising to 79.9% among the 102 who underwent transplantation. B2 works best as a bridge to consolidative transplantation, so transplant candidacy should be assessed early in responders.",
+        "Transplant-ineligible patients reached CR in 69.6% yet had 2-year PFS of only 35%. Remission depth does not translate into durable control without transplant, so these patients need consolidation strategies and priority enrollment in prospective trials.",
+        "B2 showed low hematologic toxicity and neuropathy rates, and 80% of courses were given as outpatient treatment. This makes B2 feasible for frail or older patients and for community settings; grade-specific toxicity data should be checked in the full text.",
+        "Bv combinations remain relevant after front-line checkpoint-inhibitor exposure. The optimal sequencing of BV-based salvage versus PD-1 blockade in this setting requires prospective evaluation, since the cohort does not compare them directly."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Immunosuppressive therapy for severe aplastic anemia in children under the age of 3 years yields a high response rate: a North American collaborative study.",
+      "authors": [
+        "TW Dayagi",
+        "L Willis",
+        "SD Arnold",
+        "J Boklan",
+        "M Cada",
+        "TD Coates",
+        "C Corriveau-Bourque",
+        "CJ Gamper",
+        "AE Geddis",
+        "B Glader",
+        "GM Kupfer",
+        "TA Nakano",
+        "TS Olson",
+        "ZR Rogers",
+        "A Shimamura",
+        "C Takemoto",
+        "AA Thompson",
+        "DA Williams",
+        "Y Dror"
+      ],
+      "authors_struct": [
+        {
+          "family": "Dayagi",
+          "given": "Talya Wittmann"
+        },
+        {
+          "family": "Willis",
+          "given": "Laura"
+        },
+        {
+          "family": "Arnold",
+          "given": "Staci D"
+        },
+        {
+          "family": "Boklan",
+          "given": "Jessica"
+        },
+        {
+          "family": "Cada",
+          "given": "Michaela"
+        },
+        {
+          "family": "Coates",
+          "given": "Thomas D"
+        },
+        {
+          "family": "Corriveau-Bourque",
+          "given": "Catherine"
+        },
+        {
+          "family": "Gamper",
+          "given": "Christopher J"
+        },
+        {
+          "family": "Geddis",
+          "given": "Amy E"
+        },
+        {
+          "family": "Glader",
+          "given": "Bertil"
+        },
+        {
+          "family": "Kupfer",
+          "given": "Gary M"
+        },
+        {
+          "family": "Nakano",
+          "given": "Taizo A"
+        },
+        {
+          "family": "Olson",
+          "given": "Timothy S"
+        },
+        {
+          "family": "Rogers",
+          "given": "Zora R"
+        },
+        {
+          "family": "Shimamura",
+          "given": "Akiko"
+        },
+        {
+          "family": "Takemoto",
+          "given": "Clifford"
+        },
+        {
+          "family": "Thompson",
+          "given": "Alexis A"
+        },
+        {
+          "family": "Williams",
+          "given": "David A"
+        },
+        {
+          "family": "Dror",
+          "given": "Yigal"
+        }
+      ],
+      "doi": "10.3324/haematol.2025.300232",
+      "pmid": "41988768",
+      "url": "https://doi.org/10.3324/haematol.2025.300232",
+      "page": "4019-4029",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Observational Study",
+        "toc:Articles"
+      ],
+      "toc_section": "Articles",
+      "tldr": "This retrospective multicenter registry study (North American Pediatric Aplastic Anemia Consortium, Canadian Aplastic Anemia and Myelodysplasia Study, Canadian Inherited Marrow Failure Registry) included 30 children aged 15.6-34.8 months with acquired SAA, 93% of whom received horse ATG plus cyclosporine A (CsA). The complete response (CR) rate was 80%, with transfusion independence in 50%, 92%, and 100% of responders at 4, 6, and 12 months, and no relapse after CsA cessation over a median 56-month follow-up. Of the 6 non-responders (20%), 5 proceeded to HSCT and 1 achieved CR after second-line IST following a danazol transition. Main takeaway: in children aged 1.3 to under 3 years with acquired SAA and no matched sibling donor, IST is an effective first-line option, but only after IBMFS has been carefully excluded, and the small non-randomized design limits causal inference.",
+      "tags": [
+        "Severe aplastic anemia",
+        "Immunosuppressive therapy",
+        "Pediatric bone marrow failure",
+        "Inherited marrow failure exclusion",
+        "Horse ATG and cyclosporine"
+      ],
+      "key_findings": [
+        "Of 30 children under 3 years with acquired SAA, 80% (24/30) achieved CR on IST, mainly horse ATG plus CsA (93%). This response rate supports IST as first-line therapy in this age group when no matched sibling donor is available, so upfront HSCT should not be automatic for patients in whom IBMFS has been excluded.",
+        "Among responders, transfusion independence was reached in 50% at 4 months, 92% at 6 months, and 100% at 12 months, and no CR relapsed over a median 56-month follow-up after CsA cessation. A 6-month response assessment is reasonable, and CsA may be discontinued without an apparent relapse signal, although the median CsA duration of 20.4 months (range 5.6-55) means prolonged exposure.",
+        "Complications included infections, bleeding, hypertension, gingival hypertrophy, and chronic kidney disease, with no deaths over a median 73-month follow-up. Young children on long-term CsA need scheduled blood pressure, renal function, and dental monitoring; growth and neurodevelopmental outcomes are not reported in the abstract and should be sought in the full text.",
+        "Six non-responders (20%) were managed with HSCT in five cases, and one achieved CR after second-line IST following an initial partial response and transition to danazol. Non-response should prompt timely HSCT referral rather than serial IST, while second-line IST with danazol is a salvage option for selected patients.",
+        "The abstract does not describe systematic germline or telomere testing; exclusion relied on clinical assessment, family history, and data sufficiency, so misclassification of IBMFS (e.g., Fanconi anemia, dyskeratosis congenita) is possible in a population where inherited disorders are most common. A germline and telomere workup should precede IST in this age group, and the 'first time' efficacy claim should be tempered given n=30 and the absence of a comparator arm."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "UV-induced mutations accumulate during early clonal expansion in aneuploid subtypes of pediatric B-cell precursor acute lymphoblastic leukemia.",
+      "authors": [
+        "LC Suurenbroek",
+        "CG Van der Ham",
+        "JM Boer",
+        "LLM Derks",
+        "R Hagelaar",
+        "MJ Van Roosmalen",
+        "P Klamer",
+        "E Sonneveld",
+        "ML Den Boer",
+        "R Van Boxtel",
+        "FN Van Leeuwen",
+        "JLC Loeffen",
+        "RP Kuiper"
+      ],
+      "authors_struct": [
+        {
+          "family": "Suurenbroek",
+          "given": "Lianne C"
+        },
+        {
+          "family": "Van der Ham",
+          "given": "Cédric G"
+        },
+        {
+          "family": "Boer",
+          "given": "Judith M"
+        },
+        {
+          "family": "Derks",
+          "given": "Lucca L M"
+        },
+        {
+          "family": "Hagelaar",
+          "given": "Rico"
+        },
+        {
+          "family": "Van Roosmalen",
+          "given": "Markus J"
+        },
+        {
+          "family": "Klamer",
+          "given": "Puk"
+        },
+        {
+          "family": "Sonneveld",
+          "given": "Edwin"
+        },
+        {
+          "family": "Den Boer",
+          "given": "Monique L"
+        },
+        {
+          "family": "Van Boxtel",
+          "given": "Ruben"
+        },
+        {
+          "family": "Van Leeuwen",
+          "given": "Frank N"
+        },
+        {
+          "family": "Loeffen",
+          "given": "Jan L C"
+        },
+        {
+          "family": "Kuiper",
+          "given": "Roland P"
+        }
+      ],
+      "doi": "10.3324/haematol.2025.300118",
+      "pmid": "41952634",
+      "url": "https://doi.org/10.3324/haematol.2025.300118",
+      "page": "3950-3962",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "toc:Articles"
+      ],
+      "toc_section": "Articles",
+      "tldr": "In a 191-case WGS cohort of pediatric BCP-ALL, single base substitution signature SBS7a (a UV-damage signature) was enriched in high hyperdiploid, iAMP21, and low hypodiploid subtypes. In a pediatric pan-cancer cohort (N=1,033), SBS7a appeared outside BCP-ALL only in tumors with proven cutaneous localization. Among 27 SBS7a-positive patients, 43 BCP-ALL samples showed no causative DNA repair defect, and the mutational profile matched SBS7a-positive adult skin cancers (N=273) and pediatric cutaneous ALCL (N=7). The authors propose that UV damage occurs during early clonal expansion at extramedullary sites, before bone marrow involvement, which reframes SBS7a as a marker of pre-marrow clonal evolution rather than a marrow-intrinsic mutational process.",
+      "tags": [
+        "Pediatric BCP-ALL genomics",
+        "SBS7a UV mutational signature",
+        "Aneuploid ALL subtypes",
+        "Clonal evolution and relapse",
+        "Extramedullary UV exposure"
+      ],
+      "key_findings": [
+        "SBS7a was present in high hyperdiploid, iAMP21, and low hypodiploid BCP-ALL, and was absent from SBS7a-negative controls outside cutaneous tumors, which points to a subtype-restricted, UV-linked origin. Clinically, SBS7a status could be considered as a stratification biomarker for these aneuploid subtypes, though its prognostic value is not established here.",
+        "No causative DNA repair defect was found in 43 samples from 27 SBS7a-positive patients, so the signature is unlikely to reflect an inherited or acquired repair deficiency. Practice should not change on this basis, but germline repair-gene testing is not needed solely because of SBS7a status.",
+        "The SBS7a mutational spectrum closely matched that of adult skin cancers (N=273) and pediatric cutaneous ALCL (N=7), supporting a shared UV-induced etiology. This raises the question of cutaneous or sun-exposure history as a potential, testable risk factor in aneuploid pediatric BCP-ALL, which prospective epidemiologic studies should address.",
+        "SBS7a-positive subclones were detected at diagnosis and at relapse, with newly acquired SBS7a-associated mutations at relapse, which indicates ongoing UV damage during clonal expansion. For relapse genomics, this suggests that new SBS7a-associated variants should be interpreted as evolutionary events, not as new independent clones, and that serial sampling may track this.",
+        "Single-cell WGS in two cases showed SBS7a-driven clonal diversity but no evidence of ongoing SBS7a mutagenesis during bone marrow progression. The authors therefore propose that UV damage occurs in extramedullary sites before marrow expansion, a hypothesis that future studies of skin or other extramedullary tissue sampling should test before it is used to guide management."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Treatment of therapy-related acute myeloid leukemia and acute myeloid leukemia with myelodysplasia-related changes: a comparative analysis of higher-dose intensive 7+3 induction chemotherapy versus liposomal cytarabine and daunorubicin.",
+      "authors": [
+        "D Kotsos",
+        "P Gradowska",
+        "SJF Hermans",
+        "T Pabst",
+        "J Maertens",
+        "M Manz",
+        "DA Breems",
+        "BT Gjertsen",
+        "S Lehmann",
+        "BJ Biemond",
+        "BH Beverloo",
+        "PJM Valk",
+        "JJWM Janssen",
+        "G Ossenkoppele",
+        "B Löwenberg",
+        "G Huls",
+        "MHGP Raaijmakers",
+        "J Versluis"
+      ],
+      "authors_struct": [
+        {
+          "family": "Kotsos",
+          "given": "Dimitrios"
+        },
+        {
+          "family": "Gradowska",
+          "given": "Patrycja"
+        },
+        {
+          "family": "Hermans",
+          "given": "Sjoerd J F"
+        },
+        {
+          "family": "Pabst",
+          "given": "Thomas"
+        },
+        {
+          "family": "Maertens",
+          "given": "Johan"
+        },
+        {
+          "family": "Manz",
+          "given": "Markus"
+        },
+        {
+          "family": "Breems",
+          "given": "Dimitri A"
+        },
+        {
+          "family": "Gjertsen",
+          "given": "Bjorn T"
+        },
+        {
+          "family": "Lehmann",
+          "given": "Soren"
+        },
+        {
+          "family": "Biemond",
+          "given": "Bart J"
+        },
+        {
+          "family": "Beverloo",
+          "given": "Berna H"
+        },
+        {
+          "family": "Valk",
+          "given": "Peter J M"
+        },
+        {
+          "family": "Janssen",
+          "given": "Jeroen J W M"
+        },
+        {
+          "family": "Ossenkoppele",
+          "given": "Gert"
+        },
+        {
+          "family": "Löwenberg",
+          "given": "Bob"
+        },
+        {
+          "family": "Huls",
+          "given": "Gerwin"
+        },
+        {
+          "family": "Raaijmakers",
+          "given": "Marc H G P"
+        },
+        {
+          "family": "Versluis",
+          "given": "Jurjen"
+        }
+      ],
+      "doi": "10.3324/haematol.2025.300065",
+      "pmid": "41885025",
+      "url": "https://doi.org/10.3324/haematol.2025.300065",
+      "page": "3977-3988",
+      "published": "2026-Dec-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article",
+        "Comparative Study",
+        "Clinical Trial, Phase III",
+        "toc:Articles"
+      ],
+      "toc_section": "Articles",
+      "tldr": "Post-hoc, cross-trial analysis of patients aged ≥60 years with t-AML or AML-MRC from three HOVON-SAKK-Nordic trials, comparing higher-intensity 7+3 (with intermediate-dose cytarabine double induction) against the CPX-351 arm of the phase III trial. The comparison used reconstructed survival data from a subset meeting CPX-351 trial eligibility, so it is non-randomized. CR/CRi was higher with higher-intensity 7+3 (67.8% vs 47.7%), but median OS was similar (10.1 vs 8.9 months; HR 0.99, 95% CI 0.78-1.26, P=0.95). Thirty-day mortality (4.4% vs 5.9%) and febrile neutropenia (61% vs 68%) were comparable. Obligatory double induction may match CPX-351 on OS in this population, which supports a randomized comparison rather than a change in practice.",
+      "tags": [
+        "t-AML and AML-MRC",
+        "CPX-351 vs 7+3",
+        "Double induction cytarabine",
+        "Older AML induction",
+        "Post-hoc cross-trial analysis"
+      ],
+      "key_findings": [
+        "Higher-intensity 7+3 produced a higher CR/CRi rate than CPX-351 (67.8% vs 47.7%), yet median OS was equivalent (10.1 vs 8.9 months; HR 0.99, 95% CI 0.78-1.26, P=0.95). Implication: the response advantage did not translate into survival, so CR/CRi alone should not drive regimen choice in older t-AML/AML-MRC patients.",
+        "Early toxicity was comparable: 30-day mortality 4.4% vs 5.9%, and febrile neutropenia 61% vs 68%. Implication: obligatory double induction with intermediate-dose cytarabine is feasible in patients who meet CPX-351 trial criteria, with no apparent early-toxicity penalty.",
+        "The 95% CI for OS (0.78-1.26) is compatible with a clinically meaningful benefit for either regimen, so equivalence is not demonstrated. Implication: the data support a head-to-head randomized trial rather than a switch in standard practice.",
+        "The analysis was post hoc, cross-trial, and based on reconstructed survival curves from a CPX-351-eligible subset, so confounding, selection bias, and differences in 7+3 dosing cannot be excluded. Implication: treat these findings as hypothesis-generating until prospective data are available."
+      ],
+      "has_abstract": true
+    }
+  ]
+}

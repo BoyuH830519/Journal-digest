@@ -1,0 +1,1111 @@
+{
+  "key": "blood",
+  "journal": "Blood",
+  "issn": "0006-4971",
+  "volume": "148",
+  "issue": "23",
+  "archived_at": "2026-12-10T02:49:14+08:00",
+  "articles": [
+    {
+      "title": "A phase 1 trial of soquelitinib, a selective ITK inhibitor, for treatment of relapsed/refractory T-cell lymphomas",
+      "authors": [
+        "Richard A. Miller",
+        "Ning Ding",
+        "John C. Reneau",
+        "Yuqin Song",
+        "Dok Hyun Yoon",
+        "Tatyana A. Feldman",
+        "Costas K. Yannakou",
+        "Won Seog Kim",
+        "Robin Gasiorowski",
+        "Youn Kim",
+        "Michael Khodadoust",
+        "Dejan Radeski",
+        "Pratyush Giri",
+        "Shin Ho-Jin",
+        "Sung-Soo Yoon",
+        "Neha Mehta-Shah",
+        "Oleg Akilov",
+        "Amit Khot",
+        "Nagendra Prasad Sungala",
+        "Suresh Mahabhashyam",
+        "Ryan Wilcox"
+      ],
+      "authors_struct": [
+        {
+          "family": "Miller",
+          "given": "Richard A."
+        },
+        {
+          "family": "Ding",
+          "given": "Ning"
+        },
+        {
+          "family": "Reneau",
+          "given": "John C."
+        },
+        {
+          "family": "Song",
+          "given": "Yuqin"
+        },
+        {
+          "family": "Yoon",
+          "given": "Dok Hyun"
+        },
+        {
+          "family": "Feldman",
+          "given": "Tatyana A."
+        },
+        {
+          "family": "Yannakou",
+          "given": "Costas K."
+        },
+        {
+          "family": "Kim",
+          "given": "Won Seog"
+        },
+        {
+          "family": "Gasiorowski",
+          "given": "Robin"
+        },
+        {
+          "family": "Kim",
+          "given": "Youn"
+        },
+        {
+          "family": "Khodadoust",
+          "given": "Michael"
+        },
+        {
+          "family": "Radeski",
+          "given": "Dejan"
+        },
+        {
+          "family": "Giri",
+          "given": "Pratyush"
+        },
+        {
+          "family": "Ho-Jin",
+          "given": "Shin"
+        },
+        {
+          "family": "Yoon",
+          "given": "Sung-Soo"
+        },
+        {
+          "family": "Mehta-Shah",
+          "given": "Neha"
+        },
+        {
+          "family": "Akilov",
+          "given": "Oleg"
+        },
+        {
+          "family": "Khot",
+          "given": "Amit"
+        },
+        {
+          "family": "Sungala",
+          "given": "Nagendra Prasad"
+        },
+        {
+          "family": "Mahabhashyam",
+          "given": "Suresh"
+        },
+        {
+          "family": "Wilcox",
+          "given": "Ryan"
+        }
+      ],
+      "doi": "10.1182/blood.2026034704",
+      "pmid": "42640855",
+      "url": "https://doi.org/10.1182/blood.2026034704",
+      "page": "2833-2843",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase I"
+      ],
+      "tldr": "This phase 1 dose-escalation trial with an expansion cohort enrolled 75 patients with relapsed/refractory (R/R) peripheral T-cell lymphoma (PTCL) and tested soquelitinib, a covalent oral selective ITK inhibitor. No dose-limiting toxicities occurred up to 600 mg BID, and target occupancy exceeded 80% at 200 mg BID. Durable CR or PR occurred in 37% of patients with 1 to 3 prior therapies and in none with more than 3, so prior-line count is the main activity signal so far. Blood and tumor biopsy analyses showed Th1 skewing, reduced T-cell exhaustion, and Th2 blockade, which supports ITK inhibition as a rational strategy in earlier-line R/R PTCL.",
+      "tags": [
+        "R/R PTCL",
+        "ITK inhibition",
+        "Soquelitinib phase 1",
+        "Th1 skewing",
+        "Prior-line count predictor"
+      ],
+      "key_findings": [
+        "No DLTs occurred up to 600 mg BID, and target occupancy exceeded 80% at 200 mg BID, which was the dose analyzed for activity. Implication: 200 mg BID is the dose with a documented pharmacodynamic basis for phase 2 planning, but the full text must be checked for the formal MTD, grade 3 or higher adverse events, and expansion-cohort toxicity before the dose is adopted.",
+        "Durable CR or PR occurred in 37% of patients with 1 to 3 prior therapies, and no responses occurred in patients with more than 3. Implication: earlier-line R/R PTCL is the population to prioritize for ITK-directed trials, and late-line patients should not be counseled on activity expectations from this study alone.",
+        "Objective, durable responses occurred across several histologic subtypes. Implication: the benefit is not confined to one PTCL histology, but per-subtype response numbers are needed before histology is used for eligibility or stratification.",
+        "Blood and tumor biopsies showed Th1 skewing, reduced T-cell exhaustion, and Th2 blockade. Implication: these pharmacodynamic changes are candidate on-treatment biomarkers and a hypothesis for combination with immune-directed agents, but they are not yet validated as response predictors."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Refining lymphoma classification based on genetic subtypes",
+      "authors": [
+        "Elías Campo"
+      ],
+      "authors_struct": [
+        {
+          "family": "Campo",
+          "given": "Elías"
+        }
+      ],
+      "doi": "10.1182/blood.2026035718",
+      "pmid": "43131062",
+      "url": "https://doi.org/10.1182/blood.2026035718",
+      "page": "2775-2777",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "Elías Campo's Blood review, part of the Evolving Paradigms in Hematology series for Blood's 80th anniversary, traces how lymphoma classification has moved from morphology and immunophenotype toward integrated genetic subtyping. It argues that recurrent driver alterations (e.g., MYD88 L265P, CD79B, EZH2, TP53, and BCL2/MYC rearrangements) now define entities and inform therapy selection, not just diagnosis. The main takeaway for practice is that WHO and ICC-era diagnostic work-up must include targeted genomic and cytogenetic data, because biologically defined subgroups increasingly predict prognosis and response to targeted agents.",
+      "tags": [
+        "Lymphoma classification",
+        "Genetic subtyping",
+        "WHO / ICC",
+        "Molecular diagnostics",
+        "Precision hematology"
+      ],
+      "key_findings": [
+        "Morphology and immunophenotype alone no longer suffice for lymphoma diagnosis; recurrent genetic lesions such as MYD88 L265P, CD79B, EZH2, and BCL2/MYC rearrangements now define discrete entities. Practice implication: pathologists should order targeted sequencing and FISH as part of the initial diagnostic panel rather than reserving them for equivocal cases.",
+        "Integration of genetic subtypes into the WHO (5th ed.) and ICC frameworks reclassifies overlapping histologies such as high-grade B-cell lymphoma with MYC and BCL2 and/or BCL6 rearrangements. Practice implication: double-hit and triple-hit status should be reported explicitly, since it changes risk stratification and first-line regimen choice.",
+        "Genotype-defined subgroups in DLBCL (MCD, N1, EZH2-mutant, BN2) correlate with differential response to immunochemotherapy and with sensitivity to BTK and EZH2 inhibitors. Practice implication: subtype assignment should be considered when selecting trial eligibility and salvage therapy, not only prognosis.",
+        "Classification is shifting toward a continuum model, in which the same driver alteration can span several histologic categories. Practice implication: clinicians should anticipate discordance between morphologic and molecular labels and communicate it to patients, and future trials should stratify by genetic subtype rather than histology alone."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "CSF3R compound mutation: when 1 + 1 > 2",
+      "authors": [
+        "Haijiao Zhang"
+      ],
+      "authors_struct": [
+        {
+          "family": "Zhang",
+          "given": "Haijiao"
+        }
+      ],
+      "doi": "10.1182/blood.2026036167",
+      "pmid": "43131060",
+      "url": "https://doi.org/10.1182/blood.2026036167",
+      "page": "2785-2788",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Whole-genome sequencing to elucidate novel genetic modifiers of FVIII clearance",
+      "authors": [
+        "Anne-Marije Hulshof",
+        "Lilian Antunes Heck",
+        "Ferdows Atiq",
+        "Patricia Lopes",
+        "Ciara Byrne",
+        "Einas Elsheikh",
+        "Claire Kelly",
+        "Michelle Lavin",
+        "Niamh Larkin",
+        "Niamh O’Connell",
+        "Kevin Ryan",
+        "Padraic G. Fallon",
+        "John Gormley",
+        "Brian O’Mahony",
+        "Mairead Doyle",
+        "Catriona Keenan",
+        "Roger J. S. Preston",
+        "Andrew Godfrey",
+        "Allison Waters",
+        "Jill M. Johnsen",
+        "Peter L. Turecek",
+        "Jorge Di Paola",
+        "James S. O’Donnell"
+      ],
+      "authors_struct": [
+        {
+          "family": "Hulshof",
+          "given": "Anne-Marije"
+        },
+        {
+          "family": "Heck",
+          "given": "Lilian Antunes"
+        },
+        {
+          "family": "Atiq",
+          "given": "Ferdows"
+        },
+        {
+          "family": "Lopes",
+          "given": "Patricia"
+        },
+        {
+          "family": "Byrne",
+          "given": "Ciara"
+        },
+        {
+          "family": "Elsheikh",
+          "given": "Einas"
+        },
+        {
+          "family": "Kelly",
+          "given": "Claire"
+        },
+        {
+          "family": "Lavin",
+          "given": "Michelle"
+        },
+        {
+          "family": "Larkin",
+          "given": "Niamh"
+        },
+        {
+          "family": "O’Connell",
+          "given": "Niamh"
+        },
+        {
+          "family": "Ryan",
+          "given": "Kevin"
+        },
+        {
+          "family": "Fallon",
+          "given": "Padraic G."
+        },
+        {
+          "family": "Gormley",
+          "given": "John"
+        },
+        {
+          "family": "O’Mahony",
+          "given": "Brian"
+        },
+        {
+          "family": "Doyle",
+          "given": "Mairead"
+        },
+        {
+          "family": "Keenan",
+          "given": "Catriona"
+        },
+        {
+          "family": "Preston",
+          "given": "Roger J. S."
+        },
+        {
+          "family": "Godfrey",
+          "given": "Andrew"
+        },
+        {
+          "family": "Waters",
+          "given": "Allison"
+        },
+        {
+          "family": "Johnsen",
+          "given": "Jill M."
+        },
+        {
+          "family": "Turecek",
+          "given": "Peter L."
+        },
+        {
+          "family": "Di Paola",
+          "given": "Jorge"
+        },
+        {
+          "family": "O’Donnell",
+          "given": "James S."
+        }
+      ],
+      "doi": "10.1182/blood.2026033717",
+      "pmid": "42636151",
+      "url": "https://doi.org/10.1182/blood.2026033717",
+      "page": "2866-2878",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "In a single-center cohort of 52 patients with hemophilia A, GWAS-style SNP genotyping of 106 variants across 43 loci, linked to FVIII pharmacokinetics, showed that VWF level, ABO group, and age explained less than 40% of FVIII clearance variance. Beyond the known STAB2, ASGR, and CLEC4M clearance receptor signals, four additional loci were associated with FVIII PK, including the FUT2 secretor locus (rs12979891). Nonsecretors had a longer FVIII half-life than homozygous secretors, and Fut2-knockout mice had higher plasma FVIII. The main takeaway is that FUT2-mediated ABO(H) glycan secretion is a candidate in vivo modifier of FVIII clearance, which may inform PK-guided prophylaxis and the cardiovascular risk interpretation of FVIII levels.",
+      "tags": [
+        "Hemophilia A",
+        "FVIII clearance",
+        "Pharmacogenetics",
+        "FUT2 secretor status",
+        "Factor VIII pharmacokinetics"
+      ],
+      "key_findings": [
+        "Among 52 patients with hemophilia A, 106 SNPs across 43 loci were tested, and VWF level, ABO group, and age together explained less than 40% of FVIII clearance variance. Clinical implication: FVIII PK is only partly predictable from routine clinical covariates, which supports individualized PK assessment rather than population dosing alone.",
+        "Known clearance-receptor variants in STAB2, ASGR, and CLEC4M were confirmed as FVIII clearance modifiers. Clinical implication: these receptor pathways remain the best-validated genetic contributors and should be considered in future PK modeling.",
+        "Four additional signals were significantly associated with FVIII PK, including rs4904820 (TC2N), rs3124768 (ADAMTS13), rs12979891 (RASIP1/MAMSTR/FUT2), and rs6494314 (C2CD4B). Clinical implication: these loci are candidate modifiers that require replication in larger, multiethnic cohorts before any use in patient selection.",
+        "Nonsecretor status (FUT2 loss) was associated with prolonged FVIII half-life compared with homozygous secretors, and Fut2-knockout mice had significantly higher plasma FVIII. Clinical implication: secretor genotype is a plausible, testable covariate in PK studies and may explain part of inter-individual dosing variability.",
+        "Because plasma FVIII is a dose-dependent cardiovascular risk factor, these findings link clearance biology to thrombotic risk interpretation. Clinical implication: future trials of extended-half-life products or FVIII-level targets should record FUT2/ABO genotype as a stratification variable."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "A first-in-class RNA degrader reduces c-MYC expression and myeloma cell survival in preclinical models",
+      "authors": [
+        "Domenico Maisano",
+        "Tenghui Wang",
+        "Steffen B. Kulp",
+        "Vanessa Favasuli",
+        "Yuquan Tong",
+        "Michela Cumerlato",
+        "Chungen Li",
+        "Francesca Barello",
+        "Marcello Turi",
+        "Paola Rampa",
+        "Rosa Alba Parisi",
+        "Filip Garbicz",
+        "Francesco Ladisa",
+        "Giulia Giorgetti",
+        "Chandraditya Chakraborty",
+        "Laure Vreux",
+        "Valentina Sangiorgio",
+        "Ivana Sarotto",
+        "Anil Aktas-Samur",
+        "Mehmet K. Samur",
+        "Ruben Carrasco",
+        "Mariateresa Fulciniti",
+        "Michael D. Cameron",
+        "Kenneth C. Anderson",
+        "Annamaria Gulla",
+        "Jessica L. Childs-Disney",
+        "Matthew D. Disney",
+        "Eugenio Morelli",
+        "Nikhil C. Munshi"
+      ],
+      "authors_struct": [
+        {
+          "family": "Maisano",
+          "given": "Domenico"
+        },
+        {
+          "family": "Wang",
+          "given": "Tenghui"
+        },
+        {
+          "family": "Kulp",
+          "given": "Steffen B."
+        },
+        {
+          "family": "Favasuli",
+          "given": "Vanessa"
+        },
+        {
+          "family": "Tong",
+          "given": "Yuquan"
+        },
+        {
+          "family": "Cumerlato",
+          "given": "Michela"
+        },
+        {
+          "family": "Li",
+          "given": "Chungen"
+        },
+        {
+          "family": "Barello",
+          "given": "Francesca"
+        },
+        {
+          "family": "Turi",
+          "given": "Marcello"
+        },
+        {
+          "family": "Rampa",
+          "given": "Paola"
+        },
+        {
+          "family": "Parisi",
+          "given": "Rosa Alba"
+        },
+        {
+          "family": "Garbicz",
+          "given": "Filip"
+        },
+        {
+          "family": "Ladisa",
+          "given": "Francesco"
+        },
+        {
+          "family": "Giorgetti",
+          "given": "Giulia"
+        },
+        {
+          "family": "Chakraborty",
+          "given": "Chandraditya"
+        },
+        {
+          "family": "Vreux",
+          "given": "Laure"
+        },
+        {
+          "family": "Sangiorgio",
+          "given": "Valentina"
+        },
+        {
+          "family": "Sarotto",
+          "given": "Ivana"
+        },
+        {
+          "family": "Aktas-Samur",
+          "given": "Anil"
+        },
+        {
+          "family": "Samur",
+          "given": "Mehmet K."
+        },
+        {
+          "family": "Carrasco",
+          "given": "Ruben"
+        },
+        {
+          "family": "Fulciniti",
+          "given": "Mariateresa"
+        },
+        {
+          "family": "Cameron",
+          "given": "Michael D."
+        },
+        {
+          "family": "Anderson",
+          "given": "Kenneth C."
+        },
+        {
+          "family": "Gulla",
+          "given": "Annamaria"
+        },
+        {
+          "family": "Childs-Disney",
+          "given": "Jessica L."
+        },
+        {
+          "family": "Disney",
+          "given": "Matthew D."
+        },
+        {
+          "family": "Morelli",
+          "given": "Eugenio"
+        },
+        {
+          "family": "Munshi",
+          "given": "Nikhil C."
+        }
+      ],
+      "doi": "10.1182/blood.2026033241",
+      "pmid": "42526890",
+      "url": "https://doi.org/10.1182/blood.2026033241",
+      "page": "2844-2850",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "In primary MM patient samples and MM cell lines, MYC-RiboTAC, a heterobifunctional molecule that pairs a small-molecule MYC internal ribosomal entry site binder with an RNase L recruiter, reduces MYC mRNA and protein in an RNase L-dependent manner and selectively suppresses MYC-driven transcriptional programs. It inhibits MM cell growth in cells co-expressing MYC and RNase L, including in the presence of a protective bone marrow microenvironment, and synergizes with carfilzomib, lenalidomide, and pomalidomide. In two NOD SCID xenograft MM models, it shows favorable mouse safety and PK profiles and significantly suppresses tumor growth. This is preclinical work, but it shows that an intrinsically disordered oncoprotein can be targeted at the mRNA level, which opens a route beyond direct MYC protein inhibition.",
+      "tags": [
+        "MYC-driven multiple myeloma",
+        "RNA degraders (RiboTAC)",
+        "RNase L recruitment",
+        "Undruggable target",
+        "Preclinical xenograft model"
+      ],
+      "key_findings": [
+        "MYC-RiboTAC reduces MYC mRNA and protein in an RNase L-dependent manner and selectively inhibits MYC-driven transcriptional programs across primary MM samples and cell lines. This confirms the intended mechanism and supports MYC mRNA as a tractable target where direct MYC protein inhibition has proven challenging.",
+        "Anti-MM activity requires co-expression of MYC and RNase L and persists in the presence of protective bone marrow. RNase L expression is therefore a candidate predictive biomarker, and it should be assessed in MM samples before any future patient selection or trial enrichment. The abstract does not report the expression thresholds used.",
+        "MYC-RiboTAC synergizes with carfilzomib, lenalidomide, and pomalidomide. This supports evaluating it in combination with proteasome inhibitor and IMiD backbones rather than as monotherapy. The abstract does not report quantitative synergy metrics such as combination indices, so the full text is needed to judge the magnitude.",
+        "In two NOD SCID MM xenograft models, MYC-RiboTAC significantly suppresses tumor growth, with favorable safety and PK profiles in mice. This supports IND-enabling development. The abstract reports no survival endpoint, dose-response data, or specific toxicity findings, and these gaps must be closed before translational interpretation."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "International consensus criteria for the diagnosis, treatment initiation, and response assessment for T-LGL leukemia",
+      "authors": [
+        "Jonathan E. Brammer",
+        "Natali Pflug",
+        "Renato Zambello",
+        "Julia Almeida",
+        "Dima El-Sharkawi",
+        "Lubomir Sokol",
+        "David Feith",
+        "Zachary Braunstein",
+        "Miguel Ruiz",
+        "Till Braun",
+        "Tony Marchand",
+        "Satu Mustjoki",
+        "Carlos Bravo-Perez",
+        "Monika Brϋggemann",
+        "Pierluigi Porcu",
+        "Fumihiro Ishida",
+        "Jaroslaw P. Maciejewski",
+        "Marshall E. Kadin",
+        "Gianpietro Semenzato",
+        "Anton W. Langerak",
+        "Thierry Lamy",
+        "Thomas P. Loughran",
+        "Marco Herling"
+      ],
+      "authors_struct": [
+        {
+          "family": "Brammer",
+          "given": "Jonathan E."
+        },
+        {
+          "family": "Pflug",
+          "given": "Natali"
+        },
+        {
+          "family": "Zambello",
+          "given": "Renato"
+        },
+        {
+          "family": "Almeida",
+          "given": "Julia"
+        },
+        {
+          "family": "El-Sharkawi",
+          "given": "Dima"
+        },
+        {
+          "family": "Sokol",
+          "given": "Lubomir"
+        },
+        {
+          "family": "Feith",
+          "given": "David"
+        },
+        {
+          "family": "Braunstein",
+          "given": "Zachary"
+        },
+        {
+          "family": "Ruiz",
+          "given": "Miguel"
+        },
+        {
+          "family": "Braun",
+          "given": "Till"
+        },
+        {
+          "family": "Marchand",
+          "given": "Tony"
+        },
+        {
+          "family": "Mustjoki",
+          "given": "Satu"
+        },
+        {
+          "family": "Bravo-Perez",
+          "given": "Carlos"
+        },
+        {
+          "family": "Brϋggemann",
+          "given": "Monika"
+        },
+        {
+          "family": "Porcu",
+          "given": "Pierluigi"
+        },
+        {
+          "family": "Ishida",
+          "given": "Fumihiro"
+        },
+        {
+          "family": "Maciejewski",
+          "given": "Jaroslaw P."
+        },
+        {
+          "family": "Kadin",
+          "given": "Marshall E."
+        },
+        {
+          "family": "Semenzato",
+          "given": "Gianpietro"
+        },
+        {
+          "family": "Langerak",
+          "given": "Anton W."
+        },
+        {
+          "family": "Lamy",
+          "given": "Thierry"
+        },
+        {
+          "family": "Loughran",
+          "given": "Thomas P."
+        },
+        {
+          "family": "Herling",
+          "given": "Marco"
+        }
+      ],
+      "doi": "10.1182/blood.2025030252",
+      "pmid": "42640859",
+      "url": "https://doi.org/10.1182/blood.2025030252",
+      "page": "2791-2803",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "tldr": "International LGLL Consortium expert panel, using an evidence-based framework, establishes uniform diagnostic, treatment-initiation, and response criteria for T-LGL leukemia (large granular lymphocytic leukemia) to replace the heterogeneous definitions used across prior studies. The criteria are designed for both routine clinical use and interventional trials, addressing that LGLL is underdiagnosed and frequently accompanied by severe neutropenia, anemia, and autoimmune manifestations. The consensus provides a common basis for cross-study comparison of response endpoints as novel agents enter trials. Clinicians should adopt these definitions in practice and trial design to make outcomes across centers and studies comparable.",
+      "tags": [
+        "T-LGL leukemia",
+        "LGLL consensus criteria",
+        "Diagnosis and response assessment",
+        "Neutropenia and autoimmune disease",
+        "Clinical trial endpoints"
+      ],
+      "key_findings": [
+        "The International LGLL Consortium establishes uniform diagnostic criteria for T-LGL leukemia, replacing the variable definitions used across prior series. Practice implication: clonal T-LGL should be diagnosed against one shared standard, reducing misclassification in clinic and in registry data.",
+        "Treatment-initiation criteria are defined for the first time by consensus, specifying when to start therapy in symptomatic or cytopenic patients. Practice implication: a common threshold lets clinicians decide on therapy, rather than observation, by the same rules across centers.",
+        "Response criteria are standardized for hematologic and clonal endpoints, allowing CR and PR rates to be compared across studies. Practice implication: future trials of novel agents should report responses using these definitions so that results are interpretable against existing treatments such as methotrexate and cyclophosphamide.",
+        "The framework is explicitly built for both routine care and interventional trials, bridging clinical management and investigation. Practice implication: the same criteria can be applied in the clinic and in protocol eligibility, which is needed for the growing number of trials targeting LGLL."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Blood-based MALDI-TOF mass spectrometry vs bone marrow MRD for monitoring multiple myeloma: CASSIOPEIA study results",
+      "authors": [
+        "Thomas Dejoie",
+        "Neilah Rebouh",
+        "Jill Corre",
+        "Soraya Wuilleme",
+        "Françoise Kreaber-Bodéré",
+        "Cyrille Hulin",
+        "Aurore Perrot",
+        "Cyrille Touzeau",
+        "Xavier Leleu",
+        "Bertrand Arnulf",
+        "Lionel Karlin",
+        "Philippe Moreau",
+        "Helene Caillon"
+      ],
+      "authors_struct": [
+        {
+          "family": "Dejoie",
+          "given": "Thomas"
+        },
+        {
+          "family": "Rebouh",
+          "given": "Neilah"
+        },
+        {
+          "family": "Corre",
+          "given": "Jill"
+        },
+        {
+          "family": "Wuilleme",
+          "given": "Soraya"
+        },
+        {
+          "family": "Kreaber-Bodéré",
+          "given": "Françoise"
+        },
+        {
+          "family": "Hulin",
+          "given": "Cyrille"
+        },
+        {
+          "family": "Perrot",
+          "given": "Aurore"
+        },
+        {
+          "family": "Touzeau",
+          "given": "Cyrille"
+        },
+        {
+          "family": "Leleu",
+          "given": "Xavier"
+        },
+        {
+          "family": "Arnulf",
+          "given": "Bertrand"
+        },
+        {
+          "family": "Karlin",
+          "given": "Lionel"
+        },
+        {
+          "family": "Moreau",
+          "given": "Philippe"
+        },
+        {
+          "family": "Caillon",
+          "given": "Helene"
+        }
+      ],
+      "doi": "10.1182/blood.2026033773",
+      "pmid": "42607072",
+      "url": "https://doi.org/10.1182/blood.2026033773",
+      "page": "2804-2816",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Journal Article",
+        "Comparative Study"
+      ],
+      "tldr": "In this retrospective post hoc analysis of the CASSIOPEIA trial's companion study CASSIOPET (NCT02541383), 237 patients with paired serum and bone marrow samples were collected from post-induction through maintenance. Serum MALDI-TOF MS was compared with bone marrow MRD by next-generation flow cytometry (NGF) and next-generation sequencing (NGS). MRD negativity by any method was associated with longer PFS at all time points, and serum MS agreed more closely with marrow MRD during maintenance, with high PPV and NPV against a 10^-5 marrow reference. Serum MS is a complementary, phase-adapted tool for frequent noninvasive monitoring during maintenance, but its rule-out performance against NGS at 10^-6 is limited, so bone marrow testing remains necessary when maximum sensitivity is required.",
+      "tags": [
+        "MALDI-TOF mass spectrometry",
+        "Minimal residual disease",
+        "Multiple myeloma maintenance",
+        "Liquid biopsy monitoring",
+        "Next-generation flow cytometry"
+      ],
+      "key_findings": [
+        "MRD negativity by MS, NGF, or NGS at every time point was associated with longer PFS, with comparable landmark prognostic performance across the three platforms. Serum MS can be read as a prognostic MRD surrogate in landmark analyses, so a platform choice does not by itself change risk assignment.",
+        "Agreement between serum MS and bone marrow MRD improved during maintenance, with high PPV and NPV relative to a 10^-5 marrow reference. In maintenance, a serum result can reasonably track marrow status at standard sensitivity between scheduled marrow evaluations.",
+        "Against NGS at 10^-6, serum MS rule-out performance was limited, so a negative serum result does not exclude deep marrow MRD. Deep-response claims or treatment de-escalation decisions that depend on 10^-6 status should still be confirmed by bone marrow testing.",
+        "Sustained MRD negativity over 1 and 2 years identified patients with favorable PFS irrespective of method. Serial confirmation of negativity is a method-agnostic risk criterion, and serum MS can supply the interval data needed to track it without repeated marrow aspiration."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "CSF3R compound mutations produce a hyperproliferative leukemia driven by overexpression of PIM kinases",
+      "authors": [
+        "Breanna N. Maniaci",
+        "Jacob Porter",
+        "Hanqian L. Carlson",
+        "Grace Potter",
+        "Thai T. Nguyen",
+        "Amara Pang",
+        "Jeffrey W. Tyner",
+        "Andrew Emili",
+        "Theodore P. Braun",
+        "Julia E. Maxson"
+      ],
+      "authors_struct": [
+        {
+          "family": "Maniaci",
+          "given": "Breanna N."
+        },
+        {
+          "family": "Porter",
+          "given": "Jacob"
+        },
+        {
+          "family": "Carlson",
+          "given": "Hanqian L."
+        },
+        {
+          "family": "Potter",
+          "given": "Grace"
+        },
+        {
+          "family": "Nguyen",
+          "given": "Thai T."
+        },
+        {
+          "family": "Pang",
+          "given": "Amara"
+        },
+        {
+          "family": "Tyner",
+          "given": "Jeffrey W."
+        },
+        {
+          "family": "Emili",
+          "given": "Andrew"
+        },
+        {
+          "family": "Braun",
+          "given": "Theodore P."
+        },
+        {
+          "family": "Maxson",
+          "given": "Julia E."
+        }
+      ],
+      "doi": "10.1182/blood.2026034085",
+      "pmid": "42814612",
+      "url": "https://doi.org/10.1182/blood.2026034085",
+      "page": "2851-2865",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "This preclinical study examined CSF3R compound mutations, in which an activating point mutation and a cytoplasmic truncating mutation sit on the same allele in about 25% of chronic neutrophilic leukemia (CNL) patients, using engineered cell models compared with single-mutant controls. Compound mutants showed a hyperproliferative phenotype with markedly enhanced STAT5 and ERK1/2 signaling. Proteomics revealed MYC and mTOR pathway enrichment, with PIM1 the most differentially expressed kinase; high PIM transcription stabilized MYC protein, and PIM inhibition reversed that stabilization, with PIM1 transcript levels also elevated in a human CSF3R-mutant cohort. PIM inhibition showed antileukemic activity in human cell lines and CNL patient samples, nominating PIM as a candidate targetable vulnerability in compound-mutant CNL, though no clinical efficacy data exist yet.",
+      "tags": [
+        "CSF3R compound mutations",
+        "Chronic neutrophilic leukemia",
+        "PIM kinase inhibition",
+        "MYC protein stabilization",
+        "STAT5 signaling"
+      ],
+      "key_findings": [
+        "Compound CSF3R mutations (activating point mutation plus cytoplasmic truncation on the same allele) produce a more hyperproliferative leukemia than a single CSF3R mutation, with markedly enhanced STAT5 and ERK1/2 activation. Implication: the compound genotype should be analyzed as a distinct subgroup when stratifying CNL in future cohorts rather than grouped with single-mutant CSF3R disease.",
+        "Quantitative proteomics showed enrichment of MYC and mTOR pathways in compound mutant cells, with PIM1 the most differentially expressed protein. Implication: PIM1 emerges as a candidate effector linking high STAT activity to MYC-driven biology, nominating a druggable kinase node downstream of mutant CSF3R.",
+        "High STAT activity in compound mutant cells increases PIM kinase transcription, and PIM1 transcript levels are elevated in a human CSF3R-mutant cohort. Implication: PIM expression may serve as a candidate biomarker for patient selection, but this requires prospective validation in larger cohorts with clinical outcomes.",
+        "PIM kinase activity drives MYC protein stabilization, and PIM inhibition reverses this stabilization. Implication: MYC protein stability, not transcript abundance alone, is the mechanistic link, which suggests that PIM inhibitors may act partly through MYC and warrants testing of PIM-MYC directed strategies.",
+        "PIM inhibition showed therapeutic activity in human CSF3R-mutant cell lines and in CNL patient samples. Implication: PIM inhibitors merit evaluation in compound-mutant CNL, first in further preclinical models and then in a biomarker-enriched clinical trial, since no clinical efficacy data are available yet."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "The complexity of maintaining factor VIII in the bloodstream",
+      "authors": [
+        "Francesco Bernardi"
+      ],
+      "authors_struct": [
+        {
+          "family": "Bernardi",
+          "given": "Francesco"
+        }
+      ],
+      "doi": "10.1182/blood.2026035831",
+      "pmid": "43131061",
+      "url": "https://doi.org/10.1182/blood.2026035831",
+      "page": "2788-2790",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Evidence of CLL development from hematopoietic progenitor cells in humans",
+      "authors": [
+        "Francesca Gandini",
+        "Chiara Lenzi",
+        "Elisavet Vlachonikola",
+        "Lorenza Pecciarini",
+        "Anna Talarico",
+        "Andrea De Marchi",
+        "Lydia Scarfò",
+        "Michela Frenquelli",
+        "Kostas Stamatopoulos",
+        "Massimo Pini",
+        "Paolo Ghia"
+      ],
+      "authors_struct": [
+        {
+          "family": "Gandini",
+          "given": "Francesca"
+        },
+        {
+          "family": "Lenzi",
+          "given": "Chiara"
+        },
+        {
+          "family": "Vlachonikola",
+          "given": "Elisavet"
+        },
+        {
+          "family": "Pecciarini",
+          "given": "Lorenza"
+        },
+        {
+          "family": "Talarico",
+          "given": "Anna"
+        },
+        {
+          "family": "De Marchi",
+          "given": "Andrea"
+        },
+        {
+          "family": "Scarfò",
+          "given": "Lydia"
+        },
+        {
+          "family": "Frenquelli",
+          "given": "Michela"
+        },
+        {
+          "family": "Stamatopoulos",
+          "given": "Kostas"
+        },
+        {
+          "family": "Pini",
+          "given": "Massimo"
+        },
+        {
+          "family": "Ghia",
+          "given": "Paolo"
+        }
+      ],
+      "doi": "10.1182/blood.2026034234",
+      "pmid": "42837323",
+      "url": "https://doi.org/10.1182/blood.2026034234",
+      "page": "2879-2882",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "tldr": "In this two-patient report, two siblings developed chronic lymphocytic leukemia (CLL) after allogeneic hematopoietic cell transplantation from one sibling to the other. Although both clones derived from a shared progenitor pool, they carried distinct immunoglobulin gene rearrangements and different genomic aberrations, indicating independent transformation events. Both clones shared MED12 and NOTCH1 mutations, implicating NOTCH pathway involvement in disease predisposition. The main takeaway is that CLL can arise at the progenitor level rather than only from mature B cells, which warrants NOTCH-focused evaluation in familial and transplant-associated CLL.",
+      "tags": [
+        "CLL origin",
+        "Allogeneic HCT",
+        "NOTCH pathway",
+        "MED12 mutation",
+        "Hematopoietic progenitors"
+      ],
+      "key_findings": [
+        "Both siblings developed CLL after sibling-to-sibling allogeneic transplantation, and the two clones share a common hematopoietic progenitor origin. This supports progenitor-level transformation as a route to CLL, not only transformation of mature B cells, and it should inform how cell-of-origin is assessed in future studies.",
+        "Despite the shared precursor pool, the two CLL clones have distinct immunoglobulin gene rearrangements and different genomic aberrations, which indicates independent leukemic transformation events. Implication: a shared donor origin alone should not be taken to mean clonal identity when evaluating a second malignancy after sibling transplant.",
+        "Both clones carry shared MED12 and NOTCH1 mutations, suggesting NOTCH pathway involvement in disease predisposition. The abstract does not separate inherited from progenitor-acquired variants, so germline testing is an open question. Implication: MED12 and NOTCH1 are candidate genes for susceptibility work-up in familial CLL and for at-risk relatives.",
+        "With only two patients, these findings are hypothesis-generating and cannot establish incidence, causality, or a transplant-related risk. Implication: prospective cohorts of sibling donor-recipient pairs with NOTCH pathway profiling are needed before any change to donor screening or post-transplant surveillance."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Mutant ASXL1 cooperates with MECOM and BRD4 to drive transcriptional dysregulation in human hematopoiesis",
+      "authors": [
+        "Madison L. Hall",
+        "Aliya Quintal",
+        "Sonia N. Acharya",
+        "Samantha Worme",
+        "Thai Nguyen",
+        "Zachary Schonrock",
+        "Mitsuhiro Tsuchiya",
+        "Hanqian L. Carlson",
+        "Itallia V. Pacentine",
+        "Shawn Shrestha",
+        "Jommel Macaraeg",
+        "Randall Armstrong",
+        "Nikki Szczepanski",
+        "James Adler",
+        "James McGann",
+        "Sara Evans-Dutson",
+        "Theresa A. Lusardi",
+        "Brendan L. O'Connell",
+        "Andrew C. Adey",
+        "Galip Gürkan Yardimci",
+        "Julia E. Maxson",
+        "Theodore P. Braun"
+      ],
+      "authors_struct": [
+        {
+          "family": "Hall",
+          "given": "Madison L."
+        },
+        {
+          "family": "Quintal",
+          "given": "Aliya"
+        },
+        {
+          "family": "Acharya",
+          "given": "Sonia N."
+        },
+        {
+          "family": "Worme",
+          "given": "Samantha"
+        },
+        {
+          "family": "Nguyen",
+          "given": "Thai"
+        },
+        {
+          "family": "Schonrock",
+          "given": "Zachary"
+        },
+        {
+          "family": "Tsuchiya",
+          "given": "Mitsuhiro"
+        },
+        {
+          "family": "Carlson",
+          "given": "Hanqian L."
+        },
+        {
+          "family": "Pacentine",
+          "given": "Itallia V."
+        },
+        {
+          "family": "Shrestha",
+          "given": "Shawn"
+        },
+        {
+          "family": "Macaraeg",
+          "given": "Jommel"
+        },
+        {
+          "family": "Armstrong",
+          "given": "Randall"
+        },
+        {
+          "family": "Szczepanski",
+          "given": "Nikki"
+        },
+        {
+          "family": "Adler",
+          "given": "James"
+        },
+        {
+          "family": "McGann",
+          "given": "James"
+        },
+        {
+          "family": "Evans-Dutson",
+          "given": "Sara"
+        },
+        {
+          "family": "Lusardi",
+          "given": "Theresa A."
+        },
+        {
+          "family": "O'Connell",
+          "given": "Brendan L."
+        },
+        {
+          "family": "Adey",
+          "given": "Andrew C."
+        },
+        {
+          "family": "Yardimci",
+          "given": "Galip Gürkan"
+        },
+        {
+          "family": "Maxson",
+          "given": "Julia E."
+        },
+        {
+          "family": "Braun",
+          "given": "Theodore P."
+        }
+      ],
+      "doi": "10.1182/blood.2026034001",
+      "pmid": "42771583",
+      "url": "https://doi.org/10.1182/blood.2026034001",
+      "page": "2817-2832",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "In a CRISPR-engineered human hematopoietic stem and progenitor cell (HSPC) model, truncating ASXL1 mutations stabilize the protein by resisting proteasomal degradation, decrease differentiation, increase serial replating clonogenicity, and improve engraftment in immunodeficient mice. Mechanistically, mutant ASXL1 strongly represses immediate early genes, slightly upregulates global transcription (especially genes normally repressed during differentiation), and increases chromatin binding of RNA polymerase II, BRD4, and MECOM, with aberrant Pol II pausing. ASXL1-mutant AML shows increased MECOM activity, consistent with the engineered model. The main takeaway is that MECOM and BRD4 emerge as candidate actionable dependencies for ASXL1-mutant myeloid malignancies, but all data are preclinical and the abstract reports no therapeutic testing.",
+      "tags": [
+        "ASXL1-mutant myeloid malignancy",
+        "MECOM and BRD4",
+        "Human HSPC CRISPR model",
+        "Pol II pausing",
+        "Epigenetic transcriptional dysregulation"
+      ],
+      "key_findings": [
+        "CRISPR-edited human HSPCs carrying mutant ASXL1 show reduced differentiation, higher serial replating clonogenicity, and better engraftment in immunodeficient mice, and truncating mutations stabilize the protein by resisting proteasomal degradation. This gives a reproducible human-HSC-context model for mechanistic and drug studies, which is more informative for ASXL1 biology than murine or overexpression systems alone.",
+        "Mutant ASXL1 strongly represses immediate early genes and slightly raises global transcription, particularly genes normally silenced during differentiation. This points to failed silencing of a differentiation program as the oncogenic mechanism, so future work should test shared transcriptional regulators rather than single downstream genes as targets.",
+        "Protein-interaction screens and genomic profiling link mutant ASXL1 to increased chromatin binding of RNA polymerase II, BRD4, and MECOM, with aberrant Pol II pausing at immediate early genes. This makes BET inhibition and MECOM-directed strategies rational candidates for testing in ASXL1-mutant models, though no drug was evaluated here.",
+        "The ASXL1-MECOM association may be direct or indirect, and the abstract does not resolve which. The distinction matters: a direct interaction would make MECOM a protein-level target, while an indirect one would make it only a downstream transcriptional output. Mechanistic follow-up is needed before MECOM is pursued as a therapeutic target.",
+        "ASXL1-mutant AML shows increased MECOM activity, consistent with the engineered model, which links the preclinical findings to patient disease. The abstract gives no patient numbers, endpoints, or outcome data, so prognostic value and patient selection for BET- or MECOM-directed therapy remain unestablished."
+      ],
+      "has_abstract": true
+    }
+  ]
+}

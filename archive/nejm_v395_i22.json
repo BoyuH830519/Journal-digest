@@ -1,0 +1,1277 @@
+{
+  "key": "nejm",
+  "journal": "New England Journal of Medicine",
+  "issn": "0028-4793",
+  "volume": "395",
+  "issue": "22",
+  "archived_at": "2026-12-10T02:49:14+08:00",
+  "articles": [
+    {
+      "title": "Comprehensive Cancer Pain Management",
+      "authors": [
+        "Craig D. Blinderman",
+        "Amitabh Gulati"
+      ],
+      "authors_struct": [
+        {
+          "family": "Blinderman",
+          "given": "Craig D."
+        },
+        {
+          "family": "Gulati",
+          "given": "Amitabh"
+        }
+      ],
+      "doi": "10.1056/nejmra2514107",
+      "pmid": "43125612",
+      "url": "https://doi.org/10.1056/nejmra2514107",
+      "page": "2240-2254",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "tldr": "This is a comprehensive review (not a primary trial) of cancer pain management that proposes an evidence-based framework spanning the full cancer continuum. It covers standardized assessment, an updated taxonomy of cancer pain syndromes (direct tumor, treatment-related, procedure-related), opioid prescribing with risk mitigation, adjuvant analgesics, integrative therapies, and interventional techniques for refractory pain. Its takeaway for practice is that management should be individualized by pain syndrome, disease trajectory, patient goals, and risk profile, combining pharmacologic, nonpharmacologic, and procedural modalities rather than a single opioid-centered approach. The abstract reports no quantitative trial endpoints (no HRs, response rates, or sample sizes), so specific efficacy claims cannot be verified from this text.",
+      "tags": [
+        "Cancer pain management",
+        "Palliative care",
+        "Opioid stewardship",
+        "Interventional pain procedures",
+        "Adjuvant analgesics"
+      ],
+      "key_findings": [
+        "Cancer pain is classified into distinct syndromes by mechanism (direct tumor involvement, cancer-directed therapy, diagnostic procedures), and the updated taxonomy shifts management from a single symptom label to a syndrome-specific plan. Practice implication: document the pain mechanism at each visit so analgesic and procedural choices match the syndrome, such as neuropathic chemotherapy-induced pain versus bone metastasis pain.",
+        "Management starts with a comprehensive assessment covering pathophysiology, functional impairment, psychosocial factors, and barriers to care, rather than intensity scoring alone. Practice implication: include function and psychosocial screening in routine oncology visits, since these drive opioid and procedure selection.",
+        "Opioid prescribing is framed around risk mitigation, meaning structured dose titration, monitoring for misuse and adverse effects, and bowel regimens, with individualized selection by renal and hepatic function and disease trajectory. Practice implication: prescribing decisions should be tied to the patient's prognosis and goals, not fixed to a single default regimen.",
+        "Adjuvant analgesics (for example, gabapentinoids, antidepressants, corticosteroids for neuropathic or bone-related pain) and integrative therapies are positioned as opioid-sparing components of a multimodal plan. Practice implication: consider adjuvants earlier for neuropathic components, particularly in chemotherapy-induced peripheral neuropathy, to limit opioid escalation. Note that the abstract does not provide comparative efficacy data for these agents.",
+        "Interventional techniques (for example, neurolytic blocks, intrathecal drug delivery) are reserved for refractory pain that does not respond to systemic therapy. Practice implication: refer early to a multidisciplinary pain service for patients with focal or refractory pain rather than escalating systemic opioids indefinitely. Future trials should compare procedural versus systemic strategies using standardized syndrome definitions and patient-reported outcomes such as pain interference scores."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Prehospital Extracorporeal Life Support in Refractory Out-of-Hospital Cardiac Arrest",
+      "authors": [
+        "Dinis Reis Miranda",
+        "Xavier Moors",
+        "Samir Ali",
+        "Iscander M. Maissan",
+        "Hans L. van Schuppen",
+        "Lars Mommers",
+        "Ellen E.M. Weelink",
+        "Robert-Jan Houmes",
+        "Fabian O. Kooij",
+        "Marijn Tacken",
+        "Manfred J. Hirner",
+        "Mark van Vledder",
+        "Patrick R. Schober",
+        "Cor Slagt",
+        "Lieneke Venema",
+        "Christiaan Meuwese",
+        "Annemarie Engstrom",
+        "Merijn Kant",
+        "Sakir Akin",
+        "Joris van der Heijden",
+        "Walter M. van den Bergh",
+        "Judith M.D. van den Brule",
+        "Erik Scholten",
+        "Carlos V. Elzo Kraemer",
+        "Luuk Otterspoor",
+        "Laurien van Koppenhagen",
+        "Jesse de Metz",
+        "Thijs S.R. Delnoij",
+        "Jeroen J.H. Bunge",
+        "Paul Wijnandts",
+        "Rohit M. Oemrawsingh",
+        "Gabe Bleeker",
+        "Dirk W. Donker",
+        "Bas W.J. Bens",
+        "Robert-Jan M. van Geuns",
+        "Ineke van de Pol",
+        "Jose M. Montero-Cabezas",
+        "Leon Montenij",
+        "Marijn Kuipers",
+        "Bas van den Bogaard",
+        "Roberto Lorusso",
+        "Robert van Thiel",
+        "Jose P.S. Henriques",
+        "Stefan Verstraeten",
+        "Tim Jansen",
+        "Adriaan O. Kraaijeveld",
+        "Maurits H. Renes",
+        "Krischan D. Sjauw",
+        "Jeroen A. Janson",
+        "Ingeborg Harks",
+        "Henrik Endeman",
+        "Marcel C.G. van de Poll",
+        "Dwight Dumay",
+        "Sanne E. Hoeks",
+        "Esther van Lieshout",
+        "Dennis Den Hartog",
+        "Diederik Gommers"
+      ],
+      "authors_struct": [
+        {
+          "family": "Reis Miranda",
+          "given": "Dinis"
+        },
+        {
+          "family": "Moors",
+          "given": "Xavier"
+        },
+        {
+          "family": "Ali",
+          "given": "Samir"
+        },
+        {
+          "family": "Maissan",
+          "given": "Iscander M."
+        },
+        {
+          "family": "van Schuppen",
+          "given": "Hans L."
+        },
+        {
+          "family": "Mommers",
+          "given": "Lars"
+        },
+        {
+          "family": "Weelink",
+          "given": "Ellen E.M."
+        },
+        {
+          "family": "Houmes",
+          "given": "Robert-Jan"
+        },
+        {
+          "family": "Kooij",
+          "given": "Fabian O."
+        },
+        {
+          "family": "Tacken",
+          "given": "Marijn"
+        },
+        {
+          "family": "Hirner",
+          "given": "Manfred J."
+        },
+        {
+          "family": "van Vledder",
+          "given": "Mark"
+        },
+        {
+          "family": "Schober",
+          "given": "Patrick R."
+        },
+        {
+          "family": "Slagt",
+          "given": "Cor"
+        },
+        {
+          "family": "Venema",
+          "given": "Lieneke"
+        },
+        {
+          "family": "Meuwese",
+          "given": "Christiaan"
+        },
+        {
+          "family": "Engstrom",
+          "given": "Annemarie"
+        },
+        {
+          "family": "Kant",
+          "given": "Merijn"
+        },
+        {
+          "family": "Akin",
+          "given": "Sakir"
+        },
+        {
+          "family": "van der Heijden",
+          "given": "Joris"
+        },
+        {
+          "family": "van den Bergh",
+          "given": "Walter M."
+        },
+        {
+          "family": "van den Brule",
+          "given": "Judith M.D."
+        },
+        {
+          "family": "Scholten",
+          "given": "Erik"
+        },
+        {
+          "family": "Elzo Kraemer",
+          "given": "Carlos V."
+        },
+        {
+          "family": "Otterspoor",
+          "given": "Luuk"
+        },
+        {
+          "family": "van Koppenhagen",
+          "given": "Laurien"
+        },
+        {
+          "family": "de Metz",
+          "given": "Jesse"
+        },
+        {
+          "family": "Delnoij",
+          "given": "Thijs S.R."
+        },
+        {
+          "family": "Bunge",
+          "given": "Jeroen J.H."
+        },
+        {
+          "family": "Wijnandts",
+          "given": "Paul"
+        },
+        {
+          "family": "Oemrawsingh",
+          "given": "Rohit M."
+        },
+        {
+          "family": "Bleeker",
+          "given": "Gabe"
+        },
+        {
+          "family": "Donker",
+          "given": "Dirk W."
+        },
+        {
+          "family": "Bens",
+          "given": "Bas W.J."
+        },
+        {
+          "family": "van Geuns",
+          "given": "Robert-Jan M."
+        },
+        {
+          "family": "van de Pol",
+          "given": "Ineke"
+        },
+        {
+          "family": "Montero-Cabezas",
+          "given": "Jose M."
+        },
+        {
+          "family": "Montenij",
+          "given": "Leon"
+        },
+        {
+          "family": "Kuipers",
+          "given": "Marijn"
+        },
+        {
+          "family": "van den Bogaard",
+          "given": "Bas"
+        },
+        {
+          "family": "Lorusso",
+          "given": "Roberto"
+        },
+        {
+          "family": "van Thiel",
+          "given": "Robert"
+        },
+        {
+          "family": "Henriques",
+          "given": "Jose P.S."
+        },
+        {
+          "family": "Verstraeten",
+          "given": "Stefan"
+        },
+        {
+          "family": "Jansen",
+          "given": "Tim"
+        },
+        {
+          "family": "Kraaijeveld",
+          "given": "Adriaan O."
+        },
+        {
+          "family": "Renes",
+          "given": "Maurits H."
+        },
+        {
+          "family": "Sjauw",
+          "given": "Krischan D."
+        },
+        {
+          "family": "Janson",
+          "given": "Jeroen A."
+        },
+        {
+          "family": "Harks",
+          "given": "Ingeborg"
+        },
+        {
+          "family": "Endeman",
+          "given": "Henrik"
+        },
+        {
+          "family": "van de Poll",
+          "given": "Marcel C.G."
+        },
+        {
+          "family": "Dumay",
+          "given": "Dwight"
+        },
+        {
+          "family": "Hoeks",
+          "given": "Sanne E."
+        },
+        {
+          "family": "van Lieshout",
+          "given": "Esther"
+        },
+        {
+          "family": "Den Hartog",
+          "given": "Dennis"
+        },
+        {
+          "family": "Gommers",
+          "given": "Diederik"
+        }
+      ],
+      "doi": "10.1056/nejmoa2602919",
+      "pmid": "43001740",
+      "url": "https://doi.org/10.1056/nejmoa2602919",
+      "page": "2189-2200",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Comparative Study",
+        "Controlled Clinical Trial",
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "tldr": "In this nationwide nonrandomized Dutch cohort, patients aged 50 years or younger with refractory out-of-hospital cardiac arrest (OHCA) attended by helicopter emergency medical services (HEMS) with prehospital extracorporeal cardiopulmonary resuscitation (ECPR) capability (n = 144) were compared with those attended by conventional HEMS without ECPR (n = 87). Survival to hospital discharge was 40% vs 20% (OR 2.72; 95% CI 1.59 to 4.66; P = 0.002), and favorable neurologic outcome at 6 months was 36% vs 13% (OR 4.22; 95% CI 2.82 to 6.32). Adverse events were recorded in 32 vs 11 patients. The main takeaway is that a HEMS-based VA-ECMO ECPR program is associated with better survival and neurologic outcome in young refractory OHCA, which supports regional ECPR deployment, but the nonrandomized design means selection bias cannot be excluded and randomized confirmation is still needed.",
+      "tags": [
+        "Prehospital ECPR",
+        "Refractory out-of-hospital cardiac arrest",
+        "VA-ECMO",
+        "Young adults with OHCA",
+        "Nonrandomized cohort"
+      ],
+      "key_findings": [
+        "Survival to hospital discharge was 40% (57/144) with prehospital ECPR vs 20% (17/87) with conventional care (OR 2.72; 95% CI 1.59 to 4.66; P = 0.002) in patients aged 50 years or younger. For refractory OHCA in this age group, HEMS-based ECPR should be considered a survival-benefit strategy rather than a research-only option, which strengthens the case for regional ECPR networks.",
+        "Favorable neurologic outcome at 6 months was 36% (51/141) vs 13% (11/85) (OR 4.22; 95% CI 2.82 to 6.32). The benefit extends to neurologically intact survival, which is the outcome that matters most when counseling young patients and judging the resource cost of ECPR.",
+        "Adverse events were recorded in 32 patients in the ECPR group and 11 in the conventional group. The abstract does not report event types or per-group denominators, so the full text should be checked for bleeding, limb ischemia, and cannulation complications before the safety profile is applied to other systems.",
+        "The comparison contrasts two HEMS systems rather than randomizing patients, so confounding by geography, time, and case selection is likely and the effect size should be treated as hypothesis-generating. Future trials should confirm the effect and define selection criteria such as the age cutoff, initial rhythm, and low-flow duration."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Acute Retinal Necrosis Due to Varicella–Zoster Virus",
+      "authors": [
+        "Zehao Liu",
+        "Ying Lin"
+      ],
+      "authors_struct": [
+        {
+          "family": "Liu",
+          "given": "Zehao"
+        },
+        {
+          "family": "Lin",
+          "given": "Ying"
+        }
+      ],
+      "doi": "10.1056/nejmicm2610150",
+      "pmid": "43125613",
+      "url": "https://doi.org/10.1056/nejmicm2610150",
+      "page": "",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Inflammation of a Canal of Nuck Cyst Owing to Incarcerated Appendicitis",
+      "authors": [
+        "Mohamed El-Mahrouk",
+        "Andrea Simon"
+      ],
+      "authors_struct": [
+        {
+          "family": "El-Mahrouk",
+          "given": "Mohamed"
+        },
+        {
+          "family": "Simon",
+          "given": "Andrea"
+        }
+      ],
+      "doi": "10.1056/nejmicm2611165",
+      "pmid": "43111547",
+      "url": "https://doi.org/10.1056/nejmicm2611165",
+      "page": "2255-2255",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Metabolic Liver Disease and Alcohol-Related Semaglutide Coverage Restrictions",
+      "authors": [
+        "Bryant Shuey",
+        "Claire Durkin",
+        "J. Travis Donahoe",
+        "Eden Y. Bernstein"
+      ],
+      "authors_struct": [
+        {
+          "family": "Shuey",
+          "given": "Bryant"
+        },
+        {
+          "family": "Durkin",
+          "given": "Claire"
+        },
+        {
+          "family": "Donahoe",
+          "given": "J. Travis"
+        },
+        {
+          "family": "Bernstein",
+          "given": "Eden Y."
+        }
+      ],
+      "doi": "10.1056/nejmp2612255",
+      "pmid": "43111530",
+      "url": "https://doi.org/10.1056/nejmp2612255",
+      "page": "2183-2186",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "The “Food Is Medicine” Movement — Historical Roots and Current Approaches",
+      "authors": [
+        "Hannah Posner",
+        "Kevin G. Volpp"
+      ],
+      "authors_struct": [
+        {
+          "family": "Posner",
+          "given": "Hannah"
+        },
+        {
+          "family": "Volpp",
+          "given": "Kevin G."
+        }
+      ],
+      "doi": "10.1056/nejmp2612982",
+      "pmid": "43111541",
+      "url": "https://doi.org/10.1056/nejmp2612982",
+      "page": "2181-2183",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Survodutide Once Weekly in Adults with Obesity and Type 2 Diabetes",
+      "authors": [
+        "Sean Wharton",
+        "Carel W. le Roux",
+        "Elena Startseva",
+        "Isabel M. Kloer",
+        "Ahmad Alhussein",
+        "Samina Ajaz Hussain",
+        "Anna Unseld",
+        "Biykem Bozkurt",
+        "Jamy D. Ard",
+        "Harold E. Bays",
+        "Paweł Bogdański",
+        "Jawad H. Butt",
+        "Elif I. Ekinci",
+        "Ania M. Jastreboff",
+        "Linong Ji",
+        "Morten Schou",
+        "Francisco J. Tinahones",
+        "Alexander D. Kokkinos",
+        "Béla Merkely",
+        "Wataru Ogawa",
+        "Sue D. Pedersen",
+        "Kirsi H. Pietiläinen",
+        "Dean Quinn",
+        "Naveed Sattar",
+        "Jochen Seufert",
+        "Kaj Stenlöf",
+        "André P. van Beek",
+        "Roman Vangoitsenhoven",
+        "Martina Brueckmann",
+        "Ramy Younes",
+        "Lee M. Kaplan"
+      ],
+      "authors_struct": [
+        {
+          "family": "Wharton",
+          "given": "Sean"
+        },
+        {
+          "family": "le Roux",
+          "given": "Carel W."
+        },
+        {
+          "family": "Startseva",
+          "given": "Elena"
+        },
+        {
+          "family": "Kloer",
+          "given": "Isabel M."
+        },
+        {
+          "family": "Alhussein",
+          "given": "Ahmad"
+        },
+        {
+          "family": "Hussain",
+          "given": "Samina Ajaz"
+        },
+        {
+          "family": "Unseld",
+          "given": "Anna"
+        },
+        {
+          "family": "Bozkurt",
+          "given": "Biykem"
+        },
+        {
+          "family": "Ard",
+          "given": "Jamy D."
+        },
+        {
+          "family": "Bays",
+          "given": "Harold E."
+        },
+        {
+          "family": "Bogdański",
+          "given": "Paweł"
+        },
+        {
+          "family": "Butt",
+          "given": "Jawad H."
+        },
+        {
+          "family": "Ekinci",
+          "given": "Elif I."
+        },
+        {
+          "family": "Jastreboff",
+          "given": "Ania M."
+        },
+        {
+          "family": "Ji",
+          "given": "Linong"
+        },
+        {
+          "family": "Schou",
+          "given": "Morten"
+        },
+        {
+          "family": "Tinahones",
+          "given": "Francisco J."
+        },
+        {
+          "family": "Kokkinos",
+          "given": "Alexander D."
+        },
+        {
+          "family": "Merkely",
+          "given": "Béla"
+        },
+        {
+          "family": "Ogawa",
+          "given": "Wataru"
+        },
+        {
+          "family": "Pedersen",
+          "given": "Sue D."
+        },
+        {
+          "family": "Pietiläinen",
+          "given": "Kirsi H."
+        },
+        {
+          "family": "Quinn",
+          "given": "Dean"
+        },
+        {
+          "family": "Sattar",
+          "given": "Naveed"
+        },
+        {
+          "family": "Seufert",
+          "given": "Jochen"
+        },
+        {
+          "family": "Stenlöf",
+          "given": "Kaj"
+        },
+        {
+          "family": "van Beek",
+          "given": "André P."
+        },
+        {
+          "family": "Vangoitsenhoven",
+          "given": "Roman"
+        },
+        {
+          "family": "Brueckmann",
+          "given": "Martina"
+        },
+        {
+          "family": "Younes",
+          "given": "Ramy"
+        },
+        {
+          "family": "Kaplan",
+          "given": "Lee M."
+        }
+      ],
+      "doi": "10.1056/nejmoa2607219",
+      "pmid": "42820639",
+      "url": "https://doi.org/10.1056/nejmoa2607219",
+      "page": "2225-2239",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Clinical Trial, Phase III"
+      ],
+      "tldr": "In this multinational, double-blind phase 3 trial (SYNCHRONIZE-2, NCT06066528) of 752 adults with type 2 diabetes and BMI ≥27 kg/m², once-weekly subcutaneous survodutide, a glucagon/GLP-1 receptor dual agonist, was randomized 1:1:1 to 3.6 mg, 6.0 mg, or placebo for 76 weeks. At week 76 (treatment-regimen estimand), mean body weight change was -8.2% (95% CI, -9.2 to -7.2) with 3.6 mg and -9.8% (95% CI, -10.8 to -8.8) with 6.0 mg, versus -3.9% (95% CI, -4.9 to -2.9) with placebo, and ≥5% weight loss was achieved by 57.6%, 64.5%, and 35.1%, respectively (P<0.001 vs placebo). HbA1c fell by -0.9 and -0.8 percentage points with survodutide versus -0.2 with placebo from a baseline of 7.4%. Gastrointestinal adverse events were common (72.8%, 77.7%, and 38.6%) but were mostly mild to moderate and transient. The takeaway is that survodutide yields clinically meaningful weight and glycemic benefit in T2DM with obesity, with a GI tolerability profile that will need to be weighed against the GLP-1 class.",
+      "tags": [
+        "survodutide",
+        "glucagon/GLP-1 dual agonist",
+        "obesity with T2DM",
+        "phase 3 RCT",
+        "weight reduction"
+      ],
+      "key_findings": [
+        "Survodutide 6.0 mg and 3.6 mg produced week-76 weight loss of -9.8% and -8.2% versus -3.9% with placebo (treatment-regimen estimand, all P<0.001), and ≥5% weight loss was reached by 64.5% and 57.6% versus 35.1%. Practically, this positions survodutide as a weight-first agent for T2DM with obesity, where weight reduction is the main lever for glycemic control rather than a secondary effect.",
+        "HbA1c decreased by -0.9 and -0.8 percentage points from a baseline of 7.4%, against -0.2 with placebo. The glycemic effect is substantial, but it is smaller than the weight effect would predict for an incretin-based agent, so the trial does not show that survodutide replaces established glucose-lowering agents as a stand-alone strategy.",
+        "Gastrointestinal adverse events occurred in 72.8% (3.6 mg), 77.7% (6.0 mg), and 38.6% (placebo) of participants, mostly mild to moderate and transient. Tolerability is the main barrier to dose escalation, so titration strategy and patient counseling will determine real-world uptake, particularly at the 6.0-mg dose.",
+        "The 6.0-mg arm showed only modestly greater weight loss than 3.6 mg (-9.8% vs -8.2%) at the cost of a higher GI event rate, so the lower dose is a reasonable starting point for patient selection. Head-to-head trials against semaglutide or tirzepatide and longer-term outcome data (cardiovascular and renal) will be needed before positioning survodutide in the T2DM–obesity algorithm."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "At the Heart of the Matter",
+      "authors": [
+        "Holly Dockery",
+        "Koby Amankwah",
+        "Anand Vaidya",
+        "Sam Sadigh",
+        "Sanjay Divakaran",
+        "Bruce D. Levy"
+      ],
+      "authors_struct": [
+        {
+          "family": "Dockery",
+          "given": "Holly"
+        },
+        {
+          "family": "Amankwah",
+          "given": "Koby"
+        },
+        {
+          "family": "Vaidya",
+          "given": "Anand"
+        },
+        {
+          "family": "Sadigh",
+          "given": "Sam"
+        },
+        {
+          "family": "Divakaran",
+          "given": "Sanjay"
+        },
+        {
+          "family": "Levy",
+          "given": "Bruce D."
+        }
+      ],
+      "doi": "10.1056/nejmimc2603116",
+      "pmid": "43125614",
+      "url": "https://doi.org/10.1056/nejmimc2603116",
+      "page": "",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Clopidogrel or Dual Antiplatelet Therapy in High-Ischemic-Risk Patients",
+      "authors": [
+        "Seung-Jun Lee",
+        "Yong-Joon Lee",
+        "Kyounghoon Lee",
+        "Deok-Kyu Cho",
+        "Yun-Hyeong Cho",
+        "Sung Gyun Ahn",
+        "Kyeong Ho Yun",
+        "Ji-Yong Jang",
+        "Seunghwan Kim",
+        "Yong Hoon Kim",
+        "Yong Hwan Park",
+        "Sung Uk Kwon",
+        "Seung-Ho Hur",
+        "Tae Soo Kang",
+        "Eun-Seok Shin",
+        "Jin Bae Lee",
+        "Ki-Hyun Jeon",
+        "Ung Kim",
+        "Won Ho Kim",
+        "Bum-Kee Hong",
+        "Sang-Hyup Lee",
+        "Sung-Jin Hong",
+        "Chul-Min Ahn",
+        "Jung-Sun Kim",
+        "Young-Guk Ko",
+        "Donghoon Choi",
+        "Myeong-Ki Hong",
+        "Yangsoo Jang",
+        "Byeong-Keuk Kim"
+      ],
+      "authors_struct": [
+        {
+          "family": "Lee",
+          "given": "Seung-Jun"
+        },
+        {
+          "family": "Lee",
+          "given": "Yong-Joon"
+        },
+        {
+          "family": "Lee",
+          "given": "Kyounghoon"
+        },
+        {
+          "family": "Cho",
+          "given": "Deok-Kyu"
+        },
+        {
+          "family": "Cho",
+          "given": "Yun-Hyeong"
+        },
+        {
+          "family": "Ahn",
+          "given": "Sung Gyun"
+        },
+        {
+          "family": "Yun",
+          "given": "Kyeong Ho"
+        },
+        {
+          "family": "Jang",
+          "given": "Ji-Yong"
+        },
+        {
+          "family": "Kim",
+          "given": "Seunghwan"
+        },
+        {
+          "family": "Kim",
+          "given": "Yong Hoon"
+        },
+        {
+          "family": "Park",
+          "given": "Yong Hwan"
+        },
+        {
+          "family": "Kwon",
+          "given": "Sung Uk"
+        },
+        {
+          "family": "Hur",
+          "given": "Seung-Ho"
+        },
+        {
+          "family": "Kang",
+          "given": "Tae Soo"
+        },
+        {
+          "family": "Shin",
+          "given": "Eun-Seok"
+        },
+        {
+          "family": "Lee",
+          "given": "Jin Bae"
+        },
+        {
+          "family": "Jeon",
+          "given": "Ki-Hyun"
+        },
+        {
+          "family": "Kim",
+          "given": "Ung"
+        },
+        {
+          "family": "Kim",
+          "given": "Won Ho"
+        },
+        {
+          "family": "Hong",
+          "given": "Bum-Kee"
+        },
+        {
+          "family": "Lee",
+          "given": "Sang-Hyup"
+        },
+        {
+          "family": "Hong",
+          "given": "Sung-Jin"
+        },
+        {
+          "family": "Ahn",
+          "given": "Chul-Min"
+        },
+        {
+          "family": "Kim",
+          "given": "Jung-Sun"
+        },
+        {
+          "family": "Ko",
+          "given": "Young-Guk"
+        },
+        {
+          "family": "Choi",
+          "given": "Donghoon"
+        },
+        {
+          "family": "Hong",
+          "given": "Myeong-Ki"
+        },
+        {
+          "family": "Jang",
+          "given": "Yangsoo"
+        },
+        {
+          "family": "Kim",
+          "given": "Byeong-Keuk"
+        }
+      ],
+      "doi": "10.1056/nejmoa2608533",
+      "pmid": "42670964",
+      "url": "https://doi.org/10.1056/nejmoa2608533",
+      "page": "2213-2224",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Equivalence Trial",
+        "Comparative Study",
+        "Multicenter Study"
+      ],
+      "tldr": "In this open-label noninferiority RCT from South Korea (A-CLOSE, NCT03947229), 3203 patients with high clinical or lesion-level ischemic risk, 12 months after drug-eluting stent implantation, were randomized 1:1 to clopidogrel monotherapy or extended DAPT (clopidogrel plus aspirin). At 24 months, the primary NACE endpoint occurred in 5.0% vs 5.1% (risk difference -0.1 percentage points; 90% CI -1.3 to 1.2), meeting noninferiority (margin 2.3 percentage points). Monotherapy reduced BARC 2/3/5 bleeding (1.8% vs 4.1%; HR 0.43, 95% CI 0.27-0.67) but increased the key ischemic composite of death, MI, stent thrombosis, or stroke (3.7% vs 1.6%; HR 2.33, 95% CI 1.47-3.69). Clopidogrel monotherapy is a reasonable de-escalation option beyond 12 months in this population, with the trade-off being fewer bleeds for more ischemic events.",
+      "tags": [
+        "DES antiplatelet duration",
+        "Clopidogrel monotherapy vs DAPT",
+        "Net adverse clinical events",
+        "High ischemic risk PCI",
+        "Noninferiority RCT"
+      ],
+      "key_findings": [
+        "Clopidogrel monotherapy was noninferior to extended DAPT for NACE at 24 months (5.0% vs 5.1%; risk difference -0.1 percentage points; 90% CI -1.3 to 1.2; noninferiority margin 2.3 percentage points), so the net composite does not favor either strategy. Implication: NACE alone cannot guide the choice in this population; the decision rests on the individual balance of bleeding and ischemic risk.",
+        "BARC 2, 3, or 5 bleeding was halved with monotherapy (1.8% vs 4.1%; HR 0.43, 95% CI 0.27-0.67; P<0.001). Implication: monotherapy is a strong option for patients with high bleeding risk, anemia, or limited tolerance for aspirin-related hemorrhage.",
+        "The key ischemic endpoint (death, MI, stent thrombosis, or stroke) was higher with monotherapy (3.7% vs 1.6%; HR 2.33, 95% CI 1.47-3.69; P<0.001). Implication: the ischemic penalty is real and statistically significant, so monotherapy should be avoided in patients with recent ACS, complex multivessel disease, or left main or bifurcation stenting unless bleeding risk clearly dominates.",
+        "Serious adverse event rates were similar between arms, and the excess ischemia with monotherapy did not translate into higher NACE because the bleeding reduction offset it. Implication: the NACE result is a composite equivalence, not evidence of equal ischemic protection, and clinicians should report the components separately when counseling patients.",
+        "The trial is open-label, Korean-only, and tested clopidogrel alone without a ticagrelor or prasugrel comparator, and it enrolled high-risk patients by clinical or lesion criteria rather than a validated ischemic-risk score. Implication: extrapolation to Western populations, to P2Y12 inhibitors other than clopidogrel, and to patients with a single high-risk feature requires caution, and future trials should define risk with validated scores and test potent P2Y12 agents."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Restrict Calories or Time? Choosing an Initial Dietary Strategy for Weight Loss",
+      "authors": [
+        "Alejandro Campos",
+        "Christopher Gardner",
+        "Blandine Laferrère"
+      ],
+      "authors_struct": [
+        {
+          "family": "Campos",
+          "given": "Alejandro"
+        },
+        {
+          "family": "Gardner",
+          "given": "Christopher"
+        },
+        {
+          "family": "Laferrère",
+          "given": "Blandine"
+        }
+      ],
+      "doi": "10.1056/nejmclde2600661",
+      "pmid": "43125617",
+      "url": "https://doi.org/10.1056/nejmclde2600661",
+      "page": "2268-2271",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Short or Long Antibiotic Regimens in Orthopedics",
+      "authors": [
+        "Martin McNally",
+        "Maria Dudareva",
+        "Michelle Kümin",
+        "Werner Vach",
+        "Claire L. Scarborough",
+        "Matthew J. Cichero",
+        "Ricardo Sousa",
+        "Jamie Ferguson",
+        "David A. Stubbs",
+        "Bridget L. Atkins",
+        "Alex J. Ramsden",
+        "Bernadette C. Young",
+        "Andre D. Carvalho",
+        "Adrian R. Kendal",
+        "Abtin Alvand",
+        "Antony J.R. Palmer",
+        "Con L. Loizou",
+        "Ben Kendrick",
+        "Adrian H. Taylor",
+        "Amirul Islam",
+        "Michael J. Riste",
+        "Anand Pillai",
+        "Sunil K. Sharma",
+        "Jonathan Folb",
+        "Neal Jacobs",
+        "Simon C. Ellis",
+        "Aaron B.Y. Ng",
+        "Daniel Perez-Prieto",
+        "Irene K. Sigmund",
+        "Reinhard Windhager",
+        "Alexis D. Iliadis",
+        "Andrew J.F. Bing",
+        "Henry Wynn Jones",
+        "John Williams",
+        "Ben J. Ollivere",
+        "Volker Alt",
+        "Simon Warren",
+        "Neil E. Jenkins",
+        "Andreas Leithner",
+        "Harriet C. Hughes",
+        "Steve A. Jones",
+        "O. Martin Williams",
+        "Matthew Scarborough"
+      ],
+      "authors_struct": [
+        {
+          "family": "McNally",
+          "given": "Martin"
+        },
+        {
+          "family": "Dudareva",
+          "given": "Maria"
+        },
+        {
+          "family": "Kümin",
+          "given": "Michelle"
+        },
+        {
+          "family": "Vach",
+          "given": "Werner"
+        },
+        {
+          "family": "Scarborough",
+          "given": "Claire L."
+        },
+        {
+          "family": "Cichero",
+          "given": "Matthew J."
+        },
+        {
+          "family": "Sousa",
+          "given": "Ricardo"
+        },
+        {
+          "family": "Ferguson",
+          "given": "Jamie"
+        },
+        {
+          "family": "Stubbs",
+          "given": "David A."
+        },
+        {
+          "family": "Atkins",
+          "given": "Bridget L."
+        },
+        {
+          "family": "Ramsden",
+          "given": "Alex J."
+        },
+        {
+          "family": "Young",
+          "given": "Bernadette C."
+        },
+        {
+          "family": "Carvalho",
+          "given": "Andre D."
+        },
+        {
+          "family": "Kendal",
+          "given": "Adrian R."
+        },
+        {
+          "family": "Alvand",
+          "given": "Abtin"
+        },
+        {
+          "family": "Palmer",
+          "given": "Antony J.R."
+        },
+        {
+          "family": "Loizou",
+          "given": "Con L."
+        },
+        {
+          "family": "Kendrick",
+          "given": "Ben"
+        },
+        {
+          "family": "Taylor",
+          "given": "Adrian H."
+        },
+        {
+          "family": "Islam",
+          "given": "Amirul"
+        },
+        {
+          "family": "Riste",
+          "given": "Michael J."
+        },
+        {
+          "family": "Pillai",
+          "given": "Anand"
+        },
+        {
+          "family": "Sharma",
+          "given": "Sunil K."
+        },
+        {
+          "family": "Folb",
+          "given": "Jonathan"
+        },
+        {
+          "family": "Jacobs",
+          "given": "Neal"
+        },
+        {
+          "family": "Ellis",
+          "given": "Simon C."
+        },
+        {
+          "family": "Ng",
+          "given": "Aaron B.Y."
+        },
+        {
+          "family": "Perez-Prieto",
+          "given": "Daniel"
+        },
+        {
+          "family": "Sigmund",
+          "given": "Irene K."
+        },
+        {
+          "family": "Windhager",
+          "given": "Reinhard"
+        },
+        {
+          "family": "Iliadis",
+          "given": "Alexis D."
+        },
+        {
+          "family": "Bing",
+          "given": "Andrew J.F."
+        },
+        {
+          "family": "Wynn Jones",
+          "given": "Henry"
+        },
+        {
+          "family": "Williams",
+          "given": "John"
+        },
+        {
+          "family": "Ollivere",
+          "given": "Ben J."
+        },
+        {
+          "family": "Alt",
+          "given": "Volker"
+        },
+        {
+          "family": "Warren",
+          "given": "Simon"
+        },
+        {
+          "family": "Jenkins",
+          "given": "Neil E."
+        },
+        {
+          "family": "Leithner",
+          "given": "Andreas"
+        },
+        {
+          "family": "Hughes",
+          "given": "Harriet C."
+        },
+        {
+          "family": "Jones",
+          "given": "Steve A."
+        },
+        {
+          "family": "Williams",
+          "given": "O. Martin"
+        },
+        {
+          "family": "Scarborough",
+          "given": "Matthew"
+        }
+      ],
+      "doi": "10.1056/nejmoa2506756",
+      "pmid": "42748421",
+      "url": "https://doi.org/10.1056/nejmoa2506756",
+      "page": "2201-2212",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Equivalence Trial",
+        "Randomized Controlled Trial",
+        "Comparative Study"
+      ],
+      "tldr": "In this multicenter, open-label noninferiority RCT (SOLARIO, NCT03806166), 475 adults who underwent surgery for orthopedic infection with an implanted local-antibiotic carrier were randomized 1:1 to long (≥4 weeks) or short (≤7 days) postoperative systemic antibiotics. Definite treatment failure at 12 months was 14.1% (34/241) with long therapy and 11.1% (26/234) with short therapy, a risk difference of -3.0 percentage points (95% CI, -9.0 to 3.0) that met the prespecified 10-percentage-point margin. Treatment-related symptoms by week 6 were far less frequent with short therapy (17.2% vs 45.2%). In carrier-treated patients, a short systemic course is noninferior for efficacy and substantially reduces antibiotic-related toxicity.",
+      "tags": [
+        "Orthopedic infection management",
+        "Local antibiotic carriers",
+        "Antibiotic duration de-escalation",
+        "Noninferiority RCT",
+        "Bone and joint infection"
+      ],
+      "key_findings": [
+        "Short systemic therapy (≤7 days) was noninferior to long therapy (≥4 weeks) for definite treatment failure at 12 months: 11.1% vs 14.1% (risk difference -3.0 percentage points; 95% CI, -9.0 to 3.0; margin 10 percentage points), with the upper bound well inside the margin. Clinically, after surgery with a local-antibiotic carrier, prolonging systemic therapy beyond 7 days shows no demonstrated efficacy benefit at this endpoint.",
+        "Sensitivity analyses in the modified ITT population (n=497; risk difference -2.4 percentage points; 95% CI, -8.2 to 3.5) and the per-protocol population (n=457; risk difference -2.7 percentage points; 95% CI, -8.8 to 3.4) gave the same conclusion. The result does not depend on the analysis population, so it can be applied across the trial's intended-treatment and adherent-patient subsets.",
+        "Treatment-related symptoms by week 6 occurred in 17.2% vs 45.2% of patients (risk difference -28.0 percentage points; 95% CI, -36.4 to -19.6). Shorter exposure meaningfully reduces adverse effects, so toxicity and tolerance should carry explicit weight when choosing antibiotic duration for these patients.",
+        "Key limitations are the open-label design, a 10-percentage-point margin that must be judged clinically acceptable, and enrollment limited to patients who received a local-antibiotic carrier at surgery. The results should not be extrapolated to surgery without local carriers, and the 12-month endpoint does not capture late failure. Until those questions are answered, the trial supports short systemic therapy only in the carrier-treated population studied."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Collateral Damage",
+      "authors": [
+        "Mark Heslin",
+        "Gurpreet Dhaliwal",
+        "Emma D. Bainbridge",
+        "Sharmin Shekarchian"
+      ],
+      "authors_struct": [
+        {
+          "family": "Heslin",
+          "given": "Mark"
+        },
+        {
+          "family": "Dhaliwal",
+          "given": "Gurpreet"
+        },
+        {
+          "family": "Bainbridge",
+          "given": "Emma D."
+        },
+        {
+          "family": "Shekarchian",
+          "given": "Sharmin"
+        }
+      ],
+      "doi": "10.1056/nejmcps2516646",
+      "pmid": "43125615",
+      "url": "https://doi.org/10.1056/nejmcps2516646",
+      "page": "2256-2262",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Unmatched",
+      "authors": [
+        "Emily Bloch"
+      ],
+      "authors_struct": [
+        {
+          "family": "Bloch",
+          "given": "Emily"
+        }
+      ],
+      "doi": "10.1056/nejmp2606463",
+      "pmid": "43111519",
+      "url": "https://doi.org/10.1056/nejmp2606463",
+      "page": "2186-2187",
+      "published": "2026-12-3",
+      "date": "2026-12-03",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    }
+  ]
+}

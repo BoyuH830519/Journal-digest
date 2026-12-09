@@ -1,0 +1,1184 @@
+{
+  "key": "bone_marrow_transplantation",
+  "journal": "Bone Marrow Transplantation",
+  "issn": "0268-3369",
+  "volume": "61",
+  "issue": "11",
+  "archived_at": "2026-12-10T02:49:14+08:00",
+  "articles": [
+    {
+      "title": "Pregnancy outcomes in women conceiving after hematopoietic stem cell transplantation versus conventional chemotherapy for childhood or adolescent acute leukemia",
+      "authors": [
+        "Loïc Guillerault",
+        "Paul Saultier",
+        "Carine Domenech",
+        "Stéphane Ducassou",
+        "Virginie Gandemer",
+        "Sandrine Visentin",
+        "Cécile Renard",
+        "Catherine Paillard",
+        "Marilyne Poiree",
+        "Aurélie Phulpin",
+        "Justyna Kanold",
+        "Marie-Dominique Tabone",
+        "Jean-Hugues Dalle",
+        "Laura Olivier",
+        "Corinne Armari-Alla",
+        "Sandrine Thouvenin",
+        "Isabelle Pellier",
+        "Pascal Auquier",
+        "Julie Berbis",
+        "Gérard Michel",
+        "Blandine Courbiere"
+      ],
+      "authors_struct": [
+        {
+          "family": "Guillerault",
+          "given": "Loïc"
+        },
+        {
+          "family": "Saultier",
+          "given": "Paul"
+        },
+        {
+          "family": "Domenech",
+          "given": "Carine"
+        },
+        {
+          "family": "Ducassou",
+          "given": "Stéphane"
+        },
+        {
+          "family": "Gandemer",
+          "given": "Virginie"
+        },
+        {
+          "family": "Visentin",
+          "given": "Sandrine"
+        },
+        {
+          "family": "Renard",
+          "given": "Cécile"
+        },
+        {
+          "family": "Paillard",
+          "given": "Catherine"
+        },
+        {
+          "family": "Poiree",
+          "given": "Marilyne"
+        },
+        {
+          "family": "Phulpin",
+          "given": "Aurélie"
+        },
+        {
+          "family": "Kanold",
+          "given": "Justyna"
+        },
+        {
+          "family": "Tabone",
+          "given": "Marie-Dominique"
+        },
+        {
+          "family": "Dalle",
+          "given": "Jean-Hugues"
+        },
+        {
+          "family": "Olivier",
+          "given": "Laura"
+        },
+        {
+          "family": "Armari-Alla",
+          "given": "Corinne"
+        },
+        {
+          "family": "Thouvenin",
+          "given": "Sandrine"
+        },
+        {
+          "family": "Pellier",
+          "given": "Isabelle"
+        },
+        {
+          "family": "Auquier",
+          "given": "Pascal"
+        },
+        {
+          "family": "Berbis",
+          "given": "Julie"
+        },
+        {
+          "family": "Michel",
+          "given": "Gérard"
+        },
+        {
+          "family": "Courbiere",
+          "given": "Blandine"
+        }
+      ],
+      "doi": "10.1038/s41409-026-03019-4",
+      "pmid": "42675121",
+      "url": "https://doi.org/10.1038/s41409-026-03019-4",
+      "page": "1535-1546",
+      "published": "2026-8-31",
+      "date": "2026-08-31",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Observational Study"
+      ],
+      "tldr": "This multicenter study, nested within the LEA cohort, compared 86 pregnancies after HSCT in childhood or adolescence (55 after TBI-based and 31 after high-dose alkylating conditioning) with 180 pregnancies in matched survivors of childhood or adolescent acute leukemia treated with conventional chemotherapy (266 pregnancies, 117 women). TBI-based myeloablation markedly worsened obstetric outcomes, with live-birth rate 35% vs 61% after alkylating conditioning (p = 0.02) and higher rates of late pregnancy loss, preterm birth, low birth weight, and postpartum hemorrhage. Pregnancies after alkylating conditioning did not differ from the conventional chemotherapy cohort in live-birth rate (p = 0.2) and showed no excess maternal or perinatal morbidity. Oocyte donation was needed in 29% of post-HSCT pregnancies and 8% were unintended and ended in induced abortion, supporting TBI-specific reproductive counseling and obstetric surveillance.",
+      "tags": [
+        "Fertility after HSCT",
+        "TBI toxicity in survivors",
+        "Pregnancy outcomes",
+        "Childhood acute leukemia",
+        "Reproductive counseling"
+      ],
+      "key_findings": [
+        "TBI-based myeloablation worsens obstetric outcomes: live-birth 35% vs 61% after alkylating conditioning (p = 0.02), late pregnancy loss 24% vs 3%, preterm birth 50% vs 5%, low birth weight 33% vs 0%, and postpartum hemorrhage 37% vs 5%. TBI exposure in childhood or adolescence should be recorded as a high-risk obstetric marker in survivorship care plans, with antenatal and intrapartum surveillance planned accordingly.",
+        "High-dose alkylating conditioning showed no excess maternal or perinatal morbidity compared with conventional chemotherapy survivors (live-birth p = 0.2). Where disease control allows, TBI-sparing regimens should be prioritized for female patients of reproductive age, although the observational design precludes causal conclusions.",
+        "Post-HSCT pregnancies required oocyte donation in 29% and occurred spontaneously in 70%, showing that ovarian reserve loss is the principal barrier to pregnancy. Fertility counseling and assessment of ovarian reserve should begin early in survivorship follow-up, before conception planning.",
+        "Eight percent (n = 7) of post-HSCT pregnancies were unintended and ended in induced abortion, indicating unmet contraceptive and pregnancy-intention counseling needs. Reproductive planning discussions should be part of routine survivorship visits, particularly for women previously treated with TBI."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Incidence and risk factors of Epstein-Barr virus infection and post-transplant lymphoproliferative disorder in paediatric haploidentical allogeneic hematopoietic stem cell transplantation",
+      "authors": [
+        "Xin Yee Chiew",
+        "Lu Bai",
+        "Hui-Fang Wang",
+        "Feng Zhang",
+        "Pan Suo",
+        "Guan-Hua Hu",
+        "Ying-Xi Zuo",
+        "Yu-Qian Sun",
+        "Xiao-dong Mo",
+        "Yu Wang",
+        "Lan-Ping Xu",
+        "Xiao-Hui Zhang",
+        "Xiao-Jun Huang",
+        "Yi-Fei Cheng"
+      ],
+      "authors_struct": [
+        {
+          "family": "Chiew",
+          "given": "Xin Yee"
+        },
+        {
+          "family": "Bai",
+          "given": "Lu"
+        },
+        {
+          "family": "Wang",
+          "given": "Hui-Fang"
+        },
+        {
+          "family": "Zhang",
+          "given": "Feng"
+        },
+        {
+          "family": "Suo",
+          "given": "Pan"
+        },
+        {
+          "family": "Hu",
+          "given": "Guan-Hua"
+        },
+        {
+          "family": "Zuo",
+          "given": "Ying-Xi"
+        },
+        {
+          "family": "Sun",
+          "given": "Yu-Qian"
+        },
+        {
+          "family": "Mo",
+          "given": "Xiao-dong"
+        },
+        {
+          "family": "Wang",
+          "given": "Yu"
+        },
+        {
+          "family": "Xu",
+          "given": "Lan-Ping"
+        },
+        {
+          "family": "Zhang",
+          "given": "Xiao-Hui"
+        },
+        {
+          "family": "Huang",
+          "given": "Xiao-Jun"
+        },
+        {
+          "family": "Cheng",
+          "given": "Yi-Fei"
+        }
+      ],
+      "doi": "10.1038/s41409-026-03003-y",
+      "pmid": "42642651",
+      "url": "https://doi.org/10.1038/s41409-026-03003-y",
+      "page": "1526-1534",
+      "published": "2026-8-25",
+      "date": "2026-08-25",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "This retrospective single-center cohort (Peking University People's Hospital, 2022-2025) included 448 children (≤18 years) receiving ATG-based haploidentical allo-HSCT with letermovir prophylaxis, analyzed with 1:3 propensity-score matching. EBV viremia occurred in 12.4% and PTLD in 4.9%. Prior CAR-T therapy (HR 2.040, 95% CI 1.061-3.920) and CMV viremia preceding EBV viremia (HR 6.075, 95% CI 3.377-10.928) were independent risk factors for EBV viremia. TBI-based conditioning was borderline associated with PTLD (HR 1.917, 95% CI 0.980-3.750; p = 0.050). EBV viremia was associated with inferior EFS (86.6% vs. 94.6%; p = 0.004) without a significant OS difference, along with higher cGVHD and TRM, which supports risk-adapted EBV surveillance and evaluation of preemptive CTL therapy in high-risk children.",
+      "tags": [
+        "haploidentical allo-HSCT pediatric",
+        "EBV viremia and PTLD",
+        "CMV-EBV interaction",
+        "TBI conditioning risk",
+        "Preemptive CTL therapy"
+      ],
+      "key_findings": [
+        "EBV viremia occurred in 12.4% and PTLD in 4.9% of 448 children given ATG-based haplo-HSCT with letermovir prophylaxis. Letermovir targets CMV and does not provide EBV-specific protection, so EBV PCR surveillance remains necessary on this platform.",
+        "Prior CAR-T therapy (HR 2.040, 95% CI 1.061-3.920; p = 0.033) and CMV viremia preceding EBV viremia (HR 6.075, 95% CI 3.377-10.928; p < 0.001) independently predicted EBV viremia. Children with prior CAR-T exposure or earlier CMV viremia are candidates for intensified EBV DNA monitoring and a lower threshold for preemptive therapy.",
+        "TBI-based conditioning was associated with PTLD (HR 1.917, 95% CI 0.980-3.750; p = 0.050), but the CI includes 1 and the result is borderline in a 4.9% event population. Treat this as hypothesis-generating; it should not change conditioning selection until prospectively validated.",
+        "EFS was inferior in EBV-infected patients (86.6% vs. 94.6%; p = 0.004), while OS did not differ significantly (92.9% vs. 96.4%; p = 0.10). EBV viremia therefore appears to be a morbidity marker that EFS captures better than OS, which argues for EFS as an endpoint in future EBV-directed trials.",
+        "cGVHD (17.0% vs. 6.5%; p < 0.001) and TRM (7.1% vs. 2.1%; p = 0.005) were higher in the EBV viremia cohort. This is an association in a single-center retrospective design, and whether EBV contributes to cGVHD and TRM or both reflect the degree of immunosuppression remains unresolved; preemptive CTL therapy in high-risk patients needs prospective evaluation."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Response kinetics following CAR T-cell therapy for large B-cell lymphoma: a LYSA study from the DESCAR-T registry",
+      "authors": [
+        "Guillaume Manson",
+        "Roberta Di Blasi",
+        "Roch Houot",
+        "Franck Morschhauser",
+        "Guillaume Cartron",
+        "Thomas Gastinne",
+        "Didier Blaise",
+        "François-Xavier Gros",
+        "Pierre Bories",
+        "Fabien Le Bras",
+        "Marie-Thérèse Rubio",
+        "Mohammad Mohty",
+        "Jacques-Olivier Bay",
+        "Stéphanie Guidez",
+        "Cristina Castilla Llorente",
+        "Fabrice Jardin",
+        "Amandine Durand",
+        "Blandine Guffroy",
+        "Michaël Loschi",
+        "Laurianne Drieu La Rochelle",
+        "Julie Abraham",
+        "Adrien Chauchet",
+        "Laura Herbreteau",
+        "Sylvain Choquet",
+        "Magalie Joris",
+        "Sylvain Carras",
+        "Gandhi-Laurent Damaj",
+        "Justine Decroocq",
+        "Tanguy-Schmidt Aline",
+        "Olivier Hermine",
+        "Emmanuelle Nicolas-Virelizier",
+        "Elodie Gat",
+        "Steven Le Gouill",
+        "Emmanuel Bachy",
+        "Remy Dulery"
+      ],
+      "authors_struct": [
+        {
+          "family": "Manson",
+          "given": "Guillaume"
+        },
+        {
+          "family": "Di Blasi",
+          "given": "Roberta"
+        },
+        {
+          "family": "Houot",
+          "given": "Roch"
+        },
+        {
+          "family": "Morschhauser",
+          "given": "Franck"
+        },
+        {
+          "family": "Cartron",
+          "given": "Guillaume"
+        },
+        {
+          "family": "Gastinne",
+          "given": "Thomas"
+        },
+        {
+          "family": "Blaise",
+          "given": "Didier"
+        },
+        {
+          "family": "Gros",
+          "given": "François-Xavier"
+        },
+        {
+          "family": "Bories",
+          "given": "Pierre"
+        },
+        {
+          "family": "Le Bras",
+          "given": "Fabien"
+        },
+        {
+          "family": "Rubio",
+          "given": "Marie-Thérèse"
+        },
+        {
+          "family": "Mohty",
+          "given": "Mohammad"
+        },
+        {
+          "family": "Bay",
+          "given": "Jacques-Olivier"
+        },
+        {
+          "family": "Guidez",
+          "given": "Stéphanie"
+        },
+        {
+          "family": "Castilla Llorente",
+          "given": "Cristina"
+        },
+        {
+          "family": "Jardin",
+          "given": "Fabrice"
+        },
+        {
+          "family": "Durand",
+          "given": "Amandine"
+        },
+        {
+          "family": "Guffroy",
+          "given": "Blandine"
+        },
+        {
+          "family": "Loschi",
+          "given": "Michaël"
+        },
+        {
+          "family": "Drieu La Rochelle",
+          "given": "Laurianne"
+        },
+        {
+          "family": "Abraham",
+          "given": "Julie"
+        },
+        {
+          "family": "Chauchet",
+          "given": "Adrien"
+        },
+        {
+          "family": "Herbreteau",
+          "given": "Laura"
+        },
+        {
+          "family": "Choquet",
+          "given": "Sylvain"
+        },
+        {
+          "family": "Joris",
+          "given": "Magalie"
+        },
+        {
+          "family": "Carras",
+          "given": "Sylvain"
+        },
+        {
+          "family": "Damaj",
+          "given": "Gandhi-Laurent"
+        },
+        {
+          "family": "Decroocq",
+          "given": "Justine"
+        },
+        {
+          "family": "Aline",
+          "given": "Tanguy-Schmidt"
+        },
+        {
+          "family": "Hermine",
+          "given": "Olivier"
+        },
+        {
+          "family": "Nicolas-Virelizier",
+          "given": "Emmanuelle"
+        },
+        {
+          "family": "Gat",
+          "given": "Elodie"
+        },
+        {
+          "family": "Le Gouill",
+          "given": "Steven"
+        },
+        {
+          "family": "Bachy",
+          "given": "Emmanuel"
+        },
+        {
+          "family": "Dulery",
+          "given": "Remy"
+        }
+      ],
+      "doi": "10.1038/s41409-026-03001-0",
+      "pmid": "42629429",
+      "url": "https://doi.org/10.1038/s41409-026-03001-0",
+      "page": "1512-1518",
+      "published": "2026-8-21",
+      "date": "2026-08-21",
+      "publication_types": [
+        "Clinical Study",
+        "Journal Article"
+      ],
+      "tldr": "In this nationwide real-world LYSA study using the French DESCAR-T registry (NCT04328298), 1542 adults with large B-cell lymphoma (LBCL) treated with CAR T cells after ≥2 prior therapies were assessed for response kinetics. At M1, 49.1% achieved CR, 28.9% PR, 6.1% SD, and 15.9% PD, with median EFS of 22.3 months for CR versus 3.5 months for PR and 2.3 months for SD (P < 0.001). Among 484 PR/SD patients, 35.5% converted to CR, mostly within 6 months, with OS comparable to sustained early CR. Age >65 years, lack of response to bridging therapy, and tisagenlecleucel use independently predicted lower conversion, shorter EFS, and inferior OS, and a prognostic score stratified PR/SD patients into four risk groups; an M1 incomplete response therefore warrants risk-adapted management rather than automatic watch-and-wait.",
+      "tags": [
+        "CAR T-cell therapy",
+        "Large B-cell lymphoma",
+        "Response kinetics",
+        "Real-world registry data",
+        "Risk-adapted post-infusion management"
+      ],
+      "key_findings": [
+        "At M1, 49.1% of patients achieved CR and median EFS was 22.3 months for CR versus 3.5 months for PR and 2.3 months for SD (P < 0.001). Patients with PR or SD at M1 have markedly inferior durability, so an incomplete response at M1 should trigger closer surveillance rather than reassurance.",
+        "Of 484 patients with PR/SD at M1, 35.5% converted to CR, mostly within 6 months, and their response duration and OS were comparable to sustained early CR. Late conversion is clinically meaningful and should not be discounted, but the conversion window is largely confined to the first 6 months, which supports a defined early reassessment timeline.",
+        "Age >65 years, lack of response to bridging therapy, and tisagenlecleucel use were independent predictors of lower CR conversion, shorter EFS, and reduced OS. These factors can help identify PR/SD patients who need early intervention, and they should be considered in pre-infusion counseling.",
+        "A prognostic score combining these three factors stratified PR/SD patients into four risk groups with distinct outcomes. This offers a practical basis for triaging PR/SD patients between early intervention and observation, pending prospective validation.",
+        "An M1 incomplete response should not automatically prompt watch-and-wait. Although 35.5% convert to CR, most PR/SD patients progress or die, which supports risk-adapted post-infusion management and prospective trials of early intervention in high-risk subgroups."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "A randomized pilot trial comparing anti-thymocyte globulin with anti-thymocyte globulin plus post transplant cyclophosphamide for prophylaxis against acute and chronic graft versus host disease in matched donor hematopoietic cell transplants – a study from the Cell Therapy Transplant Canada/ Australasian Leukemia Lymphoma Group Consortium",
+      "authors": [
+        "Irwin Walker",
+        "Uday Deotare",
+        "Mohamed Elemary",
+        "Mahmoud Elsawy",
+        "Geneviève Gallagher",
+        "David Kliman",
+        "Tony Panzarella",
+        "Nada Hamad",
+        "Kirk R. Schultz",
+        "Jan Storek",
+        "Kristjan Paulson"
+      ],
+      "authors_struct": [
+        {
+          "family": "Walker",
+          "given": "Irwin"
+        },
+        {
+          "family": "Deotare",
+          "given": "Uday"
+        },
+        {
+          "family": "Elemary",
+          "given": "Mohamed"
+        },
+        {
+          "family": "Elsawy",
+          "given": "Mahmoud"
+        },
+        {
+          "family": "Gallagher",
+          "given": "Geneviève"
+        },
+        {
+          "family": "Kliman",
+          "given": "David"
+        },
+        {
+          "family": "Panzarella",
+          "given": "Tony"
+        },
+        {
+          "family": "Hamad",
+          "given": "Nada"
+        },
+        {
+          "family": "Schultz",
+          "given": "Kirk R."
+        },
+        {
+          "family": "Storek",
+          "given": "Jan"
+        },
+        {
+          "family": "Paulson",
+          "given": "Kristjan"
+        }
+      ],
+      "doi": "10.1038/s41409-026-03024-7",
+      "pmid": "42629427",
+      "url": "https://doi.org/10.1038/s41409-026-03024-7",
+      "page": "1519-1525",
+      "published": "2026-8-21",
+      "date": "2026-08-21",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Comparative Study"
+      ],
+      "tldr": "In this randomized pilot trial (NCT04202835), 79 patients with AML (n = 55) or MDS (n = 24) undergoing allogeneic HCT (myeloablative n = 49, reduced intensity n = 30) with 8/8 HLA-matched donors were randomized to standard ATG 4.5 mg/kg (Arm A, n = 39) or ATG 4.5 mg/kg plus PTCy 100 mg/kg (Arm BE, n = 40) for GVHD prophylaxis. The primary safety endpoint, 100-day OS, was equivalent (94.9% vs 95.0%; p > 0.9), and SAE rates were similar (65.0% vs 64.1%). Neutrophil engraftment was delayed with ATG plus PTCy (median 22 vs 19 days; p = 0.007), while graft failure, CMV/EBV reactivation, 12-month OS, 6-month relapse, and NRM did not differ significantly. The combination appears feasible enough to justify a phase III comparison, but this pilot is not powered for efficacy and GVHD incidence is not reported in the abstract.",
+      "tags": [
+        "GVHD prophylaxis",
+        "Post-transplant cyclophosphamide",
+        "Anti-thymocyte globulin",
+        "AML and MDS",
+        "Allogeneic HCT"
+      ],
+      "key_findings": [
+        "Overall survival at 100 days was equivalent (94.9% vs 95.0%; p > 0.9) and SAE rates were similar (65.0% vs 64.1%), supporting the feasibility of ATG plus PTCy. The abstract pairs 95.0% with arm A's 37/39, but 37/39 = 94.9%, so arm-level percentages must be checked against the full text before citing.",
+        "Neutrophil engraftment was delayed with ATG plus PTCy (median 22 days, range 15-56, vs 19 days, range 10-45; p = 0.007), while graft failure was 3 in arm A vs 1 in arm BE. Practice implication: expect later count recovery and longer neutropenic exposure with the PTCy arm, and plan infection prophylaxis and neutrophil-recovery endpoints accordingly in phase III.",
+        "12-month OS was 72.5% vs 75.8% (p = 0.79), 6-month cumulative relapse was 15.0% vs 15.7% (p = 0.88), and NRM was 7.5% vs 8.0% (p = 0.45). No detriment is apparent, but with 79 patients the confidence intervals are wide, so clinically meaningful efficacy differences cannot be excluded and no survival benefit can be claimed.",
+        "CMV reactivation was 11 vs 7 patients (p = 0.45) and EBV reactivation was 6 vs 5 patients (p = 0.29). The addition of PTCy does not show an obvious viral-reactivation signal here, but routine CMV and EBV PCR surveillance should be retained in any phase III protocol.",
+        "The title specifies prophylaxis against both acute and chronic GVHD, yet the abstract reports no aGVHD or cGVHD incidence. GVHD control is the central efficacy question for this regimen, so the full text must be reviewed for those endpoints before ATG plus PTCy is considered for routine practice."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Long-term complications after total body irradiation in children younger than 4 years transplanted for acute lymphoblastic leukemia",
+      "authors": [
+        "Quentin Neven",
+        "Julie Berbis",
+        "Gérard Michel",
+        "Carine Domenech",
+        "Cécile Pochon",
+        "Sandrine Visentin",
+        "Cécile Renard",
+        "André Baruchel",
+        "Mony Fahd",
+        "Virginie Gandemer",
+        "Marilyne Poirée",
+        "Charlotte Jubert",
+        "Stéphane Ducassou",
+        "Catherine Paillard",
+        "Laura Olivier-Gougenheim",
+        "Alexandre Theron",
+        "Corinne Armari-Alla",
+        "Justyna Kanold",
+        "Sandrine Thouvenin-Doulet",
+        "Mathilde Veneziano Broccia",
+        "Caroline Thomas",
+        "Marie-Dominique Tabone",
+        "Guy Leverger",
+        "Pascal Auquier",
+        "Jean-Hugues Dalle",
+        "Paul Saultier"
+      ],
+      "authors_struct": [
+        {
+          "family": "Neven",
+          "given": "Quentin"
+        },
+        {
+          "family": "Berbis",
+          "given": "Julie"
+        },
+        {
+          "family": "Michel",
+          "given": "Gérard"
+        },
+        {
+          "family": "Domenech",
+          "given": "Carine"
+        },
+        {
+          "family": "Pochon",
+          "given": "Cécile"
+        },
+        {
+          "family": "Visentin",
+          "given": "Sandrine"
+        },
+        {
+          "family": "Renard",
+          "given": "Cécile"
+        },
+        {
+          "family": "Baruchel",
+          "given": "André"
+        },
+        {
+          "family": "Fahd",
+          "given": "Mony"
+        },
+        {
+          "family": "Gandemer",
+          "given": "Virginie"
+        },
+        {
+          "family": "Poirée",
+          "given": "Marilyne"
+        },
+        {
+          "family": "Jubert",
+          "given": "Charlotte"
+        },
+        {
+          "family": "Ducassou",
+          "given": "Stéphane"
+        },
+        {
+          "family": "Paillard",
+          "given": "Catherine"
+        },
+        {
+          "family": "Olivier-Gougenheim",
+          "given": "Laura"
+        },
+        {
+          "family": "Theron",
+          "given": "Alexandre"
+        },
+        {
+          "family": "Armari-Alla",
+          "given": "Corinne"
+        },
+        {
+          "family": "Kanold",
+          "given": "Justyna"
+        },
+        {
+          "family": "Thouvenin-Doulet",
+          "given": "Sandrine"
+        },
+        {
+          "family": "Veneziano Broccia",
+          "given": "Mathilde"
+        },
+        {
+          "family": "Thomas",
+          "given": "Caroline"
+        },
+        {
+          "family": "Tabone",
+          "given": "Marie-Dominique"
+        },
+        {
+          "family": "Leverger",
+          "given": "Guy"
+        },
+        {
+          "family": "Auquier",
+          "given": "Pascal"
+        },
+        {
+          "family": "Dalle",
+          "given": "Jean-Hugues"
+        },
+        {
+          "family": "Saultier",
+          "given": "Paul"
+        }
+      ],
+      "doi": "10.1038/s41409-026-03014-9",
+      "pmid": "42624967",
+      "url": "https://doi.org/10.1038/s41409-026-03014-9",
+      "page": "1504-1511",
+      "published": "2026-8-20",
+      "date": "2026-08-20",
+      "publication_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Multicenter Study",
+        "Observational Study"
+      ],
+      "tldr": "In the French LEA long-term follow-up program, 37 children aged 2 to <4 years who received TBI-based allogeneic HSCT for ALL were compared with 105 matched prepubertal children transplanted at ≥4 years, after a mean follow-up of 15.6 years. The total complication burden was similar (3.3 vs 3.2, p = 0.90), and the multistate model showed no excess risk of transition to a higher complication burden in the younger group (HR 1.05, 95% CI 0.83-1.32; p = 0.70). Pulmonary dysfunction was the only complication that differed, and it was more frequent in the older group (43% vs 19%, p = 0.01). Educational outcomes and quality of life were comparable. These observational data do not show greater late toxicity from TBI before age 4, which supports reconsidering the lower age limit for TBI-based conditioning in pediatric ALL, although the retrospective design and small younger cohort limit causal inference.",
+      "tags": [
+        "Pediatric ALL",
+        "TBI conditioning",
+        "Long-term toxicity",
+        "Allogeneic HSCT",
+        "Late effects"
+      ],
+      "key_findings": [
+        "Total late complication burden did not differ between children transplanted at 2 to <4 years (n = 37) and at ≥4 years (n = 105) after 15.6 years of mean follow-up (3.3 vs 3.2 complications, p = 0.90). Age under 4 alone should not be a reason to withhold TBI when TBI is otherwise indicated for high-risk or relapsed ALL.",
+        "In the multivariate multistate model, age group was not associated with transition to a greater complication burden (HR 1.05, 95% CI 0.83-1.32; p = 0.70). The upper CI bound of 1.32 means a moderate increase in hazard cannot be excluded, so this supports reconsidering the age cutoff but does not establish equivalence.",
+        "Pulmonary dysfunction was the only one of 20 complications that differed, and it was more frequent in the older group (43% vs 19%, p = 0.01). Pulmonary toxicity therefore does not appear to be the barrier to TBI in the younger group, though the mechanism and possible confounders (e.g., TBI dose and fractionation, which the abstract does not report) are not established.",
+        "Educational outcomes and quality of life were comparable between groups. This addresses the main concern behind age-based exclusion from TBI, the neurocognitive and developmental toxicity, but the 37-patient younger cohort limits power for these endpoints.",
+        "The design is a retrospective, matched comparison within one national program, without a non-TBI comparator arm. Prospective or multicenter confirmation, ideally with TBI-free conditioning as a control, is needed before changing age-based eligibility in guidelines or protocols."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Total body irradiation across conditioning intensities: historical context, dose–fractionation strategy, and the role of the chemotherapy backbone",
+      "authors": [
+        "Jean El Cheikh",
+        "Maria El Tannir",
+        "Sally Chahine",
+        "Hasan Numan",
+        "Roy El Darzi",
+        "Christopher Ashy",
+        "Jad Assi",
+        "Ali Tarhini",
+        "Toufic Eid"
+      ],
+      "authors_struct": [
+        {
+          "family": "El Cheikh",
+          "given": "Jean"
+        },
+        {
+          "family": "El Tannir",
+          "given": "Maria"
+        },
+        {
+          "family": "Chahine",
+          "given": "Sally"
+        },
+        {
+          "family": "Numan",
+          "given": "Hasan"
+        },
+        {
+          "family": "El Darzi",
+          "given": "Roy"
+        },
+        {
+          "family": "Ashy",
+          "given": "Christopher"
+        },
+        {
+          "family": "Assi",
+          "given": "Jad"
+        },
+        {
+          "family": "Tarhini",
+          "given": "Ali"
+        },
+        {
+          "family": "Eid",
+          "given": "Toufic"
+        }
+      ],
+      "doi": "10.1038/s41409-026-03011-y",
+      "pmid": "42618730",
+      "url": "https://doi.org/10.1038/s41409-026-03011-y",
+      "page": "1487-1495",
+      "published": "2026-8-19",
+      "date": "2026-08-19",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "tldr": "This review examines total body irradiation (TBI) across the full allo-HSCT conditioning spectrum, from myeloablative (MAC, ≥12 Gy or equivalent) through reduced-intensity (RIC, 4–8 Gy) to nonmyeloablative (NMA, ≤2 Gy) platforms. TBI dose is framed as a balance between antileukemic efficacy, driven by cytotoxic and immunosuppressive effects that reach sanctuary sites, and non-relapse mortality (NRM), which rises with higher dose and in older patients. Outcomes depend on the interaction of dose and fractionation, the chemotherapy backbone, disease status, and transplant platform rather than TBI dose alone. The main takeaway is that a single standard TBI dose is no longer adequate; platform-specific, dose-adapted TBI is the rational direction.",
+      "tags": [
+        "TBI conditioning",
+        "allo-HSCT",
+        "Dose-fractionation strategy",
+        "Non-relapse mortality",
+        "Conditioning intensity"
+      ],
+      "key_findings": [
+        "Fractionated TBI has replaced early supra-lethal single-dose schedules to reduce toxicity, and current practice spans three intensity tiers: MAC (≥12 Gy or equivalent), RIC (4–8 Gy), and NMA (≤2 Gy). Clinically, regimens should be compared and reported by intensity tier and platform, not by the generic label 'TBI-based conditioning.'",
+        "Higher TBI doses reduce relapse risk but increase NRM, and the NRM penalty is greatest in elderly patients. Dose escalation is therefore not a free gain; age and comorbidity should set the dose ceiling for a given platform.",
+        "NMA conditioning at 2 Gy has expanded allo-HSCT eligibility, but relapse remains the dominant failure mode in high-risk disease. Low-dose NMA alone is insufficient for durable control in this group, so antileukemic strategies beyond the TBI dose need to be addressed in patient selection and trial design.",
+        "Intermediate-dose TBI (4–8 Gy) in reduced-intensity platforms aims to preserve antileukemic activity relative to fully myeloablative regimens while limiting toxicity. This positions RIC as the practical middle ground for patients who cannot tolerate MAC, with the specific dose matched to disease risk.",
+        "Transplant outcomes are determined by the interaction of dose and fractionation, the chemotherapy backbone, disease status, and transplant platform, not by TBI dose alone. Cross-trial comparisons must adjust for backbone and disease status, and future trials should test platform-specific, dose-adapted TBI rather than a single standard dose."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Treosulfan or busulfan plus clofarabine as reduced intensity conditioning regimen before allotransplant for adults with myeloid malignancies",
+      "authors": [
+        "Laura Prin-Felix",
+        "Maxime Jullien",
+        "Pierre Peterlin",
+        "Amandine Le Bourgeois",
+        "Alice Garnier",
+        "Sophie Vantyghem",
+        "Aude-Marie Fourmont",
+        "Thierry Guillaume",
+        "Patrice Chevallier"
+      ],
+      "authors_struct": [
+        {
+          "family": "Prin-Felix",
+          "given": "Laura"
+        },
+        {
+          "family": "Jullien",
+          "given": "Maxime"
+        },
+        {
+          "family": "Peterlin",
+          "given": "Pierre"
+        },
+        {
+          "family": "Le Bourgeois",
+          "given": "Amandine"
+        },
+        {
+          "family": "Garnier",
+          "given": "Alice"
+        },
+        {
+          "family": "Vantyghem",
+          "given": "Sophie"
+        },
+        {
+          "family": "Fourmont",
+          "given": "Aude-Marie"
+        },
+        {
+          "family": "Guillaume",
+          "given": "Thierry"
+        },
+        {
+          "family": "Chevallier",
+          "given": "Patrice"
+        }
+      ],
+      "doi": "10.1038/s41409-026-03017-6",
+      "pmid": "42618729",
+      "url": "https://doi.org/10.1038/s41409-026-03017-6",
+      "page": "1496-1503",
+      "published": "2026-8-19",
+      "date": "2026-08-19",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "Single-center retrospective study (n = 142, 2010–2023) of adults with myeloid malignancies receiving PBSC alloHCT from matched related or unrelated donors, comparing a clofarabine-based RIC with busulfan (CloB2, n = 108) against treosulfan (CloT3, n = 34) plus ATG. CloT3 achieved faster neutrophil recovery and shorter hospital stay, with no difference in OS, DFS, GVHD-free/relapse-free survival, NRM, or GVHD, although the CloT3 cohort carried more adverse-risk AML. In exploratory multivariable analysis restricted to AML, CloT3 was independently associated with better OS (P = 0.038), DFS (P = 0.026), and lower relapse incidence (P = 0.024), supporting treosulfan as a candidate conditioning agent for AML pending prospective confirmation.",
+      "tags": [
+        "Reduced-intensity conditioning",
+        "Treosulfan vs busulfan",
+        "Clofarabine-based conditioning",
+        "AML alloHCT",
+        "Retrospective single-center study"
+      ],
+      "key_findings": [
+        "CloT3 (treosulfan 10 g/m² × 3 d + clofarabine + ATG) produced faster neutrophil engraftment than CloB2 (busulfan 3.2 mg/kg/day × 2 d + clofarabine + ATG) and a shorter hospital stay, though the CloT3 group had more adverse-risk AML at baseline. Faster engraftment with a shorter admission supports treosulfan where marrow recovery and resource use matter, especially for older or comorbid patients.",
+        "Across all 142 patients, OS, DFS, GVHD-free/relapse-free survival, NRM, relapse incidence, and acute or chronic GVHD did not differ significantly between CloT3 and CloB2. Equivalence on these endpoints means the choice between agents can rest on toxicity profile, logistics, and local availability rather than on efficacy alone.",
+        "In the AML subgroup, univariable analysis showed similar outcomes except slower neutrophil recovery and higher relapse incidence with CloB2. The relapse signal is the most relevant finding for AML practice, but it arises from a small, imbalanced retrospective subgroup.",
+        "In multivariable analysis, CloT3 was independently associated with improved OS (P = 0.038), DFS (P = 0.026), and lower relapse incidence (P = 0.024), and adverse ELN-2017 risk was associated with inferior OS and DFS. These are exploratory, unadjusted-for-trial-design estimates; they generate a hypothesis that treosulfan may reduce relapse in AML but do not establish superiority.",
+        "Given the retrospective, single-center design, the imbalance in adverse-risk AML, and the limited sample (n = 34 CloT3), these results justify a prospective randomized comparison of treosulfan- versus busulfan-based clofarabine conditioning in AML, stratified by ELN-2017 risk, with MRD and relapse as primary or key secondary endpoints."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Fecal microbiota transplantation in the treatment of acute graft-versus-host disease: A retrospective study performed by the Complications Working Party and Pediatric Diseases Working Party of the EBMT",
+      "authors": [
+        "Jarosław Biliński",
+        "Marcin Jasiński",
+        "Julia Krasnodębska",
+        "Grzegorz W. Basak",
+        "Emmanuelle Polge",
+        "William Boreland",
+        "Alexander Kulagin",
+        "Oleg Goloshchapov",
+        "Hildegard Greinix",
+        "Depei Wu",
+        "Kazimierz Halaburda",
+        "Sebastien Maury",
+        "Christine Robin",
+        "Alina Tanase",
+        "Lavinia Lipan",
+        "Gwendolyn van Gorkom",
+        "Tessa Kerre",
+        "Alberto Mussetti",
+        "Charlotte E. Graham",
+        "Hélène Schoemans",
+        "Ivan Moiseev",
+        "Katharina Kleinschmidt",
+        "Krzysztof Kałwak",
+        "Olaf Penack",
+        "Zinaida Perić"
+      ],
+      "authors_struct": [
+        {
+          "family": "Biliński",
+          "given": "Jarosław"
+        },
+        {
+          "family": "Jasiński",
+          "given": "Marcin"
+        },
+        {
+          "family": "Krasnodębska",
+          "given": "Julia"
+        },
+        {
+          "family": "Basak",
+          "given": "Grzegorz W."
+        },
+        {
+          "family": "Polge",
+          "given": "Emmanuelle"
+        },
+        {
+          "family": "Boreland",
+          "given": "William"
+        },
+        {
+          "family": "Kulagin",
+          "given": "Alexander"
+        },
+        {
+          "family": "Goloshchapov",
+          "given": "Oleg"
+        },
+        {
+          "family": "Greinix",
+          "given": "Hildegard"
+        },
+        {
+          "family": "Wu",
+          "given": "Depei"
+        },
+        {
+          "family": "Halaburda",
+          "given": "Kazimierz"
+        },
+        {
+          "family": "Maury",
+          "given": "Sebastien"
+        },
+        {
+          "family": "Robin",
+          "given": "Christine"
+        },
+        {
+          "family": "Tanase",
+          "given": "Alina"
+        },
+        {
+          "family": "Lipan",
+          "given": "Lavinia"
+        },
+        {
+          "family": "van Gorkom",
+          "given": "Gwendolyn"
+        },
+        {
+          "family": "Kerre",
+          "given": "Tessa"
+        },
+        {
+          "family": "Mussetti",
+          "given": "Alberto"
+        },
+        {
+          "family": "Graham",
+          "given": "Charlotte E."
+        },
+        {
+          "family": "Schoemans",
+          "given": "Hélène"
+        },
+        {
+          "family": "Moiseev",
+          "given": "Ivan"
+        },
+        {
+          "family": "Kleinschmidt",
+          "given": "Katharina"
+        },
+        {
+          "family": "Kałwak",
+          "given": "Krzysztof"
+        },
+        {
+          "family": "Penack",
+          "given": "Olaf"
+        },
+        {
+          "family": "Perić",
+          "given": "Zinaida"
+        }
+      ],
+      "doi": "10.1038/s41409-026-03010-z",
+      "pmid": "42613453",
+      "url": "https://doi.org/10.1038/s41409-026-03010-z",
+      "page": "1480-1486",
+      "published": "2026-8-18",
+      "date": "2026-08-18",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Observational Study"
+      ],
+      "tldr": "This multicenter retrospective study from the EBMT Complications and Pediatric Diseases Working Parties analyzed 47 alloHCT recipients treated with FMT for steroid-refractory or -dependent (SR/D) aGvHD at 9 centers between 2014 and 2019, mainly for GI-aGvHD in a heavily pre-treated, ruxolitinib-naïve population. The ORR at day 28 was 60.5%, rising to 69.2% by day 56, and 54.5% of patients achieved decolonization of antibiotic-resistant bacteria. FMT-related adverse events occurred in 51.1% of patients. The comparison with modern targeted agents is cross-trial and cannot establish equivalence, so FMT is a plausible salvage option for SR/D GI-aGvHD that still requires prospective, controlled evaluation.",
+      "tags": [
+        "Fecal microbiota transplantation",
+        "Steroid-refractory aGvHD",
+        "Gut microbiome",
+        "EBMT retrospective registry study",
+        "Antimicrobial-resistant decolonization"
+      ],
+      "key_findings": [
+        "ORR at day 28 post-FMT was 60.5%, rising to 69.2% by day 56, in a heavily pre-treated, ruxolitinib-naïve cohort. This supports FMT as a salvage option with activity even without prior JAK inhibitor exposure, but the uncontrolled design and n=47 do not allow ranking it against ruxolitinib or other targeted agents.",
+        "At last follow-up, 23 patients (64% of survivors) had no aGvHD symptoms. This suggests durable control is achievable in some patients, but the abstract does not report follow-up duration or the denominator beyond survivors, so durability cannot be judged from this summary alone.",
+        "FMT-related adverse events were reported in 24 patients (51.1%). This means the safety profile needs grade-specific and infection-specific characterization before FMT is used routinely, and future trials should report toxicity and donor-screening details in full.",
+        "54.5% of patients achieved decolonization of antibiotic-resistant bacteria. This is a measurable microbiome-modulating effect that supports the gut-dysbiosis rationale, but whether decolonization lowers infection-related mortality or treatment-related mortality remains untested.",
+        "The primary indication was GI-aGvHD, and the retrospective, uncontrolled design precludes causal inference. These data justify a prospective controlled trial of FMT in SR/D GI-aGvHD with standardized donor selection, dosing, and endpoints such as ORR at day 28, OS, and NRM, but they do not support practice-changing guidance yet."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Expanding the donor pool in secondary AML: a step forward, with caveats",
+      "authors": [
+        "Nihar Desai"
+      ],
+      "authors_struct": [
+        {
+          "family": "Desai",
+          "given": "Nihar"
+        }
+      ],
+      "doi": "10.1038/s41409-026-03009-6",
+      "pmid": "42595843",
+      "url": "https://doi.org/10.1038/s41409-026-03009-6",
+      "page": "1473-1474",
+      "published": "2026-8-13",
+      "date": "2026-08-13",
+      "publication_types": [
+        "Editorial"
+      ],
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Defining global priorities in hematopoietic transplantation and cellular therapy: a statement paper from EBMT Global Committee",
+      "authors": [
+        "Arnon Nagler",
+        "Norbert Claude Gorin",
+        "Christian Chabannon",
+        "Guillermo Puigventós",
+        "Romée Heemskerk",
+        "Isabel Sánchez-Ortega",
+        "Tuula Rintala",
+        "Yann Mahé",
+        "Emanuele Angelucci",
+        "Silvia Montoto",
+        "Michelle Kenyon",
+        "Hilda Mekelenkamp",
+        "Donal P. McLornan",
+        "Antonio M. Risitano",
+        "Mette Hazenberg",
+        "Anna Sureda",
+        "Ibrahim Yakoub Agha",
+        "Annalisa Ruggeri",
+        "Fabio Ciceri",
+        "Raffaella Greco"
+      ],
+      "authors_struct": [
+        {
+          "family": "Nagler",
+          "given": "Arnon"
+        },
+        {
+          "family": "Gorin",
+          "given": "Norbert Claude"
+        },
+        {
+          "family": "Chabannon",
+          "given": "Christian"
+        },
+        {
+          "family": "Puigventós",
+          "given": "Guillermo"
+        },
+        {
+          "family": "Heemskerk",
+          "given": "Romée"
+        },
+        {
+          "family": "Sánchez-Ortega",
+          "given": "Isabel"
+        },
+        {
+          "family": "Rintala",
+          "given": "Tuula"
+        },
+        {
+          "family": "Mahé",
+          "given": "Yann"
+        },
+        {
+          "family": "Angelucci",
+          "given": "Emanuele"
+        },
+        {
+          "family": "Montoto",
+          "given": "Silvia"
+        },
+        {
+          "family": "Kenyon",
+          "given": "Michelle"
+        },
+        {
+          "family": "Mekelenkamp",
+          "given": "Hilda"
+        },
+        {
+          "family": "McLornan",
+          "given": "Donal P."
+        },
+        {
+          "family": "Risitano",
+          "given": "Antonio M."
+        },
+        {
+          "family": "Hazenberg",
+          "given": "Mette"
+        },
+        {
+          "family": "Sureda",
+          "given": "Anna"
+        },
+        {
+          "family": "Yakoub Agha",
+          "given": "Ibrahim"
+        },
+        {
+          "family": "Ruggeri",
+          "given": "Annalisa"
+        },
+        {
+          "family": "Ciceri",
+          "given": "Fabio"
+        },
+        {
+          "family": "Greco",
+          "given": "Raffaella"
+        }
+      ],
+      "doi": "10.1038/s41409-026-03008-7",
+      "pmid": "42581093",
+      "url": "https://doi.org/10.1038/s41409-026-03008-7",
+      "page": "1475-1479",
+      "published": "2026-8-11",
+      "date": "2026-08-11",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "This EBMT Global Committee statement paper reports a descriptive survey of 145 EBMT members from 43 countries on regional and thematic priorities for global HCT and cellular therapy outreach. Most respondents (67.1%) practice in JACIE- or FACT-accredited centers. The highest outreach priorities were Eastern Europe (non-EU) (43.9%), Latin America (38.2%), and Africa (33.5%), while education and training (74.3%), scientific collaboration (56.0%), and registry development (43.4%) led thematic priorities. Respondents asked for an education- and capacity-building-centered global role delivered through practical guidelines, mentorship, telemedicine, and virtual case discussion, but the data reflect stated priorities rather than measured need or outcomes.",
+      "tags": [
+        "EBMT global outreach",
+        "HCT access disparities",
+        "LMIC capacity building",
+        "Education and training",
+        "Registry development"
+      ],
+      "key_findings": [
+        "Education and training was the leading thematic priority (74.3%), ahead of scientific collaboration (56.0%) and registry development (43.4%). Implication: global programming should be built around structured education first, with registry and research collaboration following.",
+        "Eastern Europe (non-EU) (43.9%), Latin America (38.2%), and Africa (33.5%) ranked highest for outreach, ahead of the Middle East (29.5%). Implication: these regions are the logical first targets for tele-education and mentorship partnerships, but the survey measures stated priority, not measured clinical need or existing capacity, so allocation should be checked against local data.",
+        "67.1% of respondents worked in JACIE- or FACT-accredited centers, so the pool likely overrepresents well-resourced programs. Implication: priorities should be validated with non-accredited and LMIC clinicians before committing resources, since the people the outreach targets are probably underrepresented here.",
+        "59.7% of respondents were willing to contribute specifically to educational activities, the most prominent form of stated willingness. Implication: a volunteer faculty pool for mentorship, telemedicine, and virtual clinical rounds already exists, making education the lowest-barrier entry point for the committee's global program.",
+        "Qualitative responses called for practical guidelines, mentorship programs, telemedicine, virtual discussion of difficult cases, and LMIC capacity building. Implication: these are concrete, low-cost deliverables (guidance documents, tele-mentoring, virtual clinical rounds) that can be specified and measured as first-phase outputs of the committee's global agenda."
+      ],
+      "has_abstract": true
+    }
+  ]
+}

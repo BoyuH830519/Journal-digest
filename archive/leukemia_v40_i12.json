@@ -1,0 +1,2134 @@
+{
+  "key": "leukemia",
+  "journal": "Leukemia",
+  "issn": "0887-6924",
+  "volume": "40",
+  "issue": "12",
+  "archived_at": "2026-12-10T02:49:14+08:00",
+  "articles": [
+    {
+      "title": "In memoriam: Robert A. Kyle, M.D. (1928–2026)",
+      "authors": [
+        "S. Vincent Rajkumar"
+      ],
+      "authors_struct": [
+        {
+          "family": "Rajkumar",
+          "given": "S. Vincent"
+        }
+      ],
+      "doi": "10.1038/s41375-026-03194-9",
+      "pmid": "",
+      "url": "https://doi.org/10.1038/s41375-026-03194-9",
+      "page": "2869-2870",
+      "published": "2026-11-12",
+      "date": "2026-11-12",
+      "publication_types": [],
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "PHI-101: a novel FLT3 inhibitor with potent activity against the F691L gatekeeper resistance mutation",
+      "authors": [
+        "Marina Mitrou",
+        "Li Li",
+        "Bao Ho Nguyen",
+        "Gi-Jun Sung",
+        "Ky-Youb Nam",
+        "Kyu-Tae Kim",
+        "Jeong-Hyeok Yoon",
+        "Michelle Wang",
+        "David Young",
+        "Ruiqi Zhu",
+        "Tessa Seale",
+        "Seung-Hye Choi",
+        "Taebo Sim",
+        "Donald Small"
+      ],
+      "authors_struct": [
+        {
+          "family": "Mitrou",
+          "given": "Marina"
+        },
+        {
+          "family": "Li",
+          "given": "Li"
+        },
+        {
+          "family": "Nguyen",
+          "given": "Bao Ho"
+        },
+        {
+          "family": "Sung",
+          "given": "Gi-Jun"
+        },
+        {
+          "family": "Nam",
+          "given": "Ky-Youb"
+        },
+        {
+          "family": "Kim",
+          "given": "Kyu-Tae"
+        },
+        {
+          "family": "Yoon",
+          "given": "Jeong-Hyeok"
+        },
+        {
+          "family": "Wang",
+          "given": "Michelle"
+        },
+        {
+          "family": "Young",
+          "given": "David"
+        },
+        {
+          "family": "Zhu",
+          "given": "Ruiqi"
+        },
+        {
+          "family": "Seale",
+          "given": "Tessa"
+        },
+        {
+          "family": "Choi",
+          "given": "Seung-Hye"
+        },
+        {
+          "family": "Sim",
+          "given": "Taebo"
+        },
+        {
+          "family": "Small",
+          "given": "Donald"
+        }
+      ],
+      "doi": "10.1038/s41375-026-03171-2",
+      "pmid": "42864417",
+      "url": "https://doi.org/10.1038/s41375-026-03171-2",
+      "page": "2857-2861",
+      "published": "2026-10-12",
+      "date": "2026-10-12",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Chronic myeloid leukemia in a global context: confirmatory findings and novel discoveries from a refined Japanese Cohort",
+      "authors": [
+        "Mai Fujita",
+        "Hiroshi Ureshino",
+        "Shinya Kimura"
+      ],
+      "authors_struct": [
+        {
+          "family": "Fujita",
+          "given": "Mai"
+        },
+        {
+          "family": "Ureshino",
+          "given": "Hiroshi"
+        },
+        {
+          "family": "Kimura",
+          "given": "Shinya"
+        }
+      ],
+      "doi": "10.1038/s41375-026-03155-2",
+      "pmid": "42839072",
+      "url": "https://doi.org/10.1038/s41375-026-03155-2",
+      "page": "2641-2647",
+      "published": "2026-10-6",
+      "date": "2026-10-06",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "tldr": "This narrative review synthesizes Japanese clinical and translational studies on treatment-free remission (TFR) in chronic phase CML, separating findings that confirm international concepts from new biological insights. Confirmatory data show that TFR is feasible after sustained deep molecular response (DMR), that DMR duration predicts durable remission more strongly than speed of response, and that repeated discontinuation attempts are feasible. Japanese mechanistic work adds leukemic stem cell (LSC) persistence, dasatinib-associated immune remodeling, inherited immunogenetic determinants, adaptive immune surveillance, and practical TFR eligibility biomarkers. The authors propose an integrated model in which immunogenetic background, immune competence, LSC persistence, and treatment history jointly determine TFR outcome, with ASSET-CML and ASC4Edit Japan positioned to test individualized strategies.",
+      "tags": [
+        "Chronic myeloid leukemia",
+        "Treatment-free remission",
+        "Deep molecular response",
+        "Immune surveillance",
+        "Japanese cohort"
+      ],
+      "key_findings": [
+        "Sustained DMR duration, not how quickly DMR is reached, is the stronger determinant of durable TFR; eligibility should be judged on cumulative time in DMR rather than early response kinetics alone.",
+        "Repeated discontinuation attempts are feasible, which supports a retry strategy after molecular relapse rather than permanent exclusion from TFR once a patient has lost remission.",
+        "Dasatinib-associated immune remodeling suggests that TKI choice may influence immune-mediated control of residual LSCs; this offers a mechanistic rationale for TKI selection in TFR-oriented strategies that requires prospective confirmation.",
+        "Inherited immunogenetic background and immune competence interact with LSC persistence and treatment history, so host factors should be weighed alongside molecular criteria when selecting candidates for discontinuation and when interpreting relapse."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Inhibition of ROR1 signaling with zilovertamab plus ibrutinib in chronic lymphocytic leukemia: safety, mechanistic insights, and an exploratory signal in del(17p) disease",
+      "authors": [
+        "Michael Y. Choi",
+        "Emanuela M. Ghia",
+        "Tanya Siddiqi",
+        "Jacqueline C. Barrientos",
+        "Joseph Tuscano",
+        "Jean L. Koff",
+        "Salim Yazji",
+        "Lori A. Leslie",
+        "Iris Isufi",
+        "Nicole Lamanna",
+        "Alec Goldenberg",
+        "Gina Chung",
+        "Suki Subbiah",
+        "James M. Robinson",
+        "Susan O’Neill",
+        "Catriona H. M. Jamieson",
+        "James B. Breitmeyer",
+        "William G. Wierda",
+        "Thomas J. Kipps"
+      ],
+      "authors_struct": [
+        {
+          "family": "Choi",
+          "given": "Michael Y."
+        },
+        {
+          "family": "Ghia",
+          "given": "Emanuela M."
+        },
+        {
+          "family": "Siddiqi",
+          "given": "Tanya"
+        },
+        {
+          "family": "Barrientos",
+          "given": "Jacqueline C."
+        },
+        {
+          "family": "Tuscano",
+          "given": "Joseph"
+        },
+        {
+          "family": "Koff",
+          "given": "Jean L."
+        },
+        {
+          "family": "Yazji",
+          "given": "Salim"
+        },
+        {
+          "family": "Leslie",
+          "given": "Lori A."
+        },
+        {
+          "family": "Isufi",
+          "given": "Iris"
+        },
+        {
+          "family": "Lamanna",
+          "given": "Nicole"
+        },
+        {
+          "family": "Goldenberg",
+          "given": "Alec"
+        },
+        {
+          "family": "Chung",
+          "given": "Gina"
+        },
+        {
+          "family": "Subbiah",
+          "given": "Suki"
+        },
+        {
+          "family": "Robinson",
+          "given": "James M."
+        },
+        {
+          "family": "O’Neill",
+          "given": "Susan"
+        },
+        {
+          "family": "Jamieson",
+          "given": "Catriona H. M."
+        },
+        {
+          "family": "Breitmeyer",
+          "given": "James B."
+        },
+        {
+          "family": "Wierda",
+          "given": "William G."
+        },
+        {
+          "family": "Kipps",
+          "given": "Thomas J."
+        }
+      ],
+      "doi": "10.1038/s41375-026-03131-w",
+      "pmid": "42827116",
+      "url": "https://doi.org/10.1038/s41375-026-03131-w",
+      "page": "2809-2818",
+      "published": "2026-10-2",
+      "date": "2026-10-02",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Clinical Trial, Phase I",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase II"
+      ],
+      "tldr": "In a phase 1b/2 multicenter study of 34 relapsed/refractory CLL patients, zilovertamab (anti-ROR1 mAb) plus ibrutinib was well tolerated with no DLTs and a BTK-inhibitor-consistent safety profile. In the randomized phase 2b portion (Z + I, N = 18, vs. ibrutinib alone, N = 10), CR per iwCLL, ORR, and PFS were similar between arms, so the randomized comparison shows no efficacy signal for the addition. Zilovertamab achieved ROR1 occupancy and attenuated NF-κB, ERK1/2, and mTORC1 signaling in CLL cells. A post hoc del(17p) subset (n = 10) showed prolonged disease control versus historical BTK-inhibitor experience, which is hypothesis-generating only and cannot be used for patient selection.",
+      "tags": [
+        "ROR1-targeted therapy",
+        "Relapsed/refractory CLL",
+        "BTK inhibitor combination",
+        "del(17p) CLL",
+        "Phase 1b/2 trial"
+      ],
+      "key_findings": [
+        "Zilovertamab plus ibrutinib had no DLTs in phase 1b/2a (N = 34) and a safety profile consistent with BTK inhibition alone, supporting Z + I as a tolerable backbone for further testing. Practice implication: the combination itself is not expected to add a new toxicity signal beyond ibrutinib, but this is a small safety cohort and does not establish a recommended-dose regimen for routine use.",
+        "In the randomized phase 2b (Z + I N = 18 vs. ibrutinib N = 10), CR rate per iwCLL, ORR, and PFS were similar between arms, so the primary endpoint did not favor the addition. Clinical implication: adding zilovertamab to ibrutinib does not improve response in unselected R/R CLL, and this trial does not support its use outside a trial.",
+        "Zilovertamab achieved ROR1 receptor occupancy and reduced NF-κB, ERK1/2, and mTORC1 signaling in CLL cells, confirming on-target pathway inhibition. Implication: the mechanistic rationale holds, but target engagement did not translate into a clinical response difference in this randomized design, which points to patient selection or a different partner as the next question.",
+        "In a post hoc del(17p) subset (n = 10), Z + I was associated with prolonged disease control compared with historical BTK-inhibitor experience. Implication: this is an exploratory, externally controlled, n = 10 observation; it should prompt a prespecified biomarker-stratified trial in TP53-disrupted CLL but must not change treatment for del(17p) patients now."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Clinical evaluation of AI-assisted quantitative marrow fibrosis assessment using Continuous Indexing of Fibrosis (CIF)",
+      "authors": [
+        "Sharon Ruane",
+        "Rosalin A. Cooper",
+        "Carlo Pescia",
+        "Neha Bhardwaj",
+        "Anna Green",
+        "Deborah Hay",
+        "Jana Ihlow",
+        "Fatima Zahra Jelloul",
+        "Rashmi Kanagal-Shamanna",
+        "Philip Macklin",
+        "Vidhya Manohar",
+        "Edoardo Olmeda",
+        "Mark Ong",
+        "Andres Quesada",
+        "Jens Rittscher",
+        "Hosuk Ryou",
+        "Saad Bashir",
+        "Sam Maxwell",
+        "Ka Ho Tam",
+        "Alan Aberdeen",
+        "Len Brandes",
+        "Korsuk Sirinukunwattana",
+        "Timothy Ebsworth",
+        "Daniel Royston"
+      ],
+      "authors_struct": [
+        {
+          "family": "Ruane",
+          "given": "Sharon"
+        },
+        {
+          "family": "Cooper",
+          "given": "Rosalin A."
+        },
+        {
+          "family": "Pescia",
+          "given": "Carlo"
+        },
+        {
+          "family": "Bhardwaj",
+          "given": "Neha"
+        },
+        {
+          "family": "Green",
+          "given": "Anna"
+        },
+        {
+          "family": "Hay",
+          "given": "Deborah"
+        },
+        {
+          "family": "Ihlow",
+          "given": "Jana"
+        },
+        {
+          "family": "Jelloul",
+          "given": "Fatima Zahra"
+        },
+        {
+          "family": "Kanagal-Shamanna",
+          "given": "Rashmi"
+        },
+        {
+          "family": "Macklin",
+          "given": "Philip"
+        },
+        {
+          "family": "Manohar",
+          "given": "Vidhya"
+        },
+        {
+          "family": "Olmeda",
+          "given": "Edoardo"
+        },
+        {
+          "family": "Ong",
+          "given": "Mark"
+        },
+        {
+          "family": "Quesada",
+          "given": "Andres"
+        },
+        {
+          "family": "Rittscher",
+          "given": "Jens"
+        },
+        {
+          "family": "Ryou",
+          "given": "Hosuk"
+        },
+        {
+          "family": "Bashir",
+          "given": "Saad"
+        },
+        {
+          "family": "Maxwell",
+          "given": "Sam"
+        },
+        {
+          "family": "Tam",
+          "given": "Ka Ho"
+        },
+        {
+          "family": "Aberdeen",
+          "given": "Alan"
+        },
+        {
+          "family": "Brandes",
+          "given": "Len"
+        },
+        {
+          "family": "Sirinukunwattana",
+          "given": "Korsuk"
+        },
+        {
+          "family": "Ebsworth",
+          "given": "Timothy"
+        },
+        {
+          "family": "Royston",
+          "given": "Daniel"
+        }
+      ],
+      "doi": "10.1038/s41375-026-03126-7",
+      "pmid": "42749757",
+      "url": "https://doi.org/10.1038/s41375-026-03126-7",
+      "page": "2800-2808",
+      "published": "2026-9-16",
+      "date": "2026-09-16",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "This multi-reader diagnostic study assessed about 1000 consecutive bone marrow trephine biopsies, without pre-selection, in which 14 international haematopathologists graded marrow fibrosis manually on whole-slide reticulin images and under two CIF-assisted protocols (Sequential-assisted and Concurrent-assisted) across three study rounds. CIF scores correlated strongly with the manual consensus MF grade (Spearman ρ = 0.770) and discriminated adjacent grades. Both assisted protocols improved intra- and inter-observer agreement without prolonging read times, and Sequential-assisted reads gave the largest inter-observer gain (+12.6 percentage points; 95% CI 10.5-14.8). The main takeaway is that CIF is a reproducible, efficient candidate for standardizing routine fibrosis grading and for fibrosis-based trial endpoints, pending prospective deployment testing.",
+      "tags": [
+        "Bone marrow fibrosis grading",
+        "AI-assisted haematopathology",
+        "Continuous Indexing of Fibrosis",
+        "Inter-observer agreement",
+        "Fibrosis trial endpoints"
+      ],
+      "key_findings": [
+        "Sequential-assisted CIF reads raised inter-observer agreement by 12.6 percentage points (95% CI 10.5-14.8) and consensus agreement by 3.0 points (95% CI 0.4-5.7) relative to manual reads. This means reader-dependent variability in MF grading can be reduced, which matters for reproducible reporting and for fibrosis endpoints in trials where inter-reader drift confounds results.",
+        "Both CIF-assisted protocols reduced discordance across the clinically significant MF-1/MF-2 boundary. Fewer borderline reclassifications at this threshold would make grade-based stratification more consistent across centers.",
+        "CIF assistance did not increase read time across the three rounds, so it can be added to routine reporting without a throughput penalty. Prospective workflow testing is still needed before routine adoption.",
+        "CIF scores correlated strongly with the manual consensus MF grade (Spearman ρ = 0.770) and discriminated adjacent grade boundaries. The continuous score can therefore serve as an objective anchor for semi-quantitative grading and as a reference measure in future validation studies."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Targeting CD38 with bispecific antibody XmAb 18968 in patients with relapsed/refractory acute myeloid leukemia and T-cell acute lymphoblastic leukemia",
+      "authors": [
+        "Guru Subramanian Guru Murthy",
+        "Bijal Shah",
+        "Talha Badar",
+        "Jessica Leonard",
+        "Adam DuVall",
+        "Cecilia Arana Yi",
+        "Aniko Szabo",
+        "Arielle Baim",
+        "Alexandra Harrington",
+        "Lyndsey Runaas",
+        "Karen Carlson",
+        "Laura Michaelis",
+        "Sameem Abedin",
+        "Tyce Kearl",
+        "Ehab Atallah"
+      ],
+      "authors_struct": [
+        {
+          "family": "Guru Murthy",
+          "given": "Guru Subramanian"
+        },
+        {
+          "family": "Shah",
+          "given": "Bijal"
+        },
+        {
+          "family": "Badar",
+          "given": "Talha"
+        },
+        {
+          "family": "Leonard",
+          "given": "Jessica"
+        },
+        {
+          "family": "DuVall",
+          "given": "Adam"
+        },
+        {
+          "family": "Arana Yi",
+          "given": "Cecilia"
+        },
+        {
+          "family": "Szabo",
+          "given": "Aniko"
+        },
+        {
+          "family": "Baim",
+          "given": "Arielle"
+        },
+        {
+          "family": "Harrington",
+          "given": "Alexandra"
+        },
+        {
+          "family": "Runaas",
+          "given": "Lyndsey"
+        },
+        {
+          "family": "Carlson",
+          "given": "Karen"
+        },
+        {
+          "family": "Michaelis",
+          "given": "Laura"
+        },
+        {
+          "family": "Abedin",
+          "given": "Sameem"
+        },
+        {
+          "family": "Kearl",
+          "given": "Tyce"
+        },
+        {
+          "family": "Atallah",
+          "given": "Ehab"
+        }
+      ],
+      "doi": "10.1038/s41375-026-03130-x",
+      "pmid": "42736326",
+      "url": "https://doi.org/10.1038/s41375-026-03130-x",
+      "page": "2792-2799",
+      "published": "2026-9-14",
+      "date": "2026-09-14",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Clinical Trial, Phase I"
+      ],
+      "tldr": "This phase 1 multicenter trial of XmAb18968, a CD38-CD3 bispecific T-cell engager with an Fc domain engineered to limit non-selective effector activation, enrolled 22 adults with relapsed/refractory (RR) AML (n = 13) or T-ALL (n = 9), median age 63 years, after a median of 3 prior lines (venetoclax-exposed in 77.3%). Grade ≥3 toxicities were anemia 14%, neutropenia 18%, and thrombocytopenia 14%, with no grade ≥3 CRS or ICANS. Among 11 evaluable RR-AML patients, 1 achieved PR and 2 achieved MRD-negative CR; among 6 evaluable RR-T-ALL patients, 4 had meaningful disease-burden reduction and 1 cleared MRD. Median OS was 8.5 months in AML and 8.7 months in T-ALL. The agent is tolerable with preliminary activity, but this small, heterogeneous, heavily pretreated cohort supports further CD38-directed development, not a change in practice.",
+      "tags": [
+        "CD38-CD3 bispecific antibody",
+        "Relapsed/refractory AML",
+        "T-cell acute lymphoblastic leukemia",
+        "Phase 1 trial",
+        "T-cell engager safety"
+      ],
+      "key_findings": [
+        "No grade ≥3 CRS or neurotoxicity occurred; grade ≥3 cytopenias (anemia 14%, neutropenia 18%, thrombocytopenia 14%) were the dominant toxicities. The Fc modification appears to reduce the non-selective effector activation that limits conventional T-cell engagers, and future expansion cohorts should plan cytopenia monitoring and supportive care rather than CRS/ICANS-focused mitigation as the main safety priority.",
+        "In RR-AML, 1 PR and 2 MRD-negative CRs were observed among 11 evaluable patients (CR rate 2/11, 18%), with 77.3% of the cohort venetoclax-exposed. This shows activity after venetoclax failure, but the response rate is modest, so XmAb18968 should be tested in combination or earlier-line designs rather than used as monotherapy outside trials.",
+        "In RR-T-ALL, 4 of 6 evaluable patients had meaningful disease-burden reduction and 1 cleared MRD. This supports CD38 as a candidate target in T-ALL, and future studies should require CD38 expression confirmation and use MRD as an early, quantitative readout.",
+        "Median OS was 8.5 months in AML and 8.7 months in T-ALL, with short follow-up in a high-risk population. No durable survival benefit is established, so OS cannot yet support a clinical decision; expansion trials should prespecify response criteria and consider bridging to alloHCT or MRD-guided consolidation.",
+        "Only 17 of 22 patients completed at least one cycle, and the efficacy denominators (11 AML, 6 T-ALL) are small. These limitations make the findings hypothesis-generating, and a phase 2 trial with prespecified endpoints and biomarker selection is the necessary next step."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Circulating tumor cells identify a disseminated genomic high-risk phenotype within IMS-IMWG 2025 staging in newly diagnosed multiple myeloma",
+      "authors": [
+        "Yating Li",
+        "Lihui Shi",
+        "Wenqiang Yan",
+        "Yuntong Liu",
+        "Jian Cui",
+        "Jingyu Xu",
+        "Jieqiong Zhou",
+        "Chenxing Du",
+        "Shuhui Deng",
+        "Weiwei Sui",
+        "Yan Xu",
+        "Lugui Qiu",
+        "Gang An"
+      ],
+      "authors_struct": [
+        {
+          "family": "Li",
+          "given": "Yating"
+        },
+        {
+          "family": "Shi",
+          "given": "Lihui"
+        },
+        {
+          "family": "Yan",
+          "given": "Wenqiang"
+        },
+        {
+          "family": "Liu",
+          "given": "Yuntong"
+        },
+        {
+          "family": "Cui",
+          "given": "Jian"
+        },
+        {
+          "family": "Xu",
+          "given": "Jingyu"
+        },
+        {
+          "family": "Zhou",
+          "given": "Jieqiong"
+        },
+        {
+          "family": "Du",
+          "given": "Chenxing"
+        },
+        {
+          "family": "Deng",
+          "given": "Shuhui"
+        },
+        {
+          "family": "Sui",
+          "given": "Weiwei"
+        },
+        {
+          "family": "Xu",
+          "given": "Yan"
+        },
+        {
+          "family": "Qiu",
+          "given": "Lugui"
+        },
+        {
+          "family": "An",
+          "given": "Gang"
+        }
+      ],
+      "doi": "10.1038/s41375-026-03133-8",
+      "pmid": "42706314",
+      "url": "https://doi.org/10.1038/s41375-026-03133-8",
+      "page": "2781-2791",
+      "published": "2026-9-7",
+      "date": "2026-09-07",
+      "publication_types": [
+        "Journal Article",
+        "Observational Study"
+      ],
+      "tldr": "This retrospective analysis of the NICHE cohort (NCT04645199; 631 MM patients with CTC assessment across disease phases) tested whether circulating tumor cells (CTC) refine the 2025 IMS-IMWG consensus genomic staging (CGS) in NDMM. In 359 NDMM patients with adequate follow-up, a cohort-derived CTC threshold of 0.38% independently predicted inferior PFS after multivariable adjustment. Within the CGS high-risk group, CTC-high disease defined a disseminated genomic high-risk phenotype in 12.4% (39/314) of evaluable patients, with the shortest PFS. The main takeaway is that CTC-integrated CGS offers a minimally invasive baseline risk assessment and a longitudinal monitoring tool alongside marrow MRD, though the 0.38% cutoff requires external validation before clinical use.",
+      "tags": [
+        "Multiple myeloma",
+        "Circulating tumor cells",
+        "IMS-IMWG genomic staging",
+        "Minimal residual disease",
+        "Risk stratification"
+      ],
+      "key_findings": [
+        "CTC were detectable in 63.9% of 410 NDMM patients at diagnosis and correlated with bone marrow plasma cell infiltration and high-risk cytogenetic abnormalities. This suggests that peripheral blood CTC could partly substitute for marrow-based disease burden and cytogenetic assessment at baseline, although the abstract does not report the concordance statistics.",
+        "A cohort-derived CTC threshold of 0.38% independently predicted inferior PFS in 359 NDMM patients after multivariable adjustment. The cutoff was derived in the same cohort, so it must be validated externally before it is used to assign patients to treatment strata.",
+        "Within the CGS high-risk subgroup, CTC-high status identified a disseminated genomic high-risk phenotype in 12.4% (39/314) of evaluable NDMM patients, who had the shortest PFS. Clinically, these patients could be prioritized for intensified frontline strategies or enrolled in trials of novel agents, and the small subgroup size calls for prospective confirmation.",
+        "Detectable CTC during non-progressive disease were associated with inferior outcomes in 127 patients. This supports serial CTC testing as an early signal of relapse risk in patients who have not yet progressed, which could inform treatment intensification or closer surveillance.",
+        "Combined CTC and bone marrow MRD assessment stratified outcomes in 120 patients with paired measurements. A blood-plus-marrow MRD strategy may refine response-adapted monitoring, with CTC complementing rather than replacing marrow MRD, pending prospective evaluation of whether acting on these results improves outcomes."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Functional characterization of snoRNA-derived RNA (sdRNA) expression in healthy hematopoiesis and acute myeloid leukemia",
+      "authors": [
+        "Rafael Zinz",
+        "Christian Rohde",
+        "Cornelius Pauli",
+        "Fengbiao Zhou",
+        "Azmal Ali Syed",
+        "Daniel Heid",
+        "Viral Shah",
+        "Niklas Alexander Wahl",
+        "Adrija Ray",
+        "Simon Renders",
+        "Laura Werner",
+        "Sandra Förmer",
+        "Carl Ahrens",
+        "Claudia Baldus",
+        "Martin Bornhäuser",
+        "Christoph Röllig",
+        "Hubert Serve",
+        "Tim Sauer",
+        "Jeroen Krijgsveld",
+        "Carsten Müller-Tidow",
+        "Maximilian Felix Blank"
+      ],
+      "authors_struct": [
+        {
+          "family": "Zinz",
+          "given": "Rafael"
+        },
+        {
+          "family": "Rohde",
+          "given": "Christian"
+        },
+        {
+          "family": "Pauli",
+          "given": "Cornelius"
+        },
+        {
+          "family": "Zhou",
+          "given": "Fengbiao"
+        },
+        {
+          "family": "Syed",
+          "given": "Azmal Ali"
+        },
+        {
+          "family": "Heid",
+          "given": "Daniel"
+        },
+        {
+          "family": "Shah",
+          "given": "Viral"
+        },
+        {
+          "family": "Wahl",
+          "given": "Niklas Alexander"
+        },
+        {
+          "family": "Ray",
+          "given": "Adrija"
+        },
+        {
+          "family": "Renders",
+          "given": "Simon"
+        },
+        {
+          "family": "Werner",
+          "given": "Laura"
+        },
+        {
+          "family": "Förmer",
+          "given": "Sandra"
+        },
+        {
+          "family": "Ahrens",
+          "given": "Carl"
+        },
+        {
+          "family": "Baldus",
+          "given": "Claudia"
+        },
+        {
+          "family": "Bornhäuser",
+          "given": "Martin"
+        },
+        {
+          "family": "Röllig",
+          "given": "Christoph"
+        },
+        {
+          "family": "Serve",
+          "given": "Hubert"
+        },
+        {
+          "family": "Sauer",
+          "given": "Tim"
+        },
+        {
+          "family": "Krijgsveld",
+          "given": "Jeroen"
+        },
+        {
+          "family": "Müller-Tidow",
+          "given": "Carsten"
+        },
+        {
+          "family": "Blank",
+          "given": "Maximilian Felix"
+        }
+      ],
+      "doi": "10.1038/s41375-026-03120-z",
+      "pmid": "42697931",
+      "url": "https://doi.org/10.1038/s41375-026-03120-z",
+      "page": "2768-2780",
+      "published": "2026-9-4",
+      "date": "2026-09-04",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "Profiling of snoRNA-derived RNAs (sdRNAs) and their host snoRNAs in HSPCs, healthy WBCs, and 159 intensively treated AML patients at diagnosis showed that sdRNA expression patterns distinguish HSPCs, healthy leukocytes, and AML blasts in a cell-type-specific manner. In AML, a high sd3'-RNA/snoRNA-host gene ratio was associated with inferior outcome, and within the favorable-risk NPM1-mutated subgroup with good initial therapy response, it identified patients with poorer outcome. Forced expression of sd3'-SNORD78, sd3'-SNORD76, or sd5'-SNORD93 enhanced clonogenic potential and induced sdRNA-specific gene expression signatures in both AML and healthy HSPCs. NUDT21, a regulator of alternative polyadenylation, was identified as a downstream target of sd3'-SNORD78, supporting sdRNAs as standalone regulatory effectors rather than passive by-products of snoRNA processing.",
+      "tags": [
+        "sdRNA and snoRNA biology",
+        "AML prognostic biomarker",
+        "NPM1-mutated AML risk",
+        "NUDT21 alternative polyadenylation",
+        "Healthy hematopoiesis and HSPCs"
+      ],
+      "key_findings": [
+        "sdRNA profiles separate HSPCs, healthy WBCs, and AML blasts in a cell-type-specific manner. This makes sdRNA signatures a candidate tool for classifying hematopoietic cell states, but diagnostic use requires independent validation.",
+        "In 159 intensively treated AML patients at diagnosis, a high sd3'-RNA/snoRNA-host gene ratio was associated with inferior outcome. The ratio is a candidate prognostic marker that must be tested in independent cohorts and adjusted for ELN risk and molecular profile before it enters risk stratification.",
+        "In NPM1-mutated AML with favorable risk and good initial response, high sd3'-RNA ratios identified a subgroup with inferior outcome. If confirmed, this would refine risk assessment within a group currently treated as low risk and would need evaluation as a criterion for therapy de-escalation.",
+        "High sd3'-RNA ratios were associated with altered oncogenic, inflammatory, and immune-response signaling. This links snoRNA processing to leukemic immune programs, a mechanistic hypothesis that needs direct confirmation.",
+        "Forced expression of sd3'-SNORD78, sd3'-SNORD76, or sd5'-SNORD93 increased clonogenic potential in AML and drove sdRNA-specific transcriptional signatures in AML and healthy HSPCs, with NUDT21 identified as a downstream target of sd3'-SNORD78. NUDT21-linked alternative polyadenylation is a candidate therapeutic axis, but these are preclinical data and do not establish therapeutic efficacy."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Csnk1a1 E98 mutations rewire signaling and metabolism in del(5q) myelodysplastic neoplasms",
+      "authors": [
+        "Stephani Schmitz",
+        "Juliette E. Pearce",
+        "Sergio Martinez-Høyer",
+        "Gerjanne Vroeg in de wei",
+        "Inge A. M. Snoeren",
+        "Ursula S. A. Stalmann",
+        "Stijn N. R. Fuchs",
+        "Aurelien J. F. Dugourd",
+        "Giulia Franciosa",
+        "Eric M. Bindels",
+        "Wencke Walter",
+        "Claudia Meyer",
+        "Torsten Haferlach",
+        "Emiel P. C. van der Vorst",
+        "Oriol Calvete",
+        "Francesc Solé",
+        "Julio Saez-Rodriguez",
+        "Andreas Linkermann",
+        "Jesper Olsen",
+        "Hélène F. E. Gleitz",
+        "Rebekka K. Schneider"
+      ],
+      "authors_struct": [
+        {
+          "family": "Schmitz",
+          "given": "Stephani"
+        },
+        {
+          "family": "Pearce",
+          "given": "Juliette E."
+        },
+        {
+          "family": "Martinez-Høyer",
+          "given": "Sergio"
+        },
+        {
+          "family": "Vroeg in de wei",
+          "given": "Gerjanne"
+        },
+        {
+          "family": "Snoeren",
+          "given": "Inge A. M."
+        },
+        {
+          "family": "Stalmann",
+          "given": "Ursula S. A."
+        },
+        {
+          "family": "Fuchs",
+          "given": "Stijn N. R."
+        },
+        {
+          "family": "Dugourd",
+          "given": "Aurelien J. F."
+        },
+        {
+          "family": "Franciosa",
+          "given": "Giulia"
+        },
+        {
+          "family": "Bindels",
+          "given": "Eric M."
+        },
+        {
+          "family": "Walter",
+          "given": "Wencke"
+        },
+        {
+          "family": "Meyer",
+          "given": "Claudia"
+        },
+        {
+          "family": "Haferlach",
+          "given": "Torsten"
+        },
+        {
+          "family": "van der Vorst",
+          "given": "Emiel P. C."
+        },
+        {
+          "family": "Calvete",
+          "given": "Oriol"
+        },
+        {
+          "family": "Solé",
+          "given": "Francesc"
+        },
+        {
+          "family": "Saez-Rodriguez",
+          "given": "Julio"
+        },
+        {
+          "family": "Linkermann",
+          "given": "Andreas"
+        },
+        {
+          "family": "Olsen",
+          "given": "Jesper"
+        },
+        {
+          "family": "Gleitz",
+          "given": "Hélène F. E."
+        },
+        {
+          "family": "Schneider",
+          "given": "Rebekka K."
+        }
+      ],
+      "doi": "10.1038/s41375-026-03122-x",
+      "pmid": "42693162",
+      "url": "https://doi.org/10.1038/s41375-026-03122-x",
+      "page": "2743-2757",
+      "published": "2026-9-3",
+      "date": "2026-09-03",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "In a murine HSPC study with integrated transcriptomic, (phospho)proteomic, and kinome profiling plus serial transplantation, Csnk1a1 E98V behaves as a change-of-function mutation rather than a loss-of-function allele. Unlike Csnk1a1 haploinsufficiency, E98V preserves long-term hematopoietic reconstitution and does not enhance clonal expansion in vivo, while suppressing kinase signaling and coordinately repressing ribosomal biogenesis, translation, and cell cycle programs. The resulting state combines reduced mitochondrial respiration with increased glycolytic flux and reduced metabolic flexibility, and it impairs megakaryopoiesis and confers sensitivity to iron overload and RSL-3-induced ferroptosis. Clinically, CSNK1A1-mutated del(5q) MDS associates with thrombocytopenia, higher marrow blast percentage, and lower marrow iron, supporting a two-step model in which haploinsufficiency drives expansion and E98V confers stress tolerance.",
+      "tags": [
+        "del(5q) MDS",
+        "CSNK1A1 E98 mutation",
+        "CK1α change-of-function",
+        "Ferroptosis and iron vulnerability",
+        "HSPC metabolic reprogramming"
+      ],
+      "key_findings": [
+        "Csnk1a1 E98V preserves long-term hematopoietic reconstitution and does not enhance clonal expansion on serial transplantation, unlike Csnk1a1 haploinsufficiency; this argues that E98V is not simply a dosage-loss allele and that its selective advantage lies in a different mechanism. For practice, CSNK1A1 E98 testing should not be interpreted as a surrogate for 5q-haploinsufficiency-driven expansion, and CK1α-directed strategies may need to target the mutant's altered signaling output rather than restore lost kinase dosage.",
+        "E98V suppresses kinase signaling networks and coordinately represses ribosomal gene expression, protein translation, and cell cycle programs in HSPCs, creating a stress-tolerant but proliferatively restrained state. This implies that E98V clones may persist through cytotoxic or metabolic stress without outgrowing, which may help explain the adverse outcomes linked to this lesion despite the absence of overt proliferative advantage.",
+        "E98V cells show reduced mitochondrial respiration, increased glycolytic flux, and an impaired ability to adapt to metabolic challenge, indicating a rigid metabolic configuration. This supports testing metabolic stressors in E98-mutant models and prioritizing metabolic dependencies as candidate vulnerabilities in future translational work, rather than assuming that the mutation is metabolically benign.",
+        "E98V impairs megakaryopoiesis and increases vulnerability to iron overload and RSL-3-mediated ferroptosis, and CSNK1A1-mutated del(5q) MDS patients show thrombocytopenia, elevated myeloblasts, and reduced marrow iron. These findings link a genotype to a phenotype that is clinically observable, suggesting that iron status and ferroptosis sensitivity may serve as biomarkers of CSNK1A1 mutation and as rational targets, with the caveat that iron-chelation or ferroptosis-inducing approaches in this setting require prospective validation.",
+        "The data support a two-step model in which del(5q)-associated CSNK1A1 haploinsufficiency drives initial clonal expansion and subsequent E98 mutation promotes stress tolerance without further proliferation. For future trials, this framework argues for stratifying del(5q) MDS by CSNK1A1 mutational status and for evaluating whether the iron-dependent and metabolic vulnerabilities identified here can be exploited therapeutically in that molecularly defined subgroup."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Patterns of clonal hematopoiesis in aplastic anemia under immunosuppressive therapy",
+      "authors": [
+        "Linzhu Tian",
+        "Lele Zhang",
+        "Ruonan Li",
+        "Wenyan Wang",
+        "Weiwang Li",
+        "Hong Pan",
+        "Zhen Gao",
+        "Jingyu Zhao",
+        "Yuechen Luo",
+        "Liwei Fang",
+        "Jun Shi"
+      ],
+      "authors_struct": [
+        {
+          "family": "Tian",
+          "given": "Linzhu"
+        },
+        {
+          "family": "Zhang",
+          "given": "Lele"
+        },
+        {
+          "family": "Li",
+          "given": "Ruonan"
+        },
+        {
+          "family": "Wang",
+          "given": "Wenyan"
+        },
+        {
+          "family": "Li",
+          "given": "Weiwang"
+        },
+        {
+          "family": "Pan",
+          "given": "Hong"
+        },
+        {
+          "family": "Gao",
+          "given": "Zhen"
+        },
+        {
+          "family": "Zhao",
+          "given": "Jingyu"
+        },
+        {
+          "family": "Luo",
+          "given": "Yuechen"
+        },
+        {
+          "family": "Fang",
+          "given": "Liwei"
+        },
+        {
+          "family": "Shi",
+          "given": "Jun"
+        }
+      ],
+      "doi": "10.1038/s41375-026-03048-4",
+      "pmid": "42693160",
+      "url": "https://doi.org/10.1038/s41375-026-03048-4",
+      "page": "2758-2767",
+      "published": "2026-9-3",
+      "date": "2026-09-03",
+      "publication_types": [
+        "Journal Article",
+        "Observational Study"
+      ],
+      "tldr": "In this cohort of 371 patients with immune-mediated aplastic anemia (AA) treated with immunosuppressive therapy (IST), 237 underwent serial targeted sequencing and 357 were evaluable for cytogenetics. Somatic mutations rose from 22% at baseline to 41% after IST, with ASXL1 clones expanding persistently while BCOR and PIGA clones contracted or stayed stable. Cytogenetic abnormalities increased from 5% to 10%, PNH clones were stable at about 20%, 15 patients progressed to PNH syndrome, and 6 evolved to myeloid neoplasms (MDS, CMML). Clonal evolution under IST is common enough to justify structured long-term molecular, cytogenetic, and PNH surveillance, with ASXL1 as the clone to follow most closely.",
+      "tags": [
+        "Aplastic anemia",
+        "Clonal hematopoiesis",
+        "Immunosuppressive therapy",
+        "PNH clone surveillance",
+        "Clonal evolution"
+      ],
+      "key_findings": [
+        "Somatic mutations were detected in 22% (53/237) at baseline and 41% (97/237) after IST, so clonal expansion or acquisition is frequent during IST. A baseline-negative sequencing result does not exclude clonal risk, and repeat sequencing during and after IST is warranted.",
+        "Mutational dynamics were heterogeneous: newly acquired mutations (Pattern 2) were the most common pattern, ASXL1 clones expanded persistently, and BCOR and PIGA clones often contracted or remained stable. ASXL1 should be treated as a high-risk marker that justifies closer follow-up, whereas BCOR or PIGA clones alone may not require the same escalation. Prospective validation of this stratification is needed.",
+        "Older age was associated with a heavier mutational burden, and greater disease severity was associated with a larger post-IST increase in mutations. Age and severity at diagnosis may help select patients for intensified molecular monitoring.",
+        "Cytogenetic abnormalities rose from 5% (18/357) to 10% (37/357) after treatment, and 6 patients evolved to myeloid neoplasms, including MDS and CMML. Karyotype should be repeated during follow-up rather than only at diagnosis, because clonal cytogenetic events emerge under IST.",
+        "PNH clones were present in 20% of patients at baseline and remained relatively stable, yet 15 patients progressed to PNH syndrome. Stable average PNH clone size does not exclude overt PNH emergence, so PNH testing should be serial and used to time PNH-directed evaluation."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "KLF4/MLL3 complex axis drives NRBP2 transcription to eliminate acute myeloid leukemia cells",
+      "authors": [
+        "Meng Yang",
+        "Ting Lu",
+        "Yicheng He",
+        "Cong Chen",
+        "Yifei Wang",
+        "Guohuan Sun",
+        "Yawei Zheng",
+        "Jiaxin Qin",
+        "Jiali Ye",
+        "Xiaowei Xie",
+        "Xiangnan Zhao",
+        "Honglin Duan",
+        "Biao Zhang",
+        "Yapu Li",
+        "Fang Dong",
+        "Chang Xu",
+        "Tao Cheng",
+        "Hui Cheng",
+        "Shangda Yang"
+      ],
+      "authors_struct": [
+        {
+          "family": "Yang",
+          "given": "Meng"
+        },
+        {
+          "family": "Lu",
+          "given": "Ting"
+        },
+        {
+          "family": "He",
+          "given": "Yicheng"
+        },
+        {
+          "family": "Chen",
+          "given": "Cong"
+        },
+        {
+          "family": "Wang",
+          "given": "Yifei"
+        },
+        {
+          "family": "Sun",
+          "given": "Guohuan"
+        },
+        {
+          "family": "Zheng",
+          "given": "Yawei"
+        },
+        {
+          "family": "Qin",
+          "given": "Jiaxin"
+        },
+        {
+          "family": "Ye",
+          "given": "Jiali"
+        },
+        {
+          "family": "Xie",
+          "given": "Xiaowei"
+        },
+        {
+          "family": "Zhao",
+          "given": "Xiangnan"
+        },
+        {
+          "family": "Duan",
+          "given": "Honglin"
+        },
+        {
+          "family": "Zhang",
+          "given": "Biao"
+        },
+        {
+          "family": "Li",
+          "given": "Yapu"
+        },
+        {
+          "family": "Dong",
+          "given": "Fang"
+        },
+        {
+          "family": "Xu",
+          "given": "Chang"
+        },
+        {
+          "family": "Cheng",
+          "given": "Tao"
+        },
+        {
+          "family": "Cheng",
+          "given": "Hui"
+        },
+        {
+          "family": "Yang",
+          "given": "Shangda"
+        }
+      ],
+      "doi": "10.1038/s41375-026-03117-8",
+      "pmid": "42686832",
+      "url": "https://doi.org/10.1038/s41375-026-03117-8",
+      "page": "2731-2742",
+      "published": "2026-9-2",
+      "date": "2026-09-02",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "This preclinical mechanistic study identifies KLF4 as a suppressor of AML cell proliferation that acts through a KLF4/MLL3 (KMT2C) complex, which transcriptionally activates the pseudokinase NRBP2. NRBP2 activation in turn restrains TNIK expression, and integrated transcriptomic and functional analyses place TNIK as a pro-leukemic downstream effector. Pharmacological TNIK inhibition with TNIK-IN-1 reduces TNIK protein, suppresses AML cell growth, and induces apoptosis, with limited effects on normal hematopoietic cells. The main takeaway is a KLF4/MLL3-NRBP2-TNIK regulatory axis that makes TNIK a candidate therapeutic target warranting further preclinical evaluation, not yet a clinical strategy.",
+      "tags": [
+        "AML",
+        "KLF4 / MLL3 (KMT2C)",
+        "NRBP2 pseudokinase",
+        "TNIK inhibition",
+        "Preclinical target discovery"
+      ],
+      "key_findings": [
+        "KLF4 overexpression markedly impairs AML cell proliferation, and KLF4 engages the MLL3/KMT2C complex at NRBP2 cis-regulatory regions to activate its transcription. This defines a transcription factor plus histone methyltransferase route to growth restraint, which makes KLF4 and MLL3 complex function plausible candidate biomarkers for patient stratification, pending validation in primary patient samples.",
+        "Integrated transcriptomic and functional analyses identify TNIK as a pro-leukemic effector restrained by the KLF4-NRBP2 axis, with NRBP2 activation downregulating TNIK expression. This positions TNIK, rather than KLF4 itself, as the druggable node, so future work should test whether TNIK-high AML is the population most likely to benefit from TNIK-directed therapy.",
+        "TNIK-IN-1 reduces TNIK protein levels, inhibits AML cell growth, and induces apoptosis, while showing limited effects on normal hematopoietic cells. This suggests a potential therapeutic window that justifies preclinical evaluation of TNIK inhibition, but the abstract reports no in vivo efficacy, toxicity, or pharmacokinetic data, so it does not yet change clinical practice or support a trial design."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Tisagenlecleucel for post-transplant relapse in young acute lymphoblastic leukemia patients: European real-world determinants of outcome",
+      "authors": [
+        "Laura M. Moser",
+        "Martin Hutter",
+        "Martina Ahlmann",
+        "Anna Alonso-Saladrigues",
+        "Andishe Attarbaschi",
+        "Francis A. Ayuk",
+        "Claudia D. Baldus",
+        "Adriana Balduzzi",
+        "Halvard Bonig",
+        "Jean-Pierre Bourquin",
+        "Jochen Buechner",
+        "Veit L. Buecklein",
+        "Saskia Burridge",
+        "Friso G. Calkoen",
+        "Gunnar Cario",
+        "Barbara De Moerloose",
+        "Gustavo de Oliveira Canedo",
+        "Marie-Emilie Dourthe",
+        "Tobias Feuchtinger",
+        "Anna Füreder",
+        "Julia Hauer",
+        "Marianne Ifversen",
+        "Andrea Jarisch",
+        "Krzysztof Kalwak",
+        "Jan-Henning Klusmann",
+        "Guido Kobbe",
+        "Christian Koenecke",
+        "Annette Künkele",
+        "Roland Meisel",
+        "Pietro Merli",
+        "Monika Mielcarek-Siedziuk",
+        "Fabian Müller",
+        "Ingo Müller",
+        "Sara Napolitano",
+        "Macarena Oporto Espuelas",
+        "Olaf Penack",
+        "Florence Rabian",
+        "Claudia Rossig",
+        "Martin G. Sauer",
+        "Paul G. Schlegel",
+        "Arend von Stackelberg",
+        "Brigitte Strahm",
+        "Semjon Willier",
+        "Peter Bader",
+        "Susana Rives",
+        "Nicolas Boissel",
+        "Franco Locatelli",
+        "Sara Ghorashian",
+        "André Baruchel"
+      ],
+      "authors_struct": [
+        {
+          "family": "Moser",
+          "given": "Laura M."
+        },
+        {
+          "family": "Hutter",
+          "given": "Martin"
+        },
+        {
+          "family": "Ahlmann",
+          "given": "Martina"
+        },
+        {
+          "family": "Alonso-Saladrigues",
+          "given": "Anna"
+        },
+        {
+          "family": "Attarbaschi",
+          "given": "Andishe"
+        },
+        {
+          "family": "Ayuk",
+          "given": "Francis A."
+        },
+        {
+          "family": "Baldus",
+          "given": "Claudia D."
+        },
+        {
+          "family": "Balduzzi",
+          "given": "Adriana"
+        },
+        {
+          "family": "Bonig",
+          "given": "Halvard"
+        },
+        {
+          "family": "Bourquin",
+          "given": "Jean-Pierre"
+        },
+        {
+          "family": "Buechner",
+          "given": "Jochen"
+        },
+        {
+          "family": "Buecklein",
+          "given": "Veit L."
+        },
+        {
+          "family": "Burridge",
+          "given": "Saskia"
+        },
+        {
+          "family": "Calkoen",
+          "given": "Friso G."
+        },
+        {
+          "family": "Cario",
+          "given": "Gunnar"
+        },
+        {
+          "family": "De Moerloose",
+          "given": "Barbara"
+        },
+        {
+          "family": "de Oliveira Canedo",
+          "given": "Gustavo"
+        },
+        {
+          "family": "Dourthe",
+          "given": "Marie-Emilie"
+        },
+        {
+          "family": "Feuchtinger",
+          "given": "Tobias"
+        },
+        {
+          "family": "Füreder",
+          "given": "Anna"
+        },
+        {
+          "family": "Hauer",
+          "given": "Julia"
+        },
+        {
+          "family": "Ifversen",
+          "given": "Marianne"
+        },
+        {
+          "family": "Jarisch",
+          "given": "Andrea"
+        },
+        {
+          "family": "Kalwak",
+          "given": "Krzysztof"
+        },
+        {
+          "family": "Klusmann",
+          "given": "Jan-Henning"
+        },
+        {
+          "family": "Kobbe",
+          "given": "Guido"
+        },
+        {
+          "family": "Koenecke",
+          "given": "Christian"
+        },
+        {
+          "family": "Künkele",
+          "given": "Annette"
+        },
+        {
+          "family": "Meisel",
+          "given": "Roland"
+        },
+        {
+          "family": "Merli",
+          "given": "Pietro"
+        },
+        {
+          "family": "Mielcarek-Siedziuk",
+          "given": "Monika"
+        },
+        {
+          "family": "Müller",
+          "given": "Fabian"
+        },
+        {
+          "family": "Müller",
+          "given": "Ingo"
+        },
+        {
+          "family": "Napolitano",
+          "given": "Sara"
+        },
+        {
+          "family": "Espuelas",
+          "given": "Macarena Oporto"
+        },
+        {
+          "family": "Penack",
+          "given": "Olaf"
+        },
+        {
+          "family": "Rabian",
+          "given": "Florence"
+        },
+        {
+          "family": "Rossig",
+          "given": "Claudia"
+        },
+        {
+          "family": "Sauer",
+          "given": "Martin G."
+        },
+        {
+          "family": "Schlegel",
+          "given": "Paul G."
+        },
+        {
+          "family": "von Stackelberg",
+          "given": "Arend"
+        },
+        {
+          "family": "Strahm",
+          "given": "Brigitte"
+        },
+        {
+          "family": "Willier",
+          "given": "Semjon"
+        },
+        {
+          "family": "Bader",
+          "given": "Peter"
+        },
+        {
+          "family": "Rives",
+          "given": "Susana"
+        },
+        {
+          "family": "Boissel",
+          "given": "Nicolas"
+        },
+        {
+          "family": "Locatelli",
+          "given": "Franco"
+        },
+        {
+          "family": "Ghorashian",
+          "given": "Sara"
+        },
+        {
+          "family": "Baruchel",
+          "given": "André"
+        }
+      ],
+      "doi": "10.1038/s41375-026-03105-y",
+      "pmid": "42675139",
+      "url": "https://doi.org/10.1038/s41375-026-03105-y",
+      "page": "2702-2711",
+      "published": "2026-8-31",
+      "date": "2026-08-31",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Observational Study"
+      ],
+      "tldr": "This multicenter European real-world study of 220 children and young adults with B-ALL treated with tisagenlecleucel (tisa-cel) for post-HSCT relapse, from 31 centers, had a median follow-up of 30.0 months. Two-year EFS was 43.6%, OS was 67.2%, and CAR-T failure was 57.1%. Donor type, timing of relapse after HSCT, and disease burden at lymphodepletion (MRD status) each stratified outcome. Patients with an MSD graft, relapse <6 months after HSCT, or non-remission at lymphodepletion carry the highest risk of CAR-T failure and warrant consideration of alternative consolidation or trial enrollment.",
+      "tags": [
+        "CAR-T therapy",
+        "Tisagenlecleucel",
+        "Post-HSCT relapse",
+        "Pediatric B-ALL",
+        "Real-world outcomes"
+      ],
+      "key_findings": [
+        "Donor source stratified outcome: 2-year OS was 59.1% after MSD, 68.3% after MFD/MUD, and 80.2% after MMD (p = 0.046), and 2-year CAR-T failure was highest after MSD (73.8% vs 49.7% MFD/MUD and 52.2% MMD; p = 0.006). A prior MSD graft should be treated as a risk marker when selecting patients for tisa-cel, though the observational design limits causal inference and this needs prospective validation.",
+        "Early relapse (<6 months post-HSCT) predicted poor outcome: 2-year EFS was 23.7% vs 49.8% for late relapse (p = 0.001), and 2-year OS was 47.2% vs 73.9% (p < 0.001). Early relapse was associated with higher CAR-T failure and with CD19+ relapse after tisa-cel, which supports evaluating CD19-independent or combination strategies for this subgroup.",
+        "Disease burden at lymphodepletion stratified survival: 2-year OS was 81.7% for MRD-negative, 69.2% for MRD-positive, and 55.2% for non-remission patients (p = 0.003), and CAR-T failure was highest in non-remission. Pre-lymphodepletion MRD and remission status should be recorded and used as a stratification factor in future trials, and efforts to achieve MRD negativity before infusion are reasonable.",
+        "Overall real-world durability is limited: 2-year EFS was 43.6%, OS 67.2%, and CAR-T failure 57.1% across the cohort. Tisa-cel after post-HSCT relapse should be counseled as a bridge or salvage option with a high failure rate, and combination or consolidation approaches need prospective testing in this population."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Choice of hypomethylating agent for newly diagnosed TP53-mutant acute myeloid Leukemia: a COMMAND registry study",
+      "authors": [
+        "Talha Badar",
+        "James Foran",
+        "Omer Jamy",
+        "Chenyu Lin",
+        "Anand Patel",
+        "Yu-Hung Wang",
+        "Mahesh Kumar",
+        "Rory M. Shallis",
+        "Kendall Diebold",
+        "Alexander Coltoff",
+        "Aaron D. Goldberg",
+        "Jan P. Bewersdorf",
+        "Kenneth M. Zabel",
+        "Charles Foucar",
+        "Yasmin Abaza",
+        "Guru S. Murthy",
+        "Neil Palmisiano",
+        "Adam S. DuVall",
+        "Vamsi Kota",
+        "Shyam A. Patel",
+        "Amer M. Zeidan",
+        "Hemant Murthy",
+        "Mohamed Kharfan-Dabaja",
+        "Ehab Atallah",
+        "Mark R. Litzow"
+      ],
+      "authors_struct": [
+        {
+          "family": "Badar",
+          "given": "Talha"
+        },
+        {
+          "family": "Foran",
+          "given": "James"
+        },
+        {
+          "family": "Jamy",
+          "given": "Omer"
+        },
+        {
+          "family": "Lin",
+          "given": "Chenyu"
+        },
+        {
+          "family": "Patel",
+          "given": "Anand"
+        },
+        {
+          "family": "Wang",
+          "given": "Yu-Hung"
+        },
+        {
+          "family": "Kumar",
+          "given": "Mahesh"
+        },
+        {
+          "family": "Shallis",
+          "given": "Rory M."
+        },
+        {
+          "family": "Diebold",
+          "given": "Kendall"
+        },
+        {
+          "family": "Coltoff",
+          "given": "Alexander"
+        },
+        {
+          "family": "Goldberg",
+          "given": "Aaron D."
+        },
+        {
+          "family": "Bewersdorf",
+          "given": "Jan P."
+        },
+        {
+          "family": "Zabel",
+          "given": "Kenneth M."
+        },
+        {
+          "family": "Foucar",
+          "given": "Charles"
+        },
+        {
+          "family": "Abaza",
+          "given": "Yasmin"
+        },
+        {
+          "family": "Murthy",
+          "given": "Guru S."
+        },
+        {
+          "family": "Palmisiano",
+          "given": "Neil"
+        },
+        {
+          "family": "DuVall",
+          "given": "Adam S."
+        },
+        {
+          "family": "Kota",
+          "given": "Vamsi"
+        },
+        {
+          "family": "Patel",
+          "given": "Shyam A."
+        },
+        {
+          "family": "Zeidan",
+          "given": "Amer M."
+        },
+        {
+          "family": "Murthy",
+          "given": "Hemant"
+        },
+        {
+          "family": "Kharfan-Dabaja",
+          "given": "Mohamed"
+        },
+        {
+          "family": "Atallah",
+          "given": "Ehab"
+        },
+        {
+          "family": "Litzow",
+          "given": "Mark R."
+        }
+      ],
+      "doi": "10.1038/s41375-026-03119-6",
+      "pmid": "42675141",
+      "url": "https://doi.org/10.1038/s41375-026-03119-6",
+      "page": "2722-2730",
+      "published": "2026-8-31",
+      "date": "2026-08-31",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Observational Study"
+      ],
+      "tldr": "In this multicenter retrospective COMMAND registry analysis of 652 patients with newly diagnosed TP53-mutant (TP53-MT) AML, 321 received HMA-based induction (DEC n = 183; AZA n = 138), with or without venetoclax (VEN). After propensity score matching, EFS and OS did not differ among DEC+VEN, AZA+VEN, DEC, and AZA (EFS P = 0.920; OS P = 0.927), and no pairwise comparison was significant. Multi-hit TP53 status, not mutation subtype, independently predicted inferior EFS and OS. The main takeaway is that DEC and AZA backbones appear interchangeable in TP53-MT AML, but survival remains poor regardless of regimen, so the choice of HMA should not be the main lever for these patients.",
+      "tags": [
+        "TP53-mutant AML",
+        "Hypomethylating agents",
+        "Decitabine vs azacitidine",
+        "Venetoclax combinations",
+        "Multi-hit TP53"
+      ],
+      "key_findings": [
+        "Choice of HMA did not change survival: no significant difference in EFS (P = 0.920) or OS (P = 0.927) after propensity score matching, and no pairwise differences among DEC+VEN, AZA+VEN, DEC, and AZA. Implication: DEC and AZA can be treated as interchangeable backbones in TP53-MT AML, and the hypothesis of deeper TP53 clearance with DEC is not reflected in survival in this cohort.",
+        "Outcomes remain poor across all four regimens: median EFS 3.4 to 5.9 months, 12-month EFS 16% to 24%, median OS 5.7 to 9.2 months, and 12-month OS 23% to 32%. VEN addition did not show a significant benefit, and numerically the VEN-containing regimens had shorter median OS than DEC alone (5.7 vs 9.2 months). Implication: HMA-VEN should not be assumed to rescue TP53-MT AML, which argues for prioritizing alloHCT consolidation where feasible and trial enrollment of novel agents.",
+        "Multi-hit TP53 status independently predicted inferior EFS and OS, whereas the specific TP53 mutation subtype did not. Implication: allelic status rather than mutation type should inform risk stratification and eligibility criteria in future TP53-MT AML trials.",
+        "This is a retrospective, non-randomized comparison, and the null result is hypothesis-generating. Baseline clinical and genomic features were comparable between DEC and AZA, but residual confounding and selection bias remain despite propensity matching. Implication: prospective randomized data are needed before changing practice on the basis of HMA agent selection."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Incidence, prevalence, and survival outcomes of patients with myeloproliferative neoplasms in the United States: a Surveillance, Epidemiology, and End Results (SEER) database analysis, years 2000–2021",
+      "authors": [
+        "Sachi Singhal",
+        "Rahul Mishra",
+        "Sankalp Arora",
+        "Noha Sharafeldin",
+        "Ruchi Desai",
+        "Tania Jain",
+        "Pankit Vachhani"
+      ],
+      "authors_struct": [
+        {
+          "family": "Singhal",
+          "given": "Sachi"
+        },
+        {
+          "family": "Mishra",
+          "given": "Rahul"
+        },
+        {
+          "family": "Arora",
+          "given": "Sankalp"
+        },
+        {
+          "family": "Sharafeldin",
+          "given": "Noha"
+        },
+        {
+          "family": "Desai",
+          "given": "Ruchi"
+        },
+        {
+          "family": "Jain",
+          "given": "Tania"
+        },
+        {
+          "family": "Vachhani",
+          "given": "Pankit"
+        }
+      ],
+      "doi": "10.1038/s41375-026-03124-9",
+      "pmid": "42675140",
+      "url": "https://doi.org/10.1038/s41375-026-03124-9",
+      "page": "2712-2721",
+      "published": "2026-8-31",
+      "date": "2026-08-31",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "Population-based SEER-17 analysis (2000–2021) of 63,242 adults with ET, PV, PMF, or CML, reporting incidence, relative survival, and median OS by subtype. Incidence per 100,000 person-years was 1.8 for ET, 1.7 for PV, 0.5 for PMF, and 0.7 for CML, rising with age, with most cases diagnosed after age 50. PMF remains the outlier for survival: median OS was 48 months, versus 150 to 152 months for PV and ET, although 5-year relative survival improved from 50.9% (2009) to 60.6% (2016). Advancing age was associated with worse survival across all subtypes, and racial and sex variation was noted, so age and demographic stratification should be built into prognostic counseling and trial design.",
+      "tags": [
+        "MPN epidemiology",
+        "Myelofibrosis survival",
+        "SEER registry analysis",
+        "Racial and sex disparities"
+      ],
+      "key_findings": [
+        "PMF has the shortest median OS (48 months) versus 150 months (PV), 152 months (ET), and 202 months (CML), and 5-year relative survival rose from 50.9% (2009) to 57.4% (2013) and 60.6% (2016). This supports discussing prognosis earlier and referring PMF patients for transplant or novel-agent evaluation sooner. The registry does not capture treatment exposure or driver mutation status (JAK2, CALR, MPL), so the improvement cannot be attributed to specific therapies.",
+        "Incidence is highest for ET (1.8) and PV (1.7) per 100,000 person-years, compared with PMF (0.5) and CML (0.7), and rises with age, with most cases after age 50. Older patients make up the bulk of the MPN population, so trial eligibility criteria should not exclude them by default.",
+        "Advancing age was associated with inferior survival across all MPN subtypes. Age at diagnosis should be a core variable in prognostic counseling and in interpreting subtype-level survival comparisons.",
+        "Racial and sex-based variation in incidence and survival was observed, but the abstract does not state the direction of these differences. Full-text subgroup data must be reviewed before applying these results to our patient population, and registry data alone cannot explain the disparities."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Cheminformatic identification of small molecules targeting acute myeloid leukemia",
+      "authors": [
+        "Megan R. Daneman",
+        "Bernadetta Meika",
+        "Lois Armendariz",
+        "Elissa Tjahjono",
+        "Alexey V. Revtovich",
+        "Leonid A. Stolbov",
+        "Natthakan Thongon",
+        "Natalia Baran",
+        "Scott R. Gilbertson",
+        "Vladimir V. Poroikov",
+        "Natalia V. Kirienko"
+      ],
+      "authors_struct": [
+        {
+          "family": "Daneman",
+          "given": "Megan R."
+        },
+        {
+          "family": "Meika",
+          "given": "Bernadetta"
+        },
+        {
+          "family": "Armendariz",
+          "given": "Lois"
+        },
+        {
+          "family": "Tjahjono",
+          "given": "Elissa"
+        },
+        {
+          "family": "Revtovich",
+          "given": "Alexey V."
+        },
+        {
+          "family": "Stolbov",
+          "given": "Leonid A."
+        },
+        {
+          "family": "Thongon",
+          "given": "Natthakan"
+        },
+        {
+          "family": "Baran",
+          "given": "Natalia"
+        },
+        {
+          "family": "Gilbertson",
+          "given": "Scott R."
+        },
+        {
+          "family": "Poroikov",
+          "given": "Vladimir V."
+        },
+        {
+          "family": "Kirienko",
+          "given": "Natalia V."
+        }
+      ],
+      "doi": "10.1038/s41375-026-03104-z",
+      "pmid": "42660974",
+      "url": "https://doi.org/10.1038/s41375-026-03104-z",
+      "page": "2687-2701",
+      "published": "2026-8-27",
+      "date": "2026-08-27",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "This preclinical cheminformatic study screened about 4.2 million compounds for molecules predicted to share three functions of the PS127 family: apoptotic agonism, thioredoxin/glutathione reductase inhibition, and autophagic induction. Validated hits selectively killed AML cells, activated apoptosis in an autophagy-dependent manner, and compromised glutathione metabolism through glutathione reductase interference, with raised cytosolic and mitochondrial ROS, reduced oxygen consumption, and lower ATP synthesis. Structurally unrelated compounds reproduced these phenotypes, supporting the predicted-function screening strategy itself. Strong synergy with midostaurin and venetoclax, plus confirmed activity in AML patient-derived primary cells, positions this class for combination development, but the abstract reports no in vivo or clinical data.",
+      "tags": [
+        "AML preclinical therapeutics",
+        "Cheminformatic compound screening",
+        "PS127-family mitochondrial modulators",
+        "Autophagy-dependent apoptosis",
+        "Glutathione reductase inhibition"
+      ],
+      "key_findings": [
+        "Screening about 4.2 million compounds for three predicted functions (apoptotic agonism, thioredoxin/glutathione reductase inhibition, autophagic induction) yielded hits that selectively killed AML cells, activated apoptosis, and depended on autophagic activation. Predicted-function screening is a viable hit-selection strategy for AML, reinforced by structurally unrelated compounds producing the same phenotypes.",
+        "Hits interfered with glutathione reductase, increased cytosolic and mitochondrial ROS, decreased oxygen consumption, and reduced ATP synthesis. The redox and bioenergetic collapse is the mechanistic basis for further selectivity work, but the abstract does not report a normal-cell selectivity margin, so the therapeutic window remains undefined.",
+        "Strong synergy with midostaurin (FLT3 inhibitor) and venetoclax (BCL-2 inhibitor) was observed. This supports future combination studies in FLT3-mutant AML and venetoclax-based regimens, although the abstract does not quantify synergy (for example, by combination index).",
+        "The glutathione-metabolism phenotype and synergy with doxorubicin and midostaurin were confirmed in AML patient-derived primary cells. Activity in primary blasts is a necessary step beyond cell lines, but in vivo efficacy, pharmacokinetics, and toxicity must be established before clinical translation."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Tisa-cel and axi-cel CAR structure influences the development of resistance to CD19-CAR-T therapy",
+      "authors": [
+        "Marta Krawczyk",
+        "Klaudyna Fidyt",
+        "Narcis Fernandez-Fuentes",
+        "Tomasz Winiarski",
+        "Monika Pepek",
+        "Pablo Bousquets-Muñoz",
+        "Xose S. Puente",
+        "Ana Gutiérrez-Fernández",
+        "Jacinta Davis",
+        "Daria Owczarek",
+        "Agnieszka Graczyk-Jarzynka",
+        "Pablo Sanz-Galarreta",
+        "Pablo Menendez",
+        "Anna Szumera-Ciećkiewicz",
+        "Emmanuelle Benard",
+        "Sébastien Wälchli",
+        "Andrei Thomas-Tikhonenko",
+        "Víctor M. Pérez-García",
+        "Víctor Galán-Gómez",
+        "Adela Escudero López",
+        "Elisa Izquierdo Delgado",
+        "Jordi Minguillón",
+        "Antonio Pérez-Martínez",
+        "Magdalena Winiarska"
+      ],
+      "authors_struct": [
+        {
+          "family": "Krawczyk",
+          "given": "Marta"
+        },
+        {
+          "family": "Fidyt",
+          "given": "Klaudyna"
+        },
+        {
+          "family": "Fernandez-Fuentes",
+          "given": "Narcis"
+        },
+        {
+          "family": "Winiarski",
+          "given": "Tomasz"
+        },
+        {
+          "family": "Pepek",
+          "given": "Monika"
+        },
+        {
+          "family": "Bousquets-Muñoz",
+          "given": "Pablo"
+        },
+        {
+          "family": "Puente",
+          "given": "Xose S."
+        },
+        {
+          "family": "Gutiérrez-Fernández",
+          "given": "Ana"
+        },
+        {
+          "family": "Davis",
+          "given": "Jacinta"
+        },
+        {
+          "family": "Owczarek",
+          "given": "Daria"
+        },
+        {
+          "family": "Graczyk-Jarzynka",
+          "given": "Agnieszka"
+        },
+        {
+          "family": "Sanz-Galarreta",
+          "given": "Pablo"
+        },
+        {
+          "family": "Menendez",
+          "given": "Pablo"
+        },
+        {
+          "family": "Szumera-Ciećkiewicz",
+          "given": "Anna"
+        },
+        {
+          "family": "Benard",
+          "given": "Emmanuelle"
+        },
+        {
+          "family": "Wälchli",
+          "given": "Sébastien"
+        },
+        {
+          "family": "Thomas-Tikhonenko",
+          "given": "Andrei"
+        },
+        {
+          "family": "Pérez-García",
+          "given": "Víctor M."
+        },
+        {
+          "family": "Galán-Gómez",
+          "given": "Víctor"
+        },
+        {
+          "family": "Escudero López",
+          "given": "Adela"
+        },
+        {
+          "family": "Delgado",
+          "given": "Elisa Izquierdo"
+        },
+        {
+          "family": "Minguillón",
+          "given": "Jordi"
+        },
+        {
+          "family": "Pérez-Martínez",
+          "given": "Antonio"
+        },
+        {
+          "family": "Winiarska",
+          "given": "Magdalena"
+        }
+      ],
+      "doi": "10.1038/s41375-026-03081-3",
+      "pmid": "42660975",
+      "url": "https://doi.org/10.1038/s41375-026-03081-3",
+      "page": "2672-2686",
+      "published": "2026-8-27",
+      "date": "2026-08-27",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "This preclinical study compares two CD19-directed CAR-T products that differ only in costimulatory architecture: tisa-cel (CD8α hinge/transmembrane, 4-1BB costimulation) and axi-cel (CD28 throughout), with a focus on CD19 loss in tumor B cells. Repeated exposure to 4-1BB-based CD19 CAR-T cells, but not CD28-based cells, selected for loss of the FMC63 epitope and total CD19 protein. Resistance was linked to aberrant splicing, loss of heterozygosity, and frameshift or missense mutations in FMC63-encoding exons, and mathematical modeling attributed expansion of resistant clones to the failure of 4-1BB CARs to eliminate CD19low cells. These findings suggest that CAR structure, not only antigen density, shapes antigen-negative relapse after CD19 CAR-T therapy. Commonly used anti-CD19 antibodies bind non-FMC63 epitopes, so FMC63-specific assessment is needed to guide diagnosis and therapy selection.",
+      "tags": [
+        "CD19 CAR-T resistance",
+        "Antigen escape and relapse",
+        "4-1BB vs CD28 costimulation",
+        "Tisa-cel vs axi-cel",
+        "FMC63 epitope loss"
+      ],
+      "key_findings": [
+        "Repeated exposure to CD19-4-1BB CAR-T cells, but not CD19-CD28 counterparts, selects for FMC63-epitope and total CD19 protein loss in tumor B cells, identifying CAR costimulatory architecture as a determinant of CD19 escape. Implication: product choice between tisa-cel and axi-cel may influence the mechanism of relapse, and CAR structure should be considered when anticipating antigen-negative relapse.",
+        "4-1BB-selected resistance was associated with aberrant splicing, loss of heterozygosity, and frameshift or missense mutations in CD19 exons encoding the FMC63 epitope, matching the higher CD19 mutation rates reported clinically after tisa-cel. Implication: relapse evaluation should include CD19 splicing and exonic sequencing, not only surface CD19 expression.",
+        "Mathematical modeling indicates that 4-1BB-based CAR-T cells fail to eliminate CD19low cells, whereas CD28-based CARs do, allowing resistant populations to expand under 4-1BB pressure. Implication: enhancing killing of CD19low targets is a rational strategy to prevent clonal escape and should be tested prospectively in trials comparing CAR constructs.",
+        "Commonly used diagnostic anti-CD19 monoclonal antibodies recognize epitopes distinct from FMC63, so they can report CD19-positive results in tumors that have lost the FMC63 epitope. Implication: a positive result with a standard anti-CD19 antibody does not confirm FMC63-directed target availability, and FMC63-specific staining should guide the choice of anti-CD19 therapy at relapse."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Ivosidenib monotherapy in IDH1 mutated myelodysplastic neoplasm/syndrome",
+      "authors": [
+        "Marie Sébert",
+        "Emmanuelle Clappier",
+        "Sylvie Chevret",
+        "Hugo Bergugnat",
+        "Odile Rauzy",
+        "Aspasia Stamatoullas",
+        "Sophie Dimicoli-Salazar",
+        "Lamya Ait Si Selmi",
+        "Cendrine Chaffaut",
+        "Fatiha Chermat",
+        "Lise Larcher",
+        "Lauriane Goldwirt",
+        "Sylvain Thepot",
+        "Pierre Peterlin",
+        "Sophie Park",
+        "Marie-Pierre Gourin",
+        "Norbert Vey",
+        "Cécile Bally",
+        "Sébastien Maury",
+        "Gaelle Fossard",
+        "Maud D’Aveni",
+        "Anne-Laure Taksin",
+        "Thomas Cluzeau",
+        "Pierre Fenaux",
+        "Lionel Adès"
+      ],
+      "authors_struct": [
+        {
+          "family": "Sébert",
+          "given": "Marie"
+        },
+        {
+          "family": "Clappier",
+          "given": "Emmanuelle"
+        },
+        {
+          "family": "Chevret",
+          "given": "Sylvie"
+        },
+        {
+          "family": "Bergugnat",
+          "given": "Hugo"
+        },
+        {
+          "family": "Rauzy",
+          "given": "Odile"
+        },
+        {
+          "family": "Stamatoullas",
+          "given": "Aspasia"
+        },
+        {
+          "family": "Dimicoli-Salazar",
+          "given": "Sophie"
+        },
+        {
+          "family": "Selmi",
+          "given": "Lamya Ait Si"
+        },
+        {
+          "family": "Chaffaut",
+          "given": "Cendrine"
+        },
+        {
+          "family": "Chermat",
+          "given": "Fatiha"
+        },
+        {
+          "family": "Larcher",
+          "given": "Lise"
+        },
+        {
+          "family": "Goldwirt",
+          "given": "Lauriane"
+        },
+        {
+          "family": "Thepot",
+          "given": "Sylvain"
+        },
+        {
+          "family": "Peterlin",
+          "given": "Pierre"
+        },
+        {
+          "family": "Park",
+          "given": "Sophie"
+        },
+        {
+          "family": "Gourin",
+          "given": "Marie-Pierre"
+        },
+        {
+          "family": "Vey",
+          "given": "Norbert"
+        },
+        {
+          "family": "Bally",
+          "given": "Cécile"
+        },
+        {
+          "family": "Maury",
+          "given": "Sébastien"
+        },
+        {
+          "family": "Fossard",
+          "given": "Gaelle"
+        },
+        {
+          "family": "D’Aveni",
+          "given": "Maud"
+        },
+        {
+          "family": "Taksin",
+          "given": "Anne-Laure"
+        },
+        {
+          "family": "Cluzeau",
+          "given": "Thomas"
+        },
+        {
+          "family": "Fenaux",
+          "given": "Pierre"
+        },
+        {
+          "family": "Adès",
+          "given": "Lionel"
+        }
+      ],
+      "doi": "10.1038/s41375-026-03100-3",
+      "pmid": "42642621",
+      "url": "https://doi.org/10.1038/s41375-026-03100-3",
+      "page": "2662-2671",
+      "published": "2026-8-25",
+      "date": "2026-08-25",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Clinical Trial, Phase II"
+      ],
+      "tldr": "In this multicenter, non-randomized phase 2 trial (IDIOME, NCT03503409), ivosidenib 500 mg once daily in 28-day cycles was given as monotherapy to 48 patients with IDH1-mutant MDS (median age 76.5 years) across three cohorts: high-risk (HR) MDS relapsed or refractory after azacitidine (cohort A), treatment-naïve HR-MDS (cohort B), and low-risk MDS refractory to ESAs (cohort C). The ORR after 3 cycles was 63.6% in cohort A and 78.3% in cohort B, with 12-month OS of 18.2% and 91.3%, respectively, and no significant toxicity in cohort C. IVO monotherapy is tolerable and active in this frail population, and its strongest signal is in first-line HR-MDS, which requires randomized confirmation against azacitidine-based standards before practice changes on single-arm data.",
+      "tags": [
+        "IDH1-mutant MDS",
+        "Ivosidenib monotherapy",
+        "Phase 2 single-arm trial",
+        "Treatment-naïve HR-MDS",
+        "Predictors of response"
+      ],
+      "key_findings": [
+        "Treatment-naïve HR-MDS (cohort B): ORR 78.3% (95% CI, 56.3-92.5) after 3 cycles and 12-month OS 91.3% (95% CI, 80.5-100). This supports IVO as a first-line option for IDH1m HR-MDS in a frail population, and a randomized comparison against azacitidine is the next step before IVO displaces HMA-based therapy.",
+        "Relapsed or refractory HR-MDS after azacitidine (cohort A): ORR 63.6% (95% CI, 40.7-82.8), but 12-month OS only 18.2% (95% CI, 7.5-44.1). Response in this setting does not translate into durable survival, so IVO monotherapy should not be offered as salvage that alters outcome; combination strategies or transplant evaluation remain the priority.",
+        "Low-risk MDS refractory to ESAs (cohort C): no significant toxicities were reported. The abstract does not report cohort C efficacy, so the safety signal supports feasibility in this group, but activity must be read from the full text before any extension of indication.",
+        "Higher baseline IDH1 mutant clone size predicted response, whereas TP53 or IDH2 co-mutations were associated with resistance. Baseline IDH1 clone size and co-mutation profile should be assessed before starting IVO, and TP53- or IDH2-co-mutated patients warrant alternative approaches or trial enrollment.",
+        "Molecular clearance of IDH1m was not required for clinical benefit. Clinical response, not molecular clearance, should guide continuation decisions, and molecular clearance should not serve as a stopping criterion or a surrogate endpoint in future IVO trials."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "PTBP1 controls oncogenic transcript processing and maintenance of acute myeloid leukemia",
+      "authors": [
+        "Zhendong Cao",
+        "Kurtis N. McCannell",
+        "Sixiang Yu",
+        "Krista A. Budinich",
+        "Won Jun Kim",
+        "Yuqing Jing",
+        "Michelle Y. Wang",
+        "Steven Tittley",
+        "Zhuoyu Wen",
+        "Kathy Fange Liu",
+        "Junwei Shi",
+        "Omar Abdel-Wahab"
+      ],
+      "authors_struct": [
+        {
+          "family": "Cao",
+          "given": "Zhendong"
+        },
+        {
+          "family": "McCannell",
+          "given": "Kurtis N."
+        },
+        {
+          "family": "Yu",
+          "given": "Sixiang"
+        },
+        {
+          "family": "Budinich",
+          "given": "Krista A."
+        },
+        {
+          "family": "Kim",
+          "given": "Won Jun"
+        },
+        {
+          "family": "Jing",
+          "given": "Yuqing"
+        },
+        {
+          "family": "Wang",
+          "given": "Michelle Y."
+        },
+        {
+          "family": "Tittley",
+          "given": "Steven"
+        },
+        {
+          "family": "Wen",
+          "given": "Zhuoyu"
+        },
+        {
+          "family": "Liu",
+          "given": "Kathy Fange"
+        },
+        {
+          "family": "Shi",
+          "given": "Junwei"
+        },
+        {
+          "family": "Abdel-Wahab",
+          "given": "Omar"
+        }
+      ],
+      "doi": "10.1038/s41375-026-03098-8",
+      "pmid": "42637878",
+      "url": "https://doi.org/10.1038/s41375-026-03098-8",
+      "page": "2648-2661",
+      "published": "2026-8-24",
+      "date": "2026-08-24",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "A domain-focused CRISPR screen of 3,182 sgRNAs targeting 527 RNA-modifying and RNA-binding domains across 341 RNA-associated proteins identified the splicing factor PTBP1 and the m6A reader RBM15 as dependencies in AML, with a bias toward KMT2A-rearranged (KMT2A-r) disease. PTBP1 suppression induced cell cycle arrest, apoptosis, and myeloid differentiation in AML, whereas PTBP1 was dispensable for normal myelopoiesis, suggesting a potential therapeutic window. CLIP-seq and transcriptomic profiling showed that PTBP1 binds and fine-tunes the expression and splicing of AML-essential transcripts, including IKZF1, MEF2C, EZH2, SIK3, and PBX3. These preclinical findings nominate PTBP1-directed RNA processing as a candidate target in KMT2A-r AML, pending in vivo validation and evidence of pharmacologic tractability.",
+      "tags": [
+        "PTBP1 in AML",
+        "KMT2A-r AML",
+        "RNA-binding proteins",
+        "Splicing dysregulation",
+        "CRISPR dependency screen"
+      ],
+      "key_findings": [
+        "A domain-focused CRISPR screen identified PTBP1 and RBM15 as AML dependencies, with enrichment in KMT2A-r disease. This makes RNA-binding protein dependencies a targetable layer beyond transcription factors in the aggressive KMT2A-r subgroup and supports genotype-directed hypotheses for future translational work.",
+        "All four RNA-binding domains of PTBP1 were required for KMT2A-r AML proliferation, while PTBP1 was not required for normal myelopoiesis. This domain-specific, lineage-selective dependency suggests a therapeutic window, although it has not yet been tested with a pharmacologic agent or in vivo.",
+        "PTBP1 suppression caused cell cycle arrest, apoptosis, and induction of myeloid differentiation programs in AML. Loss of PTBP1 pushes leukemic blasts toward differentiation as well as death, which provides a rationale for testing PTBP1 inhibition in combination with differentiation-directed approaches.",
+        "PTBP1 loss disrupted the KMT2A-r-essential transcriptional program and caused widespread splicing dysregulation, and CLIP-seq showed preferential binding to IKZF1, MEF2C, EZH2, SIK3, and PBX3. These transcripts are candidate pharmacodynamic readouts for any future PTBP1-directed therapy, and they link splicing control to established leukemia-essential pathways.",
+        "All data are preclinical and derive from cell-line and genetic models; the abstract reports no patient-derived, in vivo, or small-molecule data. Clinical relevance requires validation in primary KMT2A-r AML samples, xenograft models, and evidence that PTBP1 is pharmacologically tractable before patient selection or trial design can be considered."
+      ],
+      "has_abstract": true
+    }
+  ]
+}

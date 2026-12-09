@@ -1,0 +1,1345 @@
+{
+  "key": "lancet_hematology",
+  "journal": "The Lancet Haematology",
+  "issn": "2352-3026",
+  "volume": "13",
+  "issue": "12",
+  "archived_at": "2026-12-10T02:49:14+08:00",
+  "articles": [
+    {
+      "title": "Amrecibart and cenvacibart for the prevention of catheter-related thrombosis (ROXI-CATH): a double-blind, randomised, placebo-controlled, phase 2 trial",
+      "authors": [
+        "Jeffrey I Zwicker",
+        "Aaron P Kithcart",
+        "Justin Kaplan",
+        "Poulabi Banerjee",
+        "Keshini Vyas",
+        "Dan Chalothorn",
+        "José G Raya",
+        "Siyu Li",
+        "Laura E Fredenburgh",
+        "Mihaela Mocan",
+        "Rosen Razboynikov",
+        "Lori G Morton",
+        "David E Gutstein",
+        "Kathryn M Musgrave",
+        "Gregory Piazza",
+        "Mihaela Mocan",
+        "Rosen Razboynikov",
+        "Lucian Calmac",
+        "Jeffrey I Zwicker",
+        "Gregory Piazza",
+        "Gerald Soff",
+        "Hannah Lee",
+        "Ilana Kopolovic",
+        "Alejandro Lazo-Langner",
+        "Rashid Kazmi",
+        "Ariella Tvito",
+        "Amichay Meirovitz"
+      ],
+      "authors_struct": [
+        {
+          "family": "Zwicker",
+          "given": "Jeffrey I"
+        },
+        {
+          "family": "Kithcart",
+          "given": "Aaron P"
+        },
+        {
+          "family": "Kaplan",
+          "given": "Justin"
+        },
+        {
+          "family": "Banerjee",
+          "given": "Poulabi"
+        },
+        {
+          "family": "Vyas",
+          "given": "Keshini"
+        },
+        {
+          "family": "Chalothorn",
+          "given": "Dan"
+        },
+        {
+          "family": "Raya",
+          "given": "José G"
+        },
+        {
+          "family": "Li",
+          "given": "Siyu"
+        },
+        {
+          "family": "Fredenburgh",
+          "given": "Laura E"
+        },
+        {
+          "family": "Mocan",
+          "given": "Mihaela"
+        },
+        {
+          "family": "Razboynikov",
+          "given": "Rosen"
+        },
+        {
+          "family": "Morton",
+          "given": "Lori G"
+        },
+        {
+          "family": "Gutstein",
+          "given": "David E"
+        },
+        {
+          "family": "Musgrave",
+          "given": "Kathryn M"
+        },
+        {
+          "family": "Piazza",
+          "given": "Gregory"
+        },
+        {
+          "family": "Mocan",
+          "given": "Mihaela"
+        },
+        {
+          "family": "Razboynikov",
+          "given": "Rosen"
+        },
+        {
+          "family": "Calmac",
+          "given": "Lucian"
+        },
+        {
+          "family": "Zwicker",
+          "given": "Jeffrey I"
+        },
+        {
+          "family": "Piazza",
+          "given": "Gregory"
+        },
+        {
+          "family": "Soff",
+          "given": "Gerald"
+        },
+        {
+          "family": "Lee",
+          "given": "Hannah"
+        },
+        {
+          "family": "Kopolovic",
+          "given": "Ilana"
+        },
+        {
+          "family": "Lazo-Langner",
+          "given": "Alejandro"
+        },
+        {
+          "family": "Kazmi",
+          "given": "Rashid"
+        },
+        {
+          "family": "Tvito",
+          "given": "Ariella"
+        },
+        {
+          "family": "Meirovitz",
+          "given": "Amichay"
+        }
+      ],
+      "doi": "10.1016/s2352-3026(26)00249-8",
+      "pmid": "42998669",
+      "url": "https://doi.org/10.1016/s2352-3026(26)00249-8",
+      "page": "e885-e895",
+      "published": "2026-12",
+      "date": "2026-12",
+      "publication_types": [
+        "Clinical Trial Protocol",
+        "Journal Article"
+      ],
+      "tldr": "In this double-blind, placebo-controlled phase 2 RCT (ROXI-CATH; 195 randomised PICC recipients across 12 centres), a single IV dose of the anti-FXI monoclonal antibodies amrecibart (300 mg, A2-domain) or cenvacibart (250 mg, catalytic-domain) reduced adjudicated VTE through day 14 from 43% with placebo to 20% in each active arm (OR 0.37 and 0.36, 90% credible intervals). PICC-associated VTE fell from 43% to 18% and 20% (OR 0.30 and 0.32, 95% CI 0.14-0.67 and 0.14-0.69). No major bleeding occurred in any arm, and CRNM bleeding was 3% per arm. These data support FXI blockade as a bleeding-sparing thromboprophylaxis strategy for PICCs, but the trial was not powered for definitive efficacy and phase 3 confirmation is required before any change in practice.",
+      "tags": [
+        "Factor XI inhibition",
+        "PICC thrombosis prophylaxis",
+        "Catheter-related venous thromboembolism",
+        "Anti-FXI monoclonal antibodies",
+        "Phase 2 RCT"
+      ],
+      "key_findings": [
+        "Both anti-FXI antibodies reduced adjudicated VTE through day 14 to 20% versus 43% with placebo (OR 0.37 for amrecibart and 0.36 for cenvacibart; 90% credible intervals), with near-identical effects despite binding different FXI epitopes (A2 domain vs catalytic domain). Implication: class-level FXI blockade is a credible approach for catheter-associated thrombosis, and the two agents justify phase 3 evaluation against placebo in PICC populations.",
+        "PICC-associated VTE was 18% with amrecibart (OR 0.30, 95% CI 0.14-0.67) and 20% with cenvacibart (OR 0.32, 95% CI 0.14-0.69), compared with 43% with placebo. Implication: the effect targets the catheter-related thrombosis for which no thromboprophylaxis is currently approved, which is the unmet need this trial addresses.",
+        "No major bleeding occurred through day 14 in any arm, and CRNM bleeding occurred in 2 participants (3%) per arm. Implication: FXI inhibition did not produce a detectable bleeding signal at this sample size, but 195 participants cannot exclude a rare bleeding excess, so bleeding safety must be confirmed in larger cohorts.",
+        "Treatment-emergent AEs were 69% (amrecibart), 64% (cenvacibart), and 76% (placebo); SAEs were 14%, 9%, and 16%, respectively. Implication: the descriptive tolerability profile of a single-dose, short-course prophylactic agent is acceptable and shows no excess burden over placebo.",
+        "Design limitations: the trial enrolled 195 participants (median age 60 years; 99% White), used credible-interval-based primary inference, and had a 14-day efficacy window with median follow-up of 100 days. Implication: the results are hypothesis-generating; generalisability to older, non-White, or high-cancer-burden cohorts is unestablished, and phase 3 trials with prespecified power and clinically meaningful endpoints (such as symptomatic VTE or catheter dysfunction) are the necessary next step."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Sentence of Death",
+      "authors": [
+        "Bingwen Eugene Fan"
+      ],
+      "authors_struct": [
+        {
+          "family": "Fan",
+          "given": "Bingwen Eugene"
+        }
+      ],
+      "doi": "10.1016/s2352-3026(26)00303-0",
+      "pmid": "43132065",
+      "url": "https://doi.org/10.1016/s2352-3026(26)00303-0",
+      "page": "e883-e884",
+      "published": "2026-12",
+      "date": "2026-12",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Frailty-adjusted dosing versus standard dosing of ixazomib, lenalidomide and dexamethasone induction therapy for patients with newly diagnosed multiple myeloma (UKMRA-Myeloma XIV [FiTNEss] trial): primary analysis of a multicentre, open-label, randomised, phase 3 trial",
+      "authors": [
+        "Gordon Cook",
+        "Charlotte Pawlyn",
+        "Kara-Louise Royle",
+        "Ethan Senior",
+        "Dax Everritt",
+        "Jenny Bird",
+        "Stella Bowcock",
+        "Bryony Dawkins",
+        "Mark Drayson",
+        "Sharon Gillson",
+        "Catherine Olivier",
+        "Kamaraj Karunanithi",
+        "Senthilkumar Durairaj",
+        "Kristian Bowles",
+        "Santosh Narat",
+        "Matthew Jenner",
+        "John Jones",
+        "Martin Kaiser",
+        "Bhuvan Kishore",
+        "David Meads",
+        "Neil Rabin",
+        "Roger Owen",
+        "Ruth de Tute",
+        "Christopher Parrish",
+        "Alan Chant",
+        "David A Cairns",
+        "Graham Jackson"
+      ],
+      "authors_struct": [
+        {
+          "family": "Cook",
+          "given": "Gordon"
+        },
+        {
+          "family": "Pawlyn",
+          "given": "Charlotte"
+        },
+        {
+          "family": "Royle",
+          "given": "Kara-Louise"
+        },
+        {
+          "family": "Senior",
+          "given": "Ethan"
+        },
+        {
+          "family": "Everritt",
+          "given": "Dax"
+        },
+        {
+          "family": "Bird",
+          "given": "Jenny"
+        },
+        {
+          "family": "Bowcock",
+          "given": "Stella"
+        },
+        {
+          "family": "Dawkins",
+          "given": "Bryony"
+        },
+        {
+          "family": "Drayson",
+          "given": "Mark"
+        },
+        {
+          "family": "Gillson",
+          "given": "Sharon"
+        },
+        {
+          "family": "Olivier",
+          "given": "Catherine"
+        },
+        {
+          "family": "Karunanithi",
+          "given": "Kamaraj"
+        },
+        {
+          "family": "Durairaj",
+          "given": "Senthilkumar"
+        },
+        {
+          "family": "Bowles",
+          "given": "Kristian"
+        },
+        {
+          "family": "Narat",
+          "given": "Santosh"
+        },
+        {
+          "family": "Jenner",
+          "given": "Matthew"
+        },
+        {
+          "family": "Jones",
+          "given": "John"
+        },
+        {
+          "family": "Kaiser",
+          "given": "Martin"
+        },
+        {
+          "family": "Kishore",
+          "given": "Bhuvan"
+        },
+        {
+          "family": "Meads",
+          "given": "David"
+        },
+        {
+          "family": "Rabin",
+          "given": "Neil"
+        },
+        {
+          "family": "Owen",
+          "given": "Roger"
+        },
+        {
+          "family": "de Tute",
+          "given": "Ruth"
+        },
+        {
+          "family": "Parrish",
+          "given": "Christopher"
+        },
+        {
+          "family": "Chant",
+          "given": "Alan"
+        },
+        {
+          "family": "Cairns",
+          "given": "David A"
+        },
+        {
+          "family": "Jackson",
+          "given": "Graham"
+        }
+      ],
+      "doi": "10.1016/s2352-3026(26)00276-0",
+      "pmid": "43132066",
+      "url": "https://doi.org/10.1016/s2352-3026(26)00276-0",
+      "page": "e896-e909",
+      "published": "2026-12",
+      "date": "2026-12",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Multicenter Study"
+      ],
+      "tldr": "In the UK open-label, randomised phase 3 UKMRA-Myeloma XIV (FiTNEss) trial, 535 intermediate-fit or frail patients with newly diagnosed multiple myeloma ineligible for ASCT (median age 77 years; 30% ECOG ≥2) were randomized 1:1 to IMWG Frailty Score-guided dose-adjusted IRd or standard reactive IRd. The primary endpoint, early treatment cessation (all trial therapy stopped within 60 days), occurred in 20% vs 23% (OR 0.83, 95% CI 0.54-1.25; P = 0.37) and did not meet the prespecified significance boundary. Grade 3-4 neutropenia and thrombocytopenia were comparable, serious AEs were 67% vs 68%, and there was no evidence of a survival detriment. Frailty-adjusted dosing cannot be recommended to reduce early discontinuation on this evidence, and the IMWG-FS remains prognostic but unvalidated as a predictive dosing biomarker.",
+      "tags": [
+        "Newly diagnosed multiple myeloma",
+        "IMWG Frailty Score",
+        "Frailty-adjusted dosing",
+        "IRd induction",
+        "Phase 3 RCT"
+      ],
+      "key_findings": [
+        "Early treatment cessation did not differ significantly: 20% (54/270) with frailty-adjusted dosing vs 23% (61/265) with standard dosing (OR 0.83, 95% CI 0.54-1.25; P = 0.37). Implication: IMWG-FS-guided upfront dose individualization cannot be justified on the basis of reduced early discontinuation, and the IMWG-FS is not yet validated as a predictive biomarker for dose selection.",
+        "Grade 3-4 neutropenia was 10% in both arms, thrombocytopenia was 9% (frailty-adjusted) vs 10% (standard), and anemia was higher with frailty-adjusted dosing (11% vs 7%). Implication: frailty-adjusted dosing does not clearly lower hematologic toxicity, and the anemia signal needs attention in frail patients (transfusion burden, quality of life) before the strategy is adopted.",
+        "Six deaths were attributed to AEs (five lung infections, one dyspnea) and three were treatment-related; four of the five infection-related deaths occurred in the frailty-adjusted arm. Implication: the absolute numbers are too small to attribute a treatment effect, but they support infection prophylaxis and close monitoring of frail patients receiving IRd.",
+        "Serious AEs were similar (67% standard vs 68% frailty-adjusted), and the authors report no evidence of a detrimental effect on survival. Subgroup differences were observed and are hypothesis-generating only. Implication: frailty-adjusted IRd appears safe and is a reasonable framework for future trials, but the subgroup signal must be tested prospectively in a powered study with IMWG-FS-stratified prespecified endpoints before changing practice.",
+        "Standard reactive IRd remains the default for intermediate-fit and frail patients on current evidence. Implication: clinicians should continue reactive dose modification for toxicity and reserve upfront frailty-based dose reduction for trial or research settings until predictive utility of the IMWG-FS is demonstrated."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Patient-reported outcomes in patients with newly diagnosed multiple myeloma receiving daratumumab plus bortezomib, lenalidomide, and dexamethasone (PERSEUS and CEPHEUS): a post-hoc analysis of two randomised, open-label, multicentre, phase 3 studies",
+      "authors": [
+        "Pieter Sonneveld",
+        "Christopher P Venner",
+        "Meletios A Dimopoulos",
+        "Mario Boccadoro",
+        "Paula Rodríguez-Otero",
+        "Joan Bladé",
+        "Philippe Moreau",
+        "Hang Quach",
+        "P Joy Ho",
+        "Meral Beksac",
+        "Cyrille Hulin",
+        "Elisabetta Antonioli",
+        "Xavier Leleu",
+        "Silvia Mangiacavalli",
+        "Aurore Perrot",
+        "Michele Cavo",
+        "Saad Z Usmani",
+        "Thierry Facon",
+        "Sonja Zweegman",
+        "Nizar J Bahlis",
+        "Marc Braunstein",
+        "Ludek Pour",
+        "Josep M Marti",
+        "Supratik Basu",
+        "Yael C Cohen",
+        "Morio Matsumoto",
+        "Kenshi Suzuki",
+        "Sebastian Grosicki",
+        "Jianping Wang",
+        "Emilie M J van Brummelen",
+        "Veronique Vanquickelberghe",
+        "Carla J de Boer",
+        "Eva G Katz",
+        "Marjorie Nobrega",
+        "Lorena Lopez-Masi",
+        "Fredrik Borgsten",
+        "Anna Sitthi-Amorn",
+        "Melissa Rowe",
+        "Robin L Carson",
+        "Vania Hungria"
+      ],
+      "authors_struct": [
+        {
+          "family": "Sonneveld",
+          "given": "Pieter"
+        },
+        {
+          "family": "Venner",
+          "given": "Christopher P"
+        },
+        {
+          "family": "Dimopoulos",
+          "given": "Meletios A"
+        },
+        {
+          "family": "Boccadoro",
+          "given": "Mario"
+        },
+        {
+          "family": "Rodríguez-Otero",
+          "given": "Paula"
+        },
+        {
+          "family": "Bladé",
+          "given": "Joan"
+        },
+        {
+          "family": "Moreau",
+          "given": "Philippe"
+        },
+        {
+          "family": "Quach",
+          "given": "Hang"
+        },
+        {
+          "family": "Ho",
+          "given": "P Joy"
+        },
+        {
+          "family": "Beksac",
+          "given": "Meral"
+        },
+        {
+          "family": "Hulin",
+          "given": "Cyrille"
+        },
+        {
+          "family": "Antonioli",
+          "given": "Elisabetta"
+        },
+        {
+          "family": "Leleu",
+          "given": "Xavier"
+        },
+        {
+          "family": "Mangiacavalli",
+          "given": "Silvia"
+        },
+        {
+          "family": "Perrot",
+          "given": "Aurore"
+        },
+        {
+          "family": "Cavo",
+          "given": "Michele"
+        },
+        {
+          "family": "Usmani",
+          "given": "Saad Z"
+        },
+        {
+          "family": "Facon",
+          "given": "Thierry"
+        },
+        {
+          "family": "Zweegman",
+          "given": "Sonja"
+        },
+        {
+          "family": "Bahlis",
+          "given": "Nizar J"
+        },
+        {
+          "family": "Braunstein",
+          "given": "Marc"
+        },
+        {
+          "family": "Pour",
+          "given": "Ludek"
+        },
+        {
+          "family": "Marti",
+          "given": "Josep M"
+        },
+        {
+          "family": "Basu",
+          "given": "Supratik"
+        },
+        {
+          "family": "Cohen",
+          "given": "Yael C"
+        },
+        {
+          "family": "Matsumoto",
+          "given": "Morio"
+        },
+        {
+          "family": "Suzuki",
+          "given": "Kenshi"
+        },
+        {
+          "family": "Grosicki",
+          "given": "Sebastian"
+        },
+        {
+          "family": "Wang",
+          "given": "Jianping"
+        },
+        {
+          "family": "van Brummelen",
+          "given": "Emilie M J"
+        },
+        {
+          "family": "Vanquickelberghe",
+          "given": "Veronique"
+        },
+        {
+          "family": "de Boer",
+          "given": "Carla J"
+        },
+        {
+          "family": "Katz",
+          "given": "Eva G"
+        },
+        {
+          "family": "Nobrega",
+          "given": "Marjorie"
+        },
+        {
+          "family": "Lopez-Masi",
+          "given": "Lorena"
+        },
+        {
+          "family": "Borgsten",
+          "given": "Fredrik"
+        },
+        {
+          "family": "Sitthi-Amorn",
+          "given": "Anna"
+        },
+        {
+          "family": "Rowe",
+          "given": "Melissa"
+        },
+        {
+          "family": "Carson",
+          "given": "Robin L"
+        },
+        {
+          "family": "Hungria",
+          "given": "Vania"
+        }
+      ],
+      "doi": "10.1016/s2352-3026(26)00254-1",
+      "pmid": "43132067",
+      "url": "https://doi.org/10.1016/s2352-3026(26)00254-1",
+      "page": "e910-e923",
+      "published": "2026-12",
+      "date": "2026-12",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Clinical Trial, Phase III",
+        "Randomized Controlled Trial"
+      ],
+      "tldr": "This post-hoc analysis of two phase 3 RCTs, PERSEUS (transplant-eligible, n=709) and CEPHEUS (transplant-ineligible, n=395), compared patient-reported HRQOL (EORTC QLQ-C30, QLQ-MY20, EQ-5D-5L) between DVRd and VRd in newly diagnosed multiple myeloma. Questionnaire compliance stayed above 75% and baseline scores were balanced. In PERSEUS, GHS improved after autologous HSCT in both arms and the gains were sustained through maintenance at cycle 34, with no significant between-arm difference (nominal p=0.30). The takeaway is that the PFS and MRD benefits of adding daratumumab come without a measurable quality-of-life cost, but HRQOL does not separate DVRd from VRd on its own.",
+      "tags": [
+        "Multiple myeloma",
+        "Daratumumab",
+        "Patient-reported outcomes",
+        "HRQOL",
+        "Post-hoc analysis"
+      ],
+      "key_findings": [
+        "In PERSEUS, GHS rose after autologous HSCT in both arms (cycle 5: +5.0 vs +5.1 points) and remained improved at cycle 34 (+7.0 vs +4.9 points; nominal p=0.30). Adding daratumumab did not reduce global health status during induction, transplant, or maintenance, so DVRd-DR can be offered to transplant-eligible patients without a QoL trade-off.",
+        "At cycle 34, EQ-5D-5L VAS improved by +9.4 points with DVRd-DR and +8.6 points with VRd-R. Both changes exceed the 7-point clinically meaningful threshold, so patients perceive meaningful gains in health state in both arms. The benefit is attributable to the myeloma regimen, not specifically to daratumumab, and should be framed that way in counselling.",
+        "All between-arm comparisons were nominal and post hoc, and none reached significance. HRQOL should be reported as reassurance on tolerability, not as an efficacy differentiator. It cannot by itself justify DVRd over VRd, and it should not be cited as evidence of a QoL advantage.",
+        "Questionnaire compliance exceeded 75% throughout and baseline scores were balanced in both trials, with median follow-up of 47.5 months (PERSEUS) and 58.7 months (CEPHEUS). This supports the use of PROs as a standard endpoint in future anti-CD38 quadruplet trials, particularly in older, frailer populations where treatment burden weighs more heavily in shared decision-making."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Recommendations on the use of tyrosine-kinase inhibitors and donor lymphocyte infusions following allogeneic haematopoietic cell transplantation for chronic myeloid leukaemia: an international consensus of best practice on behalf of the Chronic Malignancies Working Party of the EBMT",
+      "authors": [
+        "Hugues de Lavallade",
+        "Chris Armstrong",
+        "Nicola Polverelli",
+        "Mahmoud Aljurf",
+        "Jane F Apperley",
+        "Nicholas C P Cross",
+        "Joanna Drozd-Sokolowska",
+        "Fernando Barroso Duarte",
+        "Vaneuza Funke",
+        "Carmelo Gurnari",
+        "Nada Hamad",
+        "Juan Carlos Hernandez-Boluda",
+        "Elias Jabbour",
+        "Nicolaus Kröger",
+        "Franck E Nicolini",
+        "Chiara Elena",
+        "Eduardo Olavarria",
+        "Guillermo Ortí",
+        "Kavita Raj",
+        "Marie Robin",
+        "Simona Soverini",
+        "Yves Chalandon",
+        "Donal P McLornan"
+      ],
+      "authors_struct": [
+        {
+          "family": "de Lavallade",
+          "given": "Hugues"
+        },
+        {
+          "family": "Armstrong",
+          "given": "Chris"
+        },
+        {
+          "family": "Polverelli",
+          "given": "Nicola"
+        },
+        {
+          "family": "Aljurf",
+          "given": "Mahmoud"
+        },
+        {
+          "family": "Apperley",
+          "given": "Jane F"
+        },
+        {
+          "family": "Cross",
+          "given": "Nicholas C P"
+        },
+        {
+          "family": "Drozd-Sokolowska",
+          "given": "Joanna"
+        },
+        {
+          "family": "Duarte",
+          "given": "Fernando Barroso"
+        },
+        {
+          "family": "Funke",
+          "given": "Vaneuza"
+        },
+        {
+          "family": "Gurnari",
+          "given": "Carmelo"
+        },
+        {
+          "family": "Hamad",
+          "given": "Nada"
+        },
+        {
+          "family": "Hernandez-Boluda",
+          "given": "Juan Carlos"
+        },
+        {
+          "family": "Jabbour",
+          "given": "Elias"
+        },
+        {
+          "family": "Kröger",
+          "given": "Nicolaus"
+        },
+        {
+          "family": "Nicolini",
+          "given": "Franck E"
+        },
+        {
+          "family": "Elena",
+          "given": "Chiara"
+        },
+        {
+          "family": "Olavarria",
+          "given": "Eduardo"
+        },
+        {
+          "family": "Ortí",
+          "given": "Guillermo"
+        },
+        {
+          "family": "Raj",
+          "given": "Kavita"
+        },
+        {
+          "family": "Robin",
+          "given": "Marie"
+        },
+        {
+          "family": "Soverini",
+          "given": "Simona"
+        },
+        {
+          "family": "Chalandon",
+          "given": "Yves"
+        },
+        {
+          "family": "McLornan",
+          "given": "Donal P"
+        }
+      ],
+      "doi": "10.1016/s2352-3026(26)00132-8",
+      "pmid": "43132069",
+      "url": "https://doi.org/10.1016/s2352-3026(26)00132-8",
+      "page": "e935-e944",
+      "published": "2026-12",
+      "date": "2026-12",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement",
+        "Review"
+      ],
+      "tldr": "International EBMT Chronic Malignancies Working Party consensus (23 experts; meetings Feb and Nov 2024) harmonising post-alloHCT TKI and DLI use in chronic myeloid leukaemia (CML) across three domains: first chronic phase (CP1) TKI/DLI strategy, molecular monitoring, and prophylactic, pre-emptive or therapeutic use in blast phase (BP-CML), including TKI discontinuation timing. The document is a narrative expert consensus Review without a new prospective trial, so recommendations rest on the cited observational cohorts and RCT-level evidence where available. Main takeaway: post-transplant TKI and DLI decisions should be driven by standardised BCR::ABL1 IS monitoring and defined response milestones rather than centre-specific practice, with DLI reserved for molecular or haematological relapse and TKI used prophylactically or pre-emptively in high-risk patients.",
+      "tags": [
+        "CML allogeneic HCT",
+        "Donor lymphocyte infusion",
+        "Post-transplant TKI",
+        "BCR::ABL1 molecular monitoring",
+        "EBMT consensus"
+      ],
+      "key_findings": [
+        "**Consensus covers three domains: CP1 post-alloHCT TKI and DLI use, molecular monitoring, and BP-CML management.** The panel of 23 experts from the EBMT Chronic Malignancies Working Party provides the first international harmonisation framework for these decisions, replacing centre-specific practice. Clinicians should adopt the common algorithm for DLI and TKI timing rather than local protocols.",
+        "**Molecular monitoring with BCR::ABL1 international scale (IS) defines the decision points for DLI and TKI.** Serial IS quantification at defined intervals post-transplant determines whether a patient is in major molecular response (MMR), a loss of response, or molecular relapse, and the threshold for DLI or TKI intervention follows from that level. Practice implication: adopt standardised IS-based monitoring schedules in every transplanted CML patient so that intervention thresholds are applied consistently.",
+        "**Prophylactic and pre-emptive TKI use is recommended in patients at high risk of relapse, with DLI reserved for molecular or haematological relapse.** The consensus separates three indications: prophylactic TKI for high-risk patients from transplant, pre-emptive TKI for early molecular signals, and therapeutic DLI for confirmed relapse without a TKI response. Practice implication: define relapse-risk groups at transplant so that prophylaxis is targeted rather than universal.",
+        "**In BP-CML, TKI combined with DLI is endorsed as the therapeutic approach, and TKI should continue after transplant in those with a prior TKI-responsive disease.** The document specifies timing and rationale for the combined strategy in blast phase, where outcomes remain poor. Future trials should test standardised TKI-plus-DLI protocols in BP-CML against current heterogeneous practice.",
+        "**TKI discontinuation after alloHCT is a defined decision rather than a default, and the consensus specifies when stopping is reasonable.** Stopping timing depends on sustained deep molecular response and the absence of relapse risk factors. Practice implication: discontinuation criteria should be documented before a stop is considered, to avoid unplanned loss of molecular control."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Predictors of neurotoxicity and its effect on clinical outcomes after CD19 chimeric antigen receptor T-cell therapy for B-cell malignancies in Spain: a retrospective cohort study",
+      "authors": [
+        "José María Cabrera-Maqueda",
+        "Elianet Fonseca",
+        "Nuria Martínez-Cibrian",
+        "Carlos Serra Smith",
+        "Daniel Gómez-Costas",
+        "Marina Gomez-Llobell",
+        "Yolanda Fernández Bullido",
+        "Mi Kwon",
+        "Francisco José Hernández-Chamorro",
+        "Javier Ciriero-Macías",
+        "Alfredo Palomino García",
+        "Francisco José Hernández-Ramos",
+        "Javier Delgado-Serrano",
+        "Mónica Alañá García",
+        "Antonio Manuel González García",
+        "Lucía López Corral",
+        "Estefanía Pérez López",
+        "Gabriel Velilla Alonso",
+        "Daniel Pérez-Rangel",
+        "Sara García-Bellido Ruiz",
+        "Sara Gil-Perotín",
+        "Javier Cabello-Murgui",
+        "Aitana Balaguer-Roselló",
+        "Lorena Martín-Aguilar",
+        "Ana Carolina Caballero",
+        "Roser Velasco",
+        "Marta Peña",
+        "Tamara Castillo-Triviño",
+        "Maialen Arruti",
+        "Juan Luis Chico-García",
+        "Susana Sainz de la Maza",
+        "Pablo Cabezudo-García",
+        "Carola Lucía Díaz-Aizpún",
+        "Cristina Izquierdo",
+        "Anna Torrent",
+        "Purificación Cacabelos",
+        "Laura Bao Pérez",
+        "Inés González-Suárez",
+        "Judith Vázquez-Álvarez",
+        "María Inés Barceló Artigues",
+        "Margarita Massot Cladera",
+        "Jaime Gállego Pérez-Larraya",
+        "Miguel Canales",
+        "Estefanía García Molina",
+        "Ignacio Español Morales",
+        "Gabriel Torres Iglesias",
+        "María José Aguilar-Amat Prior",
+        "Marta Domínguez Gallego",
+        "Lucía Alba Alcántara",
+        "María Teresa Alba-Isasi",
+        "Víctor Guerra",
+        "Valentín Ortiz-Maldonado",
+        "Jesús Planagumà",
+        "Julio Delgado",
+        "Francesc Graus",
+        "Josep Dalmau",
+        "Eugenia Martínez-Hernández",
+        "Yolanda Blanco",
+        "Sara Llufriu",
+        "María Sepúlveda",
+        "Mar Guasp",
+        "Alberto Calvi",
+        "Thais Armangué",
+        "Lidia Sabater",
+        "Marianna Spatola",
+        "Blanca Albertí",
+        "Miquel Massons",
+        "Sofía Portela-Sánchez",
+        "Juan Luis Reguera Ortega",
+        "Miriam Ravelo León",
+        "Ana África Martín López",
+        "José María Sánchez-Pina",
+        "Adolfo Jesús Sáez Marín",
+        "Jaime Sanz",
+        "Ángela Vidal-Jordana",
+        "Javier Briones",
+        "Itziar Abad-Inchaurrondo",
+        "Alberto Mussetti",
+        "Carlota Jauregui-Larrañaga",
+        "Begoña Mendibil-Esquisabel",
+        "Íñigo Corral Corral",
+        "Annabelle Chinea",
+        "Pedro Jesús Serrano-Castro",
+        "Manuel Isidro Muñoz Pérez",
+        "Mercè Arén",
+        "Cristina Martínez Coego",
+        "Sara Sequeiros",
+        "Agustín Nieto-Vázquez",
+        "Cristina Pérez-Prol",
+        "Rocío Hernández Clares",
+        "Pilar Gómez Prieto",
+        "Beatriz de la Cruz Benito",
+        "Virginia Meca-Lallana",
+        "Clara Aguirre",
+        "Estefanía Pulido Martínez",
+        "Íñigo Esain González"
+      ],
+      "authors_struct": [
+        {
+          "family": "Cabrera-Maqueda",
+          "given": "José María"
+        },
+        {
+          "family": "Fonseca",
+          "given": "Elianet"
+        },
+        {
+          "family": "Martínez-Cibrian",
+          "given": "Nuria"
+        },
+        {
+          "family": "Smith",
+          "given": "Carlos Serra"
+        },
+        {
+          "family": "Gómez-Costas",
+          "given": "Daniel"
+        },
+        {
+          "family": "Gomez-Llobell",
+          "given": "Marina"
+        },
+        {
+          "family": "Bullido",
+          "given": "Yolanda Fernández"
+        },
+        {
+          "family": "Kwon",
+          "given": "Mi"
+        },
+        {
+          "family": "Hernández-Chamorro",
+          "given": "Francisco José"
+        },
+        {
+          "family": "Ciriero-Macías",
+          "given": "Javier"
+        },
+        {
+          "family": "García",
+          "given": "Alfredo Palomino"
+        },
+        {
+          "family": "Hernández-Ramos",
+          "given": "Francisco José"
+        },
+        {
+          "family": "Delgado-Serrano",
+          "given": "Javier"
+        },
+        {
+          "family": "García",
+          "given": "Mónica Alañá"
+        },
+        {
+          "family": "García",
+          "given": "Antonio Manuel González"
+        },
+        {
+          "family": "Corral",
+          "given": "Lucía López"
+        },
+        {
+          "family": "López",
+          "given": "Estefanía Pérez"
+        },
+        {
+          "family": "Alonso",
+          "given": "Gabriel Velilla"
+        },
+        {
+          "family": "Pérez-Rangel",
+          "given": "Daniel"
+        },
+        {
+          "family": "Ruiz",
+          "given": "Sara García-Bellido"
+        },
+        {
+          "family": "Gil-Perotín",
+          "given": "Sara"
+        },
+        {
+          "family": "Cabello-Murgui",
+          "given": "Javier"
+        },
+        {
+          "family": "Balaguer-Roselló",
+          "given": "Aitana"
+        },
+        {
+          "family": "Martín-Aguilar",
+          "given": "Lorena"
+        },
+        {
+          "family": "Caballero",
+          "given": "Ana Carolina"
+        },
+        {
+          "family": "Velasco",
+          "given": "Roser"
+        },
+        {
+          "family": "Peña",
+          "given": "Marta"
+        },
+        {
+          "family": "Castillo-Triviño",
+          "given": "Tamara"
+        },
+        {
+          "family": "Arruti",
+          "given": "Maialen"
+        },
+        {
+          "family": "Chico-García",
+          "given": "Juan Luis"
+        },
+        {
+          "family": "de la Maza",
+          "given": "Susana Sainz"
+        },
+        {
+          "family": "Cabezudo-García",
+          "given": "Pablo"
+        },
+        {
+          "family": "Díaz-Aizpún",
+          "given": "Carola Lucía"
+        },
+        {
+          "family": "Izquierdo",
+          "given": "Cristina"
+        },
+        {
+          "family": "Torrent",
+          "given": "Anna"
+        },
+        {
+          "family": "Cacabelos",
+          "given": "Purificación"
+        },
+        {
+          "family": "Pérez",
+          "given": "Laura Bao"
+        },
+        {
+          "family": "González-Suárez",
+          "given": "Inés"
+        },
+        {
+          "family": "Vázquez-Álvarez",
+          "given": "Judith"
+        },
+        {
+          "family": "Artigues",
+          "given": "María Inés Barceló"
+        },
+        {
+          "family": "Cladera",
+          "given": "Margarita Massot"
+        },
+        {
+          "family": "Pérez-Larraya",
+          "given": "Jaime Gállego"
+        },
+        {
+          "family": "Canales",
+          "given": "Miguel"
+        },
+        {
+          "family": "Molina",
+          "given": "Estefanía García"
+        },
+        {
+          "family": "Morales",
+          "given": "Ignacio Español"
+        },
+        {
+          "family": "Iglesias",
+          "given": "Gabriel Torres"
+        },
+        {
+          "family": "Prior",
+          "given": "María José Aguilar-Amat"
+        },
+        {
+          "family": "Gallego",
+          "given": "Marta Domínguez"
+        },
+        {
+          "family": "Alcántara",
+          "given": "Lucía Alba"
+        },
+        {
+          "family": "Alba-Isasi",
+          "given": "María Teresa"
+        },
+        {
+          "family": "Guerra",
+          "given": "Víctor"
+        },
+        {
+          "family": "Ortiz-Maldonado",
+          "given": "Valentín"
+        },
+        {
+          "family": "Planagumà",
+          "given": "Jesús"
+        },
+        {
+          "family": "Delgado",
+          "given": "Julio"
+        },
+        {
+          "family": "Graus",
+          "given": "Francesc"
+        },
+        {
+          "family": "Dalmau",
+          "given": "Josep"
+        },
+        {
+          "family": "Martínez-Hernández",
+          "given": "Eugenia"
+        },
+        {
+          "family": "Blanco",
+          "given": "Yolanda"
+        },
+        {
+          "family": "Llufriu",
+          "given": "Sara"
+        },
+        {
+          "family": "Sepúlveda",
+          "given": "María"
+        },
+        {
+          "family": "Guasp",
+          "given": "Mar"
+        },
+        {
+          "family": "Calvi",
+          "given": "Alberto"
+        },
+        {
+          "family": "Armangué",
+          "given": "Thais"
+        },
+        {
+          "family": "Sabater",
+          "given": "Lidia"
+        },
+        {
+          "family": "Spatola",
+          "given": "Marianna"
+        },
+        {
+          "family": "Albertí",
+          "given": "Blanca"
+        },
+        {
+          "family": "Massons",
+          "given": "Miquel"
+        },
+        {
+          "family": "Portela-Sánchez",
+          "given": "Sofía"
+        },
+        {
+          "family": "Reguera Ortega",
+          "given": "Juan Luis"
+        },
+        {
+          "family": "Ravelo León",
+          "given": "Miriam"
+        },
+        {
+          "family": "Martín López",
+          "given": "Ana África"
+        },
+        {
+          "family": "Sánchez-Pina",
+          "given": "José María"
+        },
+        {
+          "family": "Sáez Marín",
+          "given": "Adolfo Jesús"
+        },
+        {
+          "family": "Sanz",
+          "given": "Jaime"
+        },
+        {
+          "family": "Vidal-Jordana",
+          "given": "Ángela"
+        },
+        {
+          "family": "Briones",
+          "given": "Javier"
+        },
+        {
+          "family": "Abad-Inchaurrondo",
+          "given": "Itziar"
+        },
+        {
+          "family": "Mussetti",
+          "given": "Alberto"
+        },
+        {
+          "family": "Jauregui-Larrañaga",
+          "given": "Carlota"
+        },
+        {
+          "family": "Mendibil-Esquisabel",
+          "given": "Begoña"
+        },
+        {
+          "family": "Corral Corral",
+          "given": "Íñigo"
+        },
+        {
+          "family": "Chinea",
+          "given": "Annabelle"
+        },
+        {
+          "family": "Serrano-Castro",
+          "given": "Pedro Jesús"
+        },
+        {
+          "family": "Muñoz Pérez",
+          "given": "Manuel Isidro"
+        },
+        {
+          "family": "Arén",
+          "given": "Mercè"
+        },
+        {
+          "family": "Martínez Coego",
+          "given": "Cristina"
+        },
+        {
+          "family": "Sequeiros",
+          "given": "Sara"
+        },
+        {
+          "family": "Nieto-Vázquez",
+          "given": "Agustín"
+        },
+        {
+          "family": "Pérez-Prol",
+          "given": "Cristina"
+        },
+        {
+          "family": "Hernández Clares",
+          "given": "Rocío"
+        },
+        {
+          "family": "Gómez Prieto",
+          "given": "Pilar"
+        },
+        {
+          "family": "de la Cruz Benito",
+          "given": "Beatriz"
+        },
+        {
+          "family": "Meca-Lallana",
+          "given": "Virginia"
+        },
+        {
+          "family": "Aguirre",
+          "given": "Clara"
+        },
+        {
+          "family": "Pulido Martínez",
+          "given": "Estefanía"
+        },
+        {
+          "family": "Esain González",
+          "given": "Íñigo"
+        }
+      ],
+      "doi": "10.1016/s2352-3026(26)00256-5",
+      "pmid": "43132068",
+      "url": "https://doi.org/10.1016/s2352-3026(26)00256-5",
+      "page": "e924-e934",
+      "published": "2026-12",
+      "date": "2026-12",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "In this multicenter retrospective cohort of 600 adults with B-cell malignancies treated with CD19 CAR-T at 20 Spanish centers (2019-2024), ICANS occurred in 42% and severe ICANS (ASTCT grade 3-5) in 16%. Severe CRS compared with mild CRS and earlier CRS peak were the main predictors of severe ICANS, while two or more tocilizumab doses were associated with any ICANS (OR 2.19) but not severe ICANS. Severe CRS and severe ICANS were each independently associated with 90-day non-relapse mortality, and severe ICANS was linked to longer PFS (HR 0.54) without an OS difference. The main takeaway is that CRS grade and peak timing should trigger closer neurological monitoring in the early post-infusion period.",
+      "tags": [
+        "CD19 CAR-T",
+        "ICANS neurotoxicity",
+        "CRS severity",
+        "Non-relapse mortality",
+        "Real-world cohort"
+      ],
+      "key_findings": [
+        "Severe CRS (vs mild; OR 2.83, 95% CI 1.08-7.44) and earlier CRS progression (OR 1.16 per day, 95% CI 1.01-1.35) predicted severe ICANS. Implication: CRS grade and kinetics in the first days after infusion should define which patients receive intensified neurological surveillance.",
+        "Tocilizumab at two or more doses was associated with any ICANS (OR 2.19, 95% CI 1.14-4.22; P = 0.018) but not severe ICANS (OR 1.18, 95% CI 0.45-3.09; P = 0.744). Implication: this non-randomized association likely reflects confounding by CRS severity, and it does not support repeated tocilizumab as a presumed strategy to prevent severe neurotoxicity.",
+        "Severe CRS (OR 5.13, 95% CI 1.79-14.63) and severe ICANS (OR 4.35, 95% CI 1.23-15.33) were independently associated with 90-day non-relapse mortality. Implication: severe neurotoxicity is a marker of early treatment-related mortality and belongs in early risk stratification after CAR-T.",
+        "Severe ICANS was associated with longer PFS (HR 0.54, 95% CI 0.32-0.92) but not OS (HR 0.61, 95% CI 0.33-1.29) over a median follow-up of 10 months (IQR 5-23). Implication: this is a hypothesis-generating signal, vulnerable to immortal-time bias and confounding, and it should not change counseling until validated in prospective data.",
+        "The retrospective, chart-based design across 20 centers limits causal inference and leaves treatment and outcome ascertainment heterogeneous. Implication: the findings justify prospective evaluation of CRS-guided neurological monitoring protocols."
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Female haemophilia: beyond the male and carrier paradigm",
+      "authors": [
+        "Cedric Hermans",
+        "Maria Elisa Mancuso"
+      ],
+      "authors_struct": [
+        {
+          "family": "Hermans",
+          "given": "Cedric"
+        },
+        {
+          "family": "Mancuso",
+          "given": "Maria Elisa"
+        }
+      ],
+      "doi": "10.1016/s2352-3026(26)00305-4",
+      "pmid": "43132064",
+      "url": "https://doi.org/10.1016/s2352-3026(26)00305-4",
+      "page": "e881-e882",
+      "published": "2026-12",
+      "date": "2026-12",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Infection prevention and mitigation in patients receiving T-cell directed therapies for multiple myeloma",
+      "authors": [
+        "Meera Mohan",
+        "Ajai Chari",
+        "Niels W C J van de Donk"
+      ],
+      "authors_struct": [
+        {
+          "family": "Mohan",
+          "given": "Meera"
+        },
+        {
+          "family": "Chari",
+          "given": "Ajai"
+        },
+        {
+          "family": "van de Donk",
+          "given": "Niels W C J"
+        }
+      ],
+      "doi": "10.1016/s2352-3026(26)00194-8",
+      "pmid": "43132070",
+      "url": "https://doi.org/10.1016/s2352-3026(26)00194-8",
+      "page": "e945-e955",
+      "published": "2026-12",
+      "date": "2026-12",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "tldr": "This expert review addresses infection prevention in multiple myeloma (MM) patients receiving T-cell-redirecting therapies, namely bispecific antibodies and CAR T-cell therapy. These agents carry a higher risk of infection and infection-related mortality than other MM treatments, and their use is expanding. The authors give practice-based recommendations on three challenges: hypogammaglobulinaemia, antimicrobial prophylaxis, and vaccination. Because prospective data are not yet available, these recommendations rest on expert consensus and are intended to supplement institutional protocols until evidence matures.",
+      "tags": [
+        "Multiple myeloma",
+        "Bispecific antibodies",
+        "CAR T-cell therapy",
+        "Infection prophylaxis",
+        "Hypogammaglobulinaemia"
+      ],
+      "key_findings": [
+        "Bispecific antibodies and CAR T-cell therapy carry a higher risk of infection and infection-related mortality than other MM regimens. Implication: infection risk stratification and prophylaxis planning should be built into the treatment pathway before the first dose, not reactively after an event.",
+        "Hypogammaglobulinaemia is identified as a central management challenge in this population. Implication: baseline and serial immunoglobulin (IgG) levels should be measured, and the decision to start immunoglobulin replacement should be made as part of the overall infection-risk assessment.",
+        "Antimicrobial prophylaxis and vaccination strategies are addressed as best-practice recommendations, not as results of prospective trials. Implication: current choices in these areas rest on expert consensus and institutional experience, so local protocols should be documented and their outcomes audited.",
+        "The authors state that prospective data are still lacking and that these recommendations will need revision as evidence accumulates. Implication: prospective studies testing prophylaxis, IgG replacement thresholds, and vaccine timing in patients receiving T-cell-directed therapy are the priority for future trials."
+      ],
+      "has_abstract": true
+    }
+  ]
+}
