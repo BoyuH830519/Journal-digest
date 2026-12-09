@@ -115,7 +115,7 @@
       collections: collectionKey ? [collectionKey] : []
     };
     var pmid = str(a.pmid).trim();
-    if (/^\d+$/.test(pmid)) item.extra = 'PMID: ' + pmid;
+    if (/^\d+$/.test(pmid)) item.PMID = pmid;  // native journalArticle field (not a "PMID: n" line in extra)
     return item;
   }
 
