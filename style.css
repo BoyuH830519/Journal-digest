@@ -1,0 +1,221 @@
+/* Journal digest — mobile-first, light/dark, per-journal accents (from send_email.py PALETTE). */
+
+:root {
+  --bg: #ffffff;
+  --surface: #f6f8fa;
+  --text: #24292e;
+  --muted: #586069;
+  --border: #e1e4e8;
+  --link: #0366d6;
+  --alert-bg: #fff4e5;
+  --alert-text: #8a4b00;
+  --error: #b00020;
+  --accent: #0366d6;
+  --soft: #e1ecf4;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117;
+    --surface: #161b22;
+    --text: #e6edf3;
+    --muted: #9da7b3;
+    --border: #30363d;
+    --link: #58a6ff;
+    --alert-bg: #3d2a00;
+    --alert-text: #ffd58a;
+    --error: #ff7b72;
+  }
+}
+
+/* Per-journal accents keyed by journal key (class j-<key>). */
+.j-blood                       { --accent: #C8102E; --soft: #FCE8EB; }
+.j-lancet_hematology           { --accent: #005A9C; --soft: #E1ECF4; }
+.j-haematologica               { --accent: #7B2D26; --soft: #F4E8E6; }
+.j-leukemia                    { --accent: #1A237E; --soft: #E8EAF6; }
+.j-bone_marrow_transplantation { --accent: #00695C; --soft: #DDF1EE; }
+.j-nejm                        { --accent: #A6192E; --soft: #F8E5E8; }
+
+[hidden] { display: none !important; }
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  padding: 0 16px 48px;
+  padding-left: max(16px, env(safe-area-inset-left));
+  padding-right: max(16px, env(safe-area-inset-right));
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC",
+    "Microsoft JhengHei", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+a { color: var(--link); }
+
+/* Header */
+.top {
+  padding-top: max(12px, env(safe-area-inset-top));
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+.top-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.top h1 { margin: 0; font-size: 1.25rem; }
+.updated { margin: 4px 0 0; font-size: 0.85rem; color: var(--muted); }
+.updated.alert {
+  color: var(--alert-text);
+  background: var(--alert-bg);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+/* Buttons */
+.btn {
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 6px 12px;
+  min-height: 36px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+.btn:disabled { opacity: 0.6; cursor: default; }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-small { min-height: 28px; padding: 2px 8px; font-size: 0.8rem; }
+
+/* Banner */
+.banner {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 8px 0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: var(--alert-bg);
+  color: var(--alert-text);
+  font-size: 0.9rem;
+  word-break: break-word;
+}
+
+/* Settings */
+.settings {
+  margin: 12px 0;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.settings h2 { margin: 0 0 8px; font-size: 1.1rem; }
+.settings h3 { margin: 16px 0 4px; font-size: 0.95rem; }
+.settings-msg { margin: 0 0 8px; color: var(--alert-text); background: var(--alert-bg); padding: 6px 8px; border-radius: 4px; }
+.field { display: block; margin: 8px 0; }
+.field span { display: block; font-size: 0.85rem; color: var(--muted); margin-bottom: 2px; }
+.field input, #search {
+  width: 100%;
+  font: inherit;
+  font-size: 16px; /* prevents iOS zoom on focus */
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text);
+}
+.settings-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.key-status { margin: 8px 0 0; font-size: 0.9rem; word-break: break-word; }
+.diag {
+  margin: 0;
+  padding-left: 20px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.75rem;
+  color: var(--muted);
+  word-break: break-all;
+}
+
+/* Filters */
+.filters { margin: 12px 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+.chip.on { background: var(--accent); color: #fff; }
+.filter-row { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.toggle { font-size: 0.9rem; display: flex; align-items: center; gap: 6px; }
+
+/* Issues and cards */
+.issue { margin-top: 20px; }
+.issue-head { border-bottom: 3px solid var(--accent); padding-bottom: 4px; margin-bottom: 8px; }
+.issue-head h2 { margin: 0; font-size: 1.15rem; color: var(--accent); }
+.issue-sub { margin: 2px 0 0; color: var(--muted); font-size: 0.85rem; }
+
+.card {
+  padding: 12px 0 16px;
+  border-bottom: 1px solid var(--border);
+  word-break: break-word;
+}
+.card.kept .title a, .card.kept .title span { opacity: 0.75; }
+.title { margin: 0 0 4px; font-size: 1.02rem; line-height: 1.35; }
+.title a { color: var(--accent); text-decoration: none; }
+.authors { margin: 2px 0; color: var(--muted); font-size: 0.85rem; font-style: italic; }
+.meta { margin: 2px 0; color: var(--muted); font-size: 0.8rem; }
+.tags { margin: 6px 0; display: flex; flex-wrap: wrap; gap: 4px; }
+.tag {
+  font-size: 0.75rem;
+  padding: 1px 8px;
+  border-radius: 3px;
+  background: var(--soft);
+  color: var(--accent);
+}
+.tldr {
+  margin: 8px 0;
+  padding: 8px 12px;
+  background: var(--soft);
+  border-left: 3px solid var(--accent);
+  border-radius: 4px;
+}
+.tldr p { margin: 0; }
+.label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.5px; color: var(--accent); margin-bottom: 2px; }
+.findings .label { color: var(--muted); }
+.findings ul { margin: 0; padding-left: 20px; }
+.findings li { margin: 3px 0; }
+.nosummary { margin: 8px 0; color: var(--muted); font-style: italic; }
+.links { margin: 4px 0; font-size: 0.85rem; color: var(--muted); }
+.actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.status { margin: 0; font-size: 0.85rem; color: var(--muted); }
+.status.error { color: var(--error); }
+.empty { color: var(--muted); margin-top: 24px; }
+
+@media (prefers-color-scheme: dark) {
+  /* Light "soft" tints and dark accents do not read on a dark background:
+     keep the accent for borders/chips, use neutral surfaces for text areas. */
+  .tag { background: var(--surface); color: var(--text); border: 1px solid var(--accent); }
+  .tldr { background: var(--surface); }
+  .label, .title a, .issue-head h2 { color: var(--text); }
+  .title a { text-decoration: underline; text-decoration-color: var(--accent); }
+}
+
+@media (min-width: 600px) {
+  .filter-row { flex-direction: row; align-items: center; }
+  .filter-row #search { flex: 1; }
+}

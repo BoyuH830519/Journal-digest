@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self' https://api.zotero.org; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Journal digest">
+  <meta name="color-scheme" content="light dark">
+  <title>Journal digest</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="top-row">
+      <h1>Journal digest</h1>
+      <button type="button" id="settings-btn" class="btn">設定</button>
+    </div>
+    <p id="updated" class="updated">載入中…</p>
+  </header>
+
+  <div id="banner" class="banner" role="alert" hidden>
+    <span id="banner-text"></span>
+    <button type="button" id="banner-close" class="btn btn-small" aria-label="關閉">關閉</button>
+  </div>
+
+  <section id="settings" class="settings" hidden>
+    <h2>設定</h2>
+    <p id="settings-msg" class="settings-msg" hidden></p>
+    <label class="field">
+      <span>Zotero API 金鑰</span>
+      <input type="password" id="api-key" autocomplete="off" autocapitalize="off" spellcheck="false">
+    </label>
+    <label class="field" id="manual-uid-field" hidden>
+      <span>Zotero user ID（無法自動驗證時手動輸入）</span>
+      <input type="text" id="manual-uid" inputmode="numeric" autocomplete="off">
+    </label>
+    <div class="settings-actions">
+      <button type="button" id="save-key" class="btn btn-primary">驗證並儲存</button>
+      <button type="button" id="clear-key" class="btn">清除金鑰</button>
+      <button type="button" id="close-settings" class="btn">關閉</button>
+    </div>
+    <p id="key-status" class="key-status"></p>
+    <h3>最近 20 筆 API 請求</h3>
+    <ol id="diag" class="diag"></ol>
+  </section>
+
+  <nav class="filters" aria-label="篩選">
+    <div id="journal-chips" class="chips"></div>
+    <div class="filter-row">
+      <label class="toggle"><input type="checkbox" id="hide-kept"> 隱藏已存進Zotero</label>
+      <input type="search" id="search" placeholder="搜尋（標題、標籤、TL;DR）" autocomplete="off">
+    </div>
+  </nav>
+
+  <main id="issues" class="issues"></main>
+</body>
+</html>
