@@ -8,9 +8,9 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self' https://api.zotero.org; img-src 'self' data:; base-uri 'none'; form-action 'none'">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="Journal digest">
+  <meta name="apple-mobile-web-app-title" content="Journal Digest">
   <meta name="color-scheme" content="light dark">
-  <title>Journal digest</title>
+  <title>Journal Digest</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
@@ -19,8 +19,14 @@
   <header class="top">
     <div class="top-row">
       <div class="top-title">
-        <h1>Journal digest</h1>
-        <p id="updated" class="updated">載入中…</p>
+        <div class="top-title-text">
+          <h1>Journal Digest</h1>
+          <p id="updated" class="updated">載入中…</p>
+        </div>
+        <div id="toast" class="toast" role="status" hidden>
+          <span id="toast-text" class="toast-text"></span>
+          <button type="button" id="toast-undo" class="btn">復原</button>
+        </div>
       </div>
       <div class="top-buttons">
         <button type="button" id="filter-btn" class="btn" aria-expanded="false" aria-controls="filters">篩選</button>
@@ -69,11 +75,6 @@
     </div>
     <button type="button" id="close-filters" class="btn btn-primary">看文章</button>
   </nav>
-
-  <div id="toast" class="toast" role="status" hidden>
-    <span id="toast-text"></span>
-    <button type="button" id="toast-undo" class="btn btn-small">復原</button>
-  </div>
 
   <main id="cards" class="cards" tabindex="0"><div class="card card-empty"><p class="empty">載入中…</p></div></main>
   </div>

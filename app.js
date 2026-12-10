@@ -15,6 +15,7 @@
   'use strict';
 
   var API_BASE = 'https://api.zotero.org';
+  var API_TIMEOUT_MS = 30000;  // a Zotero request without an answer for this long counts as failed
   var KEPT_TAG = 'jd-kept';
   var STATE_TAG = 'jd-state';                       // the one note that lists the 已確認 articles
   var STATE_NOTE_TITLE = 'Journal digest 已確認清單';
@@ -209,8 +210,14 @@
     return t && hasOwn(index.title, t) ? index.title[t] : null;
   }
 
+  // Stored in place of an item key from the moment an item write is sent until its answer is
+  // seen: Zotero may hold the item although the page never learned its key (answer lost,
+  // 30 s limit, page closed). Never a real key: Zotero item keys are 8 upper-case characters.
+  var ITEM_UNKNOWN = 'unknown';
+
   /**
-   * Pending notes are stored as JSON {"<userId>": {"<articleId>": "<itemKey>"}}.
+   * Pending notes are stored as JSON {"<userId>": {"<articleId>": "<itemKey>"}}
+   * (ITEM_UNKNOWN in place of the item key: see above).
    * Returns the map for `userId` (invalid entries and the old flat format ignored).
    */
   function pendingNotesFor(raw, userId) {
@@ -410,6 +417,7 @@
     return out;
   }
 
+  /** The first author for the card, with ' et al.' when there are more. Zotero still gets every author. */
   function formatAuthors(article) {
     var list = (article.authors || []).map(str).filter(Boolean);
     if (!list.length && Array.isArray(article.authors_struct)) {
@@ -418,9 +426,39 @@
       }).filter(Boolean);
     }
     if (!list.length) return '';
-    var s = list.slice(0, 5).join(', ');
-    if (list.length > 5) s += ', et al. (' + list.length + ' authors)';
-    return s;
+    return list[0] + (list.length > 1 ? ' et al.' : '');
+  }
+
+  // NLM title abbreviations of the journals in journals.yaml, for the citation line on the card.
+  var JOURNAL_ABBR = {
+    nejm: 'N Engl J Med',
+    blood: 'Blood',
+    lancet_hematology: 'Lancet Haematol',
+    haematologica: 'Haematologica',
+    leukemia: 'Leukemia',
+    bone_marrow_transplantation: 'Bone Marrow Transplant'
+  };
+
+  /**
+   * Citation line for the card, e.g. 'Lancet Haematol 2026;13:e945-e955': journal, then
+   * year;volume:pages with whatever of the three is known. '' when none is known.
+   * A journal without an abbreviation here is shown by its full name.
+   * The year is the issue's own (issue.issue_year, from PubMed). Only an issue archived without
+   * it falls back to the year of the article's online date, which can be the year before.
+   */
+  function formatCitation(article, issue) {
+    var a = article || {};
+    var i = issue || {};
+    var m = /^\s*(\d{4})\s*$/.exec(str(i.issue_year)) || /^\s*(\d{4})/.exec(str(a.date || a.published));
+    var year = m ? m[1] : '';
+    var vol = str(i.volume).trim();
+    var page = str(a.page).trim();
+    if (!year && !vol && !page) return '';
+    var s = hasOwn(JOURNAL_ABBR, str(i.key)) ? JOURNAL_ABBR[str(i.key)] : str(i.journal || i.key).trim();
+    if (year) s += ' ' + year;
+    if (vol) s += (year ? ';' : ' ') + vol;
+    if (page) s += (year || vol ? ':' : ' ') + page;
+    return s.trim();
   }
 
   /** ISO timestamp -> 'YYYY-MM-DD HH:mm' in Asia/Taipei (UTC+8). */
@@ -456,11 +494,13 @@
     normalizeTitle: normalizeTitle,
     titleKey: titleKey,
     pendingNotesFor: pendingNotesFor,
+    ITEM_UNKNOWN: ITEM_UNKNOWN,
     updatePendingNotes: updatePendingNotes,
     articleId: articleId,
     buildKeptIndex: buildKeptIndex,
     findKept: findKept,
     formatAuthors: formatAuthors,
+    formatCitation: formatCitation,
     formatTaipei: formatTaipei
   };
 
@@ -562,12 +602,12 @@
     query: '',
     ready: false,     // first render done
     log: [],
-    cards: [],      // ctx = {id, article, issue, card, btn, doneBtn, status, pos}
+    cards: [],      // ctx = {id, article, issue, card, btn, doneBtn, status}
     cardsById: {}   // articleId -> ctx of the card currently in the DOM
   };
 
   // Per-article transient state, keyed by articleId(); survives re-renders.
-  var perArticle = {};   // id -> {noteKey, busy, msg, isError}
+  var perArticle = {};   // id -> {noteKey, unsure, busy, msg, isError}
   var sessionKept = {};  // id -> true (412 seen but the kept list has not caught up)
 
   // Pending-note item keys survive reloads and 清除金鑰: localStorage per Zotero user ID
@@ -585,14 +625,40 @@
       if (next) lsSet(LS_PENDING, next); else lsDel(LS_PENDING);
     }
     pa(id).noteKey = itemKey || null;
+    pa(id).unsure = false;
+  }
+
+  /** An item write for this article is about to be sent; its note is owed until markKept. */
+  function setNoteUnsure(id) {
+    var uid = currentUid();
+    if (uid) {
+      var next = updatePendingNotes(lsGet(LS_PENDING), uid, id, ITEM_UNKNOWN);
+      if (next) lsSet(LS_PENDING, next);
+    }
+    pa(id).unsure = true;
   }
 
   function pa(id) {
     if (!hasOwn(perArticle, id)) {
-      var saved = pendingNotesFor(lsGet(LS_PENDING), currentUid())[id];
-      perArticle[id] = { noteKey: saved || null, busy: false, msg: '', isError: false };
+      var saved = pendingNotesFor(lsGet(LS_PENDING), currentUid())[id] || null;
+      perArticle[id] = {
+        noteKey: saved === ITEM_UNKNOWN ? null : saved,
+        unsure: saved === ITEM_UNKNOWN,
+        busy: false, msg: '', isError: false
+      };
     }
     return perArticle[id];
+  }
+
+  /**
+   * The Zotero item that still needs this article's note, or null. Either the key kept by
+   * noteFailed, or - after an item write whose answer was never seen - the item the kept
+   * list now shows for the article.
+   */
+  function noteTarget(article, issue) {
+    var s = pa(articleId(article, issue));
+    if (s.noteKey) return s.noteKey;
+    return s.unsure ? (findKept(state.kept, article, issue) || null) : null;
   }
 
   function isKept(article, issue) {
@@ -601,11 +667,14 @@
 
   /**
    * For leaving out 已存進Zotero articles: a card still waiting for its note is not hidden,
-   * and neither is the article just brought back with 復原.
+   * and neither is the article just brought back with 復原. An article whose write is waiting
+   * or running in the background is left out too: its card went away when 存進Zotero was tapped,
+   * and it comes back only if the write fails.
    */
   function isKeptForFilter(article, issue) {
     var id = articleId(article, issue);
-    return isKept(article, issue) && !pa(id).noteKey && id !== state.restoredId;
+    if (pa(id).busy) return true;
+    return isKept(article, issue) && !noteTarget(article, issue) && id !== state.restoredId;
   }
 
   // 已確認 articles. `ids` is this device's view ({articleId: 'YYYYMMDD'}); `ops` are the changes
@@ -758,6 +827,13 @@
       if (ifVersion !== undefined && ifVersion !== null) headers['If-Unmodified-Since-Version'] = String(ifVersion);
       init.body = JSON.stringify(body);
     }
+    // The 存進Zotero writes run one after the other, so a request that never ends would hold up
+    // every later one: after API_TIMEOUT_MS it is given up and reported like a failed connection.
+    // A write that did reach Zotero is recognised on the next try by its write token (412).
+    var ctl = typeof AbortController === 'function' ? new AbortController() : null;
+    var timedOut = false;
+    var timer = ctl ? setTimeout(function () { timedOut = true; ctl.abort(); }, API_TIMEOUT_MS) : null;
+    if (ctl) init.signal = ctl.signal;
     return fetch(API_BASE + path, init).then(function (res) {
       logRequest(method, path, res.status);
       var wait = Math.max(headerSeconds(res, 'Retry-After'), headerSeconds(res, 'Backoff'));
@@ -767,8 +843,12 @@
         try { json = JSON.parse(text); } catch (e) { /* not JSON */ }
         return { status: res.status, ok: res.ok, text: text, json: json, wait: Math.ceil(wait) };
       });
+    }).then(function (r) {
+      if (timer) clearTimeout(timer);
+      return r;
     }, function () {
-      logRequest(method, path, '連線失敗');
+      if (timer) clearTimeout(timer);
+      logRequest(method, path, timedOut ? '逾時（' + (API_TIMEOUT_MS / 1000) + ' 秒）' : '連線失敗');
       throw new ApiError('network', 0, '');
     });
   }
@@ -996,8 +1076,8 @@
     var s = pa(ctx.id);
     ctx.status.textContent = s.msg;
     ctx.status.classList.toggle('error', s.isError);
-    if (s.noteKey) {  // the item is saved, only the note is missing
-      ctx.btn.textContent = '書目已存，筆記失敗，點此重試';
+    if (noteTarget(ctx.article, ctx.issue)) {  // the item is saved; its note failed (noteKey) or was never confirmed
+      ctx.btn.textContent = s.busy ? '儲存中…' : s.noteKey ? '書目已存，筆記失敗，點此重試' : '書目已存，點此確認筆記';
       ctx.btn.disabled = s.busy;
       ctx.card.classList.add('kept');
     } else if (isKept(ctx.article, ctx.issue)) {
@@ -1005,7 +1085,7 @@
       ctx.btn.disabled = true;
       ctx.card.classList.add('kept');
     } else {
-      ctx.btn.textContent = '存進Zotero';
+      ctx.btn.textContent = s.busy ? '儲存中…' : '存進Zotero';
       ctx.btn.disabled = s.busy;
       ctx.card.classList.remove('kept');
     }
@@ -1018,22 +1098,41 @@
   /* 已確認 flow                                                          */
   /* ------------------------------------------------------------------ */
 
+  // The notice sits in the header row, in place of the title (see .toast in style.css).
   var toastTimer = null;
-  var toastUndoId = null;
+  var toastUndoId = null;  // set while the notice offers 復原
+  var keepPending = 0;     // 存進Zotero writes waiting or running in the background
+  var keyChecking = false; // 驗證並儲存 is waiting for /keys/current: no 存進Zotero write starts meanwhile
 
   function hideToast() {
     if (toastTimer) clearTimeout(toastTimer);
     toastTimer = null;
     toastUndoId = null;
     $('toast').hidden = true;
+    $('toast').parentNode.classList.remove('noticing');
   }
 
-  function showToast(text, undoId) {
+  /**
+   * Show a notice. With undoId it carries 復原. ms: how long it stays (default 6000);
+   * 0 = until it is replaced. A notice without 復原 never replaces one that still offers it.
+   */
+  function showToast(text, undoId, ms) {
+    if (!undoId && toastUndoId) return;
     $('toast-text').textContent = text;
+    $('toast-undo').hidden = !undoId;
     $('toast').hidden = false;
-    toastUndoId = undoId;
+    $('toast').parentNode.classList.add('noticing');
+    toastUndoId = undoId || null;
     if (toastTimer) clearTimeout(toastTimer);
-    toastTimer = setTimeout(hideToast, 6000);
+    toastTimer = ms === 0 ? null : setTimeout(function () { hideToast(); saveNotice(); }, ms || 6000);
+  }
+
+  /** Notice for the background writes: 儲存中 while any is waiting or running, then doneText briefly. */
+  function saveNotice(doneText) {
+    if (toastUndoId) return;  // 復原 keeps its 6 s; the timer calls this again afterwards
+    if (keepPending > 0) showToast(keepPending > 1 ? '儲存中…（' + keepPending + ' 篇）' : '儲存中…', null, 0);
+    else if (doneText) showToast(doneText, null, 3000);
+    else hideToast();
   }
 
   function onUndo() {
@@ -1043,6 +1142,7 @@
     state.restoredId = id;  // shown again even if it is 已存進Zotero (see isKeptForFilter)
     markDone(id, false);
     render({ focusId: id });
+    saveNotice();
   }
 
   /** Take a card out of the list without re-rendering: the next card moves into its place. */
@@ -1053,7 +1153,6 @@
     delete state.cardsById[c.id];
     c.card.remove();
     if (!state.cards.length) { render(); return; }
-    state.cards.forEach(function (x, n) { x.pos.textContent = (n + 1) + ' / ' + state.cards.length; });
     // Show the card that took the removed one's place (the new last card when the last one
     // was removed). Set explicitly: browsers differ in where they leave the list after a removal.
     if (i !== -1) $('cards').scrollTop = state.cards[Math.min(i, state.cards.length - 1)].card.offsetTop;
@@ -1065,7 +1164,7 @@
     markDone(ctx.id, on);
     if (on && !state.showDone) {
       removeCard(ctx);
-      showToast('已確認，之後不再顯示', ctx.id);
+      showToast('已確認', ctx.id);
     } else {
       applyCardState(live(ctx));
     }
@@ -1185,26 +1284,76 @@
       }, function (err) { noteFailed(ctx, itemKey, err); });
   }
 
+  var keepQueue = Promise.resolve();  // the writes run one at a time, in the order tapped
+
+  /**
+   * 存進Zotero tapped: the next card comes up at once and the write is queued behind any
+   * earlier one. A write that does not end with the article saved brings the article back
+   * on screen with its message (keepSettled).
+   */
   function onKeep(ctx) {
-    var c = creds();
-    if (!c) {
+    if (!creds()) {
       openSettings('尚未設定 Zotero API 金鑰，請先在這裡設定。' + IPHONE_HINT);
+      return;
+    }
+    if (keyChecking) {  // the key may be replaced when the check answers (see keyLocked)
+      showToast('金鑰驗證中，請等驗證完成再按', null, 3000);
       return;
     }
     var s = pa(ctx.id);
     if (s.busy) return;
     s.busy = true;
+    s.msg = '';
+    s.isError = false;
+    if (state.restoredId === ctx.id) state.restoredId = '';  // saved now: hidden like any other
+    keepPending++;
+    advanceFrom(ctx);
+    saveNotice();
+    keepQueue = keepQueue
+      .then(function () { return runKeep(ctx); })
+      .catch(function (err) { failCard(ctx, err); })
+      .then(function () {
+        keepPending--;
+        keepSettled(ctx);
+      });
+  }
+
+  /** Bring up the card after this one. */
+  function advanceFrom(ctx) {
+    var c = live(ctx);
+    if (!state.showDone) { removeCard(c); return; }
+    applyCardState(c);  // 顯示已確認與已存進Zotero is on: the card stays in the list (儲存中…)
+    var i = state.cards.indexOf(c);
+    if (i !== -1 && i + 1 < state.cards.length) $('cards').scrollTop = state.cards[i + 1].card.offsetTop;
+  }
+
+  /** A queued write has ended, one way or the other. */
+  function keepSettled(ctx) {
+    var s = pa(ctx.id);
+    s.busy = false;
+    if (isKept(ctx.article, ctx.issue) && !noteTarget(ctx.article, ctx.issue) && !s.isError) {
+      saveNotice('已存進 Zotero');
+      return;
+    }
+    render({ focusId: ctx.id });  // not saved, or saved without its note: back on screen to retry
+    saveNotice();
+  }
+
+  /** The write itself. Every path ends in markKept, failCard, noteFailed or itemGone. */
+  function runKeep(ctx) {
+    var c = creds();
+    if (!c) throw new Error('尚未設定 Zotero API 金鑰');  // the key was cleared while this waited
+    var s = pa(ctx.id);
 
     if (s.noteKey) {  // retry only the note (children check first: an earlier try may have landed)
       setStatus(ctx, '重試筆記中…', false);
-      ensureNote(ctx, s.noteKey);
-      return;
+      return ensureNote(ctx, s.noteKey);
     }
 
     var tokKey = 'jd.wt.' + ctx.id;
     setStatus(ctx, '確認 Zotero 中是否已有此篇…', false);
 
-    refreshKept()
+    return refreshKept()
       .then(function () {
         var already = findKept(state.kept, ctx.article, ctx.issue);
         if (already) {  // e.g. an earlier response was lost after Zotero stored the item
@@ -1214,6 +1363,7 @@
         setStatus(ctx, '寫入 Zotero 中…', false);
         return ensureCollection().then(function (collKey) {
           var item = buildItem(ctx.article, ctx.issue, collKey);
+          if (buildNoteHtml(ctx.article)) setNoteUnsure(ctx.id);  // until markKept or noteFailed
           return api('POST', '/users/' + encodeURIComponent(c.uid) + '/items', [item], tokenFor(tokKey))
             .then(function (r) {
               if (r.status === 412) {
@@ -1229,9 +1379,11 @@
                   return null;
                 });
               }
+              if (r.status >= 400 && r.status < 500) setPendingNote(ctx.id, null);  // refused: nothing stored
               requireOk(r);
               var pr = parseWriteResponse(r.json || r.text);
               if (!pr.ok) {
+                setPendingNote(ctx.id, null);  // refused: nothing stored
                 lsDel(LS_COLL);  // a stale cached collection is the usual per-object failure
                 ssDel(tokKey);
                 throw new ApiError('object', pr.code, pr.message);
@@ -1291,7 +1443,18 @@
     return ok ? '' : '此瀏覽器無法保存設定（只在本次開啟有效）。' + IPHONE_HINT;
   }
 
+  /**
+   * The key stays as it is while 存進Zotero writes are waiting or running: changing or clearing
+   * it then would leave an item in Zotero without its note, and the article off the list.
+   */
+  function keyLocked() {
+    if (keepPending <= 0) return false;
+    renderKeyStatus('還有 ' + keepPending + ' 篇正在存進 Zotero，請等存完再更換或清除金鑰');
+    return true;
+  }
+
   function onSaveKey() {
+    if (keyLocked()) return;
     var key = $('api-key').value.trim();
     var manualUid = $('manual-uid').value.trim();
     if (!key) { renderKeyStatus('請先輸入金鑰'); return; }
@@ -1308,7 +1471,9 @@
       return;
     }
 
+    keyChecking = true;
     api('GET', '/keys/current', undefined, null, key).then(function (r) {
+      keyChecking = false;  // answered: the key is applied (or not) below, before any tap can run
       if (!r.ok) throw new ApiError('http', r.status, r.text);
       var j = r.json || {};
       var user = (j.access && j.access.user) || {};
@@ -1321,6 +1486,7 @@
         renderKeyStatus('金鑰缺少權限：' + missing.join('、') + '。請在 zotero.org/settings/keys 修改後再試');
         return;
       }
+      if (keyLocked()) return;
       var warn = saveCredentials(key, j.userID);
       renderKeyStatus('已驗證：' + str(j.username) + (warn ? '。' + warn : ''));
       $('manual-uid-field').hidden = true;
@@ -1333,10 +1499,11 @@
       } else {
         renderKeyStatus(errorMessage(err));
       }
-    }).then(function () { btn.disabled = false; });
+    }).then(function () { btn.disabled = false; keyChecking = false; });
   }
 
   function onClearKey() {
+    if (keyLocked()) return;
     lsDel(LS_KEY);
     lsDel(LS_UID);
     lsDel(LS_COLL);
@@ -1437,49 +1604,50 @@
     $('filter-btn').textContent = active ? '篩選（' + active + '）' : '篩選';
   }
 
-  /** One full-height card: head (journal, type, position), scrolling body, fixed action bar. */
-  function renderCard(article, issue, index, total) {
+  /**
+   * One full-height card: the journal band, a scrolling body (article type, title, one fact
+   * per line, summary) and the fixed action bar.
+   */
+  function renderCard(article, issue) {
     var card = el('article', 'card ' + journalClass(issue.key));
     var box = el('div', 'card-box');
     card.appendChild(box);
 
     var head = el('div', 'card-head');
-    head.appendChild(el('span', 'card-journal', issue.journal || issue.key));  // long names are cut with …
-    head.appendChild(el('span', 'card-issue', str(issue.volume) + '(' + str(issue.issue) + ')'));
-    head.appendChild(el('span', 'type-badge', articleType(article)));
-    var pos = el('span', 'card-pos', (index + 1) + ' / ' + total);
-    head.appendChild(pos);
+    head.appendChild(el('span', 'card-journal', issue.journal || issue.key));
     box.appendChild(head);
 
     var body = el('div', 'card-body');
     box.appendChild(body);
+
+    body.appendChild(el('p', 'kicker', articleType(article)));
 
     var h = el('h2', 'title');
     var href = doiUrl(article.doi);
     h.appendChild(href ? safeLink(href, article.title) : el('span', null, article.title));
     body.appendChild(h);
 
+    var by = el('div', 'byline');
     var authors = formatAuthors(article);
-    body.appendChild(el('p', 'authors', authors || '(authors unavailable)'));
-
-    var meta = [];
-    if (article.page) meta.push('p. ' + str(article.page));
-    if (article.date || article.published) meta.push(str(article.date || article.published));
-    if (article.toc_section) meta.push(str(article.toc_section));
-    var metaP = el('p', 'meta', meta.join(' · '));
+    var authorP = el('p', 'author');
+    if (authors) {
+      authorP.appendChild(el('span', 'k', 'Author: '));
+      authorP.appendChild(document.createTextNode(authors));
+    } else {
+      authorP.textContent = '(authors unavailable)';
+    }
+    by.appendChild(authorP);
+    var when = str(article.date || article.published).trim();
+    if (when) by.appendChild(el('p', 'published', 'Published ' + when));
+    var cite = formatCitation(article, issue);
+    if (cite) by.appendChild(el('p', 'cite', cite));
     var purl = pmidUrl(article.pmid);
     if (purl || article.pmid) {
-      metaP.appendChild(document.createTextNode((meta.length ? ' · ' : '') + 'PMID '));
-      metaP.appendChild(purl ? safeLink(purl, str(article.pmid).trim()) : document.createTextNode(str(article.pmid)));
+      var pmidP = el('p', 'pmid', 'PMID ');
+      pmidP.appendChild(purl ? safeLink(purl, str(article.pmid).trim()) : document.createTextNode(str(article.pmid)));
+      by.appendChild(pmidP);
     }
-    body.appendChild(metaP);
-
-    var tags = (article.tags || []).map(str).filter(Boolean);
-    if (tags.length) {
-      var tagBox = el('div', 'tags');
-      tags.forEach(function (t) { tagBox.appendChild(el('span', 'tag', t)); });
-      body.appendChild(tagBox);
-    }
+    body.appendChild(by);
 
     var tldr = str(article.tldr).trim();
     if (tldr) {
@@ -1517,7 +1685,7 @@
 
     var ctx = {
       id: articleId(article, issue), article: article, issue: issue,
-      card: card, btn: btn, doneBtn: doneBtn, status: status, pos: pos
+      card: card, btn: btn, doneBtn: doneBtn, status: status
     };
     btn.addEventListener('click', function () { onKeep(ctx); });
     doneBtn.addEventListener('click', function () { onDone(ctx); });
@@ -1564,7 +1732,7 @@
         : state.showDone ? '沒有文章'
         : '目前沒有待處理的文章。要回頭看已確認或已存進Zotero的文章，請到「篩選」勾選顯示。'));
     } else {
-      flat.forEach(function (x, i) { box.appendChild(renderCard(x.article, x.issue, i, flat.length)); });
+      flat.forEach(function (x) { box.appendChild(renderCard(x.article, x.issue)); });
     }
     var target = null;
     for (var k = 0; k < anchors.length && !target; k++) target = state.cardsById[anchors[k]] || null;

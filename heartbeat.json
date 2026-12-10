@@ -1,8 +1,6 @@
 {
-  "run_at": "2026-12-10T19:24:16+08:00",
-  "new_keys": [
-    "nejm"
-  ],
+  "run_at": "2026-12-10T19:56:46+08:00",
+  "new_keys": [],
   "status": "OK",
-  "detail": "archived 1 issue(s); data.json lists 7 issue(s)"
+  "detail": "archived 0 issue(s); data.json lists 7 issue(s)"
 }

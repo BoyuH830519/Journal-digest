@@ -68,14 +68,18 @@ a { color: var(--link); }
 /* Header */
 .top {
   flex: none;
-  padding-top: max(8px, env(safe-area-inset-top));
-  padding-bottom: 6px;
+  padding-top: 8px;
+  /* Under the iPhone status bar (home-screen app) the system blurs a strip that reaches
+     below the safe area: start the header about 40% further down than the inset. */
+  padding-top: max(8px, calc(env(safe-area-inset-top, 0px) * 1.42));
+  padding-bottom: 8px;
   border-bottom: 1px solid var(--border);
 }
-.top-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-.top-title { min-width: 0; }
+.top-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; }
+.top-title { position: relative; flex: 1 1 auto; min-width: 0; }
+.top-title.noticing .top-title-text { visibility: hidden; }
 .top-buttons { flex: none; display: flex; gap: 8px; }
-.top h1 { margin: 0; font-size: 1.05rem; line-height: 1.25; }
+.top h1 { margin: 0; font-size: 1.3rem; font-weight: 700; line-height: 1.25; }
 .updated { margin: 0; font-size: 0.72rem; color: var(--muted); }
 .updated.alert {
   color: var(--alert-text);
@@ -117,7 +121,7 @@ a { color: var(--link); }
   word-break: break-word;
 }
 
-/* Stage: the card list, with the settings / filter panels and the toast laid over it. */
+/* Stage: the card list, with the settings / filter panels laid over it. */
 .stage { position: relative; flex: 1 1 auto; min-height: 0; }
 .panel {
   position: absolute;
@@ -132,24 +136,22 @@ a { color: var(--link); }
   padding: 12px 2px;
   padding-bottom: max(16px, env(safe-area-inset-bottom));
 }
+/* Notice (已確認 + 復原, 儲存中, 已存進 Zotero): shown in the header row in place of the title,
+   so it never covers a card and nothing moves when it comes and goes. */
 .toast {
   position: absolute;
-  top: 12px;
-  left: 8px;
-  right: 8px;
-  z-index: 4;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  padding: 8px 12px;
-  border-radius: 8px;
-  background: var(--text);
-  color: var(--bg);
-  font-size: 0.9rem;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  gap: 10px;
+  font-size: 1rem;
+  font-weight: 600;
 }
-.toast .btn { background: transparent; color: inherit; border-color: currentColor; }
+.toast-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.toast .btn { flex: none; }
 
 /* Settings */
 .settings h2, .filters h2 { margin: 0 0 8px; font-size: 1.1rem; }
@@ -222,63 +224,43 @@ a { color: var(--link); }
   display: flex;
   flex-direction: column;
   border: 1px solid var(--border);
-  border-top: 4px solid var(--accent);
   border-radius: 12px;
   background: var(--bg);
   overflow: hidden;
 }
-.card-head {
-  flex: none;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 12px;
-  border-bottom: 1px solid var(--border);
-  font-size: 0.8rem;
-  color: var(--muted);
-}
-.card-journal {
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  font-weight: 600;
-  color: var(--accent);
-}
-.card-issue { flex: none; font-weight: 600; color: var(--accent); margin-left: -4px; }
-.type-badge {
-  flex: none;
-  padding: 1px 8px;
-  border-radius: 999px;
-  border: 1px solid var(--border);
-  background: var(--surface);
-  color: var(--text);
-  font-size: 0.75rem;
-  white-space: nowrap;
-}
-.card-pos { flex: none; margin-left: auto; font-variant-numeric: tabular-nums; }
+/* Journal name: a band in the journal's colour, white bold text, full name (wraps if long). */
+.card-head { flex: none; padding: 7px 14px; background: var(--accent); }
+.card-journal { display: block; color: #fff; font-size: 1.1rem; font-weight: 700; line-height: 1.25; }
 .card-body {
   flex: 1 1 auto;
   min-height: 0;
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
-  padding: 8px 12px 10px;
+  padding: 8px 14px 10px;
+}
+.kicker {
+  margin: 0 0 4px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--accent);
 }
 .card-empty { display: flex; align-items: center; justify-content: center; padding: 24px; text-align: center; }
 .card.kept .title a, .card.kept .title span,
 .card.done .title a, .card.done .title span { opacity: 0.75; }
-.title { margin: 0 0 4px; font-size: 1.02rem; line-height: 1.35; }
-.title a { color: var(--accent); text-decoration: none; }
-.authors { margin: 2px 0; color: var(--muted); font-size: 0.85rem; font-style: italic; }
-.meta { margin: 2px 0; color: var(--muted); font-size: 0.8rem; }
-.tags { margin: 4px 0; display: flex; flex-wrap: wrap; gap: 3px; }
-.tag {
-  font-size: 0.7rem;
-  padding: 0 6px;
-  border-radius: 3px;
-  background: var(--soft);
-  color: var(--accent);
+.title {
+  margin: 0 0 8px;
+  font-family: ui-serif, "New York", Georgia, "Times New Roman", serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.2;
 }
+.title a, .title span { color: var(--text); text-decoration: none; }
+/* One fact per line under the title: first author, date, citation, PMID. */
+.byline { margin: 0 0 8px; font-size: 0.85rem; line-height: 1.4; color: var(--muted); }
+.byline p { margin: 0; }
+.byline .k, .byline .published, .byline .cite { font-weight: 600; color: var(--text); }
 .tldr {
   margin: 6px 0;
   padding: 6px 10px;
@@ -286,13 +268,13 @@ a { color: var(--link); }
   border-left: 3px solid var(--accent);
   border-radius: 4px;
 }
-.tldr p { margin: 0; font-size: 15px; line-height: 1.55; }
+.tldr p { margin: 0; font-size: 16px; line-height: 1.65; }
 .label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.5px; color: var(--accent); margin-bottom: 2px; }
 .findings { margin-top: 4px; }
 .findings .label { color: var(--muted); }
 .findings summary { cursor: pointer; padding: 10px 0; font-size: 0.85rem; }
 .findings ul { margin: 0; padding-left: 20px; }
-.findings li { margin: 6px 0; line-height: 1.6; }
+.findings li { margin: 6px 0; line-height: 1.65; }
 .nosummary { margin: 8px 0; color: var(--muted); font-style: italic; }
 .actions {
   flex: none;
@@ -311,9 +293,8 @@ a { color: var(--link); }
 @media (prefers-color-scheme: dark) {
   /* Light "soft" tints and dark accents do not read on a dark background:
      keep the accent for borders/chips, use neutral surfaces for text areas. */
-  .tag { background: var(--surface); color: var(--text); border: 1px solid var(--accent); }
   .tldr { background: var(--surface); }
-  .label, .title a, .card-journal, .card-issue { color: var(--text); }
+  .label, .kicker { color: var(--text); }
   .title a { text-decoration: underline; text-decoration-color: var(--accent); }
 }
 
