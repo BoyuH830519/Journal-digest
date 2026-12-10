@@ -1533,6 +1533,7 @@
     if (hbError || !hb) {
       u.textContent = '無法讀取更新狀態（heartbeat.json）';
       u.classList.add('alert');
+      showBanner(u.textContent);  // the line itself is in the settings panel
       return;
     }
     var text = '最後更新 ' + formatTaipei(hb.run_at);
@@ -1548,6 +1549,7 @@
     }
     u.textContent = text;
     u.classList.toggle('alert', alert);
+    if (alert) showBanner(text);
   }
 
   /** filterArticles options for the current filters; withTypes=false ignores the type chips (for their counts). */

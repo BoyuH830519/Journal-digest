@@ -70,17 +70,19 @@ a { color: var(--link); }
   flex: none;
   padding-top: 8px;
   /* Under the iPhone status bar (home-screen app) the system blurs a strip that reaches
-     below the safe area: start the header about 40% further down than the inset. */
-  padding-top: max(8px, calc(env(safe-area-inset-top, 0px) * 1.42));
-  padding-bottom: 8px;
+     below the safe area. The header row starts well below the inset, and the title and the
+     buttons sit on the row's bottom edge, right above the divider, to stay clear of it. */
+  padding-top: max(8px, calc(env(safe-area-inset-top, 0px) * 1.42 + 6px));
+  padding-bottom: 2px;
   border-bottom: 1px solid var(--border);
 }
-.top-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; }
-.top-title { position: relative; flex: 1 1 auto; min-width: 0; }
+.top-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; min-height: 44px; }
+.top-title { position: relative; flex: 1 1 auto; min-width: 0; align-self: stretch; display: flex; align-items: flex-end; }
 .top-title.noticing .top-title-text { visibility: hidden; }
 .top-buttons { flex: none; display: flex; gap: 8px; }
 .top h1 { margin: 0; font-size: 1.3rem; font-weight: 700; line-height: 1.25; }
-.updated { margin: 0; font-size: 0.72rem; color: var(--muted); }
+/* 最後更新: a line in the settings panel (a stale or failed run is also shown as a banner). */
+.updated { margin: 8px 0 0; font-size: 0.9rem; color: var(--muted); }
 .updated.alert {
   color: var(--alert-text);
   background: var(--alert-bg);
@@ -140,10 +142,10 @@ a { color: var(--link); }
    so it never covers a card and nothing moves when it comes and goes. */
 .toast {
   position: absolute;
-  top: 0;
   right: 0;
   bottom: 0;
   left: 0;
+  height: 36px;  /* the lower part of the row, like the title */
   display: flex;
   align-items: center;
   gap: 10px;
@@ -295,7 +297,6 @@ a { color: var(--link); }
      keep the accent for borders/chips, use neutral surfaces for text areas. */
   .tldr { background: var(--surface); }
   .label, .kicker { color: var(--text); }
-  .title a { text-decoration: underline; text-decoration-color: var(--accent); }
 }
 
 @media (min-width: 600px) {
