@@ -122,6 +122,7 @@ a { color: var(--link); }
   font-size: 0.9rem;
   word-break: break-word;
 }
+.banner .btn { flex: none; }  /* a long message wraps; the 關閉 button keeps its width */
 
 /* Stage: the card list, with the settings / filter panels laid over it. */
 .stage { position: relative; flex: 1 1 auto; min-height: 0; }

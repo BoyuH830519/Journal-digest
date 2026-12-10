@@ -16,6 +16,7 @@
 
   var API_BASE = 'https://api.zotero.org';
   var API_TIMEOUT_MS = 30000;  // a Zotero request without an answer for this long counts as failed
+  var KEPT_RECHECK_MS = 4000;  // a 412 for an item the kept list does not show: look again after this long
   var KEPT_TAG = 'jd-kept';
   var STATE_TAG = 'jd-state';                       // the one note that lists the 已確認 articles
   var STATE_NOTE_TITLE = 'Journal digest 已確認清單';
@@ -608,7 +609,7 @@
 
   // Per-article transient state, keyed by articleId(); survives re-renders.
   var perArticle = {};   // id -> {noteKey, unsure, busy, msg, isError}
-  var sessionKept = {};  // id -> true (412 seen but the kept list has not caught up)
+  var sessionKept = {};  // id -> true (saved in this session; the kept list may not have caught up)
 
   // Pending-note item keys survive reloads and 清除金鑰: localStorage per Zotero user ID
   // (memory fallback via lsGet/lsSet). Only the current user's entries are used.
@@ -1339,7 +1340,37 @@
     saveNotice();
   }
 
-  /** The write itself. Every path ends in markKept, failCard, noteFailed or itemGone. */
+  /**
+   * The item write was answered 412: an earlier request with this write token created the item
+   * (Zotero stores a token only after a SUCCESSFUL write). When the kept list shows the item,
+   * only its note is checked. When the list does not show it - not at once and not
+   * KEPT_RECHECK_MS later - the item is most likely gone again (deleted in Zotero), so the
+   * article is NOT counted as saved: the token is dropped and the article comes back with a
+   * message. The next tap reads the kept list first, so an item that only showed up late is
+   * found there and not written twice; otherwise it is written anew with a new token.
+   * The note stays owed (setNoteUnsure) in case the item does show up later.
+   */
+  function afterTokenSeen(ctx, tokKey, recheck) {
+    return refreshKept().then(function () {
+      var existing = findKept(state.kept, ctx.article, ctx.issue);
+      if (existing) {
+        setStatus(ctx, '書目已存，確認筆記中…', false);
+        return ensureNote(ctx, existing);
+      }
+      if (recheck) {
+        return new Promise(function (resolve) { setTimeout(resolve, KEPT_RECHECK_MS); })
+          .then(function () { return afterTokenSeen(ctx, tokKey, false); });
+      }
+      ssDel(tokKey);
+      var msg = '這筆書目先前送出過，但 Zotero 裡找不到（可能已在 Zotero 刪除），尚未存入。再按一次「存進Zotero」會重新寫入。';
+      pa(ctx.id).busy = false;
+      setStatus(ctx, msg, true);
+      showBanner(msg);
+      return null;
+    });
+  }
+
+  /** The write itself. Every path ends in markKept, failCard, noteFailed, itemGone or afterTokenSeen. */
   function runKeep(ctx) {
     var c = creds();
     if (!c) throw new Error('尚未設定 Zotero API 金鑰');  // the key was cleared while this waited
@@ -1366,19 +1397,7 @@
           if (buildNoteHtml(ctx.article)) setNoteUnsure(ctx.id);  // until markKept or noteFailed
           return api('POST', '/users/' + encodeURIComponent(c.uid) + '/items', [item], tokenFor(tokKey))
             .then(function (r) {
-              if (r.status === 412) {
-                // Zotero stores a write token only after a SUCCESSFUL write, so an earlier
-                // request with this token created the item. Never mint a new token here.
-                return refreshKept().then(function () {
-                  var existing = findKept(state.kept, ctx.article, ctx.issue);
-                  if (existing) {
-                    setStatus(ctx, '書目已存，確認筆記中…', false);
-                    return ensureNote(ctx, existing);
-                  }
-                  markKept(ctx, '已寫入 Zotero（先前的請求已成功，清單尚未更新）');
-                  return null;
-                });
-              }
+              if (r.status === 412) return afterTokenSeen(ctx, tokKey, true);
               if (r.status >= 400 && r.status < 500) setPendingNote(ctx.id, null);  // refused: nothing stored
               requireOk(r);
               var pr = parseWriteResponse(r.json || r.text);
