@@ -128,19 +128,20 @@
         "Multicenter Study",
         "Observational Study"
       ],
-      "tldr": "This multicenter study, nested within the LEA cohort, compared 86 pregnancies after HSCT in childhood or adolescence (55 after TBI-based and 31 after high-dose alkylating conditioning) with 180 pregnancies in matched survivors of childhood or adolescent acute leukemia treated with conventional chemotherapy (266 pregnancies, 117 women). TBI-based myeloablation markedly worsened obstetric outcomes, with live-birth rate 35% vs 61% after alkylating conditioning (p = 0.02) and higher rates of late pregnancy loss, preterm birth, low birth weight, and postpartum hemorrhage. Pregnancies after alkylating conditioning did not differ from the conventional chemotherapy cohort in live-birth rate (p = 0.2) and showed no excess maternal or perinatal morbidity. Oocyte donation was needed in 29% of post-HSCT pregnancies and 8% were unintended and ended in induced abortion, supporting TBI-specific reproductive counseling and obstetric surveillance.",
+      "article_type": "Observational study",
+      "tldr": "多中心 LEA cohort 巢式配對研究，比較兒童或青少年期 acute leukemia 病人 HSCT 後的 86 次懷孕與 conventional chemotherapy 後的 180 次懷孕。TBI 組 live-birth rate 為 35%，high-dose alkylating agents 組為 61%（p = 0.02）；TBI 組 late pregnancy loss 24%、alkylating 組 3%，TBI 組 preterm birth 50%、alkylating 組 5%。TBI-based myeloablation 明顯影響後續懷孕結局，alkylating 組則與 conventional chemotherapy 組相近。",
       "tags": [
-        "Fertility after HSCT",
-        "TBI toxicity in survivors",
-        "Pregnancy outcomes",
-        "Childhood acute leukemia",
-        "Reproductive counseling"
+        "HSCT survivors",
+        "pregnancy outcomes",
+        "total-body irradiation",
+        "oocyte donation",
+        "childhood acute leukemia"
       ],
       "key_findings": [
-        "TBI-based myeloablation worsens obstetric outcomes: live-birth 35% vs 61% after alkylating conditioning (p = 0.02), late pregnancy loss 24% vs 3%, preterm birth 50% vs 5%, low birth weight 33% vs 0%, and postpartum hemorrhage 37% vs 5%. TBI exposure in childhood or adolescence should be recorded as a high-risk obstetric marker in survivorship care plans, with antenatal and intrapartum surveillance planned accordingly.",
-        "High-dose alkylating conditioning showed no excess maternal or perinatal morbidity compared with conventional chemotherapy survivors (live-birth p = 0.2). Where disease control allows, TBI-sparing regimens should be prioritized for female patients of reproductive age, although the observational design precludes causal conclusions.",
-        "Post-HSCT pregnancies required oocyte donation in 29% and occurred spontaneously in 70%, showing that ovarian reserve loss is the principal barrier to pregnancy. Fertility counseling and assessment of ovarian reserve should begin early in survivorship follow-up, before conception planning.",
-        "Eight percent (n = 7) of post-HSCT pregnancies were unintended and ended in induced abortion, indicating unmet contraceptive and pregnancy-intention counseling needs. Reproductive planning discussions should be part of routine survivorship visits, particularly for women previously treated with TBI."
+        "TBI 組 live-birth rate 為 35%，alkylating agents 組為 61%（p = 0.02）；alkylating 組 70% 與 conventional chemotherapy 組 82% 相近（p = 0.2）。臨床意義：生育諮詢應依 conditioning 類型分層，不宜只以是否接受 HSCT 區分風險。",
+        "TBI 組 late pregnancy loss 24%、alkylating 組 3%；preterm birth TBI 組 50%、alkylating 組 5%；low birth weight infants TBI 組 33%、alkylating 組 0%；postpartum hemorrhage TBI 組 37%、alkylating 組 5%。臨床意義：TBI 後懷孕應列為高風險妊娠，需提前規劃產前監測、早產與產後出血的處置。",
+        "alkylating 組的 maternal 與 perinatal morbidity 未見高於 conventional chemotherapy 組。臨床意義：高劑量 alkylating agents 條件化療後的懷孕產科安全性相近，但仍建議依個別病人的子宮容積與卵巢功能評估。",
+        "HSCT 後懷孕中 29% 需要 oocyte donation、70% 為自然受孕；8%（n = 7）為非計畫性懷孕並以 induced abortion 結束。臨床意義：移植後生育諮詢應同時涵蓋卵子捐贈選項與避孕衛教，非計畫性懷孕的比例不容忽視。"
       ],
       "has_abstract": true
     },
@@ -229,20 +230,20 @@
       "publication_types": [
         "Journal Article"
       ],
-      "tldr": "This retrospective single-center cohort (Peking University People's Hospital, 2022-2025) included 448 children (≤18 years) receiving ATG-based haploidentical allo-HSCT with letermovir prophylaxis, analyzed with 1:3 propensity-score matching. EBV viremia occurred in 12.4% and PTLD in 4.9%. Prior CAR-T therapy (HR 2.040, 95% CI 1.061-3.920) and CMV viremia preceding EBV viremia (HR 6.075, 95% CI 3.377-10.928) were independent risk factors for EBV viremia. TBI-based conditioning was borderline associated with PTLD (HR 1.917, 95% CI 0.980-3.750; p = 0.050). EBV viremia was associated with inferior EFS (86.6% vs. 94.6%; p = 0.004) without a significant OS difference, along with higher cGVHD and TRM, which supports risk-adapted EBV surveillance and evaluation of preemptive CTL therapy in high-risk children.",
+      "article_type": "Observational study",
+      "tldr": "單中心回溯性研究，納入 448 位 18 歲以下、接受 ATG-based haplo-HSCT 並使用 letermovir 預防的病童，採 1:3 propensity score matching 設計分析。EBV viremia 發生率 12.4%，PTLD 發生率 4.9%。先前接受 CAR-T therapy 與 CMV viremia 早於 EBV viremia，為 EBV viremia 的危險因子；高風險病人或可從 preemptive CTL 治療獲益。",
       "tags": [
-        "haploidentical allo-HSCT pediatric",
-        "EBV viremia and PTLD",
-        "CMV-EBV interaction",
-        "TBI conditioning risk",
-        "Preemptive CTL therapy"
+        "Pediatric haploidentical HSCT",
+        "EBV reactivation",
+        "PTLD",
+        "Letermovir prophylaxis",
+        "CAR-T therapy"
       ],
       "key_findings": [
-        "EBV viremia occurred in 12.4% and PTLD in 4.9% of 448 children given ATG-based haplo-HSCT with letermovir prophylaxis. Letermovir targets CMV and does not provide EBV-specific protection, so EBV PCR surveillance remains necessary on this platform.",
-        "Prior CAR-T therapy (HR 2.040, 95% CI 1.061-3.920; p = 0.033) and CMV viremia preceding EBV viremia (HR 6.075, 95% CI 3.377-10.928; p < 0.001) independently predicted EBV viremia. Children with prior CAR-T exposure or earlier CMV viremia are candidates for intensified EBV DNA monitoring and a lower threshold for preemptive therapy.",
-        "TBI-based conditioning was associated with PTLD (HR 1.917, 95% CI 0.980-3.750; p = 0.050), but the CI includes 1 and the result is borderline in a 4.9% event population. Treat this as hypothesis-generating; it should not change conditioning selection until prospectively validated.",
-        "EFS was inferior in EBV-infected patients (86.6% vs. 94.6%; p = 0.004), while OS did not differ significantly (92.9% vs. 96.4%; p = 0.10). EBV viremia therefore appears to be a morbidity marker that EFS captures better than OS, which argues for EFS as an endpoint in future EBV-directed trials.",
-        "cGVHD (17.0% vs. 6.5%; p < 0.001) and TRM (7.1% vs. 2.1%; p = 0.005) were higher in the EBV viremia cohort. This is an association in a single-center retrospective design, and whether EBV contributes to cGVHD and TRM or both reflect the degree of immunosuppression remains unresolved; preemptive CTL therapy in high-risk patients needs prospective evaluation."
+        "EBV viremia 發生率為 12.4%，PTLD 為 4.9%。多變項分析中，先前接受 CAR-T therapy 者的 HR 為 2.040（95% CI 1.061-3.920；P = 0.033），CMV viremia 早於 EBV viremia 者的 HR 為 6.075（95% CI 3.377-10.928；P < 0.001）。臨床上，CAR-T 後或出現 CMV viremia 的病童應列為 EBV 監測重點，但本研究為回溯性設計，仍需前瞻性資料確認。",
+        "TBI-based conditioning 的 PTLD HR 為 1.917（95% CI 0.980-3.750；P = 0.050），信賴區間跨越 1，屬於邊際性訊號。目前證據尚不足以因此調整 conditioning 策略，但可作為 PTLD 高風險分層的參考，需更大樣本驗證。",
+        "OS 兩組無顯著差異，EBV viremia 組 92.9%、未發生 EBV viremia 組 96.4%（P = 0.10）；EFS 則在 EBV viremia 組較差，為 86.6%，未發生組為 94.6%（P = 0.004）。臨床意涵為 EBV 的影響主要表現在無事件生存，提示 EBV 監測與介入的價值可能在於減少事件發生，需以更長追蹤與 PTLD 相關結局確認。",
+        "EBV viremia 組的 cGVHD 為 17.0%，未發生組為 6.5%（P < 0.001）；TRM 在 EBV viremia 組為 7.1%，未發生組為 2.1%（P = 0.005）。臨床上，EBV viremia 與較高的 cGVHD 及 TRM 相關，提示抗病毒策略與免疫調控需一併考量，preemptive CTL 的安全性與適應症則需前瞻性研究確認。"
       ],
       "has_abstract": true
     },
@@ -437,20 +438,20 @@
         "Clinical Study",
         "Journal Article"
       ],
-      "tldr": "In this nationwide real-world LYSA study using the French DESCAR-T registry (NCT04328298), 1542 adults with large B-cell lymphoma (LBCL) treated with CAR T cells after ≥2 prior therapies were assessed for response kinetics. At M1, 49.1% achieved CR, 28.9% PR, 6.1% SD, and 15.9% PD, with median EFS of 22.3 months for CR versus 3.5 months for PR and 2.3 months for SD (P < 0.001). Among 484 PR/SD patients, 35.5% converted to CR, mostly within 6 months, with OS comparable to sustained early CR. Age >65 years, lack of response to bridging therapy, and tisagenlecleucel use independently predicted lower conversion, shorter EFS, and inferior OS, and a prognostic score stratified PR/SD patients into four risk groups; an M1 incomplete response therefore warrants risk-adapted management rather than automatic watch-and-wait.",
+      "article_type": "Observational study",
+      "tldr": "法國全國性 DESCAR-T registry real-world 研究納入 1542 位 large B-cell lymphoma 病人，皆接受 CAR T-cell therapy 且既往 ≥2 prior therapies。M1 時 CR 49.1%、PR 28.9%、SD 6.1%、progressive disease 15.9%，PR/SD 病人中 35.5% 後續轉為 CR。結論是 M1 的 incomplete response 不宜直接 watch-and-wait，應依風險分層考慮早期介入。",
       "tags": [
         "CAR T-cell therapy",
         "Large B-cell lymphoma",
         "Response kinetics",
-        "Real-world registry data",
-        "Risk-adapted post-infusion management"
+        "Real-world registry",
+        "Risk stratification"
       ],
       "key_findings": [
-        "At M1, 49.1% of patients achieved CR and median EFS was 22.3 months for CR versus 3.5 months for PR and 2.3 months for SD (P < 0.001). Patients with PR or SD at M1 have markedly inferior durability, so an incomplete response at M1 should trigger closer surveillance rather than reassurance.",
-        "Of 484 patients with PR/SD at M1, 35.5% converted to CR, mostly within 6 months, and their response duration and OS were comparable to sustained early CR. Late conversion is clinically meaningful and should not be discounted, but the conversion window is largely confined to the first 6 months, which supports a defined early reassessment timeline.",
-        "Age >65 years, lack of response to bridging therapy, and tisagenlecleucel use were independent predictors of lower CR conversion, shorter EFS, and reduced OS. These factors can help identify PR/SD patients who need early intervention, and they should be considered in pre-infusion counseling.",
-        "A prognostic score combining these three factors stratified PR/SD patients into four risk groups with distinct outcomes. This offers a practical basis for triaging PR/SD patients between early intervention and observation, pending prospective validation.",
-        "An M1 incomplete response should not automatically prompt watch-and-wait. Although 35.5% convert to CR, most PR/SD patients progress or die, which supports risk-adapted post-infusion management and prospective trials of early intervention in high-risk subgroups."
+        "M1 時 median EFS 在 CR 組為 22.3 個月、PR 組 3.5 個月、SD 組 2.3 個月（p < 0.001）。M1 反應深度已足以作為預後分層的實用指標，PR/SD 病人應列為高風險族群，不宜僅列入被動觀察。",
+        "PR/SD 的 484 位病人中 35.5% 後續轉為 CR，多數在 6 個月內發生，且轉換者的 response duration 與 OS 與早期持續 CR 病人相近。M1 的 incomplete response 並不等同失敗，但多數病人仍會進展或死亡，因此 watch-and-wait 不宜作為預設策略。",
+        "多變項分析中，age >65 years、bridging therapy 無反應與 tisagenlecleucel 使用，是 CR 轉換率較低、EFS 較短與 OS 較差的獨立預測因子。臨床上這三項可用於辨識可能需要早期介入的 PR/SD 病人，並納入病人選擇與 post-infusion 監測的考量。",
+        "一項結合上述因子的 prognostic score 將 PR/SD 病人分為四個風險組，各組預後明顯不同。此評分可作為 risk-adapted post-infusion management 的依據，並可用於未來 prospective trials 的分層設計。"
       ],
       "has_abstract": true
     },
@@ -527,20 +528,21 @@
         "Multicenter Study",
         "Comparative Study"
       ],
-      "tldr": "In this randomized pilot trial (NCT04202835), 79 patients with AML (n = 55) or MDS (n = 24) undergoing allogeneic HCT (myeloablative n = 49, reduced intensity n = 30) with 8/8 HLA-matched donors were randomized to standard ATG 4.5 mg/kg (Arm A, n = 39) or ATG 4.5 mg/kg plus PTCy 100 mg/kg (Arm BE, n = 40) for GVHD prophylaxis. The primary safety endpoint, 100-day OS, was equivalent (94.9% vs 95.0%; p > 0.9), and SAE rates were similar (65.0% vs 64.1%). Neutrophil engraftment was delayed with ATG plus PTCy (median 22 vs 19 days; p = 0.007), while graft failure, CMV/EBV reactivation, 12-month OS, 6-month relapse, and NRM did not differ significantly. The combination appears feasible enough to justify a phase III comparison, but this pilot is not powered for efficacy and GVHD incidence is not reported in the abstract.",
+      "article_type": "Clinical trial",
+      "tldr": "這是一項 randomized pilot trial，納入 79 位 AML（n = 55）或 MDS（n = 24）病人，比較 ATG 組與 ATG + PTCy 組的 GVHD 預防策略。100-day OS 在 ATG 組為 95.0%（37 of 39 位病人）、ATG + PTCy 組為 94.9%（38 of 40 位病人），P > 0.9。12-month OS 為 ATG 組 72.5% 對 ATG + PTCy 組 75.8%（P = 0.79），兩組無差異，結論為安全性相近，可支持進一步 phase III 試驗。",
       "tags": [
-        "GVHD prophylaxis",
         "Post-transplant cyclophosphamide",
         "Anti-thymocyte globulin",
-        "AML and MDS",
-        "Allogeneic HCT"
+        "GVHD prophylaxis",
+        "Allogeneic HSCT",
+        "AML and MDS"
       ],
       "key_findings": [
-        "Overall survival at 100 days was equivalent (94.9% vs 95.0%; p > 0.9) and SAE rates were similar (65.0% vs 64.1%), supporting the feasibility of ATG plus PTCy. The abstract pairs 95.0% with arm A's 37/39, but 37/39 = 94.9%, so arm-level percentages must be checked against the full text before citing.",
-        "Neutrophil engraftment was delayed with ATG plus PTCy (median 22 days, range 15-56, vs 19 days, range 10-45; p = 0.007), while graft failure was 3 in arm A vs 1 in arm BE. Practice implication: expect later count recovery and longer neutropenic exposure with the PTCy arm, and plan infection prophylaxis and neutrophil-recovery endpoints accordingly in phase III.",
-        "12-month OS was 72.5% vs 75.8% (p = 0.79), 6-month cumulative relapse was 15.0% vs 15.7% (p = 0.88), and NRM was 7.5% vs 8.0% (p = 0.45). No detriment is apparent, but with 79 patients the confidence intervals are wide, so clinically meaningful efficacy differences cannot be excluded and no survival benefit can be claimed.",
-        "CMV reactivation was 11 vs 7 patients (p = 0.45) and EBV reactivation was 6 vs 5 patients (p = 0.29). The addition of PTCy does not show an obvious viral-reactivation signal here, but routine CMV and EBV PCR surveillance should be retained in any phase III protocol.",
-        "The title specifies prophylaxis against both acute and chronic GVHD, yet the abstract reports no aGVHD or cGVHD incidence. GVHD control is the central efficacy question for this regimen, so the full text must be reviewed for those endpoints before ATG plus PTCy is considered for routine practice."
+        "100-day OS 在 ATG 組為 95.0%（37 of 39 位病人），ATG + PTCy 組為 94.9%（38 of 40 位病人），P > 0.9。作為本試驗的主要安全性終點，兩組無差異，支持 ATG 加 PTCy 的安全性可接受，但 pilot 規模的估計精確度有限，需以 phase III 確認。",
+        "12-month OS 為 ATG 組 72.5% 對 ATG + PTCy 組 75.8%（P = 0.79）；6 個月累積復發率為 ATG 組 15.0% 對 ATG + PTCy 組 15.7%（P = 0.88）；NRM 為 ATG 組 7.5% 對 ATG + PTCy 組 8.0（P = 0.45）。長期療效、復發率與 NRM 兩組相近，目前未顯示 PTCy 加入後有額外療效優勢，也未見 NRM 增加。",
+        "Neutrophil engraftment 中位數（range）為 ATG 組 19 天（10-45）對 ATG + PTCy 組 22 天（15-56），P = 0.007。PTCy 加入後植入明顯延遲，臨床上需評估感染風險與 supportive care，並將 engraftment 納入 phase III 的預設監測終點。",
+        "SAEs 在 ATG 組為 26 位（65.0%）、ATG + PTCy 組為 25 位（64.1%）；graft failure 在 ATG 組為 3 位、ATG + PTCy 組為 1 位（P > 0.9）。SAE 發生率相近，支持 PTCy 加入的安全性可接受，但 graft failure 事件數過少，無法做有意義的比較。",
+        "CMV 再活化在 ATG 組為 11 位、ATG + PTCy 組為 7 位（P = 0.45）；EBV 再活化在 ATG 組為 6 位、ATG + PTCy 組為 5 位（P = 0.29）。病毒再活化兩組相近，CMV 與 EBV 監測仍應是 phase III 安全性追蹤的重點。"
       ],
       "has_abstract": true
     },
@@ -692,20 +694,19 @@
         "Multicenter Study",
         "Observational Study"
       ],
-      "tldr": "In the French LEA long-term follow-up program, 37 children aged 2 to <4 years who received TBI-based allogeneic HSCT for ALL were compared with 105 matched prepubertal children transplanted at ≥4 years, after a mean follow-up of 15.6 years. The total complication burden was similar (3.3 vs 3.2, p = 0.90), and the multistate model showed no excess risk of transition to a higher complication burden in the younger group (HR 1.05, 95% CI 0.83-1.32; p = 0.70). Pulmonary dysfunction was the only complication that differed, and it was more frequent in the older group (43% vs 19%, p = 0.01). Educational outcomes and quality of life were comparable. These observational data do not show greater late toxicity from TBI before age 4, which supports reconsidering the lower age limit for TBI-based conditioning in pediatric ALL, although the retrospective design and small younger cohort limit causal inference.",
+      "article_type": "Observational study",
+      "tldr": "以法國 LEA 長期追蹤計畫比較兩組接受 TBI-based HSCT 治療 ALL 的兒童：2 至未滿 4 歲的 younger group（n = 37）與 4 歲以上 prepubertal 的 older group（n = 105），平均追蹤 15.6 年。併發症數為 younger group 3.3、older group 3.2（P = 0.90）；多狀態模型中，年齡組別與轉換至較高併發症負荷無關（HR 1.05，95% CI 0.83-1.32；P = 0.70）。主要結論是 2 至未滿 4 歲接受 TBI 並未顯示較高的長期毒性，支持重新檢討 TBI 的年齡下限。",
       "tags": [
         "Pediatric ALL",
         "TBI conditioning",
-        "Long-term toxicity",
-        "Allogeneic HSCT",
-        "Late effects"
+        "Late effects",
+        "Allogeneic HSCT"
       ],
       "key_findings": [
-        "Total late complication burden did not differ between children transplanted at 2 to <4 years (n = 37) and at ≥4 years (n = 105) after 15.6 years of mean follow-up (3.3 vs 3.2 complications, p = 0.90). Age under 4 alone should not be a reason to withhold TBI when TBI is otherwise indicated for high-risk or relapsed ALL.",
-        "In the multivariate multistate model, age group was not associated with transition to a greater complication burden (HR 1.05, 95% CI 0.83-1.32; p = 0.70). The upper CI bound of 1.32 means a moderate increase in hazard cannot be excluded, so this supports reconsidering the age cutoff but does not establish equivalence.",
-        "Pulmonary dysfunction was the only one of 20 complications that differed, and it was more frequent in the older group (43% vs 19%, p = 0.01). Pulmonary toxicity therefore does not appear to be the barrier to TBI in the younger group, though the mechanism and possible confounders (e.g., TBI dose and fractionation, which the abstract does not report) are not established.",
-        "Educational outcomes and quality of life were comparable between groups. This addresses the main concern behind age-based exclusion from TBI, the neurocognitive and developmental toxicity, but the 37-patient younger cohort limits power for these endpoints.",
-        "The design is a retrospective, matched comparison within one national program, without a non-TBI comparator arm. Prospective or multicenter confirmation, ideally with TBI-free conditioning as a control, is needed before changing age-based eligibility in guidelines or protocols."
+        "併發症總數 younger group 3.3、older group 3.2（P = 0.90），兩組相近。20 項併發症中僅 pulmonary dysfunction 達顯著差異，older group 為 43%、younger group 為 19%（P = 0.01）。臨床意涵：2 至未滿 4 歲並未增加整體併發症負荷；肺功能異常在較大年齡組反而較常見，但這是單一終點的差異，解讀宜保守。",
+        "多狀態模型中，年齡組別與轉換至較高併發症負荷的風險無關（HR 1.05，95% CI 0.83-1.32；P = 0.70），經多變數調整後仍無顯著差異。臨床意涵：單以年齡排除 TBI 缺乏長期毒性上的依據，年齡下限的決定應回到疾病風險與移植條件的整體評估。",
+        "教育表現與生活品質兩組相當。臨床意涵：此結果支持年齡不應單獨限制 TBI 的使用，但仍需持續追蹤認知與學業功能。",
+        "younger group 僅 37 位，樣本數有限。臨床意涵：本研究支持在高風險或復發 ALL 中重新檢討 TBI 年齡下限，但仍需以更大樣本的研究加以確認。"
       ],
       "has_abstract": true
     },
@@ -770,20 +771,21 @@
         "Journal Article",
         "Review"
       ],
-      "tldr": "This review examines total body irradiation (TBI) across the full allo-HSCT conditioning spectrum, from myeloablative (MAC, ≥12 Gy or equivalent) through reduced-intensity (RIC, 4–8 Gy) to nonmyeloablative (NMA, ≤2 Gy) platforms. TBI dose is framed as a balance between antileukemic efficacy, driven by cytotoxic and immunosuppressive effects that reach sanctuary sites, and non-relapse mortality (NRM), which rises with higher dose and in older patients. Outcomes depend on the interaction of dose and fractionation, the chemotherapy backbone, disease status, and transplant platform rather than TBI dose alone. The main takeaway is that a single standard TBI dose is no longer adequate; platform-specific, dose-adapted TBI is the rational direction.",
+      "article_type": "Review / Guideline",
+      "tldr": "本文為 TBI 用於 allo-HSCT conditioning 的綜述，回顧 MAC（TBI ≥ 12 Gy 或等效劑量）、RIC（中等劑量）與 NMA（TBI ≤ 2 Gy）三類強度的歷史演進與分次策略。作者指出，移植結果並非只由 TBI 劑量決定，而是劑量與分次、chemotherapy backbone、疾病狀態與移植平台的交互作用。高劑量降低 relapse 但增加 NRM，主要 takeaway 是應依平台發展 dose-adapted regimen，而非沿用單一標準劑量。",
       "tags": [
-        "TBI conditioning",
-        "allo-HSCT",
+        "Total body irradiation",
+        "allo-HSCT conditioning",
         "Dose-fractionation strategy",
-        "Non-relapse mortality",
-        "Conditioning intensity"
+        "Relapse versus NRM",
+        "Chemotherapy backbone"
       ],
       "key_findings": [
-        "Fractionated TBI has replaced early supra-lethal single-dose schedules to reduce toxicity, and current practice spans three intensity tiers: MAC (≥12 Gy or equivalent), RIC (4–8 Gy), and NMA (≤2 Gy). Clinically, regimens should be compared and reported by intensity tier and platform, not by the generic label 'TBI-based conditioning.'",
-        "Higher TBI doses reduce relapse risk but increase NRM, and the NRM penalty is greatest in elderly patients. Dose escalation is therefore not a free gain; age and comorbidity should set the dose ceiling for a given platform.",
-        "NMA conditioning at 2 Gy has expanded allo-HSCT eligibility, but relapse remains the dominant failure mode in high-risk disease. Low-dose NMA alone is insufficient for durable control in this group, so antileukemic strategies beyond the TBI dose need to be addressed in patient selection and trial design.",
-        "Intermediate-dose TBI (4–8 Gy) in reduced-intensity platforms aims to preserve antileukemic activity relative to fully myeloablative regimens while limiting toxicity. This positions RIC as the practical middle ground for patients who cannot tolerate MAC, with the specific dose matched to disease risk.",
-        "Transplant outcomes are determined by the interaction of dose and fractionation, the chemotherapy backbone, disease status, and transplant platform, not by TBI dose alone. Cross-trial comparisons must adjust for backbone and disease status, and future trials should test platform-specific, dose-adapted TBI rather than a single standard dose."
+        "TBI 依強度分為三類：MAC 為 TBI ≥ 12 Gy 或等效劑量，NMA 為 TBI ≤ 2 Gy，RIC 採中等劑量，文中以 4-8 Gy 為 intermediate TBI 劑量範圍，目的是在抗白血病活性與毒性之間取得平衡。臨床意涵是選定 TBI 劑量前，應先確認移植平台的強度分類，而非以單一劑量套用至所有病人。",
+        "早期 supra-lethal 單次劑量 TBI 療效高但毒性負擔大，因此發展分次給藥以改善耐受性。臨床意涵是分次策略的核心價值在於耐受性，劑量選擇時仍需同時考量抗腫瘤效果。",
+        "高劑量 TBI 降低 relapse 風險，但增加 NRM，尤其在老年病人。臨床意涵是高齡或合併症較多的病人，不宜單純提高 TBI 劑量以追求復發控制，須與 NRM 風險一併權衡。",
+        "最低劑量 NMA（typically 2 Gy）擴大了 allo-HSCT 的適用範圍，但 relapse 仍是高風險疾病失敗的主要原因，持久疾病控制可能不足。臨床意涵是高風險病人採 2 Gy 方案時，需審慎評估復發風險，並考慮強化 chemotherapy backbone 或其他 relapse 防治策略的必要性。",
+        "作者指出 TBI 結果由劑量與分次、chemotherapy backbone、疾病狀態與移植平台共同決定，因此主張應發展 platform-specific dose-adapted regimen，而非單一標準劑量。臨床意涵是未來 conditioning 試驗應以移植平台分層，並將 chemotherapy backbone 納入為獨立變項。"
       ],
       "has_abstract": true
     },
@@ -847,20 +849,19 @@
       "publication_types": [
         "Journal Article"
       ],
-      "tldr": "Single-center retrospective study (n = 142, 2010–2023) of adults with myeloid malignancies receiving PBSC alloHCT from matched related or unrelated donors, comparing a clofarabine-based RIC with busulfan (CloB2, n = 108) against treosulfan (CloT3, n = 34) plus ATG. CloT3 achieved faster neutrophil recovery and shorter hospital stay, with no difference in OS, DFS, GVHD-free/relapse-free survival, NRM, or GVHD, although the CloT3 cohort carried more adverse-risk AML. In exploratory multivariable analysis restricted to AML, CloT3 was independently associated with better OS (P = 0.038), DFS (P = 0.026), and lower relapse incidence (P = 0.024), supporting treosulfan as a candidate conditioning agent for AML pending prospective confirmation.",
+      "article_type": "Observational study",
+      "tldr": "單中心回溯性研究納入 142 位接受 PBSC alloHCT 的成人 myeloid malignancies 病人，比較 clofarabine 合併 busulfan（CloB2，n = 108）與 treosulfan（CloT3，n = 34）的 RIC 方案。CloT3 組中性球回升較快、住院天數較短，兩組 OS 與 DFS 無顯著差異。多變項分析中 CloT3 獨立相關於較佳 OS（p = 0.038）、DFS（p = 0.026）與較低 RI（p = 0.024），屬探索性結果，有待前瞻性研究驗證。",
       "tags": [
-        "Reduced-intensity conditioning",
         "Treosulfan vs busulfan",
         "Clofarabine-based conditioning",
-        "AML alloHCT",
-        "Retrospective single-center study"
+        "Myeloid malignancies",
+        "Reduced-intensity alloHCT"
       ],
       "key_findings": [
-        "CloT3 (treosulfan 10 g/m² × 3 d + clofarabine + ATG) produced faster neutrophil engraftment than CloB2 (busulfan 3.2 mg/kg/day × 2 d + clofarabine + ATG) and a shorter hospital stay, though the CloT3 group had more adverse-risk AML at baseline. Faster engraftment with a shorter admission supports treosulfan where marrow recovery and resource use matter, especially for older or comorbid patients.",
-        "Across all 142 patients, OS, DFS, GVHD-free/relapse-free survival, NRM, relapse incidence, and acute or chronic GVHD did not differ significantly between CloT3 and CloB2. Equivalence on these endpoints means the choice between agents can rest on toxicity profile, logistics, and local availability rather than on efficacy alone.",
-        "In the AML subgroup, univariable analysis showed similar outcomes except slower neutrophil recovery and higher relapse incidence with CloB2. The relapse signal is the most relevant finding for AML practice, but it arises from a small, imbalanced retrospective subgroup.",
-        "In multivariable analysis, CloT3 was independently associated with improved OS (P = 0.038), DFS (P = 0.026), and lower relapse incidence (P = 0.024), and adverse ELN-2017 risk was associated with inferior OS and DFS. These are exploratory, unadjusted-for-trial-design estimates; they generate a hypothesis that treosulfan may reduce relapse in AML but do not establish superiority.",
-        "Given the retrospective, single-center design, the imbalance in adverse-risk AML, and the limited sample (n = 34 CloT3), these results justify a prospective randomized comparison of treosulfan- versus busulfan-based clofarabine conditioning in AML, stratified by ELN-2017 risk, with MRD and relapse as primary or key secondary endpoints."
+        "CloT3 組中性球回升顯著較快、住院天數較短。臨床上可望縮短 neutropenia 期間與住院負擔，但本研究為單中心回溯性設計，結論需保守解讀。",
+        "整體族群中，CloB2 組與 CloT3 組的 OS、DFS、GVHD-free/relapse-free survival、NRM、RI 及急性與慢性 GVHD 均無顯著差異。CloB2 為 busulfan 3.2 mg/kg/day × 2 d，ATG 1 或 2 d；CloT3 為 treosulfan 10 g/m²/d × 3 d，ATG 2 d。以療效而言兩種 alkylator 相當，regimen 選擇可依毒性特性與中心經驗決定。",
+        "AML subgroup 的 univariable analysis 顯示兩組結果相近，唯 CloB2 組中性球回升較慢、RI 較高。CloT3 組的 adverse-risk AML 比例較高，基線不平衡使 RI 差異的解讀需謹慎，但提示 treosulfan 在 AML 的復發控制值得前瞻性比較。",
+        "多變項分析中，adverse ELN-2017 risk score 與較低 OS、DFS 相關；CloT3 獨立相關於較佳 OS（p = 0.038）、DFS（p = 0.026）與較低 RI（p = 0.024）。ELN-2017 風險仍是 AML 預後的核心因子，conditioning 選擇應與之合併評估。CloT3 的獨立相關性屬探索性分析，單中心回溯性且有殘餘混淆風險，尚不足以改變常規選擇，但支持以 treosulfan 進行 AML 前瞻性試驗。"
       ],
       "has_abstract": true
     },
@@ -1006,20 +1007,21 @@
         "Multicenter Study",
         "Observational Study"
       ],
-      "tldr": "This multicenter retrospective study from the EBMT Complications and Pediatric Diseases Working Parties analyzed 47 alloHCT recipients treated with FMT for steroid-refractory or -dependent (SR/D) aGvHD at 9 centers between 2014 and 2019, mainly for GI-aGvHD in a heavily pre-treated, ruxolitinib-naïve population. The ORR at day 28 was 60.5%, rising to 69.2% by day 56, and 54.5% of patients achieved decolonization of antibiotic-resistant bacteria. FMT-related adverse events occurred in 51.1% of patients. The comparison with modern targeted agents is cross-trial and cannot establish equivalence, so FMT is a plausible salvage option for SR/D GI-aGvHD that still requires prospective, controlled evaluation.",
+      "article_type": "Observational study",
+      "tldr": "EBMT Complications 與 Pediatric Diseases 工作小組主導的多中心回溯性研究，9 個中心納入 2014 至 2019 年間接受 FMT 的 47 位 SR/D-aGvHD 病人，主要適應症為 GI-aGvHD，且皆為 ruxolitinib-naïve。FMT 後 day 28 ORR 為 60.5%，day 56 升至 69.2%。作者認為此反應率與新一代標靶藥物相當，提示 FMT 可作為 SR/D-aGvHD 的治療選項，但仍需前瞻性試驗證實。",
       "tags": [
         "Fecal microbiota transplantation",
-        "Steroid-refractory aGvHD",
-        "Gut microbiome",
-        "EBMT retrospective registry study",
-        "Antimicrobial-resistant decolonization"
+        "Acute GVHD",
+        "Steroid-refractory GVHD",
+        "Gut dysbiosis",
+        "EBMT retrospective study"
       ],
       "key_findings": [
-        "ORR at day 28 post-FMT was 60.5%, rising to 69.2% by day 56, in a heavily pre-treated, ruxolitinib-naïve cohort. This supports FMT as a salvage option with activity even without prior JAK inhibitor exposure, but the uncontrolled design and n=47 do not allow ranking it against ruxolitinib or other targeted agents.",
-        "At last follow-up, 23 patients (64% of survivors) had no aGvHD symptoms. This suggests durable control is achievable in some patients, but the abstract does not report follow-up duration or the denominator beyond survivors, so durability cannot be judged from this summary alone.",
-        "FMT-related adverse events were reported in 24 patients (51.1%). This means the safety profile needs grade-specific and infection-specific characterization before FMT is used routinely, and future trials should report toxicity and donor-screening details in full.",
-        "54.5% of patients achieved decolonization of antibiotic-resistant bacteria. This is a measurable microbiome-modulating effect that supports the gut-dysbiosis rationale, but whether decolonization lowers infection-related mortality or treatment-related mortality remains untested.",
-        "The primary indication was GI-aGvHD, and the retrospective, uncontrolled design precludes causal inference. These data justify a prospective controlled trial of FMT in SR/D GI-aGvHD with standardized donor selection, dosing, and endpoints such as ORR at day 28, OS, and NRM, but they do not support practice-changing guidance yet."
+        "FMT 後 day 28 ORR 為 60.5%，day 56 升至 69.2%。這些病人 heavily pre-treated 且 ruxolitinib-naïve，FMT 在尚未使用 ruxolitinib 的 SR/D-aGvHD 中仍有可觀反應，可作為 ruxolitinib 使用前的 salvage 選項予以評估，但是否優於 ruxolitinib 仍待比較試驗回答。",
+        "末次追蹤時 23 位病人（占存活者 64%）無 aGvHD 症狀，顯示部分病人可達長期無症狀；若後續資料證實此持久性，FMT 的臨床價值將不只於短期反應率。",
+        "FMT 相關不良事件在 24 位病人（51.1%）中發生，安全性是臨床施行的關鍵考量；未來試驗應預先定義並系統性記錄不良事件，以利各中心之間比較。",
+        "抗藥性細菌的 decolonization 率為 54.5%，屬次要效益。對有抗藥性細菌定殖的 aGvHD 病人，FMT 可能兼具感染控制的額外價值，未來試驗可將 decolonization 列為次要終點。",
+        "作者認為此 ORR 與新一代標靶藥物相當，但該比較來自回溯性資料與跨研究對照，不宜直接視為等效；臨床上應視為探索性訊號，待前瞻性隨機試驗確認 FMT 的定位。"
       ],
       "has_abstract": true
     },
@@ -1043,6 +1045,7 @@
       "publication_types": [
         "Editorial"
       ],
+      "article_type": "Letter / Commentary",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -1163,20 +1166,21 @@
       "publication_types": [
         "Journal Article"
       ],
-      "tldr": "This EBMT Global Committee statement paper reports a descriptive survey of 145 EBMT members from 43 countries on regional and thematic priorities for global HCT and cellular therapy outreach. Most respondents (67.1%) practice in JACIE- or FACT-accredited centers. The highest outreach priorities were Eastern Europe (non-EU) (43.9%), Latin America (38.2%), and Africa (33.5%), while education and training (74.3%), scientific collaboration (56.0%), and registry development (43.4%) led thematic priorities. Respondents asked for an education- and capacity-building-centered global role delivered through practical guidelines, mentorship, telemedicine, and virtual case discussion, but the data reflect stated priorities rather than measured need or outcomes.",
+      "article_type": "Review / Guideline",
+      "tldr": "EBMT Global Committee 以結構化問卷調查 145 份回覆（來自 43 個國家），瞭解區域與主題優先順序，並據此撰寫本 statement paper。外展優先區域依受訪比例為 Eastern Europe (non-EU) 43.9%、Latin America 38.2%、Africa 33.5%；主題以 education and training 74.3% 居首，scientific collaboration 56.0% 次之。核心結論是 EBMT 的全球角色應聚焦教育、capacity building 與 LMICs 合作。",
       "tags": [
         "EBMT global outreach",
-        "HCT access disparities",
         "LMIC capacity building",
-        "Education and training",
-        "Registry development"
+        "HCT education and training",
+        "CAR-T access disparities",
+        "Statement paper survey"
       ],
       "key_findings": [
-        "Education and training was the leading thematic priority (74.3%), ahead of scientific collaboration (56.0%) and registry development (43.4%). Implication: global programming should be built around structured education first, with registry and research collaboration following.",
-        "Eastern Europe (non-EU) (43.9%), Latin America (38.2%), and Africa (33.5%) ranked highest for outreach, ahead of the Middle East (29.5%). Implication: these regions are the logical first targets for tele-education and mentorship partnerships, but the survey measures stated priority, not measured clinical need or existing capacity, so allocation should be checked against local data.",
-        "67.1% of respondents worked in JACIE- or FACT-accredited centers, so the pool likely overrepresents well-resourced programs. Implication: priorities should be validated with non-accredited and LMIC clinicians before committing resources, since the people the outreach targets are probably underrepresented here.",
-        "59.7% of respondents were willing to contribute specifically to educational activities, the most prominent form of stated willingness. Implication: a volunteer faculty pool for mentorship, telemedicine, and virtual clinical rounds already exists, making education the lowest-barrier entry point for the committee's global program.",
-        "Qualitative responses called for practical guidelines, mentorship programs, telemedicine, virtual discussion of difficult cases, and LMIC capacity building. Implication: these are concrete, low-cost deliverables (guidance documents, tele-mentoring, virtual clinical rounds) that can be specified and measured as first-phase outputs of the committee's global agenda."
+        "67.1% 受訪者任職於 JACIE- or FACT-accredited 中心，回饋主要來自已具認證基礎建設的執業者。對 LMICs 的代表性需保守解讀，不宜直接外推至所有 LMICs 的現況。",
+        "外展優先區域依序為 Eastern Europe (non-EU) 43.9%、Latin America 38.2%、Africa 33.5%，Middle East 為 29.5%。對 EBMT 而言，這些區域應是未來外展資源與 training 計畫的優先對象。",
+        "主題優先序為 education and training 74.3%、scientific collaboration 56.0%、registry development 43.4%。教育訓練是最明確的共識，全球計畫宜以 training 為起點，再延伸至合作與 registry 建置。",
+        "多數受訪者表示願意積極參與，其中以 educational activities 的意願最高（59.7%）。人力資源可動員，建議以教育活動作為 EBMT global initiatives 的第一波合作形式。",
+        "質性回饋要求 practical guidelines、mentorship programs、telemedicine、virtual discussion／clinical rounds 處理困難個案，以及 LMIC capacity building 支持。遠距 virtual clinical rounds 與 mentorship 成本較低，是 LMICs 能力建構的可行路徑。"
       ],
       "has_abstract": true
     }

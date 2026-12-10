@@ -127,19 +127,20 @@
         "Journal Article",
         "Clinical Trial, Phase I"
       ],
-      "tldr": "This phase 1 dose-escalation trial with an expansion cohort enrolled 75 patients with relapsed/refractory (R/R) peripheral T-cell lymphoma (PTCL) and tested soquelitinib, a covalent oral selective ITK inhibitor. No dose-limiting toxicities occurred up to 600 mg BID, and target occupancy exceeded 80% at 200 mg BID. Durable CR or PR occurred in 37% of patients with 1 to 3 prior therapies and in none with more than 3, so prior-line count is the main activity signal so far. Blood and tumor biopsy analyses showed Th1 skewing, reduced T-cell exhaustion, and Th2 blockade, which supports ITK inhibition as a rational strategy in earlier-line R/R PTCL.",
+      "article_type": "Clinical trial",
+      "tldr": "Phase 1 劑量遞增與擴增世代試驗納入 75 位 R/R PTCL 病人，評估 soquelitinib（選擇性 ITK inhibitor）。最高至 600 mg 每日兩次未出現 DLT，200 mg 每日兩次時 target occupancy 超過 80%。200 mg 每日兩次下，先前治療 1 至 3 線組有 37% 達持續性 CR 或 PR，先前治療超過 3 線組則無反應，提示療效與先前治療線數相關。",
       "tags": [
-        "R/R PTCL",
-        "ITK inhibition",
-        "Soquelitinib phase 1",
+        "ITK inhibitor",
+        "Relapsed/refractory PTCL",
+        "Phase 1 dose escalation",
         "Th1 skewing",
-        "Prior-line count predictor"
+        "Target occupancy"
       ],
       "key_findings": [
-        "No DLTs occurred up to 600 mg BID, and target occupancy exceeded 80% at 200 mg BID, which was the dose analyzed for activity. Implication: 200 mg BID is the dose with a documented pharmacodynamic basis for phase 2 planning, but the full text must be checked for the formal MTD, grade 3 or higher adverse events, and expansion-cohort toxicity before the dose is adopted.",
-        "Durable CR or PR occurred in 37% of patients with 1 to 3 prior therapies, and no responses occurred in patients with more than 3. Implication: earlier-line R/R PTCL is the population to prioritize for ITK-directed trials, and late-line patients should not be counseled on activity expectations from this study alone.",
-        "Objective, durable responses occurred across several histologic subtypes. Implication: the benefit is not confined to one PTCL histology, but per-subtype response numbers are needed before histology is used for eligibility or stratification.",
-        "Blood and tumor biopsies showed Th1 skewing, reduced T-cell exhaustion, and Th2 blockade. Implication: these pharmacodynamic changes are candidate on-treatment biomarkers and a hypothesis for combination with immune-directed agents, but they are not yet validated as response predictors."
+        "劑量與安全性：最高至 600 mg 每日兩次未觀察到 DLT，200 mg 每日兩次時 target occupancy 超過 80%。臨床意義：200 mg 每日兩次為療效分析的主要劑量，可作為後續 phase 2 試驗的候選劑量，並以 target occupancy 作為劑量合理性的依據。",
+        "療效與先前治療線數相關：200 mg 每日兩次下，先前治療 1 至 3 線組有 37% 病人達持續性 CR 或 PR，先前治療超過 3 線組則無反應。臨床意義：較早線的 R/R PTCL 病人可能是優先的 patient selection 對象，應以前瞻性試驗確認。",
+        "客觀且持久的腫瘤反應見於多種組織學類型。臨床意義：ITK 標靶的效果不侷限於單一 PTCL 類型，值得在各 PTCL 類型中進一步評估。",
+        "機轉：治療後血液與腫瘤組織切片顯示 Th1 skewing、T-cell exhaustion 減少，並阻斷 Th2 細胞。臨床意義：此藥的作用同時涉及惡性 T 細胞與正常 T effector cells，為後續與免疫調節策略併用的設計提供機轉依據。"
       ],
       "has_abstract": true
     },
@@ -163,19 +164,18 @@
       "publication_types": [
         "Journal Article"
       ],
-      "tldr": "Elías Campo's Blood review, part of the Evolving Paradigms in Hematology series for Blood's 80th anniversary, traces how lymphoma classification has moved from morphology and immunophenotype toward integrated genetic subtyping. It argues that recurrent driver alterations (e.g., MYD88 L265P, CD79B, EZH2, TP53, and BCL2/MYC rearrangements) now define entities and inform therapy selection, not just diagnosis. The main takeaway for practice is that WHO and ICC-era diagnostic work-up must include targeted genomic and cytogenetic data, because biologically defined subgroups increasingly predict prognosis and response to targeted agents.",
+      "article_type": "Review / Guideline",
+      "tldr": "本文為 Blood 80 週年 Evolving Paradigms in Hematology 系列文章，由 Associate Editor Elías Campo 回顧淋巴瘤分類的演進，並探討日益精細的基因資訊對分類的影響力。核心訊息是淋巴瘤分類正朝 genetic subtypes 精細化發展。對臨床而言，淋巴瘤診斷已不能只看形態與臨床表現，需同步納入基因分型以支持診斷與病人分層。",
       "tags": [
-        "Lymphoma classification",
-        "Genetic subtyping",
-        "WHO / ICC",
-        "Molecular diagnostics",
-        "Precision hematology"
+        "lymphoma classification",
+        "genetic subtypes",
+        "Blood 80th anniversary",
+        "hematopathology"
       ],
       "key_findings": [
-        "Morphology and immunophenotype alone no longer suffice for lymphoma diagnosis; recurrent genetic lesions such as MYD88 L265P, CD79B, EZH2, and BCL2/MYC rearrangements now define discrete entities. Practice implication: pathologists should order targeted sequencing and FISH as part of the initial diagnostic panel rather than reserving them for equivocal cases.",
-        "Integration of genetic subtypes into the WHO (5th ed.) and ICC frameworks reclassifies overlapping histologies such as high-grade B-cell lymphoma with MYC and BCL2 and/or BCL6 rearrangements. Practice implication: double-hit and triple-hit status should be reported explicitly, since it changes risk stratification and first-line regimen choice.",
-        "Genotype-defined subgroups in DLBCL (MCD, N1, EZH2-mutant, BN2) correlate with differential response to immunochemotherapy and with sensitivity to BTK and EZH2 inhibitors. Practice implication: subtype assignment should be considered when selecting trial eligibility and salvage therapy, not only prognosis.",
-        "Classification is shifting toward a continuum model, in which the same driver alteration can span several histologic categories. Practice implication: clinicians should anticipate discordance between morphologic and molecular labels and communicate it to patients, and future trials should stratify by genetic subtype rather than histology alone."
+        "淋巴瘤分類的演進，正由 genetic subtypes 的精細化所驅動，基因資訊的影響力持續擴大。臨床意義在於，病理與血液科醫師需把基因層級的資訊納入診斷流程，而非僅作為輔助檢查。",
+        "分類架構會隨技術進步持續修正，不宜視為一次定案的靜態標籤。對臨床試驗而言，病人納入與結果比較應考慮是否以 genetic subtypes 作為分層因子，避免不同次型混合後稀釋或扭曲療效判讀。",
+        "本文屬 Blood 80 週年系列的觀點性回顧，適合作為理解淋巴瘤分類邏輯轉變的入門文獻。臨床上，讀者可藉此掌握新分類為何納入基因特徵，進而判讀近年淋巴瘤研究的分層依據。"
       ],
       "has_abstract": true
     },
@@ -199,6 +199,7 @@
       "publication_types": [
         "Journal Article"
       ],
+      "article_type": "Other",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -334,20 +335,21 @@
       "publication_types": [
         "Journal Article"
       ],
-      "tldr": "In a single-center cohort of 52 patients with hemophilia A, GWAS-style SNP genotyping of 106 variants across 43 loci, linked to FVIII pharmacokinetics, showed that VWF level, ABO group, and age explained less than 40% of FVIII clearance variance. Beyond the known STAB2, ASGR, and CLEC4M clearance receptor signals, four additional loci were associated with FVIII PK, including the FUT2 secretor locus (rs12979891). Nonsecretors had a longer FVIII half-life than homozygous secretors, and Fut2-knockout mice had higher plasma FVIII. The main takeaway is that FUT2-mediated ABO(H) glycan secretion is a candidate in vivo modifier of FVIII clearance, which may inform PK-guided prophylaxis and the cardiovascular risk interpretation of FVIII levels.",
+      "article_type": "Basic / translational",
+      "tldr": "以 52 位 hemophilia A 病人為對象，檢視 43 個既知影響 FVIII 或 VWF 濃度的基因位點中 106 個 SNP 與 FVIII PK 參數的關聯。VWF 濃度、ABO 血型與年齡合併解釋不到 40% 的 FVIII clearance 變異；既知受體相關 SNP 獲得重現，另新發現 4 個訊號。nonsecretor 個體的 FVIII half-life 較 homozygous secretor 延長，顯示 FUT2 所決定的 secretor 狀態可能是 FVIII 清除的新 modifier。",
       "tags": [
-        "Hemophilia A",
+        "hemophilia A",
         "FVIII clearance",
-        "Pharmacogenetics",
+        "genetic modifiers",
         "FUT2 secretor status",
-        "Factor VIII pharmacokinetics"
+        "pharmacokinetics"
       ],
       "key_findings": [
-        "Among 52 patients with hemophilia A, 106 SNPs across 43 loci were tested, and VWF level, ABO group, and age together explained less than 40% of FVIII clearance variance. Clinical implication: FVIII PK is only partly predictable from routine clinical covariates, which supports individualized PK assessment rather than population dosing alone.",
-        "Known clearance-receptor variants in STAB2, ASGR, and CLEC4M were confirmed as FVIII clearance modifiers. Clinical implication: these receptor pathways remain the best-validated genetic contributors and should be considered in future PK modeling.",
-        "Four additional signals were significantly associated with FVIII PK, including rs4904820 (TC2N), rs3124768 (ADAMTS13), rs12979891 (RASIP1/MAMSTR/FUT2), and rs6494314 (C2CD4B). Clinical implication: these loci are candidate modifiers that require replication in larger, multiethnic cohorts before any use in patient selection.",
-        "Nonsecretor status (FUT2 loss) was associated with prolonged FVIII half-life compared with homozygous secretors, and Fut2-knockout mice had significantly higher plasma FVIII. Clinical implication: secretor genotype is a plausible, testable covariate in PK studies and may explain part of inter-individual dosing variability.",
-        "Because plasma FVIII is a dose-dependent cardiovascular risk factor, these findings link clearance biology to thrombotic risk interpretation. Clinical implication: future trials of extended-half-life products or FVIII-level targets should record FUT2/ABO genotype as a stratification variable."
+        "VWF 濃度、ABO 血型與年齡各自影響 FVIII PK 參數，但三者合併的 linear regression 僅解釋 <40% 的 FVIII clearance 變異，顯示既知臨床因子不足以預測個體間差異。臨床上這意味著僅憑 VWF 與血型難以做好劑量個人化，未來 PK 模型應納入基因變數。",
+        "stabilin-2、asialoglycoprotein receptor 與 C-type lectin domain family 4 member M（CLEC4M）相關 SNP 與 FVIII clearance 相關，重現先前報告。這支持既有的 FVIII/VWF 清除受體機轉，也可作為本研究 SNP 分析方法的驗證基準。",
+        "新發現的 4 個基因訊號為 rs4904820（TC2N）、rs3124768（ADAMTS13）、rs12979891（RASIP1/MAMSTR/FUT2）與 rs6494314（C2CD4B），皆與 FVIII PK 參數顯著相關。這些是新的候選 modifier，但目前只來自本研究單一病人世代，需獨立世代驗證後才能用於病人分層或臨床決策。",
+        "FUT2 決定 secretor 狀態，進而決定 ABO(H) glycan determinants 分泌入血漿；nonsecretor 個體的 FVIII half-life 較 homozygous secretor 延長，且 rs12979891 同時與 FVIII clearance 相關。臨床意義在於糖鏈分泌狀態可能是可調控的清除因子，值得納入 PK 研究的分層設計；但 52 位病人的樣本數有限，需更大規模確認。",
+        "Fut2 knockout 小鼠的血漿 FVIII 濃度顯著升高，為 FUT2 功能缺失影響體內 FVIII 清除提供動物模型證據。由於血漿 FVIII 濃度是心血管疾病的劑量依賴性風險因子，這項發現具直接臨床重要性，FUT2 相關糖鏈路徑值得作為未來機轉研究與標靶探索的方向。"
       ],
       "has_abstract": true
     },
@@ -511,19 +513,20 @@
       "publication_types": [
         "Journal Article"
       ],
-      "tldr": "In primary MM patient samples and MM cell lines, MYC-RiboTAC, a heterobifunctional molecule that pairs a small-molecule MYC internal ribosomal entry site binder with an RNase L recruiter, reduces MYC mRNA and protein in an RNase L-dependent manner and selectively suppresses MYC-driven transcriptional programs. It inhibits MM cell growth in cells co-expressing MYC and RNase L, including in the presence of a protective bone marrow microenvironment, and synergizes with carfilzomib, lenalidomide, and pomalidomide. In two NOD SCID xenograft MM models, it shows favorable mouse safety and PK profiles and significantly suppresses tumor growth. This is preclinical work, but it shows that an intrinsically disordered oncoprotein can be targeted at the mRNA level, which opens a route beyond direct MYC protein inhibition.",
+      "article_type": "Basic / translational",
+      "tldr": "本研究以 MM 病人原代檢體與細胞株，評估 RNA degrader「MYC-RiboTAC」的活性。此分子結合 MYC internal ribosomal entry site 標靶小分子與 RNase L 招募配體，經由 RNase L 依賴方式降低 MYC mRNA 與 protein 表現。在 NOD SCID 小鼠 MM xenograft 的 2 種模型中，它顯著抑制腫瘤生長，並與 carfilzomib、lenalidomide、pomalidomide 協同作用。此結果支持以 RNA 策略標靶「undruggable」蛋白，但仍屬臨床前證據。",
       "tags": [
-        "MYC-driven multiple myeloma",
-        "RNA degraders (RiboTAC)",
-        "RNase L recruitment",
-        "Undruggable target",
+        "RNA degrader",
+        "MYC oncogene",
+        "Multiple myeloma",
+        "RNase L",
         "Preclinical xenograft model"
       ],
       "key_findings": [
-        "MYC-RiboTAC reduces MYC mRNA and protein in an RNase L-dependent manner and selectively inhibits MYC-driven transcriptional programs across primary MM samples and cell lines. This confirms the intended mechanism and supports MYC mRNA as a tractable target where direct MYC protein inhibition has proven challenging.",
-        "Anti-MM activity requires co-expression of MYC and RNase L and persists in the presence of protective bone marrow. RNase L expression is therefore a candidate predictive biomarker, and it should be assessed in MM samples before any future patient selection or trial enrichment. The abstract does not report the expression thresholds used.",
-        "MYC-RiboTAC synergizes with carfilzomib, lenalidomide, and pomalidomide. This supports evaluating it in combination with proteasome inhibitor and IMiD backbones rather than as monotherapy. The abstract does not report quantitative synergy metrics such as combination indices, so the full text is needed to judge the magnitude.",
-        "In two NOD SCID MM xenograft models, MYC-RiboTAC significantly suppresses tumor growth, with favorable safety and PK profiles in mice. This supports IND-enabling development. The abstract reports no survival endpoint, dose-response data, or specific toxicity findings, and these gaps must be closed before translational interpretation."
+        "MYC-RiboTAC 以 RNase L 依賴方式同時降低 MYC mRNA 與 protein 表現，並選擇性抑制 MYC 驅動的 transcriptional programs。臨床意義在於證實 MYC 可於 mRNA 層級被標靶，且療效以 MM 細胞同時表現 MYC 與 RNase L 為前提，提示 RNase L 表現量可能作為篩選病人或細胞株的依據，但仍需病人檢體驗證。",
+        "在 protective bone marrow 存在下，MYC-RiboTAC 仍可有效抑制共同表現 MYC 與 RNase L 之 MM 細胞的生長。臨床意義在於骨髓微環境的保護作用並未使藥效失效，較單純細胞培養條件更貼近體內情境。",
+        "MYC-RiboTAC 與 carfilzomib、lenalidomide、pomalidomide 併用呈現協同作用。臨床意義在於此分子可能適合與 proteasome inhibitor 或 IMiD 搭配，未來可考慮以 MM 病人設計併用臨床試驗，但目前僅為臨床前證據。",
+        "小鼠模型中，MYC-RiboTAC 顯示 favorable safety 與 pharmacokinetic profile，並在 NOD SCID 小鼠 MM xenograft 的 2 種模型中顯著抑制腫瘤生長。臨床意義在於支持後續 IND-enabling 研究的可行性，但小鼠 xenograft 無法取代人體試驗，人體劑量與安全性仍待評估。"
       ],
       "has_abstract": true
     },
@@ -658,19 +661,20 @@
         "Consensus Statement",
         "Journal Article"
       ],
-      "tldr": "International LGLL Consortium expert panel, using an evidence-based framework, establishes uniform diagnostic, treatment-initiation, and response criteria for T-LGL leukemia (large granular lymphocytic leukemia) to replace the heterogeneous definitions used across prior studies. The criteria are designed for both routine clinical use and interventional trials, addressing that LGLL is underdiagnosed and frequently accompanied by severe neutropenia, anemia, and autoimmune manifestations. The consensus provides a common basis for cross-study comparison of response endpoints as novel agents enter trials. Clinicians should adopt these definitions in practice and trial design to make outcomes across centers and studies comparable.",
+      "article_type": "Review / Guideline",
+      "tldr": "International LGLL Consortium 以 evidence-based framework 與跨領域專家共識，提出 LGLL 的 diagnosis、treatment initiation 與 response assessment 統一標準。LGLL 是罕見且可能被低估的 leukemia，常見 severe neutropenia、anemia 與多種 autoimmune phenomena，對生活品質影響顯著。現行缺乏統一標準造成研究間異質性，此共識可同時供臨床常規使用與 interventional trials 跨研究比較。",
       "tags": [
+        "LGLL",
         "T-LGL leukemia",
-        "LGLL consensus criteria",
-        "Diagnosis and response assessment",
-        "Neutropenia and autoimmune disease",
-        "Clinical trial endpoints"
+        "consensus criteria",
+        "diagnostic criteria",
+        "response assessment"
       ],
       "key_findings": [
-        "The International LGLL Consortium establishes uniform diagnostic criteria for T-LGL leukemia, replacing the variable definitions used across prior series. Practice implication: clonal T-LGL should be diagnosed against one shared standard, reducing misclassification in clinic and in registry data.",
-        "Treatment-initiation criteria are defined for the first time by consensus, specifying when to start therapy in symptomatic or cytopenic patients. Practice implication: a common threshold lets clinicians decide on therapy, rather than observation, by the same rules across centers.",
-        "Response criteria are standardized for hematologic and clonal endpoints, allowing CR and PR rates to be compared across studies. Practice implication: future trials of novel agents should report responses using these definitions so that results are interpretable against existing treatments such as methotrexate and cyclophosphamide.",
-        "The framework is explicitly built for both routine care and interventional trials, bridging clinical management and investigation. Practice implication: the same criteria can be applied in the clinic and in protocol eligibility, which is needed for the growing number of trials targeting LGLL."
+        "診斷標準：現行缺乏統一的 LGLL diagnostic criteria，造成研究間 diagnosis 異質性。共識統一診斷準則後，臨床診斷與 trial 納入條件可跨研究比較，有助於 patient selection。",
+        "治療起始：共識界定 treatment initiation 的關鍵參數，讓臨床醫師判斷何時開始治療有共同依據，也作為 interventional trials 的 patient selection 基礎。",
+        "療效評估：隨 novel agents 與 clinical trials 增加，不同試驗的 response 與 endpoints 若採用不同標準將難以比較。統一 response criteria 可避免 cross-study 比較失真，未來試驗設計應直接採用。",
+        "方法學與適用性：共識採 evidence-based framework 並由 international panel 形成，同時適用於 routine clinical use 與 trial 設計。對臨床實務而言，LGLL 病人的 clinical management 應以此為基礎，後續研究也應採用相同準則以利比較。"
       ],
       "has_abstract": true
     },
@@ -755,19 +759,19 @@
         "Journal Article",
         "Comparative Study"
       ],
-      "tldr": "In this retrospective post hoc analysis of the CASSIOPEIA trial's companion study CASSIOPET (NCT02541383), 237 patients with paired serum and bone marrow samples were collected from post-induction through maintenance. Serum MALDI-TOF MS was compared with bone marrow MRD by next-generation flow cytometry (NGF) and next-generation sequencing (NGS). MRD negativity by any method was associated with longer PFS at all time points, and serum MS agreed more closely with marrow MRD during maintenance, with high PPV and NPV against a 10^-5 marrow reference. Serum MS is a complementary, phase-adapted tool for frequent noninvasive monitoring during maintenance, but its rule-out performance against NGS at 10^-6 is limited, so bone marrow testing remains necessary when maximum sensitivity is required.",
+      "article_type": "Clinical trial",
+      "tldr": "本研究為 CASSIOPEIA 試驗的 CASSIOPET 伴隨研究回溯性 post hoc 分析，納入 237 位 multiple myeloma 病人，比較 serum MALDI-TOF MS 與骨髓 MRD。任一方法 MRD 陰性皆與較長 PFS 相關；maintenance 期間 serum MS 對 10-5 骨髓參考標準的 PPV 與 NPV 皆高，但對 NGS 10-6 的 rule-out 能力有限。結論上，serum MS 可補充骨髓評估，支持 maintenance 期間頻繁且非侵入性的監測，需最高敏感度時仍應保留骨髓檢查。",
       "tags": [
-        "MALDI-TOF mass spectrometry",
+        "Multiple myeloma",
         "Minimal residual disease",
-        "Multiple myeloma maintenance",
-        "Liquid biopsy monitoring",
+        "Serum mass spectrometry",
         "Next-generation flow cytometry"
       ],
       "key_findings": [
-        "MRD negativity by MS, NGF, or NGS at every time point was associated with longer PFS, with comparable landmark prognostic performance across the three platforms. Serum MS can be read as a prognostic MRD surrogate in landmark analyses, so a platform choice does not by itself change risk assignment.",
-        "Agreement between serum MS and bone marrow MRD improved during maintenance, with high PPV and NPV relative to a 10^-5 marrow reference. In maintenance, a serum result can reasonably track marrow status at standard sensitivity between scheduled marrow evaluations.",
-        "Against NGS at 10^-6, serum MS rule-out performance was limited, so a negative serum result does not exclude deep marrow MRD. Deep-response claims or treatment de-escalation decisions that depend on 10^-6 status should still be confirmed by bone marrow testing.",
-        "Sustained MRD negativity over 1 and 2 years identified patients with favorable PFS irrespective of method. Serial confirmation of negativity is a method-agnostic risk criterion, and serum MS can supply the interval data needed to track it without repeated marrow aspiration."
+        "任一方法（serum MS、NGF 或 NGS）判定為 MRD 陰性者，於各時間點皆有較長 PFS，三種平台的 landmark prognostic performance 相近。臨床意涵：serum MS 的預後價值與骨髓 MRD 相當，可作為追蹤時的補充依據。",
+        "maintenance 期間 serum MS 與骨髓 MRD 的一致性提升，對 10-5 骨髓參考標準的 PPV 與 NPV 皆高；對 NGS 10-6 的 rule-out 表現則較有限。臨床意涵：serum MS 陰性不足以排除 10-6 層級的殘留疾病，需要最高敏感度時仍應保留骨髓評估。",
+        "持續 MRD 陰性達 1 年與 2 年者，不論以何種方法評估，皆可辨識預後較佳的病人。臨床意涵：sustained MRD negativity 可作為 maintenance 期間的預後分層工具，但以 serum MS 取代骨髓監測仍需前瞻性驗證。",
+        "作者提出 phase-adapted 策略：maintenance 以 serum MS 進行頻繁、非侵入性監測，需最高敏感度時再回到骨髓評估。臨床意涵：可減少反覆骨髓穿刺，但本研究為回溯性 post hoc 分析，其對治療結果的影響仍待前瞻性試驗確認。"
       ],
       "has_abstract": true
     },
@@ -836,20 +840,20 @@
       "publication_types": [
         "Journal Article"
       ],
-      "tldr": "This preclinical study examined CSF3R compound mutations, in which an activating point mutation and a cytoplasmic truncating mutation sit on the same allele in about 25% of chronic neutrophilic leukemia (CNL) patients, using engineered cell models compared with single-mutant controls. Compound mutants showed a hyperproliferative phenotype with markedly enhanced STAT5 and ERK1/2 signaling. Proteomics revealed MYC and mTOR pathway enrichment, with PIM1 the most differentially expressed kinase; high PIM transcription stabilized MYC protein, and PIM inhibition reversed that stabilization, with PIM1 transcript levels also elevated in a human CSF3R-mutant cohort. PIM inhibition showed antileukemic activity in human cell lines and CNL patient samples, nominating PIM as a candidate targetable vulnerability in compound-mutant CNL, though no clinical efficacy data exist yet.",
+      "article_type": "Basic / translational",
+      "tldr": "基礎研究探討 CNL 中 CSF3R compound mutation 的分子機轉。相較 single mutation 組，compound mutation 組呈現 hyperproliferative 白血病表型，STAT5 與 ERK1/2 活化也明顯增強。proteomics 顯示 MYC 與 mTOR 通路富集，PIM1 為差異表現最明顯的蛋白。PIM 抑制可逆轉 MYC 穩定化，並在 CNL 病人檢體中展現標靶治療潛力。",
       "tags": [
-        "CSF3R compound mutations",
-        "Chronic neutrophilic leukemia",
-        "PIM kinase inhibition",
-        "MYC protein stabilization",
-        "STAT5 signaling"
+        "CSF3R compound mutation",
+        "chronic neutrophilic leukemia",
+        "PIM kinase",
+        "MYC stabilization",
+        "PIM inhibition"
       ],
       "key_findings": [
-        "Compound CSF3R mutations (activating point mutation plus cytoplasmic truncation on the same allele) produce a more hyperproliferative leukemia than a single CSF3R mutation, with markedly enhanced STAT5 and ERK1/2 activation. Implication: the compound genotype should be analyzed as a distinct subgroup when stratifying CNL in future cohorts rather than grouped with single-mutant CSF3R disease.",
-        "Quantitative proteomics showed enrichment of MYC and mTOR pathways in compound mutant cells, with PIM1 the most differentially expressed protein. Implication: PIM1 emerges as a candidate effector linking high STAT activity to MYC-driven biology, nominating a druggable kinase node downstream of mutant CSF3R.",
-        "High STAT activity in compound mutant cells increases PIM kinase transcription, and PIM1 transcript levels are elevated in a human CSF3R-mutant cohort. Implication: PIM expression may serve as a candidate biomarker for patient selection, but this requires prospective validation in larger cohorts with clinical outcomes.",
-        "PIM kinase activity drives MYC protein stabilization, and PIM inhibition reverses this stabilization. Implication: MYC protein stability, not transcript abundance alone, is the mechanistic link, which suggests that PIM inhibitors may act partly through MYC and warrants testing of PIM-MYC directed strategies.",
-        "PIM inhibition showed therapeutic activity in human CSF3R-mutant cell lines and in CNL patient samples. Implication: PIM inhibitors merit evaluation in compound-mutant CNL, first in further preclinical models and then in a biomarker-enriched clinical trial, since no clinical efficacy data are available yet."
+        "∼25% 的 CNL 病人帶有 compound CSF3R mutation（同一等位基因同時具 activating point mutation 與 cytoplasmic truncating mutation）。與 single mutation 組相比，compound mutation 組呈現 hyperproliferative 表型，且 STAT5 與 ERK1/2 活化明顯增強。意涵：compound mutation 可視為增殖較強的次族群，建議在 CNL 的分子分層中納入此項檢測。",
+        "proteomics 分析顯示 compound mutant 細胞中 MYC 與 mTOR 通路富集，PIM1 是差異表現最明顯的蛋白。在 STAT 活性高的 compound mutant 細胞中，PIM kinases 轉錄增加；人類 CSF3R 突變 cohort 的 PIM1 transcript 表現量亦高。意涵：PIM 激酶軸可作為 compound mutant CNL 的機轉核心，也可作為後續病人選擇的候選依據。",
+        "高 PIM 表現可使 MYC 蛋白穩定化，並活化 MYC 驅動的白血病生成轉錄程式；PIM 抑制可逆轉此 MYC 穩定化。意涵：MYC 穩定化是 PIM 軸致病的關鍵下游環節，支持以 PIM 抑制鎖定 MYC 相關的白血病驅動機制。",
+        "PIM 抑制在人類細胞株與 CNL 病人檢體中皆展現治療潛力。意涵：為 CSF3R compound mutant CNL 開啟以 PIM 抑制為核心的新治療方向，後續需透過臨床前與臨床研究確認其療效與安全性。"
       ],
       "has_abstract": true
     },
@@ -873,6 +877,7 @@
       "publication_types": [
         "Journal Article"
       ],
+      "article_type": "Other",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -949,19 +954,19 @@
         "Journal Article",
         "Case Reports"
       ],
-      "tldr": "In this two-patient report, two siblings developed chronic lymphocytic leukemia (CLL) after allogeneic hematopoietic cell transplantation from one sibling to the other. Although both clones derived from a shared progenitor pool, they carried distinct immunoglobulin gene rearrangements and different genomic aberrations, indicating independent transformation events. Both clones shared MED12 and NOTCH1 mutations, implicating NOTCH pathway involvement in disease predisposition. The main takeaway is that CLL can arise at the progenitor level rather than only from mature B cells, which warrants NOTCH-focused evaluation in familial and transplant-associated CLL.",
+      "article_type": "Case report",
+      "tldr": "本篇為病例系列，一名手足為另一名手足的 allogeneic HSCT 供者，移植後兩人皆發生 CLL。兩人雖源自相同的造血前驅細胞，但 immunoglobulin gene rearrangements 與基因組異常各不相同，顯示為各自獨立的 CLL clone。兩人共享 MED12 與 NOTCH1 突變，提示 NOTCH pathway 可能與疾病易感性有關。",
       "tags": [
         "CLL origin",
-        "Allogeneic HCT",
-        "NOTCH pathway",
+        "allogeneic HSCT",
+        "sibling donor transplantation",
         "MED12 mutation",
-        "Hematopoietic progenitors"
+        "NOTCH1 mutation"
       ],
       "key_findings": [
-        "Both siblings developed CLL after sibling-to-sibling allogeneic transplantation, and the two clones share a common hematopoietic progenitor origin. This supports progenitor-level transformation as a route to CLL, not only transformation of mature B cells, and it should inform how cell-of-origin is assessed in future studies.",
-        "Despite the shared precursor pool, the two CLL clones have distinct immunoglobulin gene rearrangements and different genomic aberrations, which indicates independent leukemic transformation events. Implication: a shared donor origin alone should not be taken to mean clonal identity when evaluating a second malignancy after sibling transplant.",
-        "Both clones carry shared MED12 and NOTCH1 mutations, suggesting NOTCH pathway involvement in disease predisposition. The abstract does not separate inherited from progenitor-acquired variants, so germline testing is an open question. Implication: MED12 and NOTCH1 are candidate genes for susceptibility work-up in familial CLL and for at-risk relatives.",
-        "With only two patients, these findings are hypothesis-generating and cannot establish incidence, causality, or a transplant-related risk. Implication: prospective cohorts of sibling donor-recipient pairs with NOTCH pathway profiling are needed before any change to donor screening or post-transplant surveillance."
+        "結果：兩人雖共享相同的前驅細胞來源，但 immunoglobulin gene rearrangements 與基因組異常皆不同，顯示為各自獨立的 CLL clone。臨床意涵：支持 CLL 可能源自造血前驅細胞層級的假說，為疾病起源研究提供人體層級的初步線索。",
+        "結果：兩人共享 MED12 與 NOTCH1 突變，提示 NOTCH pathway 可能參與疾病易感性。臨床意涵：NOTCH pathway 可作為家族性或高風險 CLL 的候選研究標的；但目前僅兩例手足，尚不足以用於病人篩選或改變臨床處置。",
+        "臨床意涵：當供受者為手足時，供者衍生的 CLL 風險不可忽視。移植前的供者評估可考慮納入家族史，移植後則可考慮對兩人進行長期血液學追蹤與 B cell clone 監測。"
       ],
       "has_abstract": true
     },
@@ -1090,20 +1095,21 @@
       "publication_types": [
         "Journal Article"
       ],
-      "tldr": "In a CRISPR-engineered human hematopoietic stem and progenitor cell (HSPC) model, truncating ASXL1 mutations stabilize the protein by resisting proteasomal degradation, decrease differentiation, increase serial replating clonogenicity, and improve engraftment in immunodeficient mice. Mechanistically, mutant ASXL1 strongly represses immediate early genes, slightly upregulates global transcription (especially genes normally repressed during differentiation), and increases chromatin binding of RNA polymerase II, BRD4, and MECOM, with aberrant Pol II pausing. ASXL1-mutant AML shows increased MECOM activity, consistent with the engineered model. The main takeaway is that MECOM and BRD4 emerge as candidate actionable dependencies for ASXL1-mutant myeloid malignancies, but all data are preclinical and the abstract reports no therapeutic testing.",
+      "article_type": "Basic / translational",
+      "tldr": "以 CRISPR 基因編輯建立人類 HSPC 的 ASXL1 突變模型後，突變細胞相較對照組，分化受抑、clonogenicity 與 engraftment 提升。機轉上，突變細胞的 immediate early genes 受抑制，RNA polymerase II、BRD4 與 MECOM 的 chromatin binding 增加。ASXL1-mutant AML 亦見 MECOM 活性升高，提示 MECOM 與 BRD4 可能是具治療潛力的 actionable dependencies。",
       "tags": [
-        "ASXL1-mutant myeloid malignancy",
-        "MECOM and BRD4",
-        "Human HSPC CRISPR model",
-        "Pol II pausing",
-        "Epigenetic transcriptional dysregulation"
+        "ASXL1 mutation",
+        "MECOM",
+        "BRD4",
+        "Human HSPC model",
+        "Transcriptional dysregulation"
       ],
       "key_findings": [
-        "CRISPR-edited human HSPCs carrying mutant ASXL1 show reduced differentiation, higher serial replating clonogenicity, and better engraftment in immunodeficient mice, and truncating mutations stabilize the protein by resisting proteasomal degradation. This gives a reproducible human-HSC-context model for mechanistic and drug studies, which is more informative for ASXL1 biology than murine or overexpression systems alone.",
-        "Mutant ASXL1 strongly represses immediate early genes and slightly raises global transcription, particularly genes normally silenced during differentiation. This points to failed silencing of a differentiation program as the oncogenic mechanism, so future work should test shared transcriptional regulators rather than single downstream genes as targets.",
-        "Protein-interaction screens and genomic profiling link mutant ASXL1 to increased chromatin binding of RNA polymerase II, BRD4, and MECOM, with aberrant Pol II pausing at immediate early genes. This makes BET inhibition and MECOM-directed strategies rational candidates for testing in ASXL1-mutant models, though no drug was evaluated here.",
-        "The ASXL1-MECOM association may be direct or indirect, and the abstract does not resolve which. The distinction matters: a direct interaction would make MECOM a protein-level target, while an indirect one would make it only a downstream transcriptional output. Mechanistic follow-up is needed before MECOM is pursued as a therapeutic target.",
-        "ASXL1-mutant AML shows increased MECOM activity, consistent with the engineered model, which links the preclinical findings to patient disease. The abstract gives no patient numbers, endpoints, or outcome data, so prognostic value and patient selection for BET- or MECOM-directed therapy remain unestablished."
+        "突變 ASXL1 表現使 HSPC 分化受抑，serial replating 中 clonogenicity 提高，immunodeficient mice 的 engraftment 亦改善，顯示突變 ASXL1 在人類 HSC 脈絡中具致癌相關表現型。臨床上，此 CRISPR 編輯模型重現性高，可作為前臨床機轉研究與藥物測試的平台。",
+        "截短型 ASXL1 突變可穩定蛋白，且突變蛋白抵抗 proteasomal degradation，顯示蛋白穩定性與突變 ASXL1 的致病過程相關。臨床意義在於 ASXL1 蛋白降解途徑可成為後續機轉研究的切入點，尚需藥理與功能研究驗證其治療可行性。",
+        "轉錄層面，突變細胞的 immediate early genes 受明顯抑制，正常分化時受抑的基因則整體輕微上調，RNA polymerase II 的 pausing 動態在 immediate early genes 尤其異常。臨床意義是 ASXL1 突變可能透過轉錄程式失衡干擾分化，提示 transcriptional program 比單一基因更值得作為切入點。",
+        "蛋白互動篩選與基因組分析顯示，突變細胞中 RNA polymerase II、BRD4 與轉錄因子 MECOM 的 chromatin binding 增加，ASXL1 與 MECOM 的關聯可能為直接或間接。臨床意義在於 MECOM 與 BRD4 被提出為 ASXL1 突變骨髓惡性腫瘤的候選 actionable dependencies，後續需以前臨床模型測試對應的抑制策略。",
+        "ASXL1 突變 AML 的 MECOM 活性升高，與基因編輯模型結果一致，支持此模型可外推至病人檢體。臨床意義是 MECOM 活性未來或可作為 ASXL1 突變病人的分層或標靶評估指標，但仍需獨立 cohort 驗證其預後與治療反應的意義。"
       ],
       "has_abstract": true
     }

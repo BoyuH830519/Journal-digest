@@ -32,20 +32,19 @@
         "Journal Article",
         "Review"
       ],
-      "tldr": "This is a comprehensive review (not a primary trial) of cancer pain management that proposes an evidence-based framework spanning the full cancer continuum. It covers standardized assessment, an updated taxonomy of cancer pain syndromes (direct tumor, treatment-related, procedure-related), opioid prescribing with risk mitigation, adjuvant analgesics, integrative therapies, and interventional techniques for refractory pain. Its takeaway for practice is that management should be individualized by pain syndrome, disease trajectory, patient goals, and risk profile, combining pharmacologic, nonpharmacologic, and procedural modalities rather than a single opioid-centered approach. The abstract reports no quantitative trial endpoints (no HRs, response rates, or sample sizes), so specific efficacy claims cannot be verified from this text.",
+      "article_type": "Review / Guideline",
+      "tldr": "本篇為 comprehensive review，提出癌症疼痛（cancer pain）整合管理框架，涵蓋從診斷到治療的全程照護。作者依疼痛來源將其分為不同 syndrome，強調以 comprehensive assessment 釐清病理機轉、功能影響與心理社會因素後，再結合 opioid、adjuvant analgesics、integrative therapies 與 interventional procedures 進行個別化治療。主要結論是癌症疼痛需依 disease trajectory、病人目標與風險（risk profile）量身規劃，並以 opioid prescribing 與風險控制為核心。",
       "tags": [
-        "Cancer pain management",
-        "Palliative care",
-        "Opioid stewardship",
-        "Interventional pain procedures",
-        "Adjuvant analgesics"
+        "cancer pain",
+        "opioid prescribing",
+        "palliative care",
+        "adjuvant analgesics",
+        "interventional pain"
       ],
       "key_findings": [
-        "Cancer pain is classified into distinct syndromes by mechanism (direct tumor involvement, cancer-directed therapy, diagnostic procedures), and the updated taxonomy shifts management from a single symptom label to a syndrome-specific plan. Practice implication: document the pain mechanism at each visit so analgesic and procedural choices match the syndrome, such as neuropathic chemotherapy-induced pain versus bone metastasis pain.",
-        "Management starts with a comprehensive assessment covering pathophysiology, functional impairment, psychosocial factors, and barriers to care, rather than intensity scoring alone. Practice implication: include function and psychosocial screening in routine oncology visits, since these drive opioid and procedure selection.",
-        "Opioid prescribing is framed around risk mitigation, meaning structured dose titration, monitoring for misuse and adverse effects, and bowel regimens, with individualized selection by renal and hepatic function and disease trajectory. Practice implication: prescribing decisions should be tied to the patient's prognosis and goals, not fixed to a single default regimen.",
-        "Adjuvant analgesics (for example, gabapentinoids, antidepressants, corticosteroids for neuropathic or bone-related pain) and integrative therapies are positioned as opioid-sparing components of a multimodal plan. Practice implication: consider adjuvants earlier for neuropathic components, particularly in chemotherapy-induced peripheral neuropathy, to limit opioid escalation. Note that the abstract does not provide comparative efficacy data for these agents.",
-        "Interventional techniques (for example, neurolytic blocks, intrathecal drug delivery) are reserved for refractory pain that does not respond to systemic therapy. Practice implication: refer early to a multidisciplinary pain service for patients with focal or refractory pain rather than escalating systemic opioids indefinitely. Future trials should compare procedural versus systemic strategies using standardized syndrome definitions and patient-reported outcomes such as pain interference scores."
+        "摘要未提供量化結果（無樣本數、HR 或 P 值），本文屬 narrative review 性質；提出更新版 cancer pain syndrome taxonomy，將疼痛依腫瘤侵犯、癌症治療相關與診斷程序相關來源分類，臨床上可用來辨識病因、選擇對應治療。",
+        "強調 opioid 處方的風險控制與 adjuvant analgesics、integrative therapies、interventional procedures 的合理整合，對於 refractory pain 病人，臨床上應先評估是否適合 procedure-based 治療，而非僅依賴加量 opioid。",
+        "作者主張評估應涵蓋功能狀態、心理社會因素與就醫障礙，對 hematology/oncology 門診而言，意味著疼痛評估需納入例行流程，並配合 palliative care 團隊共同決策。"
       ],
       "has_abstract": true
     },
@@ -352,19 +351,20 @@
         "Journal Article",
         "Multicenter Study"
       ],
-      "tldr": "In this nationwide nonrandomized Dutch cohort, patients aged 50 years or younger with refractory out-of-hospital cardiac arrest (OHCA) attended by helicopter emergency medical services (HEMS) with prehospital extracorporeal cardiopulmonary resuscitation (ECPR) capability (n = 144) were compared with those attended by conventional HEMS without ECPR (n = 87). Survival to hospital discharge was 40% vs 20% (OR 2.72; 95% CI 1.59 to 4.66; P = 0.002), and favorable neurologic outcome at 6 months was 36% vs 13% (OR 4.22; 95% CI 2.82 to 6.32). Adverse events were recorded in 32 vs 11 patients. The main takeaway is that a HEMS-based VA-ECMO ECPR program is associated with better survival and neurologic outcome in young refractory OHCA, which supports regional ECPR deployment, but the nonrandomized design means selection bias cannot be excluded and randomized confirmation is still needed.",
+      "article_type": "Clinical trial",
+      "tldr": "針對 50 歲以下 refractory out-of-hospital cardiac arrest 病人，這項荷蘭全國性 nonrandomized study 比較 HEMS 具備 prehospital ECPR 能力的 intervention 組與無此能力的 conventional 組。intervention 組 survival until hospital discharge 為 40%（57 of 144），conventional 組為 20%（17 of 87），odds ratio 2.72（95% CI 1.59 至 4.66；P = 0.002）。6 個月時 favorable neurologic outcome 在 intervention 組為 36%、conventional 組為 13%，提示 prehospital venoarterial ECMO 可望改善年輕 OHCA 病人的存活與神經功能預後。",
       "tags": [
-        "Prehospital ECPR",
-        "Refractory out-of-hospital cardiac arrest",
-        "VA-ECMO",
-        "Young adults with OHCA",
-        "Nonrandomized cohort"
+        "prehospital ECPR",
+        "refractory out-of-hospital cardiac arrest",
+        "venoarterial ECMO",
+        "nonrandomized study",
+        "neurologic outcome"
       ],
       "key_findings": [
-        "Survival to hospital discharge was 40% (57/144) with prehospital ECPR vs 20% (17/87) with conventional care (OR 2.72; 95% CI 1.59 to 4.66; P = 0.002) in patients aged 50 years or younger. For refractory OHCA in this age group, HEMS-based ECPR should be considered a survival-benefit strategy rather than a research-only option, which strengthens the case for regional ECPR networks.",
-        "Favorable neurologic outcome at 6 months was 36% (51/141) vs 13% (11/85) (OR 4.22; 95% CI 2.82 to 6.32). The benefit extends to neurologically intact survival, which is the outcome that matters most when counseling young patients and judging the resource cost of ECPR.",
-        "Adverse events were recorded in 32 patients in the ECPR group and 11 in the conventional group. The abstract does not report event types or per-group denominators, so the full text should be checked for bleeding, limb ischemia, and cannulation complications before the safety profile is applied to other systems.",
-        "The comparison contrasts two HEMS systems rather than randomizing patients, so confounding by geography, time, and case selection is likely and the effect size should be treated as hypothesis-generating. Future trials should confirm the effect and define selection criteria such as the age cutoff, initial rhythm, and low-flow duration."
+        "存活：intervention 組 40%（57 of 144）、conventional 組 20%（17 of 87）存活至出院，odds ratio 2.72（95% CI 1.59 至 4.66；P = 0.002）。對 50 歲以下 refractory out-of-hospital cardiac arrest 病人，在 HEMS 系統中加入 prehospital ECPR 能力與存活改善相關，支持在具備 venoarterial ECMO 條件的地區評估建置院前 ECPR 服務；但因非隨機分派，仍需 randomized trial 或 target trial emulation 確認因果效果。",
+        "神經功能：6 個月追蹤時 favorable neurologic outcome 為 intervention 組 36%（51 of 141）、conventional 組 13%（11 of 85），odds ratio 4.22（95% CI 2.82 至 6.32）。效益不只反映存活延長，也涵蓋神經預後，臨床上應將神經功能結果納入 ECPR 候選病人的評估與追蹤指標，不宜只以出院存活作為唯一衡量。",
+        "不良事件：intervention 組 32 次、conventional 組 11 次。ECPR 帶來的併發症負擔需與存活及神經功能獲益一併權衡，建議建置 ECPR 服務時同步建立完整的不良事件通報與監測機制，並將安全性終點納入未來試驗。",
+        "設計限制：分組依 HEMS 是否具備 ECPR 能力而非隨機分派，兩組基線特性與院前處置可能不平衡，因此本研究屬全國性關聯性證據，需以前瞻性 randomized trial 驗證。"
       ],
       "has_abstract": true
     },
@@ -394,6 +394,7 @@
         "Case Reports",
         "Journal Article"
       ],
+      "article_type": "Case report",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -425,6 +426,7 @@
         "Case Reports",
         "Journal Article"
       ],
+      "article_type": "Case report",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -465,6 +467,7 @@
       "publication_types": [
         "Journal Article"
       ],
+      "article_type": "Other",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -495,6 +498,7 @@
       "publication_types": [
         "Journal Article"
       ],
+      "article_type": "Other",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -673,19 +677,19 @@
         "Multicenter Study",
         "Clinical Trial, Phase III"
       ],
-      "tldr": "In this multinational, double-blind phase 3 trial (SYNCHRONIZE-2, NCT06066528) of 752 adults with type 2 diabetes and BMI ≥27 kg/m², once-weekly subcutaneous survodutide, a glucagon/GLP-1 receptor dual agonist, was randomized 1:1:1 to 3.6 mg, 6.0 mg, or placebo for 76 weeks. At week 76 (treatment-regimen estimand), mean body weight change was -8.2% (95% CI, -9.2 to -7.2) with 3.6 mg and -9.8% (95% CI, -10.8 to -8.8) with 6.0 mg, versus -3.9% (95% CI, -4.9 to -2.9) with placebo, and ≥5% weight loss was achieved by 57.6%, 64.5%, and 35.1%, respectively (P<0.001 vs placebo). HbA1c fell by -0.9 and -0.8 percentage points with survodutide versus -0.2 with placebo from a baseline of 7.4%. Gastrointestinal adverse events were common (72.8%, 77.7%, and 38.6%) but were mostly mild to moderate and transient. The takeaway is that survodutide yields clinically meaningful weight and glycemic benefit in T2DM with obesity, with a GI tolerability profile that will need to be weighed against the GLP-1 class.",
+      "article_type": "Clinical trial",
+      "tldr": "多國 phase 3 SYNCHRONIZE-2 試驗納入 752 位合併 type 2 diabetes 與 obesity（BMI 27 以上）的成人，以 1:1:1 隨機分派至每週皮下注射 survodutide 3.6 mg、6.0 mg 或 placebo，追蹤至 week 76。第 76 週 treatment-regimen estimand 下，3.6 mg 組體重變化 -8.2%、6.0 mg 組 -9.8%、placebo 組 -3.9%；體重下降達 5% 以上者分別為 57.6%、64.5%、35.1%。兩劑量的減重效果皆明顯優於 placebo。",
       "tags": [
-        "survodutide",
-        "glucagon/GLP-1 dual agonist",
-        "obesity with T2DM",
-        "phase 3 RCT",
-        "weight reduction"
+        "Obesity with T2D",
+        "Survodutide",
+        "Glucagon/GLP-1 dual agonist",
+        "Weight management"
       ],
       "key_findings": [
-        "Survodutide 6.0 mg and 3.6 mg produced week-76 weight loss of -9.8% and -8.2% versus -3.9% with placebo (treatment-regimen estimand, all P<0.001), and ≥5% weight loss was reached by 64.5% and 57.6% versus 35.1%. Practically, this positions survodutide as a weight-first agent for T2DM with obesity, where weight reduction is the main lever for glycemic control rather than a secondary effect.",
-        "HbA1c decreased by -0.9 and -0.8 percentage points from a baseline of 7.4%, against -0.2 with placebo. The glycemic effect is substantial, but it is smaller than the weight effect would predict for an incretin-based agent, so the trial does not show that survodutide replaces established glucose-lowering agents as a stand-alone strategy.",
-        "Gastrointestinal adverse events occurred in 72.8% (3.6 mg), 77.7% (6.0 mg), and 38.6% (placebo) of participants, mostly mild to moderate and transient. Tolerability is the main barrier to dose escalation, so titration strategy and patient counseling will determine real-world uptake, particularly at the 6.0-mg dose.",
-        "The 6.0-mg arm showed only modestly greater weight loss than 3.6 mg (-9.8% vs -8.2%) at the cost of a higher GI event rate, so the lower dose is a reasonable starting point for patient selection. Head-to-head trials against semaglutide or tirzepatide and longer-term outcome data (cardiovascular and renal) will be needed before positioning survodutide in the T2DM–obesity algorithm."
+        "主要終點（第 76 週，treatment-regimen estimand）：3.6 mg 組 -8.2%（95% CI -9.2 to -7.2）、6.0 mg 組 -9.8%（95% CI -10.8 to -8.8）、placebo 組 -3.9%（95% CI -4.9 to -2.9）；體重下降達 5% 以上者分別為 57.6%、64.5%、35.1%，兩劑量對 placebo 皆 P<0.001。臨床意涵：以 glucagon receptor-GLP-1 receptor dual agonist 機轉達到的減重幅度，支持 survodutide 作為 T2D 合併肥胖病人的體重管理選項，值得在後續試驗與實務中評估。",
+        "劑量比較：6.0 mg 組減重幅度數值上較大，但兩組 95% CI 有重疊。臨床意涵：劑量選擇需權衡減重幅度與腸胃道耐受性，3.6 mg 與 6.0 mg 之間的取捨會直接影響病人能否持續用藥。",
+        "血糖改善：HbA1c 基線 7.4%，第 76 週變化為 3.6 mg 組 -0.9 percentage points、6.0 mg 組 -0.8 percentage points、placebo 組 -0.2 percentage points。臨床意涵：在 T2D 合併肥胖病人中，減重與 HbA1c 下降可同時達成，且血糖效果未隨劑量增加而增強，劑量決定時應同時考量這兩項指標。",
+        "安全性：最常見 AE 為 gastrointestinal，多為輕至中度且短暫，發生於 3.6 mg 組 182 位（72.8%）、6.0 mg 組 195 位（77.7%）、placebo 組 97 位（38.6%）。臨床意涵：起始治療前需預先衛教腸胃道症狀，並透過劑量調整降低中止治療的風險，這是實際用藥時決定療效能否延續的重點。"
       ],
       "has_abstract": true
     },
@@ -735,6 +739,7 @@
         "Case Reports",
         "Journal Article"
       ],
+      "article_type": "Case report",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -904,20 +909,20 @@
         "Comparative Study",
         "Multicenter Study"
       ],
-      "tldr": "In this open-label noninferiority RCT from South Korea (A-CLOSE, NCT03947229), 3203 patients with high clinical or lesion-level ischemic risk, 12 months after drug-eluting stent implantation, were randomized 1:1 to clopidogrel monotherapy or extended DAPT (clopidogrel plus aspirin). At 24 months, the primary NACE endpoint occurred in 5.0% vs 5.1% (risk difference -0.1 percentage points; 90% CI -1.3 to 1.2), meeting noninferiority (margin 2.3 percentage points). Monotherapy reduced BARC 2/3/5 bleeding (1.8% vs 4.1%; HR 0.43, 95% CI 0.27-0.67) but increased the key ischemic composite of death, MI, stent thrombosis, or stroke (3.7% vs 1.6%; HR 2.33, 95% CI 1.47-3.69). Clopidogrel monotherapy is a reasonable de-escalation option beyond 12 months in this population, with the trade-off being fewer bleeds for more ischemic events.",
+      "article_type": "Clinical trial",
+      "tldr": "南韓 open-label noninferiority trial（A-CLOSE）納入 3203 位 drug-eluting stent 植入 12 個月後仍屬高缺血風險的病人，隨機分派 clopidogrel monotherapy 或 extended DAPT。24 個月 net adverse clinical events 分別為 monotherapy 組 5.0%、DAPT 組 5.1%（risk difference -0.1 percentage points；90% CI -1.3 to 1.2），達 noninferiority。",
       "tags": [
-        "DES antiplatelet duration",
-        "Clopidogrel monotherapy vs DAPT",
-        "Net adverse clinical events",
-        "High ischemic risk PCI",
-        "Noninferiority RCT"
+        "antiplatelet therapy",
+        "drug-eluting stent",
+        "dual antiplatelet therapy",
+        "net adverse clinical events",
+        "noninferiority trial"
       ],
       "key_findings": [
-        "Clopidogrel monotherapy was noninferior to extended DAPT for NACE at 24 months (5.0% vs 5.1%; risk difference -0.1 percentage points; 90% CI -1.3 to 1.2; noninferiority margin 2.3 percentage points), so the net composite does not favor either strategy. Implication: NACE alone cannot guide the choice in this population; the decision rests on the individual balance of bleeding and ischemic risk.",
-        "BARC 2, 3, or 5 bleeding was halved with monotherapy (1.8% vs 4.1%; HR 0.43, 95% CI 0.27-0.67; P<0.001). Implication: monotherapy is a strong option for patients with high bleeding risk, anemia, or limited tolerance for aspirin-related hemorrhage.",
-        "The key ischemic endpoint (death, MI, stent thrombosis, or stroke) was higher with monotherapy (3.7% vs 1.6%; HR 2.33, 95% CI 1.47-3.69; P<0.001). Implication: the ischemic penalty is real and statistically significant, so monotherapy should be avoided in patients with recent ACS, complex multivessel disease, or left main or bifurcation stenting unless bleeding risk clearly dominates.",
-        "Serious adverse event rates were similar between arms, and the excess ischemia with monotherapy did not translate into higher NACE because the bleeding reduction offset it. Implication: the NACE result is a composite equivalence, not evidence of equal ischemic protection, and clinicians should report the components separately when counseling patients.",
-        "The trial is open-label, Korean-only, and tested clopidogrel alone without a ticagrelor or prasugrel comparator, and it enrolled high-risk patients by clinical or lesion criteria rather than a validated ischemic-risk score. Implication: extrapolation to Western populations, to P2Y12 inhibitors other than clopidogrel, and to patients with a single high-risk feature requires caution, and future trials should define risk with validated scores and test potent P2Y12 agents."
+        "主要終點 net adverse clinical events 在 24 個月時，monotherapy 組為 5.0%、DAPT 組為 5.1%，risk difference -0.1 percentage points（90% CI -1.3 to 1.2），P = 0.001 for noninferiority，符合預先設定的 2.3 percentage points noninferiority margin。對 drug-eluting stent 植入 12 個月後仍屬高風險的病人，clopidogrel monotherapy 可作為 extended DAPT 的替代選項，但須與下列缺血差異一併權衡。",
+        "Key secondary ischemic end point（death from any cause、myocardial infarction、stent thrombosis、stroke）在 monotherapy 組為 3.7%、DAPT 組為 1.6%，HR 2.33（95% CI 1.47 to 3.69；P<0.001）。Monotherapy 組缺血事件明顯較多，此為停用 DAPT 的實際代價，臨床上不宜把 monotherapy 解讀為缺血上等同 DAPT。",
+        "Key secondary bleeding end point（BARC type 2, 3, or 5 bleeding）在 monotherapy 組為 1.8%、DAPT 組為 4.1%，HR 0.43（95% CI 0.27 to 0.67；P<0.001）。Monotherapy 組出血減少，與缺血增加大致抵銷，使 NACE 達 noninferiority；對出血風險高的病人，monotherapy 是合理的減量選項。",
+        "嚴重不良事件發生率兩組相近，安全性層面支持 DAPT 降階為 monotherapy。外推性需審慎：本研究為單一南韓 open-label 試驗，後續需以其他 trial 或 subgroup 分析，界定哪類高風險病人最適合 monotherapy。"
       ],
       "has_abstract": true
     },
@@ -952,6 +957,7 @@
         "Case Reports",
         "Journal Article"
       ],
+      "article_type": "Case report",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -1191,19 +1197,20 @@
         "Randomized Controlled Trial",
         "Comparative Study"
       ],
-      "tldr": "In this multicenter, open-label noninferiority RCT (SOLARIO, NCT03806166), 475 adults who underwent surgery for orthopedic infection with an implanted local-antibiotic carrier were randomized 1:1 to long (≥4 weeks) or short (≤7 days) postoperative systemic antibiotics. Definite treatment failure at 12 months was 14.1% (34/241) with long therapy and 11.1% (26/234) with short therapy, a risk difference of -3.0 percentage points (95% CI, -9.0 to 3.0) that met the prespecified 10-percentage-point margin. Treatment-related symptoms by week 6 were far less frequent with short therapy (17.2% vs 45.2%). In carrier-treated patients, a short systemic course is noninferior for efficacy and substantially reduces antibiotic-related toxicity.",
+      "article_type": "Clinical trial",
+      "tldr": "多中心 open-label noninferiority trial（SOLARIO）納入骨科感染手術並植入 local antibiotic carrier 的病人，隨機分派 long 組（≥4 weeks）或 short 組（≤7 days）的 systemic antibiotics，共 475 位進入主要分析。12 個月 definite treatment failure 在 long 組為 14.1%（34/241）、short 組為 11.1%（26/234），risk difference -3.0 percentage points（95% CI -9.0 to 3.0），達到 10 percentage points 的 noninferiority margin。結論：術後 short course systemic antibiotics 不劣於 long course。",
       "tags": [
-        "Orthopedic infection management",
-        "Local antibiotic carriers",
-        "Antibiotic duration de-escalation",
-        "Noninferiority RCT",
-        "Bone and joint infection"
+        "Orthopedic infection",
+        "Local antibiotic carrier",
+        "Systemic antibiotic duration",
+        "Noninferiority trial",
+        "Short-course antibiotics"
       ],
       "key_findings": [
-        "Short systemic therapy (≤7 days) was noninferior to long therapy (≥4 weeks) for definite treatment failure at 12 months: 11.1% vs 14.1% (risk difference -3.0 percentage points; 95% CI, -9.0 to 3.0; margin 10 percentage points), with the upper bound well inside the margin. Clinically, after surgery with a local-antibiotic carrier, prolonging systemic therapy beyond 7 days shows no demonstrated efficacy benefit at this endpoint.",
-        "Sensitivity analyses in the modified ITT population (n=497; risk difference -2.4 percentage points; 95% CI, -8.2 to 3.5) and the per-protocol population (n=457; risk difference -2.7 percentage points; 95% CI, -8.8 to 3.4) gave the same conclusion. The result does not depend on the analysis population, so it can be applied across the trial's intended-treatment and adherent-patient subsets.",
-        "Treatment-related symptoms by week 6 occurred in 17.2% vs 45.2% of patients (risk difference -28.0 percentage points; 95% CI, -36.4 to -19.6). Shorter exposure meaningfully reduces adverse effects, so toxicity and tolerance should carry explicit weight when choosing antibiotic duration for these patients.",
-        "Key limitations are the open-label design, a 10-percentage-point margin that must be judged clinically acceptable, and enrollment limited to patients who received a local-antibiotic carrier at surgery. The results should not be extrapolated to surgery without local carriers, and the 12-month endpoint does not capture late failure. Until those questions are answered, the trial supports short systemic therapy only in the carrier-treated population studied."
+        "主要終點達 noninferiority：long 組 14.1%（34/241）、short 組 11.1%（26/234），risk difference -3.0 percentage points（95% CI -9.0 to 3.0），上界 3.0 低於 10 percentage points 的 margin。臨床意涵：在已植入 local antibiotic carrier 的前提下，術後 systemic antibiotics 可由 long course 縮短為 ≤7 days，但 95% CI 下界 -9.0 仍寬，不宜解讀為 short 組一定較佳。",
+        "納入族群（497 位）的 risk difference 為 -2.4 percentage points（95% CI -8.2 to 3.5），per-protocol 族群（457 位）為 -2.7 percentage points（95% CI -8.8 to 3.4），結果與主要分析一致。臨床意涵：結論對分析族群的選擇穩健，但 CI 上界 3.5 與 3.4 percentage points 顯示 short 組的 treatment failure 仍可能略高，解讀宜保守。",
+        "術後第 6 週，潛在與治療相關的症狀（symptoms potentially related to treatment）在 long 組為 45.2%、short 組為 17.2%，risk difference -28.0 percentage points（95% CI -36.4 to -19.6）。臨床意涵：縮短療程的實際效益可能在於減少治療相關症狀的負擔；但因為是 open-label 設計，症狀評估可能受分組知情影響，此差異不宜當作療效終點。",
+        "主要終點由不知道分組的 clinical end-point committee 依 protocol 判定，降低判讀偏誤。臨床意涵：本研究只納入術中植入 local antibiotic carrier 的骨科感染病人，結論不宜外推至未植入 carrier 的病人；目前可作為縮短 systemic antibiotic 療程的研究依據，但仍需獨立驗證後才考慮納入常規。"
       ],
       "has_abstract": true
     },
@@ -1243,6 +1250,7 @@
         "Case Reports",
         "Journal Article"
       ],
+      "article_type": "Case report",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -1268,6 +1276,7 @@
       "publication_types": [
         "Journal Article"
       ],
+      "article_type": "Other",
       "tldr": "",
       "tags": [],
       "key_findings": [],

@@ -18,10 +18,15 @@
 <body>
   <header class="top">
     <div class="top-row">
-      <h1>Journal digest</h1>
-      <button type="button" id="settings-btn" class="btn">設定</button>
+      <div class="top-title">
+        <h1>Journal digest</h1>
+        <p id="updated" class="updated">載入中…</p>
+      </div>
+      <div class="top-buttons">
+        <button type="button" id="filter-btn" class="btn" aria-expanded="false" aria-controls="filters">篩選</button>
+        <button type="button" id="settings-btn" class="btn">設定</button>
+      </div>
     </div>
-    <p id="updated" class="updated">載入中…</p>
   </header>
 
   <div id="banner" class="banner" role="alert" hidden>
@@ -29,7 +34,8 @@
     <button type="button" id="banner-close" class="btn btn-small" aria-label="關閉">關閉</button>
   </div>
 
-  <section id="settings" class="settings" hidden>
+  <div class="stage">
+  <section id="settings" class="settings panel" hidden>
     <h2>設定</h2>
     <p id="settings-msg" class="settings-msg" hidden></p>
     <label class="field">
@@ -46,18 +52,30 @@
       <button type="button" id="close-settings" class="btn">關閉</button>
     </div>
     <p id="key-status" class="key-status"></p>
+    <p id="done-status" class="key-status"></p>
     <h3>最近 20 筆 API 請求</h3>
     <ol id="diag" class="diag"></ol>
   </section>
 
-  <nav class="filters" aria-label="篩選">
+  <nav id="filters" class="filters panel" aria-label="篩選" hidden>
+    <h2>篩選</h2>
+    <h3>期刊</h3>
     <div id="journal-chips" class="chips"></div>
+    <h3>文章類型</h3>
+    <div id="type-chips" class="chips"></div>
     <div class="filter-row">
-      <label class="toggle"><input type="checkbox" id="hide-kept"> 隱藏已存進Zotero</label>
+      <label class="toggle"><input type="checkbox" id="show-done"> 顯示已確認與已存進Zotero的文章</label>
       <input type="search" id="search" placeholder="搜尋（標題、標籤、TL;DR）" autocomplete="off">
     </div>
+    <button type="button" id="close-filters" class="btn btn-primary">看文章</button>
   </nav>
 
-  <main id="issues" class="issues"></main>
+  <div id="toast" class="toast" role="status" hidden>
+    <span id="toast-text"></span>
+    <button type="button" id="toast-undo" class="btn btn-small">復原</button>
+  </div>
+
+  <main id="cards" class="cards" tabindex="0"><div class="card card-empty"><p class="empty">載入中…</p></div></main>
+  </div>
 </body>
 </html>

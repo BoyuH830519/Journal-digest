@@ -1,8 +1,11 @@
 /* Journal digest page.
  *
  * Reads data.json + heartbeat.json (written by build_page.py) and renders one
- * card per article. "存進Zotero" writes a journalArticle item + child note straight
- * to the Zotero Web API v3 from the browser; Zotero is the only store.
+ * full-height card per article in a vertical scroll-snap list. "存進Zotero" writes a
+ * journalArticle item + child note straight to the Zotero Web API v3 from the browser.
+ * "已確認" hides an article for good: the confirmed ids are kept in localStorage and,
+ * when a key is set, in one standalone Zotero note (tag jd-state) so every device
+ * agrees. Zotero is the only remote store.
  *
  * Safety: every piece of article-derived text reaches the DOM through
  * textContent only. Links are built solely by doiUrl() / pmidUrl().
@@ -13,6 +16,12 @@
 
   var API_BASE = 'https://api.zotero.org';
   var KEPT_TAG = 'jd-kept';
+  var STATE_TAG = 'jd-state';                       // the one note that lists the 已確認 articles
+  var STATE_NOTE_TITLE = 'Journal digest 已確認清單';
+  var DONE_KEEP_DAYS = 180;                         // data.json only reaches back 90 days
+  // Same list as ARTICLE_TYPES in enrich.py / build_page.py.
+  var ARTICLE_TYPES = ['Clinical trial', 'Observational study', 'Basic / translational',
+    'Review / Guideline', 'Case report', 'Letter / Commentary', 'Other'];
   var COLLECTION_NAME = 'Journal digest';
   var STALE_HOURS = 36;
   var NO_SUMMARY = '（此篇沒有摘要）';
@@ -275,22 +284,123 @@
     return { ok: false, key: null, code: null, message: '回應中沒有這筆的成功紀錄' };
   }
 
+  /** The article's type from data.json when it is one of ARTICLE_TYPES, else 'Other'. */
+  function articleType(article) {
+    var t = str(article && article.article_type);
+    return ARTICLE_TYPES.indexOf(t) === -1 ? 'Other' : t;
+  }
+
+  /** {type: number of articles} over the groups returned by filterArticles (every type present). */
+  function countByType(groups) {
+    var n = {};
+    ARTICLE_TYPES.forEach(function (t) { n[t] = 0; });
+    (groups || []).forEach(function (g) {
+      (g.articles || []).forEach(function (a) { n[articleType(a)] += 1; });
+    });
+    return n;
+  }
+
+  /** Epoch ms -> 'YYYYMMDD' in Asia/Taipei (UTC+8). */
+  function taipeiYmd(ms) {
+    var d = new Date(ms + 8 * 3600 * 1000);
+    function p(n) { return (n < 10 ? '0' : '') + n; }
+    return '' + d.getUTCFullYear() + p(d.getUTCMonth() + 1) + p(d.getUTCDate());
+  }
+
+  /**
+   * HTML of the Zotero note that lists the 已確認 articles: {articleId: 'YYYYMMDD'} becomes
+   * one "jd:<YYYYMMDD>:<percent-encoded id>" entry per line (only A-Z a-z 0-9 - _ . ~ %).
+   */
+  function buildStateNote(map) {
+    var lines = Object.keys(map || {}).sort().map(function (id) {
+      return 'jd:' + map[id] + ':' + encodeSegment(id);
+    });
+    return '<h1>' + escapeHtml(STATE_NOTE_TITLE) + '</h1>' +
+      '<p>由 Journal digest 閱讀頁自動維護，記錄已按「已確認」的文章。請勿手動編輯或刪除。</p>' +
+      '<pre>' + lines.join('\n') + '</pre>';
+  }
+
+  /** Every "jd:<YYYYMMDD>:<encoded id>" entry found in the note -> {articleId: 'YYYYMMDD'} (earliest date wins). */
+  function parseStateNote(html) {
+    var map = {};
+    var re = /jd:(\d{8}):([A-Za-z0-9._~%-]+)/g;
+    var s = str(html);
+    var m;
+    while ((m = re.exec(s))) {
+      var id;
+      try { id = decodeURIComponent(m[2]); } catch (e) { continue; }
+      if (id && (!hasOwn(map, id) || m[1] < map[id])) map[id] = m[1];
+    }
+    return map;
+  }
+
+  /**
+   * `map` with the pending changes applied: ops = {articleId: 'YYYYMMDD' (add) | '-' (remove)}.
+   * An id already in `map` keeps its date. Inputs are not modified.
+   */
+  function applyDoneOps(map, ops) {
+    var out = {};
+    Object.keys(map || {}).forEach(function (id) { out[id] = map[id]; });
+    Object.keys(ops || {}).forEach(function (id) {
+      if (ops[id] === '-') delete out[id];
+      else if (!hasOwn(out, id)) out[id] = ops[id];
+    });
+    return out;
+  }
+
+  /** Union of several {articleId: 'YYYYMMDD'} maps; an id found in more than one keeps its earliest date. */
+  function unionDone(maps) {
+    var out = {};
+    (maps || []).forEach(function (m) {
+      Object.keys(m || {}).forEach(function (id) {
+        if (!hasOwn(out, id) || m[id] < out[id]) out[id] = m[id];
+      });
+    });
+    return out;
+  }
+
+  /** `map` without the entries dated more than `keepDays` days before `todayYmd` (or with a malformed date). */
+  function pruneDone(map, todayYmd, keepDays) {
+    function day(ymd) {
+      return Date.UTC(+ymd.slice(0, 4), +ymd.slice(4, 6) - 1, +ymd.slice(6, 8)) / 86400000;
+    }
+    var out = {};
+    var limit = day(str(todayYmd)) - keepDays;
+    Object.keys(map || {}).forEach(function (id) {
+      var d = str(map[id]);
+      if (/^\d{8}$/.test(d) && day(d) >= limit) out[id] = d;
+    });
+    return out;
+  }
+
+  function sameMap(a, b) {
+    var ka = Object.keys(a || {});
+    return ka.length === Object.keys(b || {}).length &&
+      ka.every(function (k) { return hasOwn(b, k) && a[k] === b[k]; });
+  }
+
   /**
    * issues: data.json issues. opts: {journals: array of keys (empty = all),
+   * types: array of ARTICLE_TYPES entries (empty = all),
    * hideKept: bool, kept: index from buildKeptIndex, isKept: optional
-   * function(article, issue) overriding the index lookup, query: string}.
+   * function(article, issue) overriding the index lookup,
+   * hideDone: bool, isDone: function(article, issue) for 已確認, query: string}.
    * Returns [{issue, articles}] with empty issues dropped.
    */
   function filterArticles(issues, opts) {
     var o = opts || {};
     var journals = o.journals && o.journals.length ? o.journals : null;
+    var types = o.types && o.types.length ? o.types : null;
     var isKept = o.isKept || function (a, iss) { return !!findKept(o.kept, a, iss); };
+    var isDone = o.isDone || function () { return false; };
     var terms = str(o.query).toLowerCase().split(/\s+/).filter(Boolean);
     var out = [];
     (issues || []).forEach(function (issue) {
       if (journals && journals.indexOf(issue.key) === -1) return;
       var arts = (issue.articles || []).filter(function (a) {
+        if (types && types.indexOf(articleType(a)) === -1) return false;
         if (o.hideKept && isKept(a, issue)) return false;
+        if (o.hideDone && isDone(a, issue)) return false;
         if (!terms.length) return true;
         var hay = [str(a.title), (a.tags || []).map(str).join(' '), str(a.tldr)].join(' ').toLowerCase();
         return terms.every(function (t) { return hay.indexOf(t) !== -1; });
@@ -333,6 +443,16 @@
     escapeHtml: escapeHtml,
     parseWriteResponse: parseWriteResponse,
     filterArticles: filterArticles,
+    ARTICLE_TYPES: ARTICLE_TYPES,
+    articleType: articleType,
+    countByType: countByType,
+    taipeiYmd: taipeiYmd,
+    buildStateNote: buildStateNote,
+    parseStateNote: parseStateNote,
+    applyDoneOps: applyDoneOps,
+    unionDone: unionDone,
+    pruneDone: pruneDone,
+    sameMap: sameMap,
     normalizeTitle: normalizeTitle,
     titleKey: titleKey,
     pendingNotesFor: pendingNotesFor,
@@ -436,10 +556,13 @@
     issues: [],
     kept: buildKeptIndex([]),
     journals: [],
-    hideKept: false,
+    types: [],        // selected ARTICLE_TYPES entries (empty = all)
+    showDone: false,  // false: 已確認 and 已存進Zotero articles are left out
+    restoredId: '',   // the article last brought back with 復原
     query: '',
+    ready: false,     // first render done
     log: [],
-    cards: [],      // ctx = {id, article, issue, card, btn, status}
+    cards: [],      // ctx = {id, article, issue, card, btn, doneBtn, status, pos}
     cardsById: {}   // articleId -> ctx of the card currently in the DOM
   };
 
@@ -476,9 +599,76 @@
     return !!findKept(state.kept, article, issue) || hasOwn(sessionKept, articleId(article, issue));
   }
 
-  /** For 隱藏已存進Zotero: a card still waiting for its note is not hidden. */
+  /**
+   * For leaving out 已存進Zotero articles: a card still waiting for its note is not hidden,
+   * and neither is the article just brought back with 復原.
+   */
   function isKeptForFilter(article, issue) {
-    return isKept(article, issue) && !pa(articleId(article, issue)).noteKey;
+    var id = articleId(article, issue);
+    return isKept(article, issue) && !pa(id).noteKey && id !== state.restoredId;
+  }
+
+  // 已確認 articles. `ids` is this device's view ({articleId: 'YYYYMMDD'}); `ops` are the changes
+  // not yet written to the Zotero note ({articleId: 'YYYYMMDD' | '-'}). Both live in localStorage,
+  // so a change made offline or without a key is sent on a later sync. `uid` is the Zotero
+  // user ID the list belongs to ('' = made before any key was set): see bindDoneAccount.
+  var LS_DONE = 'jd.done';
+  var DONE_DEBOUNCE_MS = 1500;
+  var done = { ids: {}, ops: {}, uid: '', timer: null, running: null, again: false, lastSync: null, lastError: '', banner: '' };
+
+  function loadDoneLocal() {
+    var saved;
+    try { saved = JSON.parse(lsGet(LS_DONE) || '{}'); } catch (e) { saved = {}; }
+    // A stored list whose account cannot be read is not used: it could reach the wrong account.
+    if (saved && saved.uid !== undefined && saved.uid !== '' && !/^\d+$/.test(str(saved.uid))) saved = {};
+    done.uid = saved && saved.uid ? str(saved.uid) : '';
+    ['ids', 'ops'].forEach(function (k) {
+      var src = saved && typeof saved[k] === 'object' && saved[k] && !Array.isArray(saved[k]) ? saved[k] : {};
+      done[k] = {};
+      Object.keys(src).forEach(function (id) {
+        var v = src[id];
+        if (/^\d{8}$/.test(str(v)) || (k === 'ops' && v === '-')) done[k][id] = v;
+      });
+    });
+  }
+
+  function persistDone() {
+    lsSet(LS_DONE, JSON.stringify({ ids: done.ids, ops: done.ops, uid: done.uid }));
+  }
+
+  /**
+   * The list on this device belongs to one Zotero account: the one it was synced with or, for
+   * a list made before any key was set, the first account a sync is started for. It is bound
+   * before any request is sent. With another account's key the list is dropped, changes not
+   * yet synced included, and never copied across. Returns null, or {unsynced: n} when dropped.
+   */
+  function bindDoneAccount(uid) {
+    if (done.uid === uid) return null;
+    var dropped = done.uid ? { unsynced: Object.keys(done.ops).length } : null;
+    if (dropped) {
+      done.ids = {};
+      done.ops = {};
+    }
+    done.uid = uid;
+    persistDone();
+    return dropped;
+  }
+
+  function isDoneId(id) {
+    return hasOwn(done.ids, id);
+  }
+
+  function markDone(id, on) {
+    if (on) {
+      if (!hasOwn(done.ids, id)) done.ids[id] = taipeiYmd(Date.now());
+      done.ops[id] = done.ids[id];
+    } else {
+      delete done.ids[id];
+      done.ops[id] = '-';
+    }
+    persistDone();
+    renderDoneStatus();
+    scheduleDoneSync();
   }
 
   /** The ctx of the card for the same article that is in the DOM now (after any re-render). */
@@ -542,8 +732,11 @@
     return isFinite(v) && v > 0 ? Math.min(v, MAX_WAIT_S) : 0;
   }
 
-  /** fetch wrapper; apiKeyOverride is used by the settings check before saving. */
-  function api(method, path, body, writeToken, apiKeyOverride) {
+  /**
+   * fetch wrapper; apiKeyOverride is used by the settings check before saving.
+   * ifVersion (PATCH only) is sent as If-Unmodified-Since-Version.
+   */
+  function api(method, path, body, writeToken, apiKeyOverride, ifVersion) {
     var waitMs = notBefore - Date.now();
     if (waitMs > 0) {
       var waitS = Math.ceil(waitMs / 1000);
@@ -559,9 +752,10 @@
       credentials: 'omit',
       referrerPolicy: 'no-referrer'
     };
-    if (method === 'POST') {
+    if (method === 'POST' || method === 'PATCH') {
       headers['Content-Type'] = 'application/json';
       if (writeToken) headers['Zotero-Write-Token'] = writeToken;
+      if (ifVersion !== undefined && ifVersion !== null) headers['If-Unmodified-Since-Version'] = String(ifVersion);
       init.body = JSON.stringify(body);
     }
     return fetch(API_BASE + path, init).then(function (res) {
@@ -584,13 +778,16 @@
     return r;
   }
 
-  /** GET every page (limit=100&start=0,100,…) until a short page; resolves to the full list. */
-  function getAllPages(path) {
+  /**
+   * GET every page (limit=100&start=0,100,…) until a short page; resolves to the full list.
+   * apiKey: send this key instead of the stored one.
+   */
+  function getAllPages(path, apiKey) {
     var all = [];
     var start = 0;
     var sep = path.indexOf('?') === -1 ? '?' : '&';
     function page() {
-      return api('GET', path + sep + 'limit=100&start=' + start).then(requireOk).then(function (r) {
+      return api('GET', path + sep + 'limit=100&start=' + start, undefined, null, apiKey).then(requireOk).then(function (r) {
         var items = Array.isArray(r.json) ? r.json : [];
         all = all.concat(items);
         if (items.length < 100 || start >= 10000) return all;
@@ -652,6 +849,145 @@
   }
 
   /* ------------------------------------------------------------------ */
+  /* 已確認 list <-> Zotero note                                          */
+  /* ------------------------------------------------------------------ */
+
+  function isStateNote(it) {
+    var d = it && it.data;
+    return !!d && d.itemType === 'note' && !d.deleted &&
+      (d.tags || []).some(function (t) { return t && t.tag === STATE_TAG; });
+  }
+
+  function scheduleDoneSync() {
+    if (!creds()) return;
+    if (done.timer) clearTimeout(done.timer);
+    done.timer = setTimeout(function () {
+      done.timer = null;
+      syncDone().catch(reportDoneError);
+    }, DONE_DEBOUNCE_MS);
+  }
+
+  function reportDoneError(err) {
+    done.banner = '「已確認」的紀錄尚未同步到 Zotero（' + errorMessage(err) +
+      '）。已先記在這台裝置，下次開啟本頁或下次按「已確認」時會再試。';
+    showBanner(done.banner);
+  }
+
+  /** A later sync succeeded: take down the banner if it still shows the earlier sync failure. */
+  function clearDoneBanner() {
+    if (done.banner && $('banner-text').textContent === done.banner) {
+      $('banner').hidden = true;
+      $('banner-text').textContent = '';
+    }
+    done.banner = '';
+  }
+
+  /**
+   * Read the note, apply this device's pending changes, write it back. One run at a time;
+   * a change made meanwhile triggers another run. Resolves to true when this device's
+   * list changed (another device confirmed or un-confirmed something).
+   */
+  function syncDone() {
+    var c = creds();
+    if (!c) return Promise.resolve(false);
+    if (done.running) { done.again = true; return done.running; }
+    var dropped = bindDoneAccount(c.uid);
+    if (dropped) {
+      if (dropped.unsynced) {
+        showBanner('已改用另一個 Zotero 帳號。這台裝置上有 ' + dropped.unsynced +
+          ' 筆「已確認」的變更還沒同步到原本的帳號，已捨棄，不會寫進現在的帳號。');
+      }
+      renderDoneStatus();
+      if (state.ready) render({ keepPosition: true });
+    }
+    done.running = syncDoneOnce(c, 0).then(function (changed) {
+      done.running = null;
+      done.lastSync = new Date();
+      done.lastError = '';
+      clearDoneBanner();
+      renderDoneStatus();
+      if (done.again || Object.keys(done.ops).length) { done.again = false; scheduleDoneSync(); }
+      if (changed && state.ready) render({ keepPosition: true });
+      return changed;
+    }, function (err) {
+      done.running = null;
+      done.again = false;
+      done.lastError = errorMessage(err);
+      renderDoneStatus();
+      throw err;
+    });
+    return done.running;
+  }
+
+  function syncDoneOnce(c, attempt) {
+    var uidPath = '/users/' + encodeURIComponent(c.uid);
+    var ops = {};
+    Object.keys(done.ops).forEach(function (id) { ops[id] = done.ops[id]; });
+    // Every request of one run uses the key and user ID it started with (c), even if the
+    // stored key is cleared or replaced meanwhile.
+    return getAllPages(uidPath + '/items?tag=' + STATE_TAG + '&itemType=note', c.key).then(function (items) {
+      // More than one note means two devices created it at the same moment: the entries of
+      // every note count, and every note is then written with the same merged list.
+      var notes = items.filter(isStateNote).sort(function (a, b) { return str(a.key) < str(b.key) ? -1 : 1; });
+      var lists = notes.map(function (n) { return parseStateNote(n.data.note); });
+      // No note in Zotero (first use, or it was deleted there): start from this device's list.
+      var merged = pruneDone(applyDoneOps(notes.length ? unionDone(lists) : done.ids, ops),
+        taipeiYmd(Date.now()), DONE_KEEP_DAYS);
+      var write = Promise.resolve();
+      if (!notes.length) {
+        if (Object.keys(merged).length) {  // nothing to record: do not create anything in the library
+          // A new write token each time: the GET above already tells whether the note exists.
+          write = api('POST', uidPath + '/items',
+            [{ itemType: 'note', note: buildStateNote(merged), tags: [{ tag: STATE_TAG }], collections: [], relations: {} }],
+            newWriteToken(), c.key).then(function (r) {
+            requireOk(r);
+            var pr = parseWriteResponse(r.json || r.text);
+            if (!pr.ok) throw new ApiError('object', pr.code, pr.message);
+          });
+        }
+      } else {
+        notes.forEach(function (n, i) {
+          if (sameMap(merged, lists[i])) return;
+          write = write.then(function (res) {
+            if (res === 'retry') return res;
+            return api('PATCH', uidPath + '/items/' + encodeURIComponent(n.key), { note: buildStateNote(merged) },
+              null, c.key, n.version !== undefined ? n.version : n.data.version).then(function (r) {
+              if (r.status === 412) return 'retry';  // changed by another device since the GET
+              requireOk(r);
+            });
+          });
+        });
+      }
+      return write.then(function (res) {
+        if (res === 'retry') {
+          if (attempt >= 2) throw new ApiError('object', 412, '另一台裝置正在同時更新，請稍後再試');
+          return syncDoneOnce(c, attempt + 1);
+        }
+        // Written (or nothing to write): drop the changes that were sent and have not changed since.
+        // (If the key was cleared or replaced while this ran, the list is still the one of c.uid,
+        // which it is bound to; bindDoneAccount deals with another account on the next run.)
+        Object.keys(ops).forEach(function (id) { if (done.ops[id] === ops[id]) delete done.ops[id]; });
+        var next = applyDoneOps(merged, done.ops);
+        var changed = !sameMap(next, done.ids);
+        done.ids = next;
+        persistDone();
+        return changed;
+      });
+    });
+  }
+
+  function renderDoneStatus() {
+    var n = Object.keys(done.ids).length;
+    var pending = Object.keys(done.ops).length;
+    var s = '已確認 ' + n + ' 篇';
+    if (!creds()) s += '（只記在這台裝置；設定金鑰後會同步到 Zotero 的筆記「' + STATE_NOTE_TITLE + '」）';
+    else if (pending) s += '，其中 ' + pending + ' 筆變更尚未同步到 Zotero';
+    else if (done.lastSync) s += '，已於 ' + formatTaipei(done.lastSync.toISOString()).slice(11) + ' 與 Zotero 同步';
+    if (done.lastError) s += '。上次同步失敗：' + done.lastError;
+    $('done-status').textContent = s;
+  }
+
+  /* ------------------------------------------------------------------ */
   /* Keep flow                                                            */
   /* ------------------------------------------------------------------ */
 
@@ -672,6 +1008,66 @@
       ctx.btn.textContent = '存進Zotero';
       ctx.btn.disabled = s.busy;
       ctx.card.classList.remove('kept');
+    }
+    var isDone = isDoneId(ctx.id);
+    ctx.doneBtn.textContent = isDone ? '取消確認' : '已確認';
+    ctx.card.classList.toggle('done', isDone);
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* 已確認 flow                                                          */
+  /* ------------------------------------------------------------------ */
+
+  var toastTimer = null;
+  var toastUndoId = null;
+
+  function hideToast() {
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = null;
+    toastUndoId = null;
+    $('toast').hidden = true;
+  }
+
+  function showToast(text, undoId) {
+    $('toast-text').textContent = text;
+    $('toast').hidden = false;
+    toastUndoId = undoId;
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(hideToast, 6000);
+  }
+
+  function onUndo() {
+    var id = toastUndoId;
+    hideToast();
+    if (!id) return;
+    state.restoredId = id;  // shown again even if it is 已存進Zotero (see isKeptForFilter)
+    markDone(id, false);
+    render({ focusId: id });
+  }
+
+  /** Take a card out of the list without re-rendering: the next card moves into its place. */
+  function removeCard(ctx) {
+    var c = live(ctx);
+    var i = state.cards.indexOf(c);
+    if (i !== -1) state.cards.splice(i, 1);
+    delete state.cardsById[c.id];
+    c.card.remove();
+    if (!state.cards.length) { render(); return; }
+    state.cards.forEach(function (x, n) { x.pos.textContent = (n + 1) + ' / ' + state.cards.length; });
+    // Show the card that took the removed one's place (the new last card when the last one
+    // was removed). Set explicitly: browsers differ in where they leave the list after a removal.
+    if (i !== -1) $('cards').scrollTop = state.cards[Math.min(i, state.cards.length - 1)].card.offsetTop;
+    renderChips();
+  }
+
+  function onDone(ctx) {
+    var on = !isDoneId(ctx.id);
+    markDone(ctx.id, on);
+    if (on && !state.showDone) {
+      removeCard(ctx);
+      showToast('已確認，之後不再顯示', ctx.id);
+    } else {
+      applyCardState(live(ctx));
     }
   }
 
@@ -854,13 +1250,28 @@
   /* Settings                                                             */
   /* ------------------------------------------------------------------ */
 
+  /** Show one overlay panel ('settings' | 'filters') over the cards, or none. */
+  function showPanel(id) {
+    ['settings', 'filters'].forEach(function (p) { $(p).hidden = p !== id; });
+    $('filter-btn').setAttribute('aria-expanded', id === 'filters' ? 'true' : 'false');
+    if (id) $(id).scrollTop = 0;
+  }
+
   function openSettings(msg) {
     var m = $('settings-msg');
     m.textContent = msg || '';
     m.hidden = !msg;
-    $('settings').hidden = false;
+    showPanel('settings');
     renderKeyStatus();
-    $('settings').scrollIntoView({ block: 'start' });
+    renderDoneStatus();
+  }
+
+  /** After the key changes: load the kept list and the 已確認 note, then show the cards that remain. */
+  function loadZoteroState() {
+    return Promise.all([
+      refreshKept().catch(function (err) { showBanner(errorMessage(err)); }),
+      syncDone().catch(reportDoneError)
+    ]).then(function () { if (state.ready) render({ keepPosition: true }); });
   }
 
   function renderKeyStatus(extra) {
@@ -893,7 +1304,7 @@
       var warn = saveCredentials(key, manualUid);
       btn.disabled = false;
       renderKeyStatus('已手動儲存（未經 /keys/current 驗證）' + (warn ? '。' + warn : ''));
-      refreshKept().catch(function (err) { showBanner(errorMessage(err)); });
+      loadZoteroState();
       return;
     }
 
@@ -913,7 +1324,7 @@
       var warn = saveCredentials(key, j.userID);
       renderKeyStatus('已驗證：' + str(j.username) + (warn ? '。' + warn : ''));
       $('manual-uid-field').hidden = true;
-      return refreshKept().catch(function (err) { showBanner(errorMessage(err)); });
+      return loadZoteroState();
     }).catch(function (err) {
       if (err instanceof ApiError && err.kind === 'network') {
         $('manual-uid-field').hidden = false;
@@ -934,10 +1345,16 @@
     collectionPromise = null;
     sessionKept = {};       // another account must not inherit 已存進Zotero marks
     perArticle = {};        // pending notes stay stored per user ID (jd.pendingNotes)
+    if (done.timer) clearTimeout(done.timer);  // the 已確認 list itself stays on this device
+    done.timer = null;
+    done.lastSync = null;
+    done.lastError = '';
     $('banner').hidden = true;
     $('banner-text').textContent = '';
+    done.banner = '';
     render();
     renderKeyStatus('已清除');
+    renderDoneStatus();
   }
 
   /* ------------------------------------------------------------------ */
@@ -966,6 +1383,30 @@
     u.classList.toggle('alert', alert);
   }
 
+  /** filterArticles options for the current filters; withTypes=false ignores the type chips (for their counts). */
+  function filterOpts(withTypes) {
+    return {
+      journals: state.journals,
+      types: withTypes ? state.types : [],
+      hideKept: !state.showDone, isKept: isKeptForFilter,
+      hideDone: !state.showDone, isDone: function (a, iss) { return isDoneId(articleId(a, iss)); },
+      query: state.query
+    };
+  }
+
+  function chip(label, on, cls, onClick) {
+    var b = el('button', 'chip' + (cls ? ' ' + cls : '') + (on ? ' on' : ''), label);
+    b.type = 'button';
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    b.addEventListener('click', onClick);
+    return b;
+  }
+
+  function toggleIn(list, value) {
+    var i = list.indexOf(value);
+    if (i === -1) list.push(value); else list.splice(i, 1);
+  }
+
   function renderChips() {
     var box = $('journal-chips');
     box.replaceChildren();
@@ -973,120 +1414,162 @@
     state.issues.forEach(function (i) {
       if (seen.every(function (s) { return s.key !== i.key; })) seen.push({ key: i.key, name: i.journal || i.key });
     });
-    var all = el('button', 'chip' + (state.journals.length ? '' : ' on'), '全部');
-    all.type = 'button';
-    all.addEventListener('click', function () { state.journals = []; renderChips(); render(); });
-    box.appendChild(all);
+    box.appendChild(chip('全部', !state.journals.length, '', function () { state.journals = []; render(); }));
     seen.forEach(function (j) {
-      var on = state.journals.indexOf(j.key) !== -1;
-      var b = el('button', 'chip ' + journalClass(j.key) + (on ? ' on' : ''), j.name);
-      b.type = 'button';
-      b.setAttribute('aria-pressed', on ? 'true' : 'false');
-      b.addEventListener('click', function () {
-        var idx = state.journals.indexOf(j.key);
-        if (idx === -1) state.journals.push(j.key); else state.journals.splice(idx, 1);
-        renderChips();
+      box.appendChild(chip(j.name, state.journals.indexOf(j.key) !== -1, journalClass(j.key), function () {
+        toggleIn(state.journals, j.key);
         render();
-      });
-      box.appendChild(b);
+      }));
     });
+
+    var counts = countByType(filterArticles(state.issues, filterOpts(false)));
+    var typeBox = $('type-chips');
+    typeBox.replaceChildren();
+    typeBox.appendChild(chip('全部', !state.types.length, '', function () { state.types = []; render(); }));
+    ARTICLE_TYPES.forEach(function (t) {
+      typeBox.appendChild(chip(t + '（' + counts[t] + '）', state.types.indexOf(t) !== -1, '', function () {
+        toggleIn(state.types, t);
+        render();
+      }));
+    });
+
+    var active = state.journals.length + state.types.length + (state.showDone ? 1 : 0) + (state.query.trim() ? 1 : 0);
+    $('filter-btn').textContent = active ? '篩選（' + active + '）' : '篩選';
   }
 
-  function renderCard(article, issue) {
+  /** One full-height card: head (journal, type, position), scrolling body, fixed action bar. */
+  function renderCard(article, issue, index, total) {
     var card = el('article', 'card ' + journalClass(issue.key));
+    var box = el('div', 'card-box');
+    card.appendChild(box);
 
-    var h = el('h3', 'title');
+    var head = el('div', 'card-head');
+    head.appendChild(el('span', 'card-journal', issue.journal || issue.key));  // long names are cut with …
+    head.appendChild(el('span', 'card-issue', str(issue.volume) + '(' + str(issue.issue) + ')'));
+    head.appendChild(el('span', 'type-badge', articleType(article)));
+    var pos = el('span', 'card-pos', (index + 1) + ' / ' + total);
+    head.appendChild(pos);
+    box.appendChild(head);
+
+    var body = el('div', 'card-body');
+    box.appendChild(body);
+
+    var h = el('h2', 'title');
     var href = doiUrl(article.doi);
     h.appendChild(href ? safeLink(href, article.title) : el('span', null, article.title));
-    card.appendChild(h);
+    body.appendChild(h);
 
     var authors = formatAuthors(article);
-    card.appendChild(el('p', 'authors', authors || '(authors unavailable)'));
+    body.appendChild(el('p', 'authors', authors || '(authors unavailable)'));
 
     var meta = [];
     if (article.page) meta.push('p. ' + str(article.page));
     if (article.date || article.published) meta.push(str(article.date || article.published));
-    var types = (article.publication_types || []).map(str).filter(Boolean);
-    if (types.length) meta.push(types.join(', '));
     if (article.toc_section) meta.push(str(article.toc_section));
-    card.appendChild(el('p', 'meta', meta.join(' · ')));
+    var metaP = el('p', 'meta', meta.join(' · '));
+    var purl = pmidUrl(article.pmid);
+    if (purl || article.pmid) {
+      metaP.appendChild(document.createTextNode((meta.length ? ' · ' : '') + 'PMID '));
+      metaP.appendChild(purl ? safeLink(purl, str(article.pmid).trim()) : document.createTextNode(str(article.pmid)));
+    }
+    body.appendChild(metaP);
 
     var tags = (article.tags || []).map(str).filter(Boolean);
     if (tags.length) {
       var tagBox = el('div', 'tags');
       tags.forEach(function (t) { tagBox.appendChild(el('span', 'tag', t)); });
-      card.appendChild(tagBox);
+      body.appendChild(tagBox);
     }
 
     var tldr = str(article.tldr).trim();
     if (tldr) {
-      var box = el('div', 'tldr');
-      box.appendChild(el('div', 'label', 'TL;DR'));
-      box.appendChild(el('p', null, tldr));
-      card.appendChild(box);
+      var tb = el('div', 'tldr');
+      tb.appendChild(el('div', 'label', 'TL;DR'));
+      tb.appendChild(el('p', null, tldr));
+      body.appendChild(tb);
     } else {
-      card.appendChild(el('p', 'nosummary', NO_SUMMARY));
+      body.appendChild(el('p', 'nosummary', NO_SUMMARY));
     }
 
     var findings = (article.key_findings || []).map(str).filter(Boolean);
     if (findings.length) {
-      var fb = el('div', 'findings');
-      fb.appendChild(el('div', 'label', 'Key findings'));
+      var fb = el('details', 'findings');  // closed until tapped, so the card fits one screen
+      fb.appendChild(el('summary', 'label', 'Key findings（' + findings.length + '）'));
       var ul = el('ul');
       findings.forEach(function (f) { ul.appendChild(el('li', null, f)); });
       fb.appendChild(ul);
-      card.appendChild(fb);
+      body.appendChild(fb);
     }
-
-    var links = el('p', 'links');
-    var purl = pmidUrl(article.pmid);
-    if (purl) {
-      links.appendChild(document.createTextNode('PMID: '));
-      links.appendChild(safeLink(purl, str(article.pmid).trim()));
-    } else if (article.pmid) {
-      links.textContent = 'PMID: ' + str(article.pmid);
-    }
-    if (links.childNodes.length) card.appendChild(links);
 
     var actions = el('div', 'actions');
-    var btn = el('button', 'btn btn-primary keep', '存進Zotero');
-    btn.type = 'button';
     var status = el('p', 'status');
     status.setAttribute('aria-live', 'polite');
-    actions.appendChild(btn);
+    var row = el('div', 'action-row');
+    var btn = el('button', 'btn btn-primary keep', '存進Zotero');
+    btn.type = 'button';
+    var doneBtn = el('button', 'btn done-btn', '已確認');
+    doneBtn.type = 'button';
+    row.appendChild(btn);
+    row.appendChild(doneBtn);
     actions.appendChild(status);
-    card.appendChild(actions);
+    actions.appendChild(row);
+    box.appendChild(actions);
 
-    var ctx = { id: articleId(article, issue), article: article, issue: issue, card: card, btn: btn, status: status };
+    var ctx = {
+      id: articleId(article, issue), article: article, issue: issue,
+      card: card, btn: btn, doneBtn: doneBtn, status: status, pos: pos
+    };
     btn.addEventListener('click', function () { onKeep(ctx); });
+    doneBtn.addEventListener('click', function () { onDone(ctx); });
     state.cards.push(ctx);
     state.cardsById[ctx.id] = ctx;
     applyCardState(ctx);
     return card;
   }
 
-  function render() {
-    var main = $('issues');
-    main.replaceChildren();
+  function emptyCard(text) {
+    var card = el('div', 'card card-empty');
+    card.appendChild(el('p', 'empty', text));
+    return card;
+  }
+
+  /**
+   * Rebuild the card list for the current filters. opts.focusId: show that article;
+   * opts.keepPosition: stay on the article now on screen (or the nearest one that is left);
+   * otherwise start at the first card.
+   */
+  function render(opts) {
+    var o = opts || {};
+    var box = $('cards');
+    var anchors = [];
+    if (o.focusId) anchors.push(o.focusId);
+    // Also when the article to show is not in the new list: stay where the reader is.
+    if ((o.focusId || o.keepPosition) && state.cards.length && box.clientHeight) {
+      var cur = Math.min(state.cards.length - 1, Math.max(0, Math.round(box.scrollTop / box.clientHeight)));
+      anchors = anchors.concat(state.cards.slice(cur).concat(state.cards.slice(0, cur).reverse())
+        .map(function (c) { return c.id; }));
+    }
+    box.replaceChildren();
     state.cards = [];
     state.cardsById = {};
-    var groups = filterArticles(state.issues, {
-      journals: state.journals, hideKept: state.hideKept, isKept: isKeptForFilter, query: state.query
+    var flat = [];
+    filterArticles(state.issues, filterOpts(true)).forEach(function (g) {
+      g.articles.forEach(function (a) { flat.push({ article: a, issue: g.issue }); });
     });
-    if (!groups.length) {
-      main.appendChild(el('p', 'empty', state.issues.length ? '沒有符合條件的文章' : '目前沒有資料'));
-      return;
+    if (!flat.length) {
+      var total = state.issues.reduce(function (n, i) { return n + (i.articles || []).length; }, 0);
+      var filtered = state.journals.length || state.types.length || state.query.trim();
+      box.appendChild(emptyCard(!total ? '目前沒有資料'
+        : filtered ? '沒有符合條件的文章'
+        : state.showDone ? '沒有文章'
+        : '目前沒有待處理的文章。要回頭看已確認或已存進Zotero的文章，請到「篩選」勾選顯示。'));
+    } else {
+      flat.forEach(function (x, i) { box.appendChild(renderCard(x.article, x.issue, i, flat.length)); });
     }
-    groups.forEach(function (g) {
-      var sec = el('section', 'issue ' + journalClass(g.issue.key));
-      var head = el('header', 'issue-head');
-      head.appendChild(el('h2', null, g.issue.journal || g.issue.key));
-      head.appendChild(el('p', 'issue-sub',
-        'Vol ' + str(g.issue.volume) + ', Issue ' + str(g.issue.issue) + ' · ' + g.articles.length + ' 篇'));
-      sec.appendChild(head);
-      g.articles.forEach(function (a) { sec.appendChild(renderCard(a, g.issue)); });
-      main.appendChild(sec);
-    });
+    var target = null;
+    for (var k = 0; k < anchors.length && !target; k++) target = state.cardsById[anchors[k]] || null;
+    box.scrollTop = target ? target.card.offsetTop : 0;
+    renderChips();
   }
 
   /* ------------------------------------------------------------------ */
@@ -1100,26 +1583,57 @@
     });
   }
 
+  var ZOTERO_WAIT_MS = 4000;  // the first render waits this long at most for the Zotero lists
+
   function init() {
     $('settings-btn').addEventListener('click', function () {
-      if ($('settings').hidden) openSettings(); else $('settings').hidden = true;
+      if ($('settings').hidden) openSettings(); else showPanel(null);
     });
-    $('close-settings').addEventListener('click', function () { $('settings').hidden = true; });
+    $('close-settings').addEventListener('click', function () { showPanel(null); });
+    $('filter-btn').addEventListener('click', function () { showPanel($('filters').hidden ? 'filters' : null); });
+    $('close-filters').addEventListener('click', function () { showPanel(null); });
     $('save-key').addEventListener('click', onSaveKey);
     $('clear-key').addEventListener('click', onClearKey);
     $('banner-close').addEventListener('click', function () { $('banner').hidden = true; });
-    $('hide-kept').addEventListener('change', function (e) { state.hideKept = e.target.checked; render(); });
+    $('show-done').addEventListener('change', function (e) { state.showDone = e.target.checked; render(); });
     $('search').addEventListener('input', function (e) { state.query = e.target.value; render(); });
+    $('toast-undo').addEventListener('click', onUndo);
+    // Leaving the page: send any 已確認 change still waiting for the debounce timer.
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState === 'hidden' && done.timer) {
+        clearTimeout(done.timer);
+        done.timer = null;
+        syncDone().catch(reportDoneError);
+      }
+    });
+
+    loadDoneLocal();
+    renderDoneStatus();
 
     getJson('heartbeat.json').then(function (hb) { renderHeader(hb, false); }, function () { renderHeader(null, true); });
 
-    getJson('data.json').then(function (data) {
+    var dataLoaded = getJson('data.json').then(function (data) {
       state.issues = Array.isArray(data && data.issues) ? data.issues : [];
-      renderChips();
-      render();
-      if (creds()) refreshKept().catch(function (err) { showBanner(errorMessage(err)); });
     }, function (err) {
       showBanner('無法載入 data.json：' + str(err && err.message));
+    });
+
+    // Kept items and 已確認 ids decide which cards are left, so wait for them briefly
+    // before the first render; if Zotero is slow, render now and again when they arrive.
+    var zoteroLoaded = !creds() ? Promise.resolve() : Promise.all([
+      refreshKept().catch(function (err) { showBanner(errorMessage(err)); }),
+      syncDone().catch(reportDoneError)
+    ]);
+    var zoteroLate = false;
+    var waited = new Promise(function (resolve) {
+      var timer = setTimeout(function () { zoteroLate = true; resolve(); }, ZOTERO_WAIT_MS);
+      zoteroLoaded.then(function () { clearTimeout(timer); resolve(); });
+    });
+    zoteroLoaded.then(function () {
+      if (zoteroLate && state.ready) render({ keepPosition: true });
+    });
+    Promise.all([dataLoaded, waited]).then(function () {
+      state.ready = true;
       render();
     });
   }

@@ -28,6 +28,7 @@
         "toc:Landmark Papers in Hematology"
       ],
       "toc_section": "Landmark Papers in Hematology",
+      "article_type": "Letter / Commentary",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -85,6 +86,7 @@
         "toc:Case Reports & Case Series"
       ],
       "toc_section": "Case Reports & Case Series",
+      "article_type": "Case report",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -118,20 +120,20 @@
         "toc:Review Articles"
       ],
       "toc_section": "Review Articles",
-      "tldr": "This review synthesizes the safety, feasibility, and efficacy of anti-PD-1 therapy in classical Hodgkin lymphoma (cHL), a disease in which near-universal 9p24.1 alterations drive PD-L1/PD-L2 overexpression on Reed-Sternberg cells. Anti-PD-1 monotherapy produces durable remissions in relapsed/refractory (R/R) cHL, with a 5-year OS of approximately 70% in clinical trials, and combination regimens show activity both in salvage before SCT and in R/R disease after SCT. Frontline activity is established by SWOG S1826, which positions Nivo-AVD (nivolumab, doxorubicin, vinblastine, dacarbazine) as an emerging standard for advanced-stage cHL, and the NIVAHL trial shows high efficacy in early-stage unfavorable disease. The main takeaway is that a distinct, non-cytotoxic mechanism may allow treatment of patients ineligible for chemotherapy and may reduce late toxicity from chemotherapy or radiation in adolescents and young adults.",
+      "article_type": "Review / Guideline",
+      "tldr": "本篇 review 回顧 anti-PD-1 於 classical Hodgkin lymphoma 的療效與安全性。9p24.1 alterations 導致 Reed-Sternberg cells 過度表現 PD-L1 與 PD-L2，是 PD-1 阻斷的機轉基礎。Anti-PD-1 單藥用於 relapsed/refractory 病人可產生持久緩解，5-year overall survival 約 70%。SWOG S1826 確立 Nivo-AVD 為 advanced-stage 一線新興標準，anti-PD-1 已由復發難治延伸至一線治療。",
       "tags": [
-        "Classical Hodgkin lymphoma",
-        "Anti-PD-1 therapy",
+        "classical Hodgkin lymphoma",
+        "anti-PD-1 therapy",
         "Nivo-AVD",
-        "Frontline cHL treatment",
-        "R/R Hodgkin lymphoma"
+        "SCT salvage",
+        "adolescent and young adult"
       ],
       "key_findings": [
-        "Anti-PD-1 monotherapy produces durable remissions in R/R cHL, with a 5-year OS of around 70% in clinical trials. This supports single-agent PD-1 blockade as a benchmark for salvage therapy and for comparison with combination regimens.",
-        "Anti-PD-1 combinations show efficacy in salvage before SCT and in R/R disease after SCT. Practice implication: PD-1-based regimens merit evaluation within pre-transplant salvage and post-transplant relapse strategies, not only as last-line options.",
-        "SWOG S1826 establishes Nivo-AVD as an emerging standard for advanced-stage cHL. Practice implication: Nivo-AVD should be considered in frontline advanced-stage patients, with the efficacy gain weighed against immune-related toxicity for each patient.",
-        "NIVAHL demonstrates remarkable efficacy of Nivo-AVD in early-stage unfavorable cHL. Implication: this raises the question of whether consolidative radiotherapy can be omitted in this group, which requires confirmation with randomized and long-term data.",
-        "The unique mechanism of action makes anti-PD-1 therapy a candidate for patients ineligible for chemotherapy and for adolescents and young adults at risk of late effects. Future trials in these populations should include late-toxicity and fertility or second-malignancy endpoints alongside efficacy."
+        "Anti-PD-1 單藥用於 relapsed/refractory cHL 可產生持久緩解，5-year overall survival 約 70%；在 SCT 前 salvage 及 SCT 後復發的設定中亦具療效。臨床意涵是 PD-1 抑制劑可作為化療不適合病人的潛在選項，並可納入 transplant 前後的補救策略規劃。",
+        "SWOG S1826 確立 Nivo-AVD 為 advanced-stage 一線新興標準。臨床意涵是 Nivo-AVD 已成為 advanced-stage cHL 一線治療的重要參考，也是未來相關一線試驗的比較基準。",
+        "NIVAHL 試驗顯示 Nivo-AVD 在 early-stage unfavorable disease 具顯著療效。臨床意涵是對 adolescent and young adult 等擔心化療或放療晚期毒性的病人，anti-PD-1 為值得考慮的替代策略。",
+        "9p24.1 alterations 導致 Reed-Sternberg cells 過度表現 PD-L1 與 PD-L2，為 PD-1 阻斷的機轉基礎。臨床意涵是此機轉使 anti-PD-1 對 cHL 具有獨特作用方式，可望惠及無法耐受化療的病人，並為未來 biomarker 探索提供方向。"
       ],
       "has_abstract": true
     },
@@ -232,6 +234,7 @@
         "toc:Case Reports & Case Series"
       ],
       "toc_section": "Case Reports & Case Series",
+      "article_type": "Case report",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -265,20 +268,20 @@
         "toc:Review Articles"
       ],
       "toc_section": "Review Articles",
-      "tldr": "This review synthesizes mechanistic evidence on blood-induced joint disease (BIJD) in hemophilia, framing hemarthrosis as the initiating event and iron-centered inflammation as the driver of chronic synovitis, cartilage loss, and bone erosion. Key pathways include iron-driven c-myc and MDM2 programs in synovial fibroblasts, endothelial ferroptosis with ferritin light chain (FTL)–SCARA5 fibroblast signaling, iRhom2/ADAM17-dependent TNF-α shedding by macrophages, and ROS-mediated chondrocyte apoptosis after brief blood exposure. The authors identify TNXB–AKT signaling as a cartilage-protective pathway lost in hemophilic arthropathy. Because joint bleeding and arthropathy persist despite factor replacement and non-factor therapies, the review argues for joint-directed, mechanism-based interventions beyond hemostasis.",
+      "article_type": "Review / Guideline",
+      "tldr": "本篇為 review，整理血友病 blood-induced joint disease（BIJD）的機轉。關節內血液引發鐵沉積與 oxidative stress，經由 IL-1β 與 TNF-α 驅動滑膜增生與血管新生，chondrocyte 在低濃度血液的短暫暴露後即發生不可逆的 apoptosis。作者提出的潛在標靶包括鐵與活性氧調控、endothelial ferroptosis 抑制、TNF-α 路徑阻斷，以及 AKT 路徑的軟骨保護。核心訊息是以機轉為導向、超越止血的關節介入策略。",
       "tags": [
         "Hemophilic arthropathy",
         "Blood-induced joint disease",
-        "Iron-mediated synovitis",
-        "Ferroptosis and rebleeding",
-        "Cartilage-protective targets"
+        "Iron-driven synovial inflammation",
+        "Ferroptosis in endothelium",
+        "TNXB-AKT cartilage protection"
       ],
       "key_findings": [
-        "Brief exposure of chondrocytes to low-concentration blood induces irreversible apoptosis, reduced proteoglycan synthesis, and ROS- and iron-driven matrix degradation, and TNXB–AKT signaling is lost in hemophilic arthropathy. Implication: cartilage injury begins after a single brief hemarthrosis, so prevention of joint bleeding and early joint-directed intervention matter more than late-stage management, and AKT pathway activation is a candidate cartilage-protective strategy for future trials.",
-        "Repeated bleeding drives endothelial ferroptosis with increased vascular permeability and FTL–SCARA5 signaling to fibroblasts, forming an iron-responsive stromal circuit that predisposes joints to rebleeding. Implication: ferroptosis inhibition and disruption of the FTL–SCARA5 axis are rational targets to break the bleed-inflammation cycle, potentially complementing factor replacement in patients with recurrent hemarthrosis.",
-        "Macrophage iRhom2/ADAM17-dependent TNF-α shedding links hemarthrosis to osteochondral injury and bone loss. Implication: TNF-α pathway blockade or iRhom2/ADAM17 inhibition warrants testing for joint protection, with synovial and bone endpoints (imaging, histology, bone density) reported alongside bleeding rates.",
-        "Iron exposure activates c-myc and MDM2 programs in synovial fibroblasts, promoting proliferation, anti-apoptotic behavior, and villous hypertrophy, while fibroblast, endothelial, and mast cell subsets coordinate iron handling and vascular remodeling. Implication: fibroblast state reprogramming and mast-cell stabilization are biologically plausible add-on targets, and single-cell and histologic readouts should be considered in translational studies.",
-        "Systemic and non-factor therapies have not eliminated joint bleeding or arthropathy, and most mechanistic evidence is preclinical or derived from single-cell profiling. Implication: future trials should consider early joint-level phenotypes, such as subclinical hemarthrosis or synovitis on imaging, in patient selection and endpoints, rather than bleeding frequency alone."
+        "鐵暴露會啟動 synovial fibroblast 的 oncogene-like 程式，包括 c-myc 與 MDM2，促進增生與抗凋亡，並與 villous hypertrophy 相關。臨床意義：關節內鐵沉積不只是出血的附帶結果，而是持續性滑膜病變的驅動因子，提示關節病變可能在出血事件之後仍自行延續。",
+        "單細胞分析顯示，反覆出血後的 endothelial cell 出現 ferroptosis 特徵與通透性增加，並經由 ferritin light chain 訊號作用於 SCARA5-positive fibroblast，形成鐵反應性的基質迴路，可能使關節易於再出血。臨床意義：此迴路為再出血風險提供機轉解釋，並指向 endothelial ferroptosis 抑制與 fibroblast 狀態重編程作為候選介入方向。",
+        "Macrophage 經由 iRhom2/ADAM17 依賴的 TNF-α shedding 造成 osteochondral injury 並連結骨流失；TNXB-AKT 訊號則被認定為 hemophilic arthropathy 中已遺失的軟骨保護路徑。臨床意義：TNF-α 阻斷有機會同時針對骨流失，AKT 路徑活化則針對軟骨存活，兩者可作為關節導向治療的候選標靶。",
+        "軟骨損傷發生極快：即使短暫暴露於低濃度血液，也會誘發不可逆的 chondrocyte apoptosis、proteoglycan 合成下降與基質降解，並由活性氧與鐵驅動。臨床意義：止血不等於關節保護，對反覆出血的病人，軟骨保護應及早介入；儘管系統性與非因子療法已有進展，關節出血與 arthropathy 仍持續存在，因此需要超越止血的機轉導向策略。"
       ],
       "has_abstract": true
     },
@@ -384,6 +387,7 @@
         "toc:Case Reports & Case Series"
       ],
       "toc_section": "Case Reports & Case Series",
+      "article_type": "Case report",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -461,6 +465,7 @@
         "toc:Case Reports & Case Series"
       ],
       "toc_section": "Case Reports & Case Series",
+      "article_type": "Case report",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -518,6 +523,7 @@
         "toc:Case Reports & Case Series"
       ],
       "toc_section": "Case Reports & Case Series",
+      "article_type": "Case report",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -620,6 +626,7 @@
         "toc:Case Reports & Case Series"
       ],
       "toc_section": "Case Reports & Case Series",
+      "article_type": "Case report",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -707,20 +714,20 @@
         "toc:Articles"
       ],
       "toc_section": "Articles",
-      "tldr": "In this retrospective cohort of 93 AML patients in remission before allo-SCT, a cost-efficient smMIP-based NGS MRD assay targeting 92 loci in 33 AML driver genes was applied pre-transplant. MRD positivity, defined as at least one non-DTA (non-DNMT3A/TET2/ASXL1) variant at ≥0.5% VAF, was associated with significantly shorter post-transplant OS (P<0.001) and remained an independent predictor of inferior OS on multivariable analysis (HR 4.58; P=0.002). Conditioning intensity did not modify outcome in MRD-positive patients. At approximately €8 per sample for library preparation, pre-transplant NGS-MRD stratification becomes feasible in resource-limited settings, but prospective validation is required before MRD-directed intervention is standardized.",
+      "article_type": "Observational study",
+      "tldr": "納入 93 位移植前處於 remission 的 AML 病人，以 smMIP-based NGS 偵測 MRD（涵蓋 33 個 driver genes 的 92 個 loci）。MRD-positive 病人（任一 non-DTA 變異 VAF ≥0.5%）的 post-transplantation OS 顯著較短，P<0.001；多變數分析 HR=4.58，P=0.002，仍為獨立預後因子。Conditioning intensity 對 MRD-positive 病人的結果未見關聯。低成本的 smMIP-based NGS MRD 可於 allo-SCT 前進行臨床相關的風險分層。",
       "tags": [
-        "AML MRD monitoring",
-        "NGS-based MRD detection",
-        "Allogeneic HSCT",
-        "Cost-efficient MRD assay",
-        "Pre-transplant risk stratification"
+        "AML",
+        "measurable residual disease",
+        "allogeneic stem cell transplantation",
+        "NGS MRD",
+        "smMIP"
       ],
       "key_findings": [
-        "MRD positivity (at least one non-DTA variant at ≥0.5% VAF) before allo-SCT was associated with significantly shorter post-transplant OS (P<0.001) and remained an independent adverse factor on multivariable analysis (HR 4.58; P=0.002). Pre-transplant NGS-MRD can be used for risk stratification at the transplant decision point, and MRD-positive patients are candidates for pre-emptive strategies that need testing in prospective trials, since this is a single retrospective cohort.",
-        "Conditioning intensity did not associate with outcome in MRD-positive patients. Intensifying conditioning alone does not appear to offset MRD-associated relapse risk, which shifts the focus toward post-transplant maintenance or MRD-directed interventions for this group.",
-        "Concordance of mutations between diagnosis and pre-transplant samples varied across genes, with consistently lower VAF at the later time point. A diagnostic mutation profile alone is not a reliable surrogate for residual disease, so paired diagnosis-to-transplant sampling is needed to interpret MRD against the diagnostic clone.",
-        "Three patients had multiple low-VAF clustered RUNX1 and TET2 variants pre-transplant, suggesting treatment-induced mutagenesis. This is hypothesis-generating only; three cases cannot establish a mechanism, but it raises the question of therapy-related clonal evolution in patients receiving repeated cytotoxic or hypomethylating exposure.",
-        "The library preparation cost of approximately €8 per sample lowers the barrier to routine MRD testing in resource-limited centers. Wider adoption would allow more patients to be assessed before allo-SCT and to receive MRD-directed therapy, provided the prognostic findings are confirmed in prospective cohorts."
+        "MRD-positive 病人的 post-transplantation OS 顯著較短（P<0.001）；多變數分析中 NGS-based MRD 仍為獨立預後因子（HR=4.58，P=0.002）。臨床意涵：移植前 NGS MRD 校正後仍能提供風險分層，可用來辨識需要加強監測或 MRD-directed 介入的高風險病人。",
+        "Conditioning intensity 在 MRD-positive 病人中與結果無關聯（回溯性 cohort）。臨床意涵：MRD 陽性者的風險在本研究中似乎不因 conditioning 強度而改變，提示單純加強 conditioning 未必能克服 MRD 相關風險，仍需前瞻性試驗驗證。",
+        "Diagnosis 與移植前的突變在各基因間一致性不一，後期時間點的 VAF 普遍較低；3 位病人於移植前偵測到 RUNX1 與 TET2 的多個低 VAF、成簇變異，可能提示治療相關的 mutagenesis。臨床意涵：移植前若見成簇的低 VAF 變異，需納入 clonal 演化追蹤，但僅 3 位病人，屬探索性觀察。",
+        "smMIP 方法的 library 製備成本每件檢體約 €8，兼具 cost-efficient 與 sensitive 的特性。臨床意涵：可降低資源有限地區導入 NGS MRD 的門檻，使更多 AML 病人有機會接受 MRD 導向的治療決策。"
       ],
       "has_abstract": true
     },
@@ -879,19 +886,20 @@
         "toc:Articles"
       ],
       "toc_section": "Articles",
-      "tldr": "In this phase I/II dose-escalation and expansion study of 50 patients with relapsed/refractory multiple myeloma (median 2 prior lines; 98% prior lenalidomide, 88% prior bortezomib), twice-weekly oral ixazomib (3 or 4 mg, days 1, 4, 8, 11 of 21-day cycles) plus pomalidomide (2–4 mg, days 1–14) and dexamethasone (12 or 8 mg) reached an RP2D of ixazomib 4 mg plus pomalidomide 4 mg. Overall response rate was 60.0% in all patients and 65.8% in the 38 RP2D-treated patients, with 28.9% achieving ≥VGPR, median PFS of 17.8 months, and 3-year OS of 80.3% in the RP2D cohort. Grade 3/4 neutropenia (22.0%/4.0%) and thrombocytopenia (8.0%/8.0%) were the dominant toxicities. The regimen is an all-oral, well-tolerated option with real-world convenience for heavily pretreated RRMM, though it is a single-arm study without a randomized comparator.",
+      "article_type": "Clinical trial",
+      "tldr": "Phase I/II 劑量遞增與擴增試驗納入 50 位 RRMM 病人，既往中位 2 線治療，98.0% 曾接受 lenalidomide、88.0% 曾接受 bortezomib。給予 twice-weekly ixazomib 加 pomalidomide 與 dexamethasone，RP2D 為 ixazomib 4 mg 加 pomalidomide 4 mg。全體 50 位 ORR 為 60.0%，RP2D 組（38 位）為 65.8%，RP2D 組 median PFS 為 17.8 個月，全口服方案療效良好、耐受性可接受。",
       "tags": [
-        "relapsed/refractory multiple myeloma",
-        "oral triplet therapy",
-        "ixazomib-pomalidomide-dexamethasone",
-        "phase I/II dose escalation",
-        "RP2D"
+        "Relapsed multiple myeloma",
+        "Oral triplet therapy",
+        "Ixazomib",
+        "Pomalidomide dexamethasone",
+        "Phase I/II dose escalation"
       ],
       "key_findings": [
-        "ORR was 65.8% (28.9% ≥VGPR) in the 38 RP2D patients versus 60.0% (24.0% ≥VGPR) in all 50, with median DoR 19.3 months and median PFS 17.8 months in the RP2D cohort. This supports the RP2D (ixazomib 4 mg, pomalidomide 4 mg) as an efficacious all-oral option for patients refractory to lenalidomide and bortezomib, though the single-arm design precludes comparison with standard triplets such as IRd or PVd.",
-        "Grade 3/4 neutropenia (22.0%/4.0%) and grade 3 leukopenia (22.0%) were the most frequent hematologic toxicities, with only 2 DLTs during dose escalation (grade 3 URTI, grade 3 neutropenia). Clinicians should plan routine CBC monitoring and early pomalidomide dose modification in this all-oral regimen.",
-        "Median 11 treatment cycles and 3-year OS of 80.3% in the RP2D cohort (85.2% in all patients) indicate durable disease control with manageable toxicity. This positions twice-weekly ixazomib-pomalidomide-dexamethasone as a feasible salvage option where infusion-based or injectable regimens are impractical.",
-        "Patients were heavily pretreated (median 2 prior lines; 98.0% lenalidomide-exposed, 88.0% bortezomib-exposed), so the efficacy signal applies to lenalidomide- and proteasome inhibitor-refractory disease. Future trials should compare this regimen against carfilzomib-based or anti-CD38 triplet/quadruplet regimens and define patient selection by refractoriness and cytogenetic risk."
+        "劑量遞增期間出現兩例 DLT（grade 3 upper respiratory tract infection、grade 3 neutropenia），RP2D 定為 ixazomib 4 mg 加 pomalidomide 4 mg。常見毒性為 neutropenia 76.0%（grade 3 22.0%、grade 4 4.0%）與 thrombocytopenia 70.0%（grade 3 8.0%、grade 4 8.0%），血液毒性是此方案的主要限制，實務上需定期追蹤血球計數並預先規劃減量策略。",
+        "全體 50 位 ORR 為 60.0%（≥VGPR 24.0%），RP2D 組（38 位）為 65.8%（≥VGPR 28.9%）。RP2D 組反應率較高，提示非 RP2D 的劑量組反應率較低，後續擴大試驗與實務使用應以 RP2D 作為劑量依據，而非沿用全體族群的數字。",
+        "全體 50 位 median DOR 為 18.0 個月、RP2D 組為 19.3 個月；median PFS 全體為 13.9 個月、RP2D 組為 17.8 個月；3-year OS 全體為 85.2%、RP2D 組為 80.3%。RP2D 組中位 PFS 超過 17 個月，顯示在曾接受 lenalidomide 與 bortezomib 的族群中有相當的長期控制；但本試驗為 single-arm 且樣本數僅 50 位，仍需與現行 triplet 方案比較後才能定位。",
+        "ixazomib 於每 21 天週期的第 1、4、8、11 天給藥，病人中位接受 11 個週期治療。相較於需靜脈給藥的 proteasome inhibitor 方案，全口服給藥提升便利性，未來可考慮將此方案納入 RRMM 的實務選項，尤其適用於希望減少就醫次數的病人。"
       ],
       "has_abstract": true
     },
@@ -1002,20 +1010,20 @@
         "toc:Articles"
       ],
       "toc_section": "Articles",
-      "tldr": "This single-center retrospective series of 40 renal transplant recipients with alemtuzumab-induced autoimmune cytopenias (AIC) over 8 years included ITP (n=28), AIHA (n=7), and Evans syndrome (n=5). Incidence peaked at 18 and 36 months after alemtuzumab, within the 5-year immune reconstitution window. Response and relapse rates to first-line therapy were comparable to primary ITP and AIHA, and about two-thirds of patients required second-line agents. Rituximab achieved a 91.6% response rate with a median response duration of 56 months, and 50% of TPO-RA-treated patients discontinued therapy and stayed in remission. Infections (62.5%), cardiovascular events (27.5%), and DVT (25%) were the main adverse events, which supports antimicrobial supportive care and early re-initiation of antiplatelet or anticoagulant therapy.",
+      "article_type": "Observational study",
+      "tldr": "單中心回溯性研究分析 8 年間 40 位 alemtuzumab 誘導腎臟移植後發生 AIC 的病人（ITP 28 位、AIHA 7 位、Evans syndrome 5 位），發生高峰位於用藥後 18 與 36 個月。ITP 中 rituximab 治療者反應率 91.6%、中位反應期 56 個月，優於原發性 ITP；停用 TPO-RA 並維持緩解的比例為 50%，高於原發性 ITP。感染 62.5%、DVT 25% 等不良事件常見，宜積極預防性抗菌並儘早恢復抗血小板或抗凝治療。",
       "tags": [
-        "Alemtuzumab-induced autoimmune cytopenia",
-        "Renal transplantation",
-        "Rituximab in post-transplant ITP",
-        "TPO-RA discontinuation",
-        "Transplant-associated thrombosis"
+        "alemtuzumab",
+        "autoimmune cytopenias",
+        "renal transplantation",
+        "immune thrombocytopenia",
+        "rituximab"
       ],
       "key_findings": [
-        "AIC occurred in 40 patients (ITP 28, AIHA 7, Evans 5) with two incidence peaks, at 18 and 36 months after alemtuzumab induction. Surveillance with CBC, reticulocyte count, and DAT should extend well beyond the early post-induction period, through the full 5-year reconstitution window.",
-        "Response and relapse rates to standard first-line ITP and AIHA therapy matched those of primary forms, yet about two-thirds needed second-line agents. Plan early escalation and counsel patients that second-line therapy is the expected course, not the exception.",
-        "Rituximab produced a 91.6% response rate with a median response duration of 56 months, higher than reported for primary ITP. Rituximab is a reasonable second-line choice for post-alemtuzumab ITP, though this single-center retrospective series cannot establish superiority over TPO-RA.",
-        "50% of patients who received TPO-RA discontinued it and maintained remission, and a minority developed multi-refractory disease. Consider a planned TPO-RA taper in responders, with close monitoring for relapse after withdrawal.",
-        "Infections (62.5%), cardiovascular events (27.5%), and DVT (25%) were the most common adverse events. The authors recommend antimicrobial prophylaxis, early re-initiation of antiplatelet or anticoagulant therapy in ITP, and added anticoagulation in AIHA; these are expert-level recommendations from non-randomized data and need prospective validation."
+        "AIC 於 alemtuzumab 誘導後發生，40 位病人中 ITP 28 位、AIHA 7 位、Evans syndrome 5 位，發生時間呈雙高峰，分別位於用藥後 18 與 36 個月。臨床意義：腎移植病人在 5 年內的免疫重建期間都應持續監測血球，特別是 36 個月前後。",
+        "ITP 病人若 glucocorticoid 或 IVIG 無效，多數改用 rituximab 或 TPO-RA；rituximab 組反應率 91.6%、中位反應期 56 個月，優於原發性 ITP。臨床意義：rituximab 可作為 alemtuzumab 相關 ITP 的重要二線選擇。",
+        "TPO-RA 組停用後維持緩解的比例為 50%，高於原發性 ITP，但仍有少數病人發展為 multi refractory disease。臨床意義：TPO-RA 可規劃逐步減量與停藥評估，對少數多重難治病人則需另尋治療策略。",
+        "不良事件多數病人至少發生一項，最常見為感染 62.5%、心血管疾病 27.5%、DVT 25%。臨床意義：治療期間應積極預防性抗菌，並儘快恢復抗血小板或抗凝治療；AIHA 病人建議加入抗凝治療。"
       ],
       "has_abstract": true
     },
@@ -1138,20 +1146,20 @@
         "toc:Articles"
       ],
       "toc_section": "Articles",
-      "tldr": "This AIEOP retrospective multicenter cohort of 50 children (median age 11 years) with r/r-AML (n=32), MDS-EB (n=10), or t-MDS/AML (n=8) treated with venetoclax plus azacitidine (ven/aza) achieved a CR rate of 60% (30/50), with 24 CRs MRD-negative. Two-year EFS was 54.5% (95% CI 46.7-62.3), rising to 75.8% in transplanted patients and 77.2% in CR, and 66% (33/50) proceeded to HCT at a median of 97 days from ven/aza start. Grade ≥3 AEs occurred in 34%, and the median treatment duration was two cycles. Ven/aza shows meaningful activity with manageable toxicity in pediatric high-risk myeloid disease, mainly as a bridge to HCT, which supports prospective, genetically guided trials.",
+      "article_type": "Observational study",
+      "tldr": "AIEOP 多中心回溯性研究納入 50 位接受 venetoclax plus azacytidine（ven/aza）治療的兒童 r/r-AML（32 位）、MDS-EB（10 位）及 t-MDS/AML（8 位）病人。整體 CR 為 60%（30 位，其中 24 位 MRD-negative），2-year EFS 為 54.5%（95% CI 46.7-62.3）。ven/aza 在兒童 high-risk 髓系疾病具一定活性且毒性可控，可作為 HCT 的 bridge 治療。",
       "tags": [
         "Pediatric AML",
-        "Venetoclax and azacitidine",
-        "Relapsed/refractory AML",
-        "Bridge to HCT",
-        "Molecular subgroups"
+        "Venetoclax plus azacytidine",
+        "Pediatric myeloid neoplasms",
+        "HCT bridging",
+        "UBTF tandem duplication"
       ],
       "key_findings": [
-        "Overall CR 60% (30/50), with 24 CRs MRD-negative; PR 18% (9/50), NR 22% (11/50); median two cycles (range 1-7). Implication: ven/aza is a credible salvage option in heavily pretreated children, but roughly one in five non-responders argues for early response assessment and a parallel transplant or alternative plan.",
-        "CR 58% in KMT2A-AML, 57% in FLT3-ITD-AML (ven/aza plus FLT3 inhibitor), and 100% in UBTF-TD myeloid neoplasms; subgroup denominators are small and not reported individually in the abstract. Implication: genotype may guide patient selection, and UBTF-TD is a signal worth prospective evaluation, not a basis for routine use.",
-        "MDS-EB: 7 CR and 2 PR of 10 patients; t-MDS/AML: 5 CR and 2 PR of 8 patients. Implication: activity extends beyond de novo AML to MDS-EB and therapy-related disease, although these sample sizes preclude firm conclusions about these entities.",
-        "HCT in 66% (33/50) at a median of 97 days (range 33-933) from ven/aza start; two-year EFS 54.5% overall, 75.8% in transplanted patients, and 77.2% in CR patients, with CR and HCT both associated with better EFS. Implication: ven/aza works best as a bridge, but because transplanted and responding patients were likely selected as fitter, these associations do not establish a transplant benefit; timing-prespecified prospective studies are needed.",
-        "Grade ≥3 AEs in 34% of patients, reported as manageable. Implication: the toxicity profile supports pediatric use, but the abstract does not specify event types (cytopenias, infections, tumor lysis), so protocol-level monitoring and supportive care should be checked against the full report before adoption."
+        "疾病別反應：KMT2A-AML 組 CR 為 58%、FLT3-ITD-AML 組（併用 FLT3-inhibitors）CR 為 57%、UBTF-TD myeloid neoplasms 組 CR 為 100%；MDS-EB 10 位中 CR 7 位、PR 2 位，t-MDS/AML 8 位中 CR 5 位、PR 2 位。臨床意涵：ven/aza 的反應在 molecular subgroups 間可能有差異，值得在前瞻性試驗中依基因型分層，並評估 FLT3-inhibitors 併用的貢獻。",
+        "整體反應：CR 30 位（60%）中 24 位為 MRD-negative；PR 9 位（18%），NR 11 位（22%）。臨床意涵：多數 CR 病人達 MRD 陰性，支持 ven/aza 作為 HCT 前的 bridge；但 NR 仍佔 22%，提示需要更好的病人選擇與後續治療策略。",
+        "毒性：Grade ≥3 不良事件發生於 34% 病人，中位接受 2 cycles（range 1-7）。臨床意涵：毒性可控，支持在兒童 high-risk 病人中使用，但仍需更大規模且長期的安全性資料。",
+        "HCT 與生存：33 位（66%）接受 HCT，中位於 ven/aza 起始後 97 天（range 33-933）進行。2-year EFS 在接受 HCT 病人為 75.8%、在達 CR 病人為 77.2%；CR 與 HCT 均與較佳 EFS 相關。臨床意涵：支持以 ven/aza 達 CR 後導向 HCT 的策略；但本研究為回溯性設計，中位追蹤僅 389 天（range 36-1,405），因果關係與長期療效仍待前瞻性驗證。"
       ],
       "has_abstract": true
     },
@@ -1489,19 +1497,21 @@
         "toc:Articles"
       ],
       "toc_section": "Articles",
-      "tldr": "In this UK multicenter retrospective cohort of 332 patients with RR LBCL (219 glofitamab, 113 epcoritamab; 34 centers; November 2023 to May 2025), patients were high-risk: median two prior lines, 55% primary refractory, 50% prior CAR-T, and 78% trial-ineligible. Among 324 treated patients, ORR was 43% and CR 24%, rising to a CR of 43% in trial-eligible patients. Median PFS was 3.1 months and median OS 6.9 months at a median follow-up of 10.0 months, and 6-month OS was only 4% in patients who did not complete cycle 2. Primary refractoriness, elevated LDH, bendamustine within 6 months, and ECOG PS 1 or 2 were associated with inferior PFS, so bispecific therapy remains active with durable CRs in real-world RR LBCL, but patient selection and early response assessment need improvement.",
+      "article_type": "Observational study",
+      "tldr": "英國 34 間中心的 real-world retrospective 分析，納入 332 位 RR LBCL 病人，glofitamab 組 219 位、epcoritamab 組 113 位，屬高風險族群（中位 2 線前治療，50% 曾接受 CAR-T）。整體 overall response rate 43%、CR rate 24%，trial-eligible 病人的 CR rate 為 43%；中位 PFS 3.1 個月、中位 OS 6.9 個月。結論是兩藥在真實世界可誘導持續性 CR，但整體 PFS 偏短，病人選擇仍是關鍵。",
       "tags": [
-        "RR LBCL",
-        "CD3xCD20 bispecific antibodies",
-        "Glofitamab and epcoritamab",
-        "Real-world outcomes",
-        "Patient selection"
+        "CD3xCD20 bispecific antibody",
+        "glofitamab",
+        "epcoritamab",
+        "relapsed refractory LBCL",
+        "real-world outcomes"
       ],
       "key_findings": [
-        "Overall response was 43% with CR 24% across 324 treated patients, and CR reached 43% in trial-eligible patients. Implication: counsel patients on the lower CR rate expected in the trial-ineligible, heavily pretreated majority (78%) rather than extrapolating from pivotal trial results.",
-        "Median PFS was 3.1 months and median OS 6.9 months, and 6-month OS was 4% in patients not completing cycle 2. Implication: cycle 2 functions as an early checkpoint for very poor outcome, which should prompt early reassessment and rapid transition to next-line options or trial enrollment.",
-        "Primary refractoriness (HR 2.89), elevated LDH (HR 2.62), bendamustine within 6 months (HR 1.62), and ECOG PS 1 (HR 2.70) or 2 (HR 6.49) were associated with inferior PFS. Implication: these readily available baseline variables can stratify risk at treatment start, and ECOG PS carries the largest hazard, which supports performance-status-based selection and prospective validation of a simple risk model.",
-        "CRS occurred in 28% of treated patients, predominantly grade 1/2 (82 of 90 events), and half the cohort had prior CAR-T. Implication: CRS was largely manageable in routine UK practice, and bispecific activity after CAR-T failure supports their use in that setting, although the abstract does not report post-CAR-T response rates separately."
+        "整體 overall response rate 43%、CR rate 24%；trial-eligible 病人的 CR rate 為 43%，兩組差距明顯。非 trial-eligible 病人占 78%（232 位），臨床上應分開解讀，不能直接把試驗數字套用到一般 RR LBCL 病人。",
+        "中位 PFS 3.1 個月（95% CI 2.5-4.2）、中位 OS 6.9 個月（95% CI 4.9-10.8），median follow-up 10.0 個月（IQR 5.3-15.0）；未完成 cycle 2 的病人 6-month OS 僅 4%（95% CI 1-11%）。臨床意義：早期治療失敗風險極高，cycle 2 前應即時評估反應，並提早規劃 salvage 或 palliative care。",
+        "324 位接受治療的病人中 28% 出現 CRS，多為 grade 1/2（82/90）。臨床意義：CRS 多屬輕度，但仍需事先衛教，並備妥住院或密切監測的流程。",
+        "與較差 PFS 相關的因子包括：對前一線 refractory（HR 2.89，95% CI 1.73-4.81，P=0.007）、LDH 升高（HR 2.62，95% CI 1.74-3.93，P=0.001）、6 個月內曾接受 bendamustine（HR 1.62，95% CI 1.14-2.30，P=0.007）、ECOG PS 1（HR 2.70，95% CI 1.52-4.79，P=0.001）與 ECOG PS 2（HR 6.49，95% CI 3.47-12.01，P<0.001）。臨床意義：可作為病人分層與未來試驗納入條件的參考，ECOG PS 2 與 refractory 病人應審慎評估是否單藥使用。",
+        "兩藥在 RR LBCL 皆有效，且可達持續性 CR，CR 持續期中位數未達到（median duration of CR not reached）。臨床意義：部分病人可望長期受益，未來研究應將 durable CR 病人與早期進展病人分開定義，並以前瞻性設計評估治療排序（sequencing）。"
       ],
       "has_abstract": true
     },
@@ -1592,19 +1602,20 @@
         "toc:Articles"
       ],
       "toc_section": "Articles",
-      "tldr": "This retrospective cohort of 85 pediatric and young adult patients with sickle cell disease (SCD; median age 8 years, range 10 months to 32 years) received matched sibling donor (MSD) HSCT over a decade, with APOLLO-protocol conditioning used from May 2019. Median neutrophil and platelet engraftment occurred on day 13 and day 14, with no primary graft failure, one secondary graft failure, and acute GVHD in 5 patients (4 grade 1/2 skin, 1 grade 4 gut). At a median follow-up of 1,191 days, EFS was 94.11% and OS was 96.47%, and OS was 100% in the APOLLO cohort versus 91.4% with conventional busulfan-cyclophosphamide or thiotepa-treosulfan-fludarabine conditioning. Age >10 years was the only significant risk factor for outcome (100% vs. 89.28%; P=0.007), which supports transplant before 10 years of age; the single-arm retrospective design and small sample limit causal inference.",
+      "article_type": "Observational study",
+      "tldr": "回顧性分析 85 位接受 matched sibling donor alloHCT 的 SCD 病人（中位年齡 8 歲，範圍 10 個月至 32 歲），中位追蹤 1,191 天。EFS 為 94.11%、OS 為 96.47%；APOLLO protocol 組 OS 為 100%，傳統 conditioning 組為 91.4%。年齡 >10 歲是唯一顯著風險因子，主要結論是應於 10 歲前及早介入。",
       "tags": [
-        "Sickle cell disease",
-        "Matched sibling donor HSCT",
-        "Post-transplant cyclophosphamide",
-        "Resource-limited settings",
-        "Age-related transplant outcomes"
+        "sickle cell disease",
+        "matched sibling donor alloHCT",
+        "conditioning regimen",
+        "APOLLO protocol",
+        "pediatric HSCT"
       ],
       "key_findings": [
-        "MSD HSCT achieved EFS 94.11% and OS 96.47% at a median follow-up of 1,191 days, with prompt engraftment (neutrophil day 13, platelet day 14) and no primary graft failure. This supports MSD HSCT as a viable standard option for symptomatic SCD in resource-constrained programs, not only in resource-rich centers.",
-        "The APOLLO-protocol cohort had OS 100% versus 91.4% with conventional busulfan-cyclophosphamide or thiotepa-treosulfan-fludarabine conditioning. The comparison is historical and non-randomized, and the abstract does not detail APOLLO components or report a P value, so it is hypothesis-generating and needs prospective confirmation before the protocol is adopted as the default.",
-        "Age >10 years was the only significant risk factor (100% vs. 89.28%; P=0.007; endpoint not specified in the abstract). This supports referring SCD patients for MSD HSCT before 10 years of age, though the cutoff was derived from this cohort and requires external validation.",
-        "Acute GVHD occurred in 5 of 85 patients (4 grade 1/2 skin, 1 grade 4 gut), and one secondary graft failure occurred. Overall GVHD and rejection risk is low with the current platform, but the grade 4 gut case shows that severe GVHD remains possible and that GVHD monitoring should continue in this population."
+        "整體 85 位病人的 EFS 為 94.11%、OS 為 96.47%，中位追蹤 1,191 天（範圍 23 至 4,226 天）；無 primary graft failure，僅 1 位出現 secondary graft failure。臨床上支持將 matched sibling donor alloHCT 列為 symptomatic SCD 病人、尤其 hydroxyurea 失敗後的標準選項，且此策略在資源有限環境的實務中可行。",
+        "植入與移植相關併發症方面，中位 neutrophil 植入為 13 天（範圍 10 至 19 天），中位 platelet 植入為 14 天（範圍 6 至 48 天）；急性 GVHD 共 5 位，其中 4 位為 skin GVHD grade 1/2，1 位為 gut GVHD grade 4。臨床意義是植入速度穩定，但 grade 4 gut GVHD 提示 GVHD 仍是需持續監測的主要風險，GVHD prophylaxis 的優化仍是重點。",
+        "APOLLO protocol 組 OS 為 100%，傳統 conditioning 組（busulfan-cyclophosphamide 或 thiotepa-treosulfan-fludarabine 為基礎）為 91.4%。臨床意義是 APOLLO protocol 這類較安全的 conditioning 策略在本研究呈現較佳結果，但本研究屬回顧性、非隨機的跨時期比較，需由前瞻性研究確認後才能推廣為標準。",
+        "年齡 >10 歲為唯一顯著風險因子：年齡 10 歲以下組的 outcome 為 100%，年齡 >10 歲組為 89.28%（P=0.007）。臨床意義是 alloHCT 的評估與轉介應提前至 10 歲前，而非等到病況惡化後才考慮。"
       ],
       "has_abstract": true
     },
@@ -1878,19 +1889,20 @@
         "toc:Articles"
       ],
       "toc_section": "Articles",
-      "tldr": "In this post hoc analysis of the phase II, randomized, double-blind, placebo-controlled QUIWI trial (NCT04107727; n = 273), quizartinib or placebo was added to induction and consolidation chemotherapy and/or alloHCT in newly diagnosed FLT3-ITD-negative AML. Patients were analyzed by alloHCT in first composite complete remission (CRc1), with alloHCT modeled as a time-dependent covariate. In time-dependent Cox models, quizartinib improved OS (HR 0.59; P = 0.008) and DFS (HR 0.67; P = 0.03), whereas alloHCT was not associated with OS (HR 0.91; P = 0.62) and showed only a non-significant DFS trend (HR 0.73; P = 0.08). The quizartinib benefit persisted on multivariable analysis and appeared larger in patients who did not proceed to transplant. Given the post hoc design and limited subgroup sizes, these findings are hypothesis-generating and do not justify omitting alloHCT in eligible patients.",
+      "article_type": "Clinical trial",
+      "tldr": "randomized phase 2 QUIWI 試驗（quizartinib vs placebo 加入 induction／consolidation chemotherapy 與 alloHCT，FLT3-ITD-negative AML）之 post hoc 分析，納入 273 位病人，以 alloHCT 為 time-dependent covariate 分析 CRc1 後的 OS 與 DFS。quizartinib 組 32.2%、placebo 組 30.1% 於 CRc1 接受 alloHCT。Cox 模式中 quizartinib 仍與較佳 OS（HR 0.59；P=0.008）與 DFS（HR 0.67；P=0.03）相關，alloHCT 本身對 OS 無顯著關聯（HR 0.91；P=0.62）。主要takeaway：quizartinib 的獲益不依賴 alloHCT，且在未進行移植的病人中較明顯。",
       "tags": [
-        "FLT3-ITD-negative AML",
-        "Quizartinib maintenance",
-        "Allogeneic HCT in CRc1",
-        "Post hoc analysis",
-        "Randomized phase II"
+        "FLT3-negative AML",
+        "quizartinib",
+        "alloHCT in CR1",
+        "time-dependent covariate",
+        "post hoc analysis"
       ],
       "key_findings": [
-        "Quizartinib improved OS (HR 0.59; P = 0.008) and DFS (HR 0.67; P = 0.03) in CRc1 patients irrespective of alloHCT status, with 32.2% (quizartinib) vs 30.1% (placebo) transplanted in CRc1. Implication: the drug effect is not confined to transplant recipients, which supports including non-transplant candidates in future FLT3-directed trial designs.",
-        "alloHCT in CRc1 was not associated with OS (HR 0.91; P = 0.62) and showed only a numerical DFS benefit (HR 0.73; P = 0.08). Implication: this cohort does not demonstrate a transplant survival advantage, but the analysis is underpowered to exclude one, so transplant decisions should remain anchored to ELN risk, MRD status, and donor availability rather than this analysis alone.",
-        "On multivariable analysis, quizartinib remained an independent favorable factor for OS (HR 0.56; P = 0.046) and DFS (HR 0.60; P = 0.04), with no additional safety concerns. Implication: the signal survives adjustment, but P values near 0.05 in a post hoc analysis are hypothesis-generating; quizartinib is approved only for FLT3-ITD-positive AML, so use in this population remains off-label pending confirmatory data.",
-        "The OS and DFS benefit appeared more evident in patients who did not proceed to alloHCT. Implication: a prospective randomized trial stratified by transplant intent, with a non-transplant arm, is needed to determine whether quizartinib can substitute for alloHCT in selected FLT3-ITD-negative patients."
+        "Quizartinib 在整體族群中改善 OS 與 DFS，且不論是否接受 alloHCT 皆可觀察到獲益；多變數分析中 quizartinib 為 OS 的獨立良好因子（HR 0.56；P=0.046）及 DFS 的獨立良好因子（HR 0.60；P=0.04）。臨床意涵：FLT3-ITD-negative AML 在 CRc1 後，quizartinib 不應僅因為病人可能接受 alloHCT 而被排除，其效果可獨立於移植策略評估。",
+        "alloHCT 以 time-dependent covariate 納入 Cox 模式時，對 OS 未見顯著關聯（HR 0.91；P=0.62），對 DFS 僅呈現數值上的獲益（HR 0.73；P=0.08）。此為 post hoc 分析且 alloHCT 非隨機分派，結果不應直接解讀為移植無益；臨床上仍需依病人風險與移植可行性個別決策。",
+        "本分析顯示 quizartinib 的 OS 與 DFS 獲益在未進行 alloHCT 的病人中較為明顯，提示未來試驗中 quizartinib 可能對無移植計畫、或因合併症等原因無法移植的病人特別有價值。需要注意 alloHCT 進行比例在兩組相近（quizartinib 組 32.2%、placebo 組 30.1%），因此組間比較的移植偏差有限，但各子群的樣本數與統計效力仍需留意。",
+        "摘要內容未明確提供 quizartinib 組與 placebo 組之未移植病人的獨立 HR 與 CI，因此「獲益在未移植者較明顯」的結論目前僅由摘要敘述支持，建議閱讀全文 Table 確認各子群數值；摘要另述無額外安全性疑慮。"
       ],
       "has_abstract": true
     },
@@ -1947,20 +1959,21 @@
         "toc:Articles"
       ],
       "toc_section": "Articles",
-      "tldr": "This single-center cross-sectional survey of 80 patients with CTCL developed the CTCL-PRO-20, a 20-item, 5-component patient-reported outcome instrument derived by iterative principal components analysis (PCA). The questionnaire showed high internal consistency (Cronbach's α = 0.93) and preliminary construct and convergent validity, correlating more strongly with disease-specific measures (MF/SS-CTCL QoL, Skindex-29) than with generic SF-36 or single-domain sleep measures. Treatment-burden scores were significantly lower in patients with stable or no active disease than in those with progressive disease, and patients on systemic or topical therapy scored significantly worse than untreated patients. Sensitivity to change after treatment has not been tested and needs a prospective, adequately powered validation study.",
+      "article_type": "Observational study",
+      "tldr": "單中心橫斷面問卷研究納入 80 位 CTCL 病人，經 PCA 建立 5 構面、20 題的 CTCL-PRO-20，內部一致性 Cronbach's α=0.93。量表與 MF/SS-CTCL QoL、Skindex-29 相關性高，與 SF-36 相關性較低，支持構念與收斂效度。治療負擔構面上，stable/no active disease 組分數顯著低於 progressive disease 組，即 QoL 較佳；systemic 與 topical 治療組分數則顯著高於未治療組，即 QoL 較差。",
       "tags": [
-        "CTCL quality of life",
-        "Patient-reported outcomes",
-        "Questionnaire validation",
-        "Mycosis fungoides",
-        "Symptom burden"
+        "CTCL",
+        "quality of life",
+        "patient-reported outcomes",
+        "questionnaire validation",
+        "psychometric validity"
       ],
       "key_findings": [
-        "The CTCL-PRO-20 (20 items, 5 components) had high internal consistency (Cronbach's α = 0.93), with component α values ranging from 0.74 (lack of CTCL resources) to 0.94 (self-consciousness). Implication: a CTCL-specific instrument with acceptable reliability now exists for clinical and research use, but the resource-access subscale is the weakest component and needs refinement before it is interpreted on its own.",
-        "Correlations were higher with MF/SS-CTCL QoL and Skindex-29 than with SF-36 and sleep-disturbance measures. Implication: generic instruments underrepresent the skin-, self-consciousness- and treatment-related burden of CTCL, which supports disease-specific QoL capture in both clinic and trial settings.",
-        "Patients with stable or no active disease reported significantly lower treatment-burden scores than patients with progressive disease. Implication: treatment burden tracks disease activity, so QoL data should be interpreted alongside disease status and response assessment.",
-        "Patients receiving systemic or topical therapy reported significantly higher CTCL-PRO-20 scores (poorer QoL) than untreated patients. Implication: treatment adds a measurable QoL burden, which argues for routine QoL monitoring during therapy and for counseling on the efficacy-burden trade-off; because this is cross-sectional, confounding by disease severity (confounding by indication) cannot be excluded.",
-        "The study is single-center and cross-sectional (n = 80), and sensitivity to change after treatment was not assessed. Implication: the CTCL-PRO-20 should not yet serve as a primary or key secondary endpoint in trials until longitudinal, pre- and post-treatment validation in a larger cohort is completed."
+        "5 構面、20 題的 CTCL-PRO-20 內部一致性高（Cronbach's α=0.93），各構面依序為 self-consciousness α=0.94、treatment burden α=0.92、lack of CTCL resources α=0.74、sleep/fatigue α=0.87、skin α=0.88。此量表可填補 CTCL 缺乏共識 QoL 指標的空缺，但 lack of CTCL resources 構面信度偏低，修訂時應優先檢視該構面題項。",
+        "與 MF/SS-CTCL QoL 及 Skindex-29 相關性高，與 SF-36 及 sleep-disturbance 等單一面向量表相關性較低，支持構念與收斂效度。這代表量表測得的是皮膚型淋巴瘤特有的體驗，而非一般健康狀態，較適合作為 CTCL 臨床研究的疾病特異性 QoL 工具。",
+        "stable/no active disease 組的 treatment burden 分數顯著低於 progressive disease 組，即 QoL 較佳。此結果提示疾病活性與治療負擔相關，臨床追蹤 QoL 時應併同疾病狀態解讀。",
+        "接受 systemic 與 topical 治療組的 CTCL-PRO-20 分數顯著高於未治療組，即 QoL 較差。治療本身的負擔與疾病嚴重度彼此交織，橫斷面設計無法區分兩者，臨床決策時應同時評估治療負擔與疾病嚴重度。",
+        "本研究為單中心初步驗證，尚未檢驗量表對治療介入後變化的敏感度（sensitivity to change）。下一步需以樣本數充足的研究驗證，並檢驗治療前後的分數變化，才能考慮將其用於臨床試驗的 endpoint。"
       ],
       "has_abstract": true
     },
@@ -2056,19 +2069,20 @@
         "toc:Articles"
       ],
       "toc_section": "Articles",
-      "tldr": "Single-cell RNA sequencing of diagnostic samples from children with standard-risk B-cell ALL (B-ALL) compared leukemic blasts and their microenvironment between poverty-exposed and non-exposed patients treated on protocolized regimens. Poverty-exposed patients showed transcriptional signatures of steroid resistance in blasts at diagnosis, along with increased inflammatory programs in myeloid cells and reduced effector signatures in CD8+ T cells. The study links socioeconomic exposure to disease biology present before treatment effects begin. The main takeaway is that poverty may be associated with a distinct biological state at diagnosis, which could inform risk-adapted therapy and mechanistic work aimed at the excess early relapse seen in this group.",
+      "article_type": "Basic / translational",
+      "tldr": "以 scRNA-seq 分析 standard-risk B-ALL 患者診斷時的白血病母細胞與微環境，比較 poverty-exposed 組與非 poverty-exposed 組。poverty-exposed 組的白血病母細胞表現 steroid resistance 相關特徵，myeloid 細胞的 inflammatory 特徵增加，CD8+ T cell 的 effector 特徵降低。此結果提示社會經濟因素與疾病生物學相關，值得探索 risk-adapted therapy 的策略。",
       "tags": [
-        "B-cell ALL",
-        "Social determinants and pediatric ALL",
-        "Single-cell RNA sequencing",
-        "Glucocorticoid resistance",
-        "Tumor microenvironment"
+        "pediatric B-ALL",
+        "socioeconomic disparity",
+        "single-cell RNA sequencing",
+        "steroid resistance",
+        "tumor microenvironment"
       ],
       "key_findings": [
-        "Poverty-exposed children with standard-risk B-ALL show transcriptional signatures of steroid resistance in leukemic blasts at diagnosis. This suggests that socioeconomic exposure may act through intrinsic glucocorticoid response, and it supports testing whether social risk adds prognostic information beyond current NCI risk groups and early-response stratification.",
-        "Myeloid cells in poverty-exposed patients show increased inflammatory gene expression signatures at diagnosis. This points to a pro-inflammatory marrow niche as a candidate mechanism linking poverty to relapse, and it is a candidate target for adjunctive anti-inflammatory approaches once validated.",
-        "CD8+ T cells in poverty-exposed patients show reduced effector signatures. Impaired antileukemic cytotoxicity could contribute to early relapse, which is relevant to the sequencing and selection of immune-based therapies such as blinatumomab and CAR-T in this population.",
-        "The abstract does not report cohort size, outcome-linked analysis, or functional validation, so these signatures are hypothesis-generating and associational. Prospective validation with relapse and survival endpoints, and mechanistic studies, are needed before any change in therapy or patient selection."
+        "poverty-exposed 的 standard-risk B-ALL 病人在診斷時，白血病母細胞即出現 steroid resistance 相關的轉錄特徵。臨床上提示貧窮暴露可能經由 glucocorticoid 反應減弱而影響療效，未來應評估這些特徵能否作為 glucocorticoid 策略調整或危險度分層的依據。",
+        "myeloid 細胞的 inflammatory 特徵增加，顯示腫瘤微環境中的發炎訊號可能與貧窮相關的預後差異有關。臨床上可視為探討抗發炎或 myeloid 標靶介入的潛在切入點，但仍需以臨床結局資料驗證。",
+        "CD8+ T cell 的 effector 特徵降低，提示抗白血病的 T cell 功能可能較弱。未來若設計 T cell 導向療法的 trial，應將社會經濟背景納入分層或探索性分析。",
+        "摘要作者將這些發現定位為機制探索的起點，指出後續研究可能找到 risk-adapted therapeutic strategies 的機會。目前結論宜視為假說，待獨立世代與臨床結局資料確認後，才能用於病人選擇。"
       ],
       "has_abstract": true
     },
@@ -2163,19 +2177,20 @@
         "toc:Articles"
       ],
       "toc_section": "Articles",
-      "tldr": "In this multicenter phase III RCT (DENOSULY, Hokuriku Hematology Oncology Study Group; UMIN000038881), 100 newly diagnosed lymphoma patients (median age 74 years) receiving R-CHOP-like therapy were randomized to denosumab (two SC injections, 6-month interval) or oral alendronate (weekly for 12 months). Denosumab was superior for the primary endpoint, percent change in lumbar spine (L1-L4) BMD at 12 months (+2.8% vs -1.3%; P=0.0010), and also for femoral neck BMD (+2.8% vs -3.6%; P=0.0020), with greater suppression of TRACP-5b (P=0.0003). Denosumab may be the preferred agent for lymphoma therapy-related glucocorticoid-induced osteoporosis (LTR-GIOP), supporting upfront bone-protective prophylaxis at R-CHOP initiation rather than management after fracture. The abstract reports no fracture endpoints, so the benefit is established on BMD and bone turnover surrogates over 12 months.",
+      "article_type": "Clinical trial",
+      "tldr": "前瞻性多中心 phase III RCT（DENOSULY，Hokuriku Hematology Oncology Study Group，n=100，中位年齡 74 歲）比較 denosumab 與 alendronate 於接受 R-CHOP-like 治療之新診斷淋巴瘤病人的 LTR-GIOP 預防。12 個月時 L1-L4 BMD 變化：denosumab +2.8%±4.4% vs. alendronate -1.3%±5.6%（P=0.0010）；femoral neck 亦達優效性（denosumab +2.8%±5.8%，alendronate -3.6%±10.3%；P=0.0020）。denosumab 對 TRACP-5b 的抑制也較強（P=0.0003）。結論為 denosumab 可能是 LTR-GIOP 的首選藥物。",
       "tags": [
-        "LTR-GIOP prophylaxis",
-        "Denosumab vs alendronate",
-        "R-CHOP bone protection",
-        "Lymphoma survivorship",
-        "Phase III RCT"
+        "lymphoma survivorship",
+        "glucocorticoid-induced osteoporosis",
+        "denosumab",
+        "bone mineral density",
+        "R-CHOP"
       ],
       "key_findings": [
-        "Denosumab beat alendronate on lumbar spine BMD at 12 months (+2.8% ± 4.4% vs -1.3% ± 5.6%; P=0.0010), meeting the primary endpoint. Implication: denosumab is the favored antiresorptive for LTR-GIOP prophylaxis at R-CHOP start, since alendronate produced a mean BMD decline in this population.",
-        "Femoral neck BMD also favored denosumab (+2.8% ± 5.8% vs -3.6% ± 10.3%; P=0.0020), a site where superiority is rarely shown in non-LTR GIOP comparisons. Implication: an oral bisphosphonate should not be assumed to protect the hip in this population, and hip BMD should guide agent choice in high-risk patients.",
-        "TRACP-5b suppression was stronger with denosumab (P=0.0003), consistent with direct RANKL inhibition versus alendronate's osteoclast effect. Implication: this gives a pharmacodynamic rationale for the BMD gap; TRACP-5b is a candidate on-treatment marker but is not validated for fracture prediction in this trial.",
-        "The trial enrolled 100 patients with 12-month BMD and turnover endpoints only, and the abstract reports no fracture outcomes. Implication: the data support denosumab for LTR-GIOP prophylaxis, but fracture reduction, the 6-month dosing interval, and safety after discontinuation (rebound bone loss, hypocalcemia, osteonecrosis of the jaw) need confirmation in larger, longer trials."
+        "主要終點為 12 個月時 lumbar spine（L1-L4）BMD 變化百分比：denosumab 組 +2.8%±4.4%，alendronate 組 -1.3%±5.6%（P=0.0010）。對臨床的意義是 R-CHOP-like 治療期間的 GIOP 預防，denosumab 的效果優於 weekly oral alendronate，支持在高風險淋巴瘤病人起始 prophylaxis 時優先考慮 denosumab。",
+        "femoral neck BMD 亦達優效性：denosumab 組 +2.8%±5.8%，alendronate 組 -3.6%±10.3%（P=0.0020）。此部位在非 LTR-GIOP 的比較中較少能證實優效性，提示 denosumab 的骨保護效果可能延伸至髖部，但仍需以骨折終點確認。",
+        "bone resorption marker TRACP-5b 的抑制：denosumab 組的抑制程度較 alendronate 組強（P=0.0003）。此結果與 denosumab 的 RANKL 抑制機轉一致，可作為藥效學的佐證。",
+        "本研究為 100 位病人、單一疾病族群的小型試驗，骨折終點與長期安全性（例如 osteonecrosis of the jaw、hypocalcemia）未在摘要中報告，外推至其他淋巴瘤或 glucocorticoid 使用情境需保守。未來試驗應納入 fracture incidence 作為 primary 或 key secondary endpoint。"
       ],
       "has_abstract": true
     },
@@ -2281,19 +2296,20 @@
         "toc:Articles"
       ],
       "toc_section": "Articles",
-      "tldr": "In this preclinical study, transgenic mice carrying a SUMOylation-resistant SIRT3 variant (K223R, lysine 223 to arginine) were examined under multiple hematopoietic stress conditions. Relative to controls, deSUMOylated SIRT3 enhanced HSC self-renewal, inhibited myeloid differentiation, and delayed HSC senescence, and the mice showed extended lifespan. Mechanistically, SIRT3 regulates mitochondrial metabolic activity and deacetylates H3K9 and H3K27, which down-regulates DHX58 and IRF7 and attenuates RIG-I signaling. The main takeaway is a candidate SIRT3-DHX58-IRF7 axis that preserves HSC function under stress, but it has not been tested in human HSPCs, transplant, or alloHCT settings.",
+      "article_type": "Basic / translational",
+      "tldr": "以 Sirt3-K223R 基因轉殖小鼠為 preclinical 模型，探討 SIRT3 deSUMOylation 對 HSC 的影響。在多種壓力條件下，deSUMOylation 促進 HSC self-renewal、抑制 myeloid differentiation、延緩 HSC senescence，並與小鼠壽命延長相關。機轉上，SIRT3 促進 H3K9 與 H3K27 的 deacetylation，下調 DHX58 與 IRF7，減弱 RIG-I 訊號以維持 HSC 功能，為抗老化的潛在標靶。",
       "tags": [
         "SIRT3 deSUMOylation",
-        "Hematopoietic stem cell aging",
+        "HSC aging",
+        "DHX58-IRF7 axis",
         "RIG-I signaling",
-        "Epigenetic regulation H3K27",
-        "Murine model"
+        "Sirt3-K223R transgenic mice"
       ],
       "key_findings": [
-        "SIRT3 deSUMOylation (K223R) sustains HSC self-renewal, restrains myeloid differentiation, and delays HSC senescence under multiple stress conditions in mice. This supports SIRT3 as a candidate target for protecting the HSC pool during myelosuppressive injury, but no stress-specific or transplant-setting data are provided in the abstract.",
-        "K223R transgenic mice show extended lifespan, yet the causal link between preserved HSC function and longevity is not established. Until this is resolved, the organismal anti-aging claim should be treated as associative and not as a translational endpoint.",
-        "SIRT3 deacetylates H3K9 and H3K27 and regulates mitochondrial metabolism, which down-regulates DHX58 and IRF7 and attenuates RIG-I signaling. This links chromatin-level control to innate sensing in HSCs and identifies the RIG-I/IRF7 arm as a possible pharmacologic node, although the abstract does not separate epigenetic from metabolic contributions.",
-        "The SIRT3-DHX58-IRF7 axis is proposed as a druggable route to hematopoietic homeostasis and anti-aging. Clinical relevance requires validation in human CD34+ HSPCs and patient-derived samples, and testing whether SIRT3 activation or RIG-I/IRF7 modulation reproduces the effect before any change in transplant or stress-hematopoiesis practice."
+        "在多種壓力條件下，相較於對照組小鼠，Sirt3-K223R 小鼠的 HSC 展現較強的 self-renewal、myeloid differentiation 受抑制，且 HSC senescence 延後，並與小鼠壽命延長相關。臨床意涵：HSC 功能的保存可能是連結造血恆定與個體老化的關鍵環節，為抗老化策略提供新的切入點；但壽命延長與 HSC 功能之間的因果關係仍待釐清。",
+        "機轉上，SIRT3 調控 mitochondrial metabolic activity，並促進 H3K9 與 H3K27 的 deacetylation，形成 epigenetic 層級的修飾。臨床意涵：粒線體代謝與組蛋白修飾可能是 SIRT3 影響 HSC 老化的上游機制，後續可針對這兩條路徑探討介入策略。",
+        "deSUMOylation 下調 DHX58 與 IRF7 的表現量，減弱 RIG-I 訊號路徑，維持 HSC 功能。臨床意涵：SIRT3-DHX58-IRF7 axis 是可檢驗的新標靶候選，若能在人類 HSC 中驗證 RIG-I 訊號的抑制效果，將有助於評估其作為抗老化標靶的可行性。",
+        "主要限制：研究以基因轉殖小鼠為模型，尚未提供人類 HSC 的資料，SIRT3 deSUMOylation 與壽命延長的因果關係也未釐清。臨床意涵：現階段不宜直接將結果外推至 HSCT 病人或一般抗老化介入，需以人類 HSC 與臨床樣本進一步驗證。"
       ],
       "has_abstract": true
     },
@@ -2379,20 +2395,20 @@
         "toc:Articles"
       ],
       "toc_section": "Articles",
-      "tldr": "Post hoc analysis of baseline plasma ctDNA in untreated follicular lymphoma from the phase III GALLIUM trial (obinutuzumab plus chemotherapy vs rituximab plus chemotherapy), with mutant molecules per milliliter (MMPM) as the marker. Baseline MMPM predicted POD24 with AUROC 0.69, outperforming FLIPI (0.57), FLIPI-2 (0.59), and SPD (0.58), and it raised the AUROC of these scores in multivariate models. A cross-validated cutoff of 168.57 MMPM identified high-risk patients with shorter PFS (HR 2.2; 95% CI 1.8-2.6), and the association held across CHOP or CVP and bendamustine regimens. The main takeaway is that baseline ctDNA is a candidate high-risk stratification tool for standard chemoimmunotherapy trials, but it needs prospective validation before it guides treatment selection.",
+      "article_type": "Clinical trial",
+      "tldr": "本研究分析 global phase III GALLIUM trial 中 untreated FL 病人的 baseline plasma ctDNA。以 cross-validated cutoff 168.57 MMPM 分層後，高 baseline ctDNA 組的 PFS 明顯較短，HR 2.2（95% CI 1.8-2.6），且此預後價值在 CHOP、CVP 及 bendamustine 方案中皆成立。Takeaway：baseline ctDNA 可作為 standard chemoimmunotherapy 下的風險分層工具。",
       "tags": [
-        "Follicular lymphoma",
-        "ctDNA biomarker",
-        "POD24 risk stratification",
+        "follicular lymphoma",
+        "circulating tumor DNA",
+        "POD24 prediction",
         "GALLIUM trial",
-        "Prognostic biomarkers"
+        "prognostic biomarker"
       ],
       "key_findings": [
-        "Baseline MMPM predicted POD24 with AUROC 0.69 in univariate analysis, versus 0.57 for FLIPI, 0.59 for FLIPI-2, and 0.58 for SPD. Implication: baseline ctDNA carries prognostic information that clinicogenetic scores do not capture, so it is a candidate tool to refine early-progression risk in untreated FL.",
-        "Adding MMPM consistently increased the AUROC of FLIPI, FLIPI-2, and SPD in multivariate models. Implication: ctDNA is complementary to established clinical indices, so it is best positioned as an add-on to current risk assessment rather than a replacement.",
-        "A cross-validated cutoff of 168.57 MMPM identified patients with shorter PFS (HR 2.2; 95% CI 1.8-2.6). Implication: this threshold could define high-risk strata for trial stratification or enrichment, but its transferability to other assays and cohorts is not yet established.",
-        "The prognostic association held across CHOP or CVP and bendamustine-based regimens. Implication: ctDNA risk stratification appears applicable across standard chemoimmunotherapy backbones, not only one regimen, which supports its use in future trial design.",
-        "The analysis is an exploratory biomarker study within a single phase III trial cohort, and the data do not show that high-ctDNA patients benefit from alternative therapy. Implication: prospective validation with a predefined cutoff and a treatment-directed design is required before ctDNA guides therapy selection."
+        "MMPM 預測 POD24 的 AUROC 為 0.69，高於 FLIPI（AUROC 0.57）、FLIPI-2（AUROC 0.59）與 SPD（AUROC 0.58），此為 univariate analysis 結果。臨床意義：現有 clinicogenetic score 對早期 progression 的預測表現不佳，baseline ctDNA 有潛力補強高風險病人的辨識。",
+        "在 multivariate 模型中，MMPM 持續提高 FLIPI、FLIPI-2 與 SPD 的 AUROC。臨床意義：ctDNA 較適合與既有 score 併用，作為多變項風險模型的補充成分，而非取代現有工具。",
+        "以 cross-validated cutoff 168.57 MMPM 區分高低風險，高 baseline ctDNA 組的 PFS HR 為 2.2（95% CI 1.8-2.6）。臨床意義：baseline ctDNA 可用於 untreated FL 的早期風險分層，未來 trial 可考慮將其作為 stratification factor 或病人選取條件。",
+        "此預後價值在 CHOP 或 CVP 與 bendamustine 方案中皆維持。臨床意義：此結果支持 ctDNA 在不同化療方案下的通用性，但目前證據僅限於這些 chemoimmunotherapy 方案，尚未涵蓋其他治療策略。"
       ],
       "has_abstract": true
     },
@@ -2513,19 +2529,20 @@
         "toc:Articles"
       ],
       "toc_section": "Articles",
-      "tldr": "In a small-molecule chemical screen performed in the presence of carfilzomib (CFZ), the authors identified bedaquiline (BDQ), an FDA-approved antimycobacterial agent, as a synergistic partner of proteasome inhibition in multiple myeloma (MM). BDQ and its fumarate salt (BDQ-F) amplified CFZ-induced cytotoxicity in PI-sensitive and PI-resistant MM cells, in AL amyloidosis, and in other B-cell malignancies, with minimal toxicity to normal cells. Mechanistically, BDQ targets the ATP5F1C subunit of mitochondrial ATP synthase and enhances CFZ inhibition of chymotrypsin-like proteasome activity, driving apoptosis under proteotoxic stress. The combination reduced tumor burden in patient-derived cells and zebrafish xenografts. The main takeaway is a preclinical rationale for repurposing BDQ to re-sensitize PI-refractory disease, with no human efficacy or safety data reported yet.",
+      "article_type": "Basic / translational",
+      "tldr": "以 carfilzomib（CFZ）進行 chemical screen，篩出 FDA 核准的抗分枝桿菌藥 bedaquiline（BDQ）為強效協同藥。BDQ 可增強 CFZ 對 PI-sensitive 與 PI-resistant multiple myeloma（MM）細胞的毒殺，並延伸至 AL amyloidosis 與其他 B-cell malignancies，對正常細胞毒性低。BDQ 標靶粒線體 ATP synthase 的 ATP5F1C subunit，加劇 proteotoxic stress 並誘發 apoptosis，為 proteasome inhibitor 再利用的新方向。",
       "tags": [
-        "Multiple myeloma",
-        "Proteasome inhibitor resistance",
-        "Bedaquiline repurposing",
-        "ATP5F1C mitochondrial ATP synthase",
-        "Drug synergy chemical screen"
+        "multiple myeloma",
+        "proteasome inhibitor",
+        "drug repurposing",
+        "bedaquiline",
+        "ATP synthase"
       ],
       "key_findings": [
-        "BDQ and BDQ-F amplified CFZ cytotoxicity in PI-sensitive and PI-resistant MM cells, AL amyloidosis, and other B-cell malignancies, with minimal toxicity to normal cells. This suggests an approved agent could re-sensitize PI-refractory disease, which justifies testing BDQ plus a PI in relapsed or refractory MM, pending human data.",
-        "BDQ targets ATP5F1C and enhances CFZ inhibition of chymotrypsin-like proteasome activity. Synergy was seen with multiple proteasome and ubiquitin-activating enzyme inhibitors but not with standard MM agents, so the interaction is specific to the ubiquitin-proteasome system. Patient selection and partner choice should therefore follow UPS dependence, not MM histology alone.",
-        "BDQ-CFZ co-treatment triggered extensive apoptosis through amplified proteotoxic stress and reduced MM viability and tumor burden in patient-derived cells and zebrafish xenografts. These ex vivo and in vivo data support translation, but dose, schedule, and tolerability in humans are undefined.",
-        "Known BDQ liabilities, including QTc prolongation and increased mortality in the TB setting (boxed warning), and its mitochondrial mechanism make cardiac monitoring and electrolyte management essential in any myeloma trial. A phase 1 study with ECG surveillance would be the required first step before any efficacy assessment."
+        "以 carfilzomib 為基礎的 chemical screen 篩出 BDQ 為協同藥，BDQ 與 BDQ-F 在 PI-sensitive 與 PI-resistant MM 細胞皆可放大 CFZ 誘導的細胞毒殺。臨床意義在於此效果不因既有 PI 抗藥性而消失，提示 BDQ 可能用於 PI 治療後復發或抗藥性的 MM 病人，但仍需動物與臨床試驗驗證。",
+        "BDQ 對 AL amyloidosis 與其他 B-cell malignancies 有效，對正常細胞毒性低；BDQ-CFZ 共處理顯著降低 patient-derived MM 細胞活性，並減少斑馬魚異種移植模型的腫瘤負荷。臨床意義是支持 BDQ 作為 MM 以外 B 細胞惡性腫瘤（如 AL amyloidosis）的 repurposing 候選，但 patient-derived 細胞與斑馬魚模型距離人體療效仍遠。",
+        "BDQ 經由 ATP5F1C 標靶粒線體 ATP synthase，與 CFZ 併用後造成 extensive apoptosis、proteotoxic stress 與 proteasome-associated pathways 加劇，並增強 CFZ 對 chymotrypsin-like activity 的抑制。臨床意義是提示粒線體能量代謝與 ubiquitin-proteasome system 的交互作用，可作為 PI 組合策略的生物學依據。",
+        "BDQ 僅與 proteasome inhibitor 及 ubiquitin-activating enzyme inhibitor 協同，與其他標準 MM 藥物無協同。臨床意義是此協同具選擇性，指向 ubiquitin-proteasome system，未來 MM 組合試驗的搭配藥物設計應優先考慮 UPS 相關藥物。"
       ],
       "has_abstract": true
     },
@@ -2636,20 +2653,20 @@
         "toc:Articles"
       ],
       "toc_section": "Articles",
-      "tldr": "In this LYSA real-world cohort of 222 patients with relapsed or refractory (R/R) classical Hodgkin lymphoma treated in France over ten years, brentuximab vedotin plus bendamustine (B2) achieved an ORR of 82%, a CR rate of 69.8%, and a 2-year PFS of 54.8%. Among the 150 transplant-eligible patients at B2 initiation, 2-year PFS was 64.2%, rising to 79.9% in the 102 who underwent transplantation, despite infrequent BV maintenance. Transplant-ineligible patients reached a CR rate of 69.6% but had a 2-year PFS of only 35%. B2 showed low hematologic toxicity and neuropathy rates and was delivered as outpatient therapy in 80% of cases; it is a valid pre-transplant salvage option, while transplant-ineligible R/R HL remains an unmet need.",
+      "article_type": "Observational study",
+      "tldr": "法國 LYSA 真實世界回溯性研究納入 222 位 R/R HL 病人，接受 brentuximab vedotin 加 bendamustine（B2）治療的 ORR 為 82%、CR 為 69.8%、2y-PFS 為 54.8%。可移植組（B2 起始時符合條件，150 位）的 2y-PFS 為 64.2%，完成移植的 102 位達 79.9%；無法移植組 CR 為 69.6%，2y-PFS 僅 35%。B2 可作為可移植病人的有效選項，無法移植者仍是未被滿足的需求。",
       "tags": [
-        "Hodgkin lymphoma",
+        "R/R Hodgkin lymphoma",
         "Brentuximab vedotin",
         "Bendamustine",
-        "Transplant-eligible R/R HL",
-        "Real-world evidence"
+        "Real-world evidence",
+        "Transplant eligibility"
       ],
       "key_findings": [
-        "B2 (BV plus bendamustine) in 222 R/R cHL patients achieved ORR 82%, CR 69.8%, and 2-year PFS 54.8%. This supports B2 as an active salvage regimen in a heterogeneous real-world population, a setting that randomized trials have rarely addressed.",
-        "Transplant-eligible patients at B2 start (n=150) had 2-year PFS 64.2%, rising to 79.9% among the 102 who underwent transplantation. B2 works best as a bridge to consolidative transplantation, so transplant candidacy should be assessed early in responders.",
-        "Transplant-ineligible patients reached CR in 69.6% yet had 2-year PFS of only 35%. Remission depth does not translate into durable control without transplant, so these patients need consolidation strategies and priority enrollment in prospective trials.",
-        "B2 showed low hematologic toxicity and neuropathy rates, and 80% of courses were given as outpatient treatment. This makes B2 feasible for frail or older patients and for community settings; grade-specific toxicity data should be checked in the full text.",
-        "Bv combinations remain relevant after front-line checkpoint-inhibitor exposure. The optimal sequencing of BV-based salvage versus PD-1 blockade in this setting requires prospective evaluation, since the cohort does not compare them directly."
+        "整體療效：222 位 R/R HL 病人接受 B2 治療的 ORR 為 82%、CR 為 69.8%、2y-PFS 為 54.8%。作者認為 Bv 併用方案在 checkpoint inhibitor 前線治療後的復發情境仍具保留價值，B2 可列為合理的 salvage 選項。",
+        "可移植組：B2 起始時符合移植條件的 150 位病人 2y-PFS 為 64.2%，完成移植的 102 位達 79.9%，而 Bv maintenance 使用率低。臨床意涵：可移植病人可考慮以 B2 作為移植前的治療選擇；但完成移植者的 PFS 較高可能反映選擇偏差，且本研究為真實世界回溯資料，不宜直接歸因於移植本身。",
+        "無法移植組：CR 為 69.6%，但 2y-PFS 僅 35%，顯示緩解深度並不等於長期控制。臨床意涵：無法移植的病人仍是主要 unmet need，後續需要前瞻性研究探討 B2 後的維持或新藥策略。",
+        "安全性與給藥型態：B2 的 hematologic toxicities 與 neuropathy 發生率低，80% 病人以門診方式給藥。臨床意涵：B2 的安全性佳且門診執行可行，在實務上具可近性優勢。"
       ],
       "has_abstract": true
     },
@@ -2767,20 +2784,21 @@
         "toc:Articles"
       ],
       "toc_section": "Articles",
-      "tldr": "This retrospective multicenter registry study (North American Pediatric Aplastic Anemia Consortium, Canadian Aplastic Anemia and Myelodysplasia Study, Canadian Inherited Marrow Failure Registry) included 30 children aged 15.6-34.8 months with acquired SAA, 93% of whom received horse ATG plus cyclosporine A (CsA). The complete response (CR) rate was 80%, with transfusion independence in 50%, 92%, and 100% of responders at 4, 6, and 12 months, and no relapse after CsA cessation over a median 56-month follow-up. Of the 6 non-responders (20%), 5 proceeded to HSCT and 1 achieved CR after second-line IST following a danazol transition. Main takeaway: in children aged 1.3 to under 3 years with acquired SAA and no matched sibling donor, IST is an effective first-line option, but only after IBMFS has been carefully excluded, and the small non-randomized design limits causal inference.",
+      "article_type": "Observational study",
+      "tldr": "本研究整合北美與加拿大三個登錄資料庫，納入 30 位診斷時年齡 15.6-34.8 個月的 acquired SAA 病人，93% 接受 horse antithymocyte globulin 加 cyclosporine A，80% 達到 CR，且 CR 停用 cyclosporine A 後中位 56 個月追蹤無復發。結論：排除 IBMFS 後，年齡 1.3 至未滿 3 歲的 acquired SAA 病人仍可見高反應率，支持年齡不應作為 IST 的排除條件。",
       "tags": [
-        "Severe aplastic anemia",
-        "Immunosuppressive therapy",
-        "Pediatric bone marrow failure",
-        "Inherited marrow failure exclusion",
-        "Horse ATG and cyclosporine"
+        "acquired severe aplastic anemia",
+        "pediatric aplastic anemia",
+        "immunosuppressive therapy",
+        "inherited bone marrow failure",
+        "cyclosporine A"
       ],
       "key_findings": [
-        "Of 30 children under 3 years with acquired SAA, 80% (24/30) achieved CR on IST, mainly horse ATG plus CsA (93%). This response rate supports IST as first-line therapy in this age group when no matched sibling donor is available, so upfront HSCT should not be automatic for patients in whom IBMFS has been excluded.",
-        "Among responders, transfusion independence was reached in 50% at 4 months, 92% at 6 months, and 100% at 12 months, and no CR relapsed over a median 56-month follow-up after CsA cessation. A 6-month response assessment is reasonable, and CsA may be discontinued without an apparent relapse signal, although the median CsA duration of 20.4 months (range 5.6-55) means prolonged exposure.",
-        "Complications included infections, bleeding, hypertension, gingival hypertrophy, and chronic kidney disease, with no deaths over a median 73-month follow-up. Young children on long-term CsA need scheduled blood pressure, renal function, and dental monitoring; growth and neurodevelopmental outcomes are not reported in the abstract and should be sought in the full text.",
-        "Six non-responders (20%) were managed with HSCT in five cases, and one achieved CR after second-line IST following an initial partial response and transition to danazol. Non-response should prompt timely HSCT referral rather than serial IST, while second-line IST with danazol is a salvage option for selected patients.",
-        "The abstract does not describe systematic germline or telomere testing; exclusion relied on clinical assessment, family history, and data sufficiency, so misclassification of IBMFS (e.g., Fanconi anemia, dyskeratosis congenita) is possible in a population where inherited disorders are most common. A germline and telomere workup should precede IST in this age group, and the 'first time' efficacy claim should be tempered given n=30 and the absence of a comparator arm."
+        "30 位診斷時年齡 15.6-34.8 個月的 acquired SAA 病人中，93% 接受 horse antithymocyte globulin 加 cyclosporine A，80% 達 CR；responders 於 4、6、12 個月時 transfusion-independent 比率分別為 50%、92%、100%，CR 後未見復發。臨床意涵：在排除 IBMFS 之後，年齡未滿 3 歲不應成為啟動 IST 的障礙，對無 matched sibling donor 的此年齡層病人，IST 仍是首要考量的治療。",
+        "6 位（20%）無反應者中，5 位接受 HSCT，1 位於初次 PR 並轉換為 danazol 後，接受二線 IST 達 CR。臨床意涵：IST 無反應時 HSCT 仍是主要的補救途徑；二線 IST 併用 danazol 的策略可作為轉換治療的參考，但單一病例不足以形成常規建議。",
+        "responders 中位 cyclosporine A 使用時間為 20.4 個月（range 5.6-55）；併發症包括感染、出血、hypertension、gingival hypertrophy 與 chronic kidney disease。臨床意涵：長期 cyclosporine A 的腎毒性與血壓監測，以及牙齦副作用的照護，應列入此年齡層 IST 的標準追蹤。",
+        "全組無死亡，中位追蹤 median 73 個月。臨床意涵：此年齡層 IST 的中期存活結果良好，但 cyclosporine A 相關的長期照護仍是重點。",
+        "本研究為三個登錄資料庫的 single-arm 分析，樣本數僅 30 位，無對照組；IBMFS 排除依據為臨床評估、一等親家族史與資料不足，樣本選擇仍有判斷空間。摘要宣稱首次呈現此年齡層 IST 的強效療效，應視為初步證據，仍需前瞻性或更大規模研究確認。"
       ],
       "has_abstract": true
     },
@@ -2866,20 +2884,20 @@
         "toc:Articles"
       ],
       "toc_section": "Articles",
-      "tldr": "In a 191-case WGS cohort of pediatric BCP-ALL, single base substitution signature SBS7a (a UV-damage signature) was enriched in high hyperdiploid, iAMP21, and low hypodiploid subtypes. In a pediatric pan-cancer cohort (N=1,033), SBS7a appeared outside BCP-ALL only in tumors with proven cutaneous localization. Among 27 SBS7a-positive patients, 43 BCP-ALL samples showed no causative DNA repair defect, and the mutational profile matched SBS7a-positive adult skin cancers (N=273) and pediatric cutaneous ALCL (N=7). The authors propose that UV damage occurs during early clonal expansion at extramedullary sites, before bone marrow involvement, which reframes SBS7a as a marker of pre-marrow clonal evolution rather than a marrow-intrinsic mutational process.",
+      "article_type": "Basic / translational",
+      "tldr": "本研究分析 191 例 WGS 小兒 BCP-ALL，確認 SBS7a 見於 high hyperdiploid、iAMP21 與 low hypodiploid 次族群，其突變特徵與成人皮膚癌（N=273）及小兒皮膚 ALCL（N=7）高度相似。27 例 SBS7a-positive 病人的 43 件檢體未見 DNA repair defect，部分病例於診斷或復發時可見 SBS7a-positive subclones。結論：SBS7a 相關突變提示 UV 損傷發生於骨髓擴張前的 early clonal expansion 階段。",
       "tags": [
-        "Pediatric BCP-ALL genomics",
-        "SBS7a UV mutational signature",
-        "Aneuploid ALL subtypes",
-        "Clonal evolution and relapse",
-        "Extramedullary UV exposure"
+        "SBS7a mutational signature",
+        "UV-induced mutagenesis",
+        "pediatric BCP-ALL",
+        "aneuploid ALL subtypes",
+        "clonal evolution"
       ],
       "key_findings": [
-        "SBS7a was present in high hyperdiploid, iAMP21, and low hypodiploid BCP-ALL, and was absent from SBS7a-negative controls outside cutaneous tumors, which points to a subtype-restricted, UV-linked origin. Clinically, SBS7a status could be considered as a stratification biomarker for these aneuploid subtypes, though its prognostic value is not established here.",
-        "No causative DNA repair defect was found in 43 samples from 27 SBS7a-positive patients, so the signature is unlikely to reflect an inherited or acquired repair deficiency. Practice should not change on this basis, but germline repair-gene testing is not needed solely because of SBS7a status.",
-        "The SBS7a mutational spectrum closely matched that of adult skin cancers (N=273) and pediatric cutaneous ALCL (N=7), supporting a shared UV-induced etiology. This raises the question of cutaneous or sun-exposure history as a potential, testable risk factor in aneuploid pediatric BCP-ALL, which prospective epidemiologic studies should address.",
-        "SBS7a-positive subclones were detected at diagnosis and at relapse, with newly acquired SBS7a-associated mutations at relapse, which indicates ongoing UV damage during clonal expansion. For relapse genomics, this suggests that new SBS7a-associated variants should be interpreted as evolutionary events, not as new independent clones, and that serial sampling may track this.",
-        "Single-cell WGS in two cases showed SBS7a-driven clonal diversity but no evidence of ongoing SBS7a mutagenesis during bone marrow progression. The authors therefore propose that UV damage occurs in extramedullary sites before marrow expansion, a hypothesis that future studies of skin or other extramedullary tissue sampling should test before it is used to guide management."
+        "SBS7a 見於 191 例 WGS 小兒 BCP-ALL 中的 high hyperdiploid、iAMP21 與 low hypodiploid 次族群；在 pan-cancer cohort（N=1,033）中，除 BCP-ALL 外，僅在已證實皮膚部位的腫瘤偵測到 SBS7a。臨床意義：SBS7a 與 aneuploid 次族群相關，未來 genomic 分層研究應將 SBS7a 狀態與 ploidy 一併納入。",
+        "27 例 SBS7a-positive 病人的 43 件 BCP-ALL 檢體未發現 causative DNA repair defect，突變特徵與成人皮膚癌（N=273）及小兒皮膚 ALCL（N=7）相似，支持共同的 UV 誘發病因。臨床意義：此類病例的突變來源應理解為外源性 UV 損傷，而非內在 DNA repair 缺陷，不宜據此推論遺傳性修復缺陷。",
+        "部分病例於診斷時即可見 SBS7a-positive subclones，復發時亦可見新獲得的 SBS7a 相關突變，顯示 UV 損傷的時間窗可延續至擴張期。臨床意義：解讀復發檢體的 clonal evolution 時，需區分 prolonged UV damage 與骨髓內持續 mutagenesis。",
+        "Single-cell WGS 於 2 例確認 SBS7a 誘發的 clonal diversity，但未見骨髓進展期間持續 SBS7a mutagenesis。臨床意義：作者推測 UV 損傷主要發生於骨髓擴張前的 extramedullary 部位，後續研究可聚焦於骨髓外的 UV 暴露與早期擴張階段。"
       ],
       "has_abstract": true
     },
@@ -2992,19 +3010,20 @@
         "toc:Articles"
       ],
       "toc_section": "Articles",
-      "tldr": "Post-hoc, cross-trial analysis of patients aged ≥60 years with t-AML or AML-MRC from three HOVON-SAKK-Nordic trials, comparing higher-intensity 7+3 (with intermediate-dose cytarabine double induction) against the CPX-351 arm of the phase III trial. The comparison used reconstructed survival data from a subset meeting CPX-351 trial eligibility, so it is non-randomized. CR/CRi was higher with higher-intensity 7+3 (67.8% vs 47.7%), but median OS was similar (10.1 vs 8.9 months; HR 0.99, 95% CI 0.78-1.26, P=0.95). Thirty-day mortality (4.4% vs 5.9%) and febrile neutropenia (61% vs 68%) were comparable. Obligatory double induction may match CPX-351 on OS in this population, which supports a randomized comparison rather than a change in practice.",
+      "article_type": "Clinical trial",
+      "tldr": "事後分析納入 HOVON-SAKK-Nordic 三項試驗中年齡 ≥ 60 歲、符合 CPX-351 試驗條件的 t-AML 與 AML-MRC 病人，以重建存活資料與 CPX-351 組比較。higher-intensity 7+3 組 CR/CRi 為 67.8%，CPX-351 組為 47.7%；中位 OS 為 higher-intensity 7+3 組 10.1 個月、CPX-351 組 8.9 個月（HR 0.99，95% CI 0.78-1.26，P=0.95）。結論為 obligatory double-induction 可能達到與 CPX-351 相近的存活結果。",
       "tags": [
-        "t-AML and AML-MRC",
-        "CPX-351 vs 7+3",
-        "Double induction cytarabine",
-        "Older AML induction",
-        "Post-hoc cross-trial analysis"
+        "t-AML",
+        "AML-MRC",
+        "CPX-351",
+        "intensive induction 7+3",
+        "HOVON-SAKK-Nordic"
       ],
       "key_findings": [
-        "Higher-intensity 7+3 produced a higher CR/CRi rate than CPX-351 (67.8% vs 47.7%), yet median OS was equivalent (10.1 vs 8.9 months; HR 0.99, 95% CI 0.78-1.26, P=0.95). Implication: the response advantage did not translate into survival, so CR/CRi alone should not drive regimen choice in older t-AML/AML-MRC patients.",
-        "Early toxicity was comparable: 30-day mortality 4.4% vs 5.9%, and febrile neutropenia 61% vs 68%. Implication: obligatory double induction with intermediate-dose cytarabine is feasible in patients who meet CPX-351 trial criteria, with no apparent early-toxicity penalty.",
-        "The 95% CI for OS (0.78-1.26) is compatible with a clinically meaningful benefit for either regimen, so equivalence is not demonstrated. Implication: the data support a head-to-head randomized trial rather than a switch in standard practice.",
-        "The analysis was post hoc, cross-trial, and based on reconstructed survival curves from a CPX-351-eligible subset, so confounding, selection bias, and differences in 7+3 dosing cannot be excluded. Implication: treat these findings as hypothesis-generating until prospective data are available."
+        "higher-intensity 7+3 組 CR/CRi 為 67.8%，CPX-351 組為 47.7%，前者較高；但兩組中位 OS 相近（10.1 個月 vs 8.9 個月，HR 0.99，95% CI 0.78-1.26，P=0.95）。臨床意義是 CR/CRi 的差異未轉換為 OS 優勢，這類病人選擇 CPX-351 時不宜僅以 CR/CRi 作為依據，後續試驗應以 OS 作為核心判斷。",
+        "30 天死亡率為 higher-intensity 7+3 組 4.4%、CPX-351 組 5.9%；febrile neutropenia 發生率為 higher-intensity 7+3 組 61%、CPX-351 組 68%，兩組皆屬相近。臨床上早期毒性與 CPX-351 相當，支持 higher-intensity 7+3 作為符合條件病人的可行選項。",
+        "本研究為跨試驗的事後分析，存活資料為重建資料，且非隨機比較，結論屬於假說產生（hypothesis-generating）層級，不足以直接改變臨床指引。",
+        "作者認為此結果為正在進行、比較這兩種誘導方案的試驗提供強力依據。在前瞻性隨機試驗結果出爐前，治療選擇仍應依病人 fitness、合併症與 patient selection 個別評估。"
       ],
       "has_abstract": true
     }

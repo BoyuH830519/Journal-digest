@@ -157,20 +157,20 @@
         "Clinical Trial Protocol",
         "Journal Article"
       ],
-      "tldr": "In this double-blind, placebo-controlled phase 2 RCT (ROXI-CATH; 195 randomised PICC recipients across 12 centres), a single IV dose of the anti-FXI monoclonal antibodies amrecibart (300 mg, A2-domain) or cenvacibart (250 mg, catalytic-domain) reduced adjudicated VTE through day 14 from 43% with placebo to 20% in each active arm (OR 0.37 and 0.36, 90% credible intervals). PICC-associated VTE fell from 43% to 18% and 20% (OR 0.30 and 0.32, 95% CI 0.14-0.67 and 0.14-0.69). No major bleeding occurred in any arm, and CRNM bleeding was 3% per arm. These data support FXI blockade as a bleeding-sparing thromboprophylaxis strategy for PICCs, but the trial was not powered for definitive efficacy and phase 3 confirmation is required before any change in practice.",
+      "article_type": "Clinical trial",
+      "tldr": "ROXI-CATH 為雙盲、隨機、placebo 對照的 phase 2 trial，納入 195 位接受 PICC 置入的病人，單次靜脈輸注 amrecibart、cenvacibart 或 placebo。第 14 天 adjudicated VTE 在 amrecibart 組為 20%（相對 placebo 之 OR 0·37）、cenvacibart 組為 20%（OR 0·36），placebo 組為 43%。FXI 抑制可明顯降低 PICC 相關血栓，且三組皆無 major bleeding。",
       "tags": [
         "Factor XI inhibition",
-        "PICC thrombosis prophylaxis",
-        "Catheter-related venous thromboembolism",
-        "Anti-FXI monoclonal antibodies",
-        "Phase 2 RCT"
+        "Catheter-related thrombosis",
+        "PICC thromboprophylaxis",
+        "Venous thromboembolism",
+        "Randomized phase 2 trial"
       ],
       "key_findings": [
-        "Both anti-FXI antibodies reduced adjudicated VTE through day 14 to 20% versus 43% with placebo (OR 0.37 for amrecibart and 0.36 for cenvacibart; 90% credible intervals), with near-identical effects despite binding different FXI epitopes (A2 domain vs catalytic domain). Implication: class-level FXI blockade is a credible approach for catheter-associated thrombosis, and the two agents justify phase 3 evaluation against placebo in PICC populations.",
-        "PICC-associated VTE was 18% with amrecibart (OR 0.30, 95% CI 0.14-0.67) and 20% with cenvacibart (OR 0.32, 95% CI 0.14-0.69), compared with 43% with placebo. Implication: the effect targets the catheter-related thrombosis for which no thromboprophylaxis is currently approved, which is the unmet need this trial addresses.",
-        "No major bleeding occurred through day 14 in any arm, and CRNM bleeding occurred in 2 participants (3%) per arm. Implication: FXI inhibition did not produce a detectable bleeding signal at this sample size, but 195 participants cannot exclude a rare bleeding excess, so bleeding safety must be confirmed in larger cohorts.",
-        "Treatment-emergent AEs were 69% (amrecibart), 64% (cenvacibart), and 76% (placebo); SAEs were 14%, 9%, and 16%, respectively. Implication: the descriptive tolerability profile of a single-dose, short-course prophylactic agent is acceptable and shows no excess burden over placebo.",
-        "Design limitations: the trial enrolled 195 participants (median age 60 years; 99% White), used credible-interval-based primary inference, and had a 14-day efficacy window with median follow-up of 100 days. Implication: the results are hypothesis-generating; generalisability to older, non-White, or high-cancer-burden cohorts is unestablished, and phase 3 trials with prespecified power and clinically meaningful endpoints (such as symptomatic VTE or catheter dysfunction) are the necessary next step."
+        "第 14 天 adjudicated VTE：amrecibart 組 13（20%）／65 人、cenvacibart 組 13（20%）／66 人、placebo 組 27（43%）／63 人；相對 placebo 的 OR 分別為 0·37（90% credible interval 0·18-0·65）與 0·36（0·17-0·64）。PICC 相關 VTE 的 OR 為 amrecibart 0·30（95% CI 0·14-0·67）、cenvacibart 0·32（95% CI 0·14-0·69）。目前 PICC 血栓尚無核准的預防藥物，這組結果支持 FXI 抑制作為候選策略，但仍需 phase 3 以臨床終點確認。",
+        "安全性：至第 14 天 CRNM bleeding 在 amrecibart、cenvacibart、placebo 三組各為 2 人（3%），三組皆無 major bleeding；至第 100 天 TEAE 發生率為 amrecibart 組 45（69%）、cenvacibart 組 42（64%）、placebo 組 48（76%），SAE 為 amrecibart 組 9（14%）、cenvacibart 組 6（9%）、placebo 組 10（16%）。單次 FXI 抑制劑在此族群未見出血增加，支持「降低血栓而不增加出血」的假設；但樣本數有限，major bleeding 的風險估計仍不精確，需更大樣本的 phase 3 確認。",
+        "作用位點：amrecibart 為針對 FXI A2 domain 的單株抗體（300 mg），cenvacibart 為針對 FXI catalytic domain 的單株抗體（250 mg），兩者的 VTE 與 PICC 相關 VTE 結果相近。兩種不同 domain 的抑制皆有效，提示效果可能來自 FXI 抑制本身；但本試驗是各藥分別對 placebo 的比較，無法判定兩藥之間的優劣，劑量選擇也需後續研究確認。",
+        "族群限制：中位年齡 60 歲（49-69），192 人（99%）為 White，試驗點位於 Bulgaria、Canada、Israel、Romania、UK 與 USA。此結果外推至亞洲 PICC 病人（包括台灣）需要謹慎，後續應納入亞洲族群，並檢視依 active cancer 分層後的療效與安全性。"
       ],
       "has_abstract": true
     },
@@ -194,6 +194,7 @@
       "publication_types": [
         "Journal Article"
       ],
+      "article_type": "Other",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -352,20 +353,20 @@
         "Clinical Trial, Phase III",
         "Multicenter Study"
       ],
-      "tldr": "In the UK open-label, randomised phase 3 UKMRA-Myeloma XIV (FiTNEss) trial, 535 intermediate-fit or frail patients with newly diagnosed multiple myeloma ineligible for ASCT (median age 77 years; 30% ECOG ≥2) were randomized 1:1 to IMWG Frailty Score-guided dose-adjusted IRd or standard reactive IRd. The primary endpoint, early treatment cessation (all trial therapy stopped within 60 days), occurred in 20% vs 23% (OR 0.83, 95% CI 0.54-1.25; P = 0.37) and did not meet the prespecified significance boundary. Grade 3-4 neutropenia and thrombocytopenia were comparable, serious AEs were 67% vs 68%, and there was no evidence of a survival detriment. Frailty-adjusted dosing cannot be recommended to reduce early discontinuation on this evidence, and the IMWG-FS remains prognostic but unvalidated as a predictive dosing biomarker.",
+      "article_type": "Clinical trial",
+      "tldr": "英國 73 家醫院參與的 open-label 隨機 phase 3 試驗（UKMRA-Myeloma XIV FiTNEss），納入 535 位不適合 ASCT 的 newly diagnosed MM 病人（intermediate-fit 或 frail），比較 IMWG-FS 調整劑量與標準 IRd。60 天內提早停藥率（ETC）為 frailty-adjusted 組 20%（54/270）、standard 組 23%（61/265），OR 0·83（95% CI 0·54-1·25），p=0·37，未達統計顯著。主要結論是 IMWG-FS 導向的劑量調整未能降低 ETC。",
       "tags": [
-        "Newly diagnosed multiple myeloma",
-        "IMWG Frailty Score",
-        "Frailty-adjusted dosing",
-        "IRd induction",
-        "Phase 3 RCT"
+        "multiple myeloma",
+        "frailty-adapted dosing",
+        "IRd triplet therapy",
+        "randomized phase 3 trial",
+        "IMWG frailty score"
       ],
       "key_findings": [
-        "Early treatment cessation did not differ significantly: 20% (54/270) with frailty-adjusted dosing vs 23% (61/265) with standard dosing (OR 0.83, 95% CI 0.54-1.25; P = 0.37). Implication: IMWG-FS-guided upfront dose individualization cannot be justified on the basis of reduced early discontinuation, and the IMWG-FS is not yet validated as a predictive biomarker for dose selection.",
-        "Grade 3-4 neutropenia was 10% in both arms, thrombocytopenia was 9% (frailty-adjusted) vs 10% (standard), and anemia was higher with frailty-adjusted dosing (11% vs 7%). Implication: frailty-adjusted dosing does not clearly lower hematologic toxicity, and the anemia signal needs attention in frail patients (transfusion burden, quality of life) before the strategy is adopted.",
-        "Six deaths were attributed to AEs (five lung infections, one dyspnea) and three were treatment-related; four of the five infection-related deaths occurred in the frailty-adjusted arm. Implication: the absolute numbers are too small to attribute a treatment effect, but they support infection prophylaxis and close monitoring of frail patients receiving IRd.",
-        "Serious AEs were similar (67% standard vs 68% frailty-adjusted), and the authors report no evidence of a detrimental effect on survival. Subgroup differences were observed and are hypothesis-generating only. Implication: frailty-adjusted IRd appears safe and is a reasonable framework for future trials, but the subgroup signal must be tested prospectively in a powered study with IMWG-FS-stratified prespecified endpoints before changing practice.",
-        "Standard reactive IRd remains the default for intermediate-fit and frail patients on current evidence. Implication: clinicians should continue reactive dose modification for toxicity and reserve upfront frailty-based dose reduction for trial or research settings until predictive utility of the IMWG-FS is demonstrated."
+        "主要終點 ETC 未達統計顯著：frailty-adjusted 組 20%（54/270）對 standard 組 23%（61/265），OR 0·83（95% CI 0·54-1·25），p=0·37，合併 intermediate-fit 與 frail 族群。臨床意義是 IMWG-FS 目前仍以 prognostic 工具為主，本試驗不支持以 frailty score 直接決定 IRd 劑量調整來減少早期停藥；在本試驗條件下，standard reactive dosing 與調整劑量的停藥率相近。",
+        "血液毒性兩組相近：grade 3-4 neutropenia 為 standard 組 27（10%，n=259）、frailty-adjusted 組 28（10%，n=267）；thrombocytopenia 為 standard 組 27（10%）、frailty-adjusted 組 23（9%）；anaemia 則為 standard 組 19（7%）、frailty-adjusted 組 29（11%）。臨床上 frailty-adjusted 組貧血發生較多，調整劑量後需加強血色素追蹤，且調整劑量並未明顯減少 grade 3-4 血液毒性。",
+        "AE 相關死亡共 6 例：lung infection 5 例（standard 組 1、frailty-adjusted 組 4），dyspnoea 1 例（frailty-adjusted 組）；treatment-related death 共 3 例（lung infection 兩組各 1、dyspnoea 1 例於 frailty-adjusted 組）。臨床意義是 frail 族群的肺部感染致死風險應納入 IRd 起始前的風險評估，frailty-adjusted 組感染死亡數較多，雖樣本數小、統計力有限，仍應重視感染預防與早期介入。",
+        "SAE 發生率相近：standard 組 179（67%）、frailty-adjusted 組 177（68%），調整劑量未降低整體嚴重不良事件負擔。Interpretation 指出 subgroup 差異與未見對存活結果的負面證據，值得在 frailty-adapted dosing 的後續試驗中再評估。"
       ],
       "has_abstract": true
     },
@@ -587,19 +588,20 @@
         "Clinical Trial, Phase III",
         "Randomized Controlled Trial"
       ],
-      "tldr": "This post-hoc analysis of two phase 3 RCTs, PERSEUS (transplant-eligible, n=709) and CEPHEUS (transplant-ineligible, n=395), compared patient-reported HRQOL (EORTC QLQ-C30, QLQ-MY20, EQ-5D-5L) between DVRd and VRd in newly diagnosed multiple myeloma. Questionnaire compliance stayed above 75% and baseline scores were balanced. In PERSEUS, GHS improved after autologous HSCT in both arms and the gains were sustained through maintenance at cycle 34, with no significant between-arm difference (nominal p=0.30). The takeaway is that the PFS and MRD benefits of adding daratumumab come without a measurable quality-of-life cost, but HRQOL does not separate DVRd from VRd on its own.",
+      "article_type": "Clinical trial",
+      "tldr": "PERSEUS（n=709）與 CEPHEUS（n=395）兩項 randomized phase 3 trial 的 post-hoc PRO 分析顯示，加入 daratumumab 後 HRQOL 仍持續改善。PERSEUS 中 GHS 於 cycle 34 為 DVRd-DR 組 +7·0 [4·4-9·6]、VRd-R 組 +4·9 [1·8-8·1]，兩組差異未達統計顯著（nominal two-sided p=0·30）。",
       "tags": [
-        "Multiple myeloma",
-        "Daratumumab",
-        "Patient-reported outcomes",
-        "HRQOL",
-        "Post-hoc analysis"
+        "multiple myeloma",
+        "daratumumab",
+        "patient-reported outcomes",
+        "health-related quality of life",
+        "post-hoc analysis"
       ],
       "key_findings": [
-        "In PERSEUS, GHS rose after autologous HSCT in both arms (cycle 5: +5.0 vs +5.1 points) and remained improved at cycle 34 (+7.0 vs +4.9 points; nominal p=0.30). Adding daratumumab did not reduce global health status during induction, transplant, or maintenance, so DVRd-DR can be offered to transplant-eligible patients without a QoL trade-off.",
-        "At cycle 34, EQ-5D-5L VAS improved by +9.4 points with DVRd-DR and +8.6 points with VRd-R. Both changes exceed the 7-point clinically meaningful threshold, so patients perceive meaningful gains in health state in both arms. The benefit is attributable to the myeloma regimen, not specifically to daratumumab, and should be framed that way in counselling.",
-        "All between-arm comparisons were nominal and post hoc, and none reached significance. HRQOL should be reported as reassurance on tolerability, not as an efficacy differentiator. It cannot by itself justify DVRd over VRd, and it should not be cited as evidence of a QoL advantage.",
-        "Questionnaire compliance exceeded 75% throughout and baseline scores were balanced in both trials, with median follow-up of 47.5 months (PERSEUS) and 58.7 months (CEPHEUS). This supports the use of PROs as a standard endpoint in future anti-CD38 quadruplet trials, particularly in older, frailer populations where treatment burden weighs more heavily in shared decision-making."
+        "PERSEUS 中 GHS 於 autologous HSCT 後改善：cycle 5 時 DVRd-DR 組 +5·0（95% CI 2·8-7·3）、VRd-R 組 +5·1（95% CI 2·8-7·4）；至 maintenance cycle 34 時，DVRd-DR 組 +7·0 [4·4-9·6]、VRd-R 組 +4·9 [1·8-8·1]。兩組各時點的改善皆未達摘要定義的 10 分門檻，且兩組改善幅度接近，代表加入 daratumumab 並未造成 GHS 退步；但在 HSCT 路線中，這份資料只能支持「不損及」生活品質，不足以主張「改善」。",
+        "EQ-5D-5L visual analogue scale（VAS）於 cycle 34 改善：DVRd-DR 組 +9·4 [7·5 to 11·3]、VRd-R 組 +8·6 [6·4 to 10·8]，兩組點估計值皆超過摘要定義的 7 分 EQ-5D-5L 門檻。臨床上，這支持以 HRQOL 評估 DVRd-DR 時，不需因生活品質疑慮而排除此方案。",
+        "兩試驗基線 PRO 分數在兩組間平衡，問卷完成率全程超過 75%，縱向比較的資料基礎可靠。後續臨床試驗的 QoL 設計可沿用 EORTC QLQ-C30、QLQ-MY20 與 EQ-5D-5L 的量表組合。",
+        "本分析為 phase 3 trial 的 post-hoc 分析，PRO 屬 secondary endpoint，差異的 p 值為 nominal，應視為 hypothesis-generating。在 NDMM 的實務選擇上，DVRd 相對 VRd 的決定仍應以 PFS 與 MRD-negativity 為主要依據，PRO 數據作為輔助即可。"
       ],
       "has_abstract": true
     },
@@ -735,20 +737,20 @@
         "Consensus Statement",
         "Review"
       ],
-      "tldr": "International EBMT Chronic Malignancies Working Party consensus (23 experts; meetings Feb and Nov 2024) harmonising post-alloHCT TKI and DLI use in chronic myeloid leukaemia (CML) across three domains: first chronic phase (CP1) TKI/DLI strategy, molecular monitoring, and prophylactic, pre-emptive or therapeutic use in blast phase (BP-CML), including TKI discontinuation timing. The document is a narrative expert consensus Review without a new prospective trial, so recommendations rest on the cited observational cohorts and RCT-level evidence where available. Main takeaway: post-transplant TKI and DLI decisions should be driven by standardised BCR::ABL1 IS monitoring and defined response milestones rather than centre-specific practice, with DLI reserved for molecular or haematological relapse and TKI used prophylactically or pre-emptively in high-risk patients.",
+      "article_type": "Review / Guideline",
+      "tldr": "由 EBMT Chronic Malignancies Working Party 召集的 23 位國際專家，於 2024 年 2 月及 11 月多次開會並線上討論，針對 alloHCT 後 CML 的 TKI 與 DLI 使用提出共識建議。內容涵蓋 first chronic phase 的 TKI 與 DLI 使用、molecular monitoring 策略，以及 blast phase 的預防性、pre-emptive 與治療性用法，並包含 TKI 停藥時機。核心目的是統一各中心做法，提供臨床醫師實用指引。",
       "tags": [
-        "CML allogeneic HCT",
+        "Chronic myeloid leukemia",
+        "Allogeneic HCT",
         "Donor lymphocyte infusion",
-        "Post-transplant TKI",
-        "BCR::ABL1 molecular monitoring",
-        "EBMT consensus"
+        "Tyrosine kinase inhibitor",
+        "Consensus recommendations"
       ],
       "key_findings": [
-        "**Consensus covers three domains: CP1 post-alloHCT TKI and DLI use, molecular monitoring, and BP-CML management.** The panel of 23 experts from the EBMT Chronic Malignancies Working Party provides the first international harmonisation framework for these decisions, replacing centre-specific practice. Clinicians should adopt the common algorithm for DLI and TKI timing rather than local protocols.",
-        "**Molecular monitoring with BCR::ABL1 international scale (IS) defines the decision points for DLI and TKI.** Serial IS quantification at defined intervals post-transplant determines whether a patient is in major molecular response (MMR), a loss of response, or molecular relapse, and the threshold for DLI or TKI intervention follows from that level. Practice implication: adopt standardised IS-based monitoring schedules in every transplanted CML patient so that intervention thresholds are applied consistently.",
-        "**Prophylactic and pre-emptive TKI use is recommended in patients at high risk of relapse, with DLI reserved for molecular or haematological relapse.** The consensus separates three indications: prophylactic TKI for high-risk patients from transplant, pre-emptive TKI for early molecular signals, and therapeutic DLI for confirmed relapse without a TKI response. Practice implication: define relapse-risk groups at transplant so that prophylaxis is targeted rather than universal.",
-        "**In BP-CML, TKI combined with DLI is endorsed as the therapeutic approach, and TKI should continue after transplant in those with a prior TKI-responsive disease.** The document specifies timing and rationale for the combined strategy in blast phase, where outcomes remain poor. Future trials should test standardised TKI-plus-DLI protocols in BP-CML against current heterogeneous practice.",
-        "**TKI discontinuation after alloHCT is a defined decision rather than a default, and the consensus specifies when stopping is reasonable.** Stopping timing depends on sustained deep molecular response and the absence of relapse risk factors. Practice implication: discontinuation criteria should be documented before a stop is considered, to avoid unplanned loss of molecular control."
+        "共識納入 first chronic phase 的 CML 在 alloHCT 後使用 TKI 與 DLI 的時機與原則，目標是統一各中心的介入時機。臨床意義在於，移植後 TKI 與 DLI 的啟動條件可依共識標準化，減少不同中心之間的處置差異，並有助於病人選擇。",
+        "共識涵蓋 molecular monitoring 策略，作為 TKI 與 DLI 介入的決策依據。臨床意義在於，以分子監測結果判斷是否介入，取代單純依經驗的判斷，也使未來臨床試驗的反應判讀更具一致性。",
+        "共識說明 blast phase CML 的 TKI 與 DLI 適應症，包括預防性、pre-emptive 與治療性用法，並納入 TKI 停藥的時機與理由。臨床意義在於，為 blast phase 病人的治療強度與停藥決策提供架構，也為未來臨床試驗的病人分層與設計提供參考。",
+        "共識由 EBMT Chronic Malignancies Working Party 召集 23 位國際專家組成，成員涵蓋血液科、移植科醫師與分子生物學專家，於 2024 年 2 月及 11 月開會，並經多次線上會議制定。臨床意義在於，此為跨學科、跨國的實務指引，可作為國內移植中心制定 TKI 與 DLI 流程的參考基礎。"
       ],
       "has_abstract": true
     },
@@ -1247,20 +1249,21 @@
       "publication_types": [
         "Journal Article"
       ],
-      "tldr": "In this multicenter retrospective cohort of 600 adults with B-cell malignancies treated with CD19 CAR-T at 20 Spanish centers (2019-2024), ICANS occurred in 42% and severe ICANS (ASTCT grade 3-5) in 16%. Severe CRS compared with mild CRS and earlier CRS peak were the main predictors of severe ICANS, while two or more tocilizumab doses were associated with any ICANS (OR 2.19) but not severe ICANS. Severe CRS and severe ICANS were each independently associated with 90-day non-relapse mortality, and severe ICANS was linked to longer PFS (HR 0.54) without an OS difference. The main takeaway is that CRS grade and peak timing should trigger closer neurological monitoring in the early post-infusion period.",
+      "article_type": "Observational study",
+      "tldr": "西班牙 20 家醫院的回溯性研究納入 600 位接受 CD19 CAR T 治療的成人 B-cell malignancies 病人。ICANS 發生於 249 位（42%），severe ICANS 為 98 位（16%）。severe CRS 相較於 mild CRS（OR 2·83）及 CRS 進展較早（OR 1·16 per day）皆與 severe ICANS 風險增加相關，支持加強神經監測。",
       "tags": [
-        "CD19 CAR-T",
-        "ICANS neurotoxicity",
-        "CRS severity",
-        "Non-relapse mortality",
-        "Real-world cohort"
+        "CAR T-cell therapy",
+        "ICANS",
+        "Cytokine release syndrome",
+        "Neurotoxicity predictors",
+        "B-cell malignancies"
       ],
       "key_findings": [
-        "Severe CRS (vs mild; OR 2.83, 95% CI 1.08-7.44) and earlier CRS progression (OR 1.16 per day, 95% CI 1.01-1.35) predicted severe ICANS. Implication: CRS grade and kinetics in the first days after infusion should define which patients receive intensified neurological surveillance.",
-        "Tocilizumab at two or more doses was associated with any ICANS (OR 2.19, 95% CI 1.14-4.22; P = 0.018) but not severe ICANS (OR 1.18, 95% CI 0.45-3.09; P = 0.744). Implication: this non-randomized association likely reflects confounding by CRS severity, and it does not support repeated tocilizumab as a presumed strategy to prevent severe neurotoxicity.",
-        "Severe CRS (OR 5.13, 95% CI 1.79-14.63) and severe ICANS (OR 4.35, 95% CI 1.23-15.33) were independently associated with 90-day non-relapse mortality. Implication: severe neurotoxicity is a marker of early treatment-related mortality and belongs in early risk stratification after CAR-T.",
-        "Severe ICANS was associated with longer PFS (HR 0.54, 95% CI 0.32-0.92) but not OS (HR 0.61, 95% CI 0.33-1.29) over a median follow-up of 10 months (IQR 5-23). Implication: this is a hypothesis-generating signal, vulnerable to immortal-time bias and confounding, and it should not change counseling until validated in prospective data.",
-        "The retrospective, chart-based design across 20 centers limits causal inference and leaves treatment and outcome ascertainment heterogeneous. Implication: the findings justify prospective evaluation of CRS-guided neurological monitoring protocols."
+        "ICANS 發生於 249 位（42%）病人，其中 severe ICANS 為 98 位（16%）。ICANS 在 CD19 CAR T 治療中並不少見，臨床上應同步評估神經症狀，不宜只以 CRS 為監測重點。",
+        "severe CRS 相較於 mild CRS 的 OR 為 2·83（1·08-7·44），CRS 進展每提前一天的 OR 為 1·16（1·01-1·35），兩者皆與 severe ICANS 風險增加相關。對 CRS 嚴重或進展快的病人，應提高神經評估頻率；因本研究為回溯性設計，這些因子宜視為風險提示，而非確定的預測工具。",
+        "Tocilizumab 使用兩劑以上與 ICANS 發生相關（OR 2·19，1·14-4·22，p=0·018），但與 severe ICANS 無關（OR 1·18，0·45-3·09，p=0·744）。此結果提示 tocilizumab 與 ICANS 的關聯需謹慎解讀，因用藥劑次可能與 CRS 負荷交錯，現階段不宜據此認定 tocilizumab 會加重嚴重神經毒性。",
+        "severe CRS（OR 5·13，95% CI 1·79-14·63）與 severe ICANS（4·35，1·23-15·33）各自獨立與 90-day non-relapse mortality 相關。神經毒性與 CRS 嚴重度都是早期死亡的獨立指標，風險分層時宜同時納入兩者，出現神經症狀時應積極處理，而非視為 CRS 的附帶現象。",
+        "中位追蹤 10 個月（IQR 5-23），severe ICANS 病人的 PFS 較長（HR 0·54，95% CI 0·32-0·92），OS 則未達統計顯著（HR 0·61，0·33-1·29）。神經毒性可能反映 CAR T 活性，但 PFS 與 OS 結果不一致，且 NRM 同樣存在，目前不宜將 severe ICANS 視為療效指標，需前瞻性研究釐清神經毒性與療效的關係。"
       ],
       "has_abstract": true
     },
@@ -1289,6 +1292,7 @@
       "publication_types": [
         "Journal Article"
       ],
+      "article_type": "Other",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -1325,19 +1329,21 @@
         "Journal Article",
         "Review"
       ],
-      "tldr": "This expert review addresses infection prevention in multiple myeloma (MM) patients receiving T-cell-redirecting therapies, namely bispecific antibodies and CAR T-cell therapy. These agents carry a higher risk of infection and infection-related mortality than other MM treatments, and their use is expanding. The authors give practice-based recommendations on three challenges: hypogammaglobulinaemia, antimicrobial prophylaxis, and vaccination. Because prospective data are not yet available, these recommendations rest on expert consensus and are intended to supplement institutional protocols until evidence matures.",
+      "article_type": "Review / Guideline",
+      "tldr": "本篇為 expert review，探討 T cell-redirecting therapies（bispecific antibodies 與 CAR-T）治療 multiple myeloma 時的感染防治。這類療法療效高，但感染風險與感染相關死亡率高於其他 multiple myeloma 治療，現行防治策略需重新檢視。作者以 expert recommendations 討論 hypogammaglobulinaemia、antimicrobial prophylaxis 與 vaccination 的處置，供 prospective data 出爐前參考。",
       "tags": [
-        "Multiple myeloma",
-        "Bispecific antibodies",
-        "CAR T-cell therapy",
-        "Infection prophylaxis",
-        "Hypogammaglobulinaemia"
+        "multiple myeloma",
+        "bispecific antibodies",
+        "CAR-T therapy",
+        "infection prophylaxis",
+        "hypogammaglobulinaemia"
       ],
       "key_findings": [
-        "Bispecific antibodies and CAR T-cell therapy carry a higher risk of infection and infection-related mortality than other MM regimens. Implication: infection risk stratification and prophylaxis planning should be built into the treatment pathway before the first dose, not reactively after an event.",
-        "Hypogammaglobulinaemia is identified as a central management challenge in this population. Implication: baseline and serial immunoglobulin (IgG) levels should be measured, and the decision to start immunoglobulin replacement should be made as part of the overall infection-risk assessment.",
-        "Antimicrobial prophylaxis and vaccination strategies are addressed as best-practice recommendations, not as results of prospective trials. Implication: current choices in these areas rest on expert consensus and institutional experience, so local protocols should be documented and their outcomes audited.",
-        "The authors state that prospective data are still lacking and that these recommendations will need revision as evidence accumulates. Implication: prospective studies testing prophylaxis, IgG replacement thresholds, and vaccine timing in patients receiving T-cell-directed therapy are the priority for future trials."
+        "T cell-redirecting therapies 的感染風險與感染相關死亡率高於其他 multiple myeloma 治療，且這類療法已廣泛採用，現行感染防治策略需重新檢視。臨床上應把感染風險納入治療前評估與治療期間監測，不宜沿用舊有 multiple myeloma 照護流程。",
+        "hypogammaglobulinaemia 是文中列出的主要挑戰之一，作者以 expert recommendations 說明其管理原則。實務上應將免疫狀態評估納入常規照護，作為感染風險分層與介入決策的依據。",
+        "antimicrobial prophylaxis 是另一項主要挑戰，作者以 expert recommendations 討論預防性用藥策略。在 prospective data 尚未出爐前，預防性用藥的適應症與時機應依各機構經驗與病人風險個別化。",
+        "vaccination 策略同樣是核心議題，作者希望藉此補充既有機構做法。隨著 T cell-redirecting therapies 使用增加，疫苗策略需重新檢視，並隨前瞻性研究結果更新。",
+        "本文屬 expert recommendations 為主的回顧，證據基礎仍以專家共識與 best clinical practice 為準。臨床上宜視為暫行的實務指引，待 prospective data 出爐後再修訂。"
       ],
       "has_abstract": true
     }

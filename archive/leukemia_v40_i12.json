@@ -24,6 +24,7 @@
       "published": "2026-11-12",
       "date": "2026-11-12",
       "publication_types": [],
+      "article_type": "Other",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -114,6 +115,7 @@
       "publication_types": [
         "Journal Article"
       ],
+      "article_type": "Other",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -150,7 +152,8 @@
         "Journal Article",
         "Review"
       ],
-      "tldr": "This narrative review synthesizes Japanese clinical and translational studies on treatment-free remission (TFR) in chronic phase CML, separating findings that confirm international concepts from new biological insights. Confirmatory data show that TFR is feasible after sustained deep molecular response (DMR), that DMR duration predicts durable remission more strongly than speed of response, and that repeated discontinuation attempts are feasible. Japanese mechanistic work adds leukemic stem cell (LSC) persistence, dasatinib-associated immune remodeling, inherited immunogenetic determinants, adaptive immune surveillance, and practical TFR eligibility biomarkers. The authors propose an integrated model in which immunogenetic background, immune competence, LSC persistence, and treatment history jointly determine TFR outcome, with ASSET-CML and ASC4Edit Japan positioned to test individualized strategies.",
+      "article_type": "Review / Guideline",
+      "tldr": "本文為日本 CML 研究群的 review，整合 TFR 的確認性研究與機轉研究。確認性結果顯示，持續 DMR 後嘗試停藥可行，DMR 維持時間比達成速度更能決定持續緩解，重複停藥嘗試也可行。機轉面則指出 LSC 持續存在、dasatinib 相關免疫重塑與先天 immunogenetic 因子共同影響 TFR。作者提出整合模型，ASSET-CML 與 ASC4Edit Japan 將進一步驗證個人化策略。",
       "tags": [
         "Chronic myeloid leukemia",
         "Treatment-free remission",
@@ -159,10 +162,11 @@
         "Japanese cohort"
       ],
       "key_findings": [
-        "Sustained DMR duration, not how quickly DMR is reached, is the stronger determinant of durable TFR; eligibility should be judged on cumulative time in DMR rather than early response kinetics alone.",
-        "Repeated discontinuation attempts are feasible, which supports a retry strategy after molecular relapse rather than permanent exclusion from TFR once a patient has lost remission.",
-        "Dasatinib-associated immune remodeling suggests that TKI choice may influence immune-mediated control of residual LSCs; this offers a mechanistic rationale for TKI selection in TFR-oriented strategies that requires prospective confirmation.",
-        "Inherited immunogenetic background and immune competence interact with LSC persistence and treatment history, so host factors should be weighed alongside molecular criteria when selecting candidates for discontinuation and when interpreting relapse."
+        "確認性研究顯示，持續 DMR 後嘗試 TFR 是可行的，且 DMR 持續時間比快速達到 DMR 更能決定長期緩解。臨床意義：停藥評估的重點應放在 DMR 維持時間，而非達標速度。",
+        "重複停藥嘗試被確認可行，表示首次停藥復發的病人未必失去再次嘗試的機會。臨床意義：復發後再次達到 DMR 的病人，可考慮再次停藥，但需以 molecular monitoring 密切追蹤。",
+        "機轉研究指出 LSC 持續存在與 dasatinib 相關免疫重塑，是影響 TFR 的重要因素。臨床意義：治療史與免疫狀態值得納入停藥前的病人分層考量。",
+        "先天 immunogenetic 背景與 adaptive immune surveillance 被認為影響 TFR 結果，文中並提出可用於停藥資格評估的實用 biomarkers。臨床意義：未來停藥評估可能從單一 DMR 時間，延伸到免疫基因與免疫監測指標。",
+        "作者提出整合模型，認為先天免疫基因背景、免疫能力、LSC 持續性與治療史動態交互作用，共同決定 TFR 結果。臨床意義：停藥決策將從單一門檻轉向多因子評估，待 ASSET-CML 與 ASC4Edit Japan 的前瞻性結果驗證。"
       ],
       "has_abstract": true
     },
@@ -280,19 +284,19 @@
         "Randomized Controlled Trial",
         "Clinical Trial, Phase II"
       ],
-      "tldr": "In a phase 1b/2 multicenter study of 34 relapsed/refractory CLL patients, zilovertamab (anti-ROR1 mAb) plus ibrutinib was well tolerated with no DLTs and a BTK-inhibitor-consistent safety profile. In the randomized phase 2b portion (Z + I, N = 18, vs. ibrutinib alone, N = 10), CR per iwCLL, ORR, and PFS were similar between arms, so the randomized comparison shows no efficacy signal for the addition. Zilovertamab achieved ROR1 occupancy and attenuated NF-κB, ERK1/2, and mTORC1 signaling in CLL cells. A post hoc del(17p) subset (n = 10) showed prolonged disease control versus historical BTK-inhibitor experience, which is hypothesis-generating only and cannot be used for patient selection.",
+      "article_type": "Clinical trial",
+      "tldr": "多中心 phase 1b/2 試驗評估 zilovertamab（ROR1 標靶抗體）加 ibrutinib（Z + I）治療 relapsed/refractory CLL。Phase 2b 隨機分為 Z + I 組（N = 18）與 I 組（N = 10），CR（iwCLL 標準）、overall response 與 PFS 兩組相近，安全性可接受。主要結論：整體族群的加成療效未獲證實，del(17p) 次族群的獲益僅為探索性訊號。",
       "tags": [
+        "CLL",
         "ROR1-targeted therapy",
-        "Relapsed/refractory CLL",
-        "BTK inhibitor combination",
-        "del(17p) CLL",
-        "Phase 1b/2 trial"
+        "zilovertamab plus ibrutinib",
+        "del(17p) CLL"
       ],
       "key_findings": [
-        "Zilovertamab plus ibrutinib had no DLTs in phase 1b/2a (N = 34) and a safety profile consistent with BTK inhibition alone, supporting Z + I as a tolerable backbone for further testing. Practice implication: the combination itself is not expected to add a new toxicity signal beyond ibrutinib, but this is a small safety cohort and does not establish a recommended-dose regimen for routine use.",
-        "In the randomized phase 2b (Z + I N = 18 vs. ibrutinib N = 10), CR rate per iwCLL, ORR, and PFS were similar between arms, so the primary endpoint did not favor the addition. Clinical implication: adding zilovertamab to ibrutinib does not improve response in unselected R/R CLL, and this trial does not support its use outside a trial.",
-        "Zilovertamab achieved ROR1 receptor occupancy and reduced NF-κB, ERK1/2, and mTORC1 signaling in CLL cells, confirming on-target pathway inhibition. Implication: the mechanistic rationale holds, but target engagement did not translate into a clinical response difference in this randomized design, which points to patient selection or a different partner as the next question.",
-        "In a post hoc del(17p) subset (n = 10), Z + I was associated with prolonged disease control compared with historical BTK-inhibitor experience. Implication: this is an exploratory, externally controlled, n = 10 observation; it should prompt a prespecified biomarker-stratified trial in TP53-disrupted CLL but must not change treatment for del(17p) patients now."
+        "Phase 1b/2a（N = 34）以安全性、pharmacokinetics 與 ROR1 occupancy 確立 zilovertamab 建議劑量，Z + I 未出現 dose-limiting toxicity，安全性輪廓與 BTK inhibition 一致。臨床意義是疊加 zilovertamab 未見額外不可預期毒性，可作為後續 randomized 研究的安全基礎。",
+        "Phase 2b 隨機分組中，Z + I 組（N = 18）與 I 組（N = 10）的 primary endpoint CR（iwCLL 標準）、overall response 與 PFS 兩組相近，未顯示 zilovertamab 在整體 CLL 病人帶來額外療效。臨床意義是目前不宜僅憑此結果將 zilovertamab 納入整體族群的常規加入，後續需要更大的樣本數。",
+        "Post hoc 次族群中 10 位 del(17p) 病人接受 Z + I 治療，相較歷史 BTK 抑制劑經驗顯示 prolonged disease control。此結果屬 hypothesis-generating，尚不能用於病人選擇，需前瞻性研究確認。",
+        "Zilovertamab 達成 ROR1 occupancy，並減弱 CLL 細胞中 NF-κB、ERK1/2 與 mTORC1 訊號，為 ROR1 標靶策略提供機轉依據。臨床意義是支持以 ROR1 為標的的後續探索，尤其是 biologically high-risk CLL 族群。"
       ],
       "has_abstract": true
     },
@@ -431,19 +435,20 @@
       "publication_types": [
         "Journal Article"
       ],
-      "tldr": "This multi-reader diagnostic study assessed about 1000 consecutive bone marrow trephine biopsies, without pre-selection, in which 14 international haematopathologists graded marrow fibrosis manually on whole-slide reticulin images and under two CIF-assisted protocols (Sequential-assisted and Concurrent-assisted) across three study rounds. CIF scores correlated strongly with the manual consensus MF grade (Spearman ρ = 0.770) and discriminated adjacent grades. Both assisted protocols improved intra- and inter-observer agreement without prolonging read times, and Sequential-assisted reads gave the largest inter-observer gain (+12.6 percentage points; 95% CI 10.5-14.8). The main takeaway is that CIF is a reproducible, efficient candidate for standardizing routine fibrosis grading and for fibrosis-based trial endpoints, pending prospective deployment testing.",
+      "article_type": "Observational study",
+      "tldr": "以 ~1000 例連續 BMT 生檢進行 reader study，14 位國際 hematopathologist 比較人工判讀與兩種 CIF-assisted 判讀。CIF 分數與共識 MF grade 的 Spearman ρ 為 0.770。Sequential-assisted 組的 inter-observer agreement 提升 12.6 percentage points（95% CI 10.5-14.8），判讀時間未增加，兩種 assisted 模式也都降低 MF-1 / MF-2 邊界的不一致。結論是 CIF 可提升 MF 評估的再現性，值得進入 clinical deployment testing。",
       "tags": [
-        "Bone marrow fibrosis grading",
-        "AI-assisted haematopathology",
-        "Continuous Indexing of Fibrosis",
-        "Inter-observer agreement",
-        "Fibrosis trial endpoints"
+        "bone marrow fibrosis",
+        "AI-assisted pathology",
+        "MF grading",
+        "inter-observer agreement",
+        "digital pathology"
       ],
       "key_findings": [
-        "Sequential-assisted CIF reads raised inter-observer agreement by 12.6 percentage points (95% CI 10.5-14.8) and consensus agreement by 3.0 points (95% CI 0.4-5.7) relative to manual reads. This means reader-dependent variability in MF grading can be reduced, which matters for reproducible reporting and for fibrosis endpoints in trials where inter-reader drift confounds results.",
-        "Both CIF-assisted protocols reduced discordance across the clinically significant MF-1/MF-2 boundary. Fewer borderline reclassifications at this threshold would make grade-based stratification more consistent across centers.",
-        "CIF assistance did not increase read time across the three rounds, so it can be added to routine reporting without a throughput penalty. Prospective workflow testing is still needed before routine adoption.",
-        "CIF scores correlated strongly with the manual consensus MF grade (Spearman ρ = 0.770) and discriminated adjacent grade boundaries. The continuous score can therefore serve as an objective anchor for semi-quantitative grading and as a reference measure in future validation studies."
+        "CIF 分數與共識 MF grade 的 Spearman ρ 為 0.770，且在相鄰 MF grade 邊界仍顯示良好的 discriminative performance。臨床意涵：AI 量化指標可作為人工分級的客觀參照，尤其適用於相鄰 grade 之間難以區分的病例。",
+        "CIF-assisted 判讀顯著改善 intra-observer 與 inter-observer agreement，且未延長判讀時間。Sequential-assisted 組的 inter-observer agreement 提升 12.6 percentage points（95% CI 10.5-14.8），與共識參考的一致性提升 3.0 percentage points（95% CI 0.4-5.7），後者區間下限接近 0，效果幅度有限。臨床意涵：在不增加工作量的前提下，可望標準化常規 hematopathology 的 MF 分級。",
+        "Sequential-assisted 與 Concurrent-assisted 兩種判讀模式都降低 MF-1 / MF-2 邊界的不一致。此分界具臨床意義，減少此處的不一致有助於 fibrosis-based clinical trial endpoints 的評估一致性。",
+        "CIF 輔助判讀在 ~1000 例連續生檢、14 位 hematopathologist 的 reader study 中展現可重現性與效率。臨床意涵：現階段證據屬判讀一致性層級，下一步應以 clinical deployment testing 驗證其在常規診斷流程中的實用性。"
       ],
       "has_abstract": true
     },
@@ -539,20 +544,20 @@
         "Multicenter Study",
         "Clinical Trial, Phase I"
       ],
-      "tldr": "This phase 1 multicenter trial of XmAb18968, a CD38-CD3 bispecific T-cell engager with an Fc domain engineered to limit non-selective effector activation, enrolled 22 adults with relapsed/refractory (RR) AML (n = 13) or T-ALL (n = 9), median age 63 years, after a median of 3 prior lines (venetoclax-exposed in 77.3%). Grade ≥3 toxicities were anemia 14%, neutropenia 18%, and thrombocytopenia 14%, with no grade ≥3 CRS or ICANS. Among 11 evaluable RR-AML patients, 1 achieved PR and 2 achieved MRD-negative CR; among 6 evaluable RR-T-ALL patients, 4 had meaningful disease-burden reduction and 1 cleared MRD. Median OS was 8.5 months in AML and 8.7 months in T-ALL. The agent is tolerable with preliminary activity, but this small, heterogeneous, heavily pretreated cohort supports further CD38-directed development, not a change in practice.",
+      "article_type": "Clinical trial",
+      "tldr": "Phase 1 多中心試驗納入 22 位 RR AML（n = 13）與 RR T-ALL（n = 9）病人，接受 CD38-CD3 bispecific T-cell engager XmAb18968 治療。AML 組 11 位中 1 位 PR、2 位 MRD 陰性 CR；T-ALL 組 6 位中 4 位疾病負荷有實質改善、1 位 MRD clearance。兩組中位 OS 分別為 AML 組 8.5 個月、T-ALL 組 8.7 個月。安全性可接受，未見 grade ≥3 CRS 或 neurotoxicity，初步療效值得進一步研究。",
       "tags": [
-        "CD38-CD3 bispecific antibody",
-        "Relapsed/refractory AML",
+        "CD38 targeting",
+        "bispecific T-cell engager",
+        "relapsed refractory AML",
         "T-cell acute lymphoblastic leukemia",
-        "Phase 1 trial",
-        "T-cell engager safety"
+        "phase 1 trial"
       ],
       "key_findings": [
-        "No grade ≥3 CRS or neurotoxicity occurred; grade ≥3 cytopenias (anemia 14%, neutropenia 18%, thrombocytopenia 14%) were the dominant toxicities. The Fc modification appears to reduce the non-selective effector activation that limits conventional T-cell engagers, and future expansion cohorts should plan cytopenia monitoring and supportive care rather than CRS/ICANS-focused mitigation as the main safety priority.",
-        "In RR-AML, 1 PR and 2 MRD-negative CRs were observed among 11 evaluable patients (CR rate 2/11, 18%), with 77.3% of the cohort venetoclax-exposed. This shows activity after venetoclax failure, but the response rate is modest, so XmAb18968 should be tested in combination or earlier-line designs rather than used as monotherapy outside trials.",
-        "In RR-T-ALL, 4 of 6 evaluable patients had meaningful disease-burden reduction and 1 cleared MRD. This supports CD38 as a candidate target in T-ALL, and future studies should require CD38 expression confirmation and use MRD as an early, quantitative readout.",
-        "Median OS was 8.5 months in AML and 8.7 months in T-ALL, with short follow-up in a high-risk population. No durable survival benefit is established, so OS cannot yet support a clinical decision; expansion trials should prespecify response criteria and consider bridging to alloHCT or MRD-guided consolidation.",
-        "Only 17 of 22 patients completed at least one cycle, and the efficacy denominators (11 AML, 6 T-ALL) are small. These limitations make the findings hypothesis-generating, and a phase 2 trial with prespecified endpoints and biomarker selection is the necessary next step."
+        "安全性可接受：22 位中 17 位（AML 11、T-ALL 6）完成至少 1 個 cycle，grade ≥3 不良事件以 anemia 14%、neutropenia 18%、thrombocytopenia 14% 為主，未見 grade ≥3 CRS 或 neurotoxicity。對 heavily pretreated 的 RR 病人而言，血球低下是主要且可管理的毒性，後續試驗應預先規劃血液支持與感染預防，並據此調整劑量與給藥排程。",
+        "AML 組療效以個別緩解為主：11 位 RR AML 中 1 位 PR、2 位 MRD 陰性 CR，反應範圍有限。全體病人中 77.3% 曾接受 venetoclax、22.7% 曾接受 allogeneic HCT。對臨床的意義是 XmAb18968 在 AML 中僅呈現 proof-of-concept 等級的訊號，尚不足以定義適應症，未來宜先以 CD38 表現作為候選生物標記並於較大族群驗證。",
+        "T-ALL 組 6 位中 4 位疾病負荷有實質改善、1 位 MRD clearance，是本試驗最具訊號的族群。但樣本僅 6 位，無法據以推論 T-ALL 的反應率。對臨床的意義是 CD38 標靶值得在 T-ALL 中進一步評估，後續試驗應納入更多 RR T-ALL 病人，並預先定義 meaningful improvement 的判準。",
+        "中位 OS 為 AML 組 8.5 個月、T-ALL 組 8.7 個月，兩組數值相近。本研究為 single-arm phase 1，無對照組，OS 無法與現行 salvage 方案直接比較。對後續試驗的意義是 phase 2 應以 OS、CR 與 MRD 等預先定義的 endpoint 評估療效，並以 historical control 或隨機設計釐清 XmAb18968 的實際增益。"
       ],
       "has_abstract": true
     },
@@ -637,20 +642,21 @@
         "Journal Article",
         "Observational Study"
       ],
-      "tldr": "This retrospective analysis of the NICHE cohort (NCT04645199; 631 MM patients with CTC assessment across disease phases) tested whether circulating tumor cells (CTC) refine the 2025 IMS-IMWG consensus genomic staging (CGS) in NDMM. In 359 NDMM patients with adequate follow-up, a cohort-derived CTC threshold of 0.38% independently predicted inferior PFS after multivariable adjustment. Within the CGS high-risk group, CTC-high disease defined a disseminated genomic high-risk phenotype in 12.4% (39/314) of evaluable patients, with the shortest PFS. The main takeaway is that CTC-integrated CGS offers a minimally invasive baseline risk assessment and a longitudinal monitoring tool alongside marrow MRD, though the 0.38% cutoff requires external validation before clinical use.",
+      "article_type": "Observational study",
+      "tldr": "回顧性分析 NICHE cohort（NCT04645199）631 位 MM 病人，探討 circulating tumor cells（CTC）能否在 2025 IMS-IMWG CGS 之上進一步細分風險。診斷時 410 位病人中 CTC 可測得率為 63.9%。以 0.38% 為 cohort 衍生門檻，CTC 在多變量分析中獨立預測較差 PFS；CGS high-risk 且 CTC-high 者（39/314，12.4%）PFS 最短。CTC 可作為微創基線分層與縱向監測的工具。",
       "tags": [
-        "Multiple myeloma",
-        "Circulating tumor cells",
-        "IMS-IMWG genomic staging",
-        "Minimal residual disease",
-        "Risk stratification"
+        "circulating tumor cells",
+        "multiple myeloma",
+        "genomic risk stratification",
+        "minimal residual disease",
+        "disseminated disease"
       ],
       "key_findings": [
-        "CTC were detectable in 63.9% of 410 NDMM patients at diagnosis and correlated with bone marrow plasma cell infiltration and high-risk cytogenetic abnormalities. This suggests that peripheral blood CTC could partly substitute for marrow-based disease burden and cytogenetic assessment at baseline, although the abstract does not report the concordance statistics.",
-        "A cohort-derived CTC threshold of 0.38% independently predicted inferior PFS in 359 NDMM patients after multivariable adjustment. The cutoff was derived in the same cohort, so it must be validated externally before it is used to assign patients to treatment strata.",
-        "Within the CGS high-risk subgroup, CTC-high status identified a disseminated genomic high-risk phenotype in 12.4% (39/314) of evaluable NDMM patients, who had the shortest PFS. Clinically, these patients could be prioritized for intensified frontline strategies or enrolled in trials of novel agents, and the small subgroup size calls for prospective confirmation.",
-        "Detectable CTC during non-progressive disease were associated with inferior outcomes in 127 patients. This supports serial CTC testing as an early signal of relapse risk in patients who have not yet progressed, which could inform treatment intensification or closer surveillance.",
-        "Combined CTC and bone marrow MRD assessment stratified outcomes in 120 patients with paired measurements. A blood-plus-marrow MRD strategy may refine response-adapted monitoring, with CTC complementing rather than replacing marrow MRD, pending prospective evaluation of whether acting on these results improves outcomes."
+        "診斷時 410 位病人中 CTC 可測得率為 63.9%，且 CTC 與骨髓 plasma cell 浸潤程度及 high-risk cytogenetic abnormalities 累積相關。意義在於 CTC 可作為微創的基線風險評估途徑，補充骨髓穿刺所得的資訊。",
+        "以 cohort 衍生的 0.38% 為門檻，在 359 位有足夠追蹤的 NDMM 病人中，CTC 於多變量調整後獨立預測較差 PFS。此結果提示 CTC 帶有獨立於既有變數的預後資訊，但門檻為本 cohort 衍生，需外部驗證後才能用於病人分層。",
+        "CGS high-risk 病人中，CTC-high 者的 PFS 最短，顯示 CTC 可在 CGS high-risk 次族群內再分層。此群體（CGS high-risk/CTC-high）佔 evaluable NDMM 病人 12.4%（39/314），可定義為 disseminated genomic high-risk phenotype。意義在於作為未來前瞻性試驗選擇高風險病人的候選條件，目前僅有回顧性證據。",
+        "在 127 位處於非疾病進展狀態（non-progressive disease）的病人中，可測得 CTC 者預後較差。意義在於 CTC 在緩解或穩定期仍可作為縱向監測指標，協助追蹤期間的風險判讀。",
+        "在 120 位具備配對 CTC 與骨髓 MRD 檢測的病人中，兩者合併評估可分層預後。意義在於合併策略可能較單一檢測更能掌握殘存疾病風險，未來研究應直接比較 CTC、骨髓 MRD 與合併策略的增益。"
       ],
       "has_abstract": true
     },
@@ -774,20 +780,21 @@
       "publication_types": [
         "Journal Article"
       ],
-      "tldr": "Profiling of snoRNA-derived RNAs (sdRNAs) and their host snoRNAs in HSPCs, healthy WBCs, and 159 intensively treated AML patients at diagnosis showed that sdRNA expression patterns distinguish HSPCs, healthy leukocytes, and AML blasts in a cell-type-specific manner. In AML, a high sd3'-RNA/snoRNA-host gene ratio was associated with inferior outcome, and within the favorable-risk NPM1-mutated subgroup with good initial therapy response, it identified patients with poorer outcome. Forced expression of sd3'-SNORD78, sd3'-SNORD76, or sd5'-SNORD93 enhanced clonogenic potential and induced sdRNA-specific gene expression signatures in both AML and healthy HSPCs. NUDT21, a regulator of alternative polyadenylation, was identified as a downstream target of sd3'-SNORD78, supporting sdRNAs as standalone regulatory effectors rather than passive by-products of snoRNA processing.",
+      "article_type": "Basic / translational",
+      "tldr": "本研究以 159 位接受 intensive therapy 的 AML 初診病人檢體，分析 sdRNA 與 snoRNA 表現量。高 sd3'-RNA/snoRNA-host gene ratio 與較差的預後相關；在 NPM1-mutated 且 favorable risk 的次族群中，高 sd3'-RNA ratio 仍可辨識出預後不良者。作者主張 sdRNA 是獨立的調控效應分子，而非僅是 snoRNA 的加工產物。",
       "tags": [
-        "sdRNA and snoRNA biology",
-        "AML prognostic biomarker",
-        "NPM1-mutated AML risk",
-        "NUDT21 alternative polyadenylation",
-        "Healthy hematopoiesis and HSPCs"
+        "snoRNA-derived RNA",
+        "AML prognosis",
+        "NPM1-mutated AML",
+        "NUDT21",
+        "healthy hematopoiesis"
       ],
       "key_findings": [
-        "sdRNA profiles separate HSPCs, healthy WBCs, and AML blasts in a cell-type-specific manner. This makes sdRNA signatures a candidate tool for classifying hematopoietic cell states, but diagnostic use requires independent validation.",
-        "In 159 intensively treated AML patients at diagnosis, a high sd3'-RNA/snoRNA-host gene ratio was associated with inferior outcome. The ratio is a candidate prognostic marker that must be tested in independent cohorts and adjusted for ELN risk and molecular profile before it enters risk stratification.",
-        "In NPM1-mutated AML with favorable risk and good initial response, high sd3'-RNA ratios identified a subgroup with inferior outcome. If confirmed, this would refine risk assessment within a group currently treated as low risk and would need evaluation as a criterion for therapy de-escalation.",
-        "High sd3'-RNA ratios were associated with altered oncogenic, inflammatory, and immune-response signaling. This links snoRNA processing to leukemic immune programs, a mechanistic hypothesis that needs direct confirmation.",
-        "Forced expression of sd3'-SNORD78, sd3'-SNORD76, or sd5'-SNORD93 increased clonogenic potential in AML and drove sdRNA-specific transcriptional signatures in AML and healthy HSPCs, with NUDT21 identified as a downstream target of sd3'-SNORD78. NUDT21-linked alternative polyadenylation is a candidate therapeutic axis, but these are preclinical data and do not establish therapeutic efficacy."
+        "HSPCs、健康 WBCs 與 AML blasts 的 sdRNA 表現型態各不相同，具細胞特異性。這提示 sdRNA 可作為細胞身分的分子標記，有助於後續研究區分正常造血與白血病細胞。",
+        "AML 中高 sd3'-RNA/snoRNA-host gene ratio 與預後較差相關。若在獨立世代中確認，此比值可作為初診時的預後分層候選指標，協助辨識需要加強治療或密切追蹤的病人。",
+        "在 NPM1-mutated 且 favorable risk、初始治療反應良好的病人中，高 sd3'-RNA ratio 仍可分出預後較差的次族群。臨床上，這表示僅依風險分層與初期反應，可能低估部分病人的預後風險；此族群值得作為前瞻性研究的分層因子。",
+        "高 sd3'-RNA ratio 與致癌、發炎與免疫反應訊號的改變相關。提示 sdRNA 可能透過這些路徑影響白血病的生物行為，為後續機轉研究提供方向。",
+        "強制表現 sd3'-SNORD78、sd3'-SNORD76 或 sd5'-SNORD93 可增強 AML 的 clonogenic potential，並在 AML 與健康 HSPCs 中誘導 sdRNA 特異的基因表現特徵。NUDT21 為 alternative polyadenylation 與致癌基因表現的重要調控因子，被提出為 sd3'-SNORD78 的下游標的，可能是 AML 的新機制與潛在標靶。"
       ],
       "has_abstract": true
     },
@@ -911,20 +918,21 @@
       "publication_types": [
         "Journal Article"
       ],
-      "tldr": "In a murine HSPC study with integrated transcriptomic, (phospho)proteomic, and kinome profiling plus serial transplantation, Csnk1a1 E98V behaves as a change-of-function mutation rather than a loss-of-function allele. Unlike Csnk1a1 haploinsufficiency, E98V preserves long-term hematopoietic reconstitution and does not enhance clonal expansion in vivo, while suppressing kinase signaling and coordinately repressing ribosomal biogenesis, translation, and cell cycle programs. The resulting state combines reduced mitochondrial respiration with increased glycolytic flux and reduced metabolic flexibility, and it impairs megakaryopoiesis and confers sensitivity to iron overload and RSL-3-induced ferroptosis. Clinically, CSNK1A1-mutated del(5q) MDS associates with thrombocytopenia, higher marrow blast percentage, and lower marrow iron, supporting a two-step model in which haploinsufficiency drives expansion and E98V confers stress tolerance.",
+      "article_type": "Basic / translational",
+      "tldr": "以小鼠 HSPC 進行 transcriptomic、(phospho)proteomic、kinome 分析及 serial transplantation，比較 Csnk1a1 E98V 與 haploinsufficiency。E98V 屬 change-of-function，長期造血重建得以維持且不促進 clonal expansion，但抑制 kinase signaling，導致 mitochondrial respiration 下降、glycolytic flux 上升，形成抗壓但缺乏彈性的狀態。代謝與 iron-dependent 脆弱性或可作為 del(5q) MDS 的治療標的。",
       "tags": [
         "del(5q) MDS",
         "CSNK1A1 E98 mutation",
-        "CK1α change-of-function",
-        "Ferroptosis and iron vulnerability",
-        "HSPC metabolic reprogramming"
+        "Ferroptosis",
+        "Metabolic reprogramming",
+        "Stress tolerance"
       ],
       "key_findings": [
-        "Csnk1a1 E98V preserves long-term hematopoietic reconstitution and does not enhance clonal expansion on serial transplantation, unlike Csnk1a1 haploinsufficiency; this argues that E98V is not simply a dosage-loss allele and that its selective advantage lies in a different mechanism. For practice, CSNK1A1 E98 testing should not be interpreted as a surrogate for 5q-haploinsufficiency-driven expansion, and CK1α-directed strategies may need to target the mutant's altered signaling output rather than restore lost kinase dosage.",
-        "E98V suppresses kinase signaling networks and coordinately represses ribosomal gene expression, protein translation, and cell cycle programs in HSPCs, creating a stress-tolerant but proliferatively restrained state. This implies that E98V clones may persist through cytotoxic or metabolic stress without outgrowing, which may help explain the adverse outcomes linked to this lesion despite the absence of overt proliferative advantage.",
-        "E98V cells show reduced mitochondrial respiration, increased glycolytic flux, and an impaired ability to adapt to metabolic challenge, indicating a rigid metabolic configuration. This supports testing metabolic stressors in E98-mutant models and prioritizing metabolic dependencies as candidate vulnerabilities in future translational work, rather than assuming that the mutation is metabolically benign.",
-        "E98V impairs megakaryopoiesis and increases vulnerability to iron overload and RSL-3-mediated ferroptosis, and CSNK1A1-mutated del(5q) MDS patients show thrombocytopenia, elevated myeloblasts, and reduced marrow iron. These findings link a genotype to a phenotype that is clinically observable, suggesting that iron status and ferroptosis sensitivity may serve as biomarkers of CSNK1A1 mutation and as rational targets, with the caveat that iron-chelation or ferroptosis-inducing approaches in this setting require prospective validation.",
-        "The data support a two-step model in which del(5q)-associated CSNK1A1 haploinsufficiency drives initial clonal expansion and subsequent E98 mutation promotes stress tolerance without further proliferation. For future trials, this framework argues for stratifying del(5q) MDS by CSNK1A1 mutational status and for evaluating whether the iron-dependent and metabolic vulnerabilities identified here can be exploited therapeutically in that molecularly defined subgroup."
+        "Csnk1a1 E98V 屬 change-of-function 而非 loss-of-function：與 Csnk1a1 haploinsufficiency 不同，E98V 組保留長期造血重建能力，且未增加 in vivo clonal expansion。臨床意義在於，CSNK1A1 突變不宜單純以 CK1ɑ 功能喪失解釋，對 del(5q) MDS 機轉的理解與後續 CK1ɑ 相關策略都需要修正此假設。",
+        "E98V 組的 kinase signaling 網路受抑制，ribosomal gene expression、protein translation 與 cell cycle programs 協同下調。此表型支持 two-step 模型：CSNK1A1 突變使細胞偏向 stress tolerance 而非增生優勢，可用來理解部分 del(5q) MDS 患者為何不一定呈現增生驅動的表現。",
+        "E98V 組出現 mitochondrial respiration 下降與 glycolytic flux 上升，且無法適應 metabolic challenges。此 stress-tolerant 但 inflexible 的狀態顯示代謝彈性不足本身可能成為脆弱點，值得在 preclinical 模型中檢驗代謝壓力下的選擇性殺傷策略。",
+        "E98V 細胞的巨核細胞分化受損，對 iron overload 及 RSL-3 誘發的 ferroptosis 脆弱性增加。此發現與患者 thrombocytopenia 表型相符，提示鐵負荷與 ferroptosis 誘導機制可能是 CSNK1A1 突變族群的潛在治療標的，但目前仍屬 preclinical 證據，需臨床試驗驗證。",
+        "del(5q) MDS 病人分析顯示，CSNK1A1 突變與 thrombocytopenia、elevated myeloblasts 及 reduced bone marrow iron 相關。此臨床表型可作為辨識 CSNK1A1 突變次族群的參考特徵，並與前述鐵代謝機轉的假說相呼應。"
       ],
       "has_abstract": true
     },
@@ -999,20 +1007,21 @@
         "Journal Article",
         "Observational Study"
       ],
-      "tldr": "In this cohort of 371 patients with immune-mediated aplastic anemia (AA) treated with immunosuppressive therapy (IST), 237 underwent serial targeted sequencing and 357 were evaluable for cytogenetics. Somatic mutations rose from 22% at baseline to 41% after IST, with ASXL1 clones expanding persistently while BCOR and PIGA clones contracted or stayed stable. Cytogenetic abnormalities increased from 5% to 10%, PNH clones were stable at about 20%, 15 patients progressed to PNH syndrome, and 6 evolved to myeloid neoplasms (MDS, CMML). Clonal evolution under IST is common enough to justify structured long-term molecular, cytogenetic, and PNH surveillance, with ASXL1 as the clone to follow most closely.",
+      "article_type": "Observational study",
+      "tldr": "納入 371 位接受 IST 的 AA 病人，其中 237 位接受 serial targeted sequencing。帶有 somatic mutations 的病人比例由基線 22%（53 位）升至 IST 後 41%（97 位），高風險 ASXL1 clone 持續擴增，BCOR、PIGA clone 多為縮小或穩定。PNH clone 基線 20%、追蹤期間相對穩定，6 位病人演變為 myeloid neoplasms。重點是 AA 接受 IST 後需長期 molecular surveillance。",
       "tags": [
-        "Aplastic anemia",
-        "Clonal hematopoiesis",
-        "Immunosuppressive therapy",
-        "PNH clone surveillance",
-        "Clonal evolution"
+        "aplastic anemia",
+        "clonal hematopoiesis",
+        "immunosuppressive therapy",
+        "PNH clone",
+        "clonal evolution"
       ],
       "key_findings": [
-        "Somatic mutations were detected in 22% (53/237) at baseline and 41% (97/237) after IST, so clonal expansion or acquisition is frequent during IST. A baseline-negative sequencing result does not exclude clonal risk, and repeat sequencing during and after IST is warranted.",
-        "Mutational dynamics were heterogeneous: newly acquired mutations (Pattern 2) were the most common pattern, ASXL1 clones expanded persistently, and BCOR and PIGA clones often contracted or remained stable. ASXL1 should be treated as a high-risk marker that justifies closer follow-up, whereas BCOR or PIGA clones alone may not require the same escalation. Prospective validation of this stratification is needed.",
-        "Older age was associated with a heavier mutational burden, and greater disease severity was associated with a larger post-IST increase in mutations. Age and severity at diagnosis may help select patients for intensified molecular monitoring.",
-        "Cytogenetic abnormalities rose from 5% (18/357) to 10% (37/357) after treatment, and 6 patients evolved to myeloid neoplasms, including MDS and CMML. Karyotype should be repeated during follow-up rather than only at diagnosis, because clonal cytogenetic events emerge under IST.",
-        "PNH clones were present in 20% of patients at baseline and remained relatively stable, yet 15 patients progressed to PNH syndrome. Stable average PNH clone size does not exclude overt PNH emergence, so PNH testing should be serial and used to time PNH-directed evaluation."
+        "IST 後帶有 somatic mutations 的病人由基線 53 位（22%）增至 97 位（41%），其中新獲得突變（Pattern 2）為最常見的動態型態。臨床意涵：單次基線定序會低估 IST 期間的克隆變化，治療後應規律重新定序。",
+        "高風險突變 ASXL1 在 IST 期間持續擴增，BCOR 與 PIGA 相關 clone 多為縮小或穩定。臨床意涵：臨床上可將 ASXL1 列為優先追蹤標的，BCOR 與 PIGA 的變化則需更長期資料判讀其意義。",
+        "年齡較大者突變負荷較重，疾病嚴重度較高者突變增加幅度較大。臨床意涵：高齡與嚴重度較高的病人，應列為分子追蹤的優先對象。",
+        "染色體異常由 357 位中的 18 位（5%）升至治療後 37 位（10%）。臨床意涵：IST 後應重複 karyotype 評估，不宜僅依基線結果判讀克隆演變風險。",
+        "PNH clone 基線 20%，追蹤期間相對穩定，15 位進展為 PNH syndrome，6 位演變為 myelodysplastic syndromes 或 chronic myelomonocytic leukemia。臨床意涵：PNH clone 穩定不代表風險解除，需與 myeloid 相關訊號合併評估並長期追蹤。"
       ],
       "has_abstract": true
     },
@@ -1126,18 +1135,20 @@
       "publication_types": [
         "Journal Article"
       ],
-      "tldr": "This preclinical mechanistic study identifies KLF4 as a suppressor of AML cell proliferation that acts through a KLF4/MLL3 (KMT2C) complex, which transcriptionally activates the pseudokinase NRBP2. NRBP2 activation in turn restrains TNIK expression, and integrated transcriptomic and functional analyses place TNIK as a pro-leukemic downstream effector. Pharmacological TNIK inhibition with TNIK-IN-1 reduces TNIK protein, suppresses AML cell growth, and induces apoptosis, with limited effects on normal hematopoietic cells. The main takeaway is a KLF4/MLL3-NRBP2-TNIK regulatory axis that makes TNIK a candidate therapeutic target warranting further preclinical evaluation, not yet a clinical strategy.",
+      "article_type": "Basic / translational",
+      "tldr": "本研究以轉錄體分析與功能實驗探討 AML 的調控機制。KLF4 過度表現組的 AML 細胞增生明顯受抑；KLF4 的 TRD 與 ZnF 區域與 MLL3 複合體結合，活化 pseudokinase NRBP2 轉錄並下調 TNIK 表現。TNIK-IN-1 處理後 AML 細胞生長受抑，正常造血細胞受影響有限，提示 TNIK 為值得進一步臨床前評估的標靶。",
       "tags": [
-        "AML",
-        "KLF4 / MLL3 (KMT2C)",
+        "acute myeloid leukemia",
+        "KLF4 transcription factor",
+        "MLL3 complex",
         "NRBP2 pseudokinase",
-        "TNIK inhibition",
-        "Preclinical target discovery"
+        "TNIK inhibition"
       ],
       "key_findings": [
-        "KLF4 overexpression markedly impairs AML cell proliferation, and KLF4 engages the MLL3/KMT2C complex at NRBP2 cis-regulatory regions to activate its transcription. This defines a transcription factor plus histone methyltransferase route to growth restraint, which makes KLF4 and MLL3 complex function plausible candidate biomarkers for patient stratification, pending validation in primary patient samples.",
-        "Integrated transcriptomic and functional analyses identify TNIK as a pro-leukemic effector restrained by the KLF4-NRBP2 axis, with NRBP2 activation downregulating TNIK expression. This positions TNIK, rather than KLF4 itself, as the druggable node, so future work should test whether TNIK-high AML is the population most likely to benefit from TNIK-directed therapy.",
-        "TNIK-IN-1 reduces TNIK protein levels, inhibits AML cell growth, and induces apoptosis, while showing limited effects on normal hematopoietic cells. This suggests a potential therapeutic window that justifies preclinical evaluation of TNIK inhibition, but the abstract reports no in vivo efficacy, toxicity, or pharmacokinetic data, so it does not yet change clinical practice or support a trial design."
+        "KLF4 過度表現明顯抑制 AML 細胞增生，確立 KLF4 為 AML 生長的抑制因子。臨床意義在於 KLF4 活性下降可能與白血病增生相關，未來可探討 KLF4 表現量是否可作為 AML 病人分層或預後指標。",
+        "KLF4 的 TRD 與 ZnF 區域與 MLL3/KMT2C 組蛋白甲基轉移酶複合體結合，促使複合體招募至 NRBP2 cis-regulatory regions 並活化其轉錄。此結果顯示 KLF4 以表觀遺傳調控方式作用，提示 MLL3 複合體相關機制可能是可操作的治療切入點。",
+        "NRBP2 活化後下調 TNIK 表現，TNIK 被定位為受 KLF4-NRBP2 軸抑制的促白血病下游效應因子。TNIK 因此可作為 AML 的新候選標靶，但 NRBP2 與 TNIK 之間的直接分子機制仍需在更多模型中確認。",
+        "TNIK-IN-1 抑制 AML 細胞生長，對正常造血細胞影響有限，顯示潛在的治療選擇性。本研究屬臨床前研究，尚無人體療效或安全性資料，後續需以動物模型與藥物安全性評估確認此選擇性是否成立。"
       ],
       "has_abstract": true
     },
@@ -1403,19 +1414,20 @@
         "Multicenter Study",
         "Observational Study"
       ],
-      "tldr": "This multicenter European real-world study of 220 children and young adults with B-ALL treated with tisagenlecleucel (tisa-cel) for post-HSCT relapse, from 31 centers, had a median follow-up of 30.0 months. Two-year EFS was 43.6%, OS was 67.2%, and CAR-T failure was 57.1%. Donor type, timing of relapse after HSCT, and disease burden at lymphodepletion (MRD status) each stratified outcome. Patients with an MSD graft, relapse <6 months after HSCT, or non-remission at lymphodepletion carry the highest risk of CAR-T failure and warrant consideration of alternative consolidation or trial enrollment.",
+      "article_type": "Observational study",
+      "tldr": "歐洲 31 個中心的 real-world 多中心研究，納入 220 位 HSCT 後復發的 B-ALL 兒童與年輕成人，接受 tisagenlecleucel 治療。中位追蹤 30.0 個月，2-year EFS 為 43.6%、2-year OS 為 67.2%，CAR-T failure 發生率為 57.1%。MSD 組 2-year OS 為 59.1%，低於 MMD 組 80.2% 與 MFD/MUD 組 68.3%；復發早於 6 個月者預後最差。",
       "tags": [
         "CAR-T therapy",
-        "Tisagenlecleucel",
         "Post-HSCT relapse",
         "Pediatric B-ALL",
+        "CAR-T failure",
         "Real-world outcomes"
       ],
       "key_findings": [
-        "Donor source stratified outcome: 2-year OS was 59.1% after MSD, 68.3% after MFD/MUD, and 80.2% after MMD (p = 0.046), and 2-year CAR-T failure was highest after MSD (73.8% vs 49.7% MFD/MUD and 52.2% MMD; p = 0.006). A prior MSD graft should be treated as a risk marker when selecting patients for tisa-cel, though the observational design limits causal inference and this needs prospective validation.",
-        "Early relapse (<6 months post-HSCT) predicted poor outcome: 2-year EFS was 23.7% vs 49.8% for late relapse (p = 0.001), and 2-year OS was 47.2% vs 73.9% (p < 0.001). Early relapse was associated with higher CAR-T failure and with CD19+ relapse after tisa-cel, which supports evaluating CD19-independent or combination strategies for this subgroup.",
-        "Disease burden at lymphodepletion stratified survival: 2-year OS was 81.7% for MRD-negative, 69.2% for MRD-positive, and 55.2% for non-remission patients (p = 0.003), and CAR-T failure was highest in non-remission. Pre-lymphodepletion MRD and remission status should be recorded and used as a stratification factor in future trials, and efforts to achieve MRD negativity before infusion are reasonable.",
-        "Overall real-world durability is limited: 2-year EFS was 43.6%, OS 67.2%, and CAR-T failure 57.1% across the cohort. Tisa-cel after post-HSCT relapse should be counseled as a bridge or salvage option with a high failure rate, and combination or consolidation approaches need prospective testing in this population."
+        "整體療效有限：2-year EFS 為 43.6%、2-year OS 為 67.2%，CAR-T failure 發生率 57.1%，超過一半病人在治療後失敗。臨床上治療前應與家屬充分討論此風險，並把再次移植或臨床試驗等後續策略一併規劃。",
+        "捐贈者來源影響結果：MSD 組 2-year OS 為 59.1%，MMD 組為 80.2%，MFD/MUD 組為 68.3%（p = 0.046）；MSD 組 2-year CAR-T failure 最高，達 73.8%，MFD/MUD 組為 49.7%，MMD 組為 52.2%（p = 0.006）。接受 MSD 移植後復發者可能屬於 CAR-T 失敗高風險族群，未來前瞻性研究應依捐贈者來源分層。",
+        "早期復發預後差：復發早於 6 個月者 2-year EFS 為 23.7%、OS 為 47.2%，明顯低於晚期復發（≥ 6 個月）組的 EFS 49.8%（p = 0.001）與 OS 73.9%（p < 0.001）。早期復發與 CAR-T failure 增加相關，且特別見於 CD19+ relapse，提示 CD19 以外的標靶策略值得在早期復發病人中探索。",
+        "Lymphodepletion 時的 disease burden 具預後價值：MRD- 組 2-year OS 為 81.7%、MRD+ 組 69.2%、non-remission 組 55.2%（p = 0.003），non-remission 組 CAR-T failure 發生率最高。治療前應常規評估 MRD 與 remission 狀態，作為病人篩選與風險分層的依據。"
       ],
       "has_abstract": true
     },
@@ -1561,19 +1573,20 @@
         "Multicenter Study",
         "Observational Study"
       ],
-      "tldr": "In this multicenter retrospective COMMAND registry analysis of 652 patients with newly diagnosed TP53-mutant (TP53-MT) AML, 321 received HMA-based induction (DEC n = 183; AZA n = 138), with or without venetoclax (VEN). After propensity score matching, EFS and OS did not differ among DEC+VEN, AZA+VEN, DEC, and AZA (EFS P = 0.920; OS P = 0.927), and no pairwise comparison was significant. Multi-hit TP53 status, not mutation subtype, independently predicted inferior EFS and OS. The main takeaway is that DEC and AZA backbones appear interchangeable in TP53-MT AML, but survival remains poor regardless of regimen, so the choice of HMA should not be the main lever for these patients.",
+      "article_type": "Observational study",
+      "tldr": "多中心回溯性 cohort 研究納入 652 位新診斷 TP53-mutant AML 病人，其中 321 位接受 HMA-based induction（DEC 183 位、AZA 138 位），並分為含或不含 venetoclax 的組別。配對後四組的 EFS（P = 0.920）與 OS（P = 0.927）皆無顯著差異，支持 DEC 與 AZA 在此族群可視為同等選項。各組中位 OS 為 5.7 至 9.2 個月，此族群預後仍差，單純更換 HMA 難以改變結局。",
       "tags": [
         "TP53-mutant AML",
         "Hypomethylating agents",
-        "Decitabine vs azacitidine",
-        "Venetoclax combinations",
+        "Azacitidine vs decitabine",
+        "Venetoclax",
         "Multi-hit TP53"
       ],
       "key_findings": [
-        "Choice of HMA did not change survival: no significant difference in EFS (P = 0.920) or OS (P = 0.927) after propensity score matching, and no pairwise differences among DEC+VEN, AZA+VEN, DEC, and AZA. Implication: DEC and AZA can be treated as interchangeable backbones in TP53-MT AML, and the hypothesis of deeper TP53 clearance with DEC is not reflected in survival in this cohort.",
-        "Outcomes remain poor across all four regimens: median EFS 3.4 to 5.9 months, 12-month EFS 16% to 24%, median OS 5.7 to 9.2 months, and 12-month OS 23% to 32%. VEN addition did not show a significant benefit, and numerically the VEN-containing regimens had shorter median OS than DEC alone (5.7 vs 9.2 months). Implication: HMA-VEN should not be assumed to rescue TP53-MT AML, which argues for prioritizing alloHCT consolidation where feasible and trial enrollment of novel agents.",
-        "Multi-hit TP53 status independently predicted inferior EFS and OS, whereas the specific TP53 mutation subtype did not. Implication: allelic status rather than mutation type should inform risk stratification and eligibility criteria in future TP53-MT AML trials.",
-        "This is a retrospective, non-randomized comparison, and the null result is hypothesis-generating. Baseline clinical and genomic features were comparable between DEC and AZA, but residual confounding and selection bias remain despite propensity matching. Implication: prospective randomized data are needed before changing practice on the basis of HMA agent selection."
+        "配對後 EFS 無顯著差異（P = 0.920），median EFS 依序為 DEC + VEN 5.1 個月、AZA + VEN 3.4 個月、DEC 5.9 個月、AZA 5.6 個月，12-month EFS 依序為 DEC + VEN 24%、AZA + VEN 17%、DEC 18%、AZA 16%。臨床意義：四組數值差距不足以作為選藥依據，HMA 的選擇可依藥物可及性、給藥便利性與病人耐受性決定，不宜因期待 DEC 有較深的 TP53 清除而優先選擇 DEC。",
+        "配對後 OS 亦無顯著差異（P = 0.927），median OS 依序為 DEC + VEN 5.7 個月、AZA + VEN 7.1 個月、DEC 9.2 個月、AZA 7.1 個月，12-month OS 依序為 DEC + VEN 31%、AZA + VEN 23%、DEC 29%、AZA 32%，兩兩比較亦無顯著差異。臨床意義：DEC + VEN 組中位 OS 數值較低，不應解讀為 venetoclax 併用較差；目前尚無證據支持特定 HMA 與 venetoclax 的組合優先使用，需以前瞻性設計釐清。",
+        "TP53 mutation subtype 與結局無關，但 multi-hit TP53 狀態是 EFS 與 OS 較差的獨立預後因子。臨床意義：新診斷 TP53-mutant AML 應常規以 multi-hit 狀態進行風險分層，並可作為前瞻性試驗的分層因子或篩選條件。",
+        "本研究來自 COMMAND registry 的多中心回溯性分析，DEC 與 AZA 組的基礎特徵具可比性；配對後無顯著差異不等同於等效。臨床意義：現有證據支持 DEC 與 AZA 在此族群作為同等起始選項，但仍需前瞻性隨機試驗確認，尤其是 venetoclax 併用的效益。"
       ],
       "has_abstract": true
     },
@@ -1627,18 +1640,19 @@
       "publication_types": [
         "Journal Article"
       ],
-      "tldr": "Population-based SEER-17 analysis (2000–2021) of 63,242 adults with ET, PV, PMF, or CML, reporting incidence, relative survival, and median OS by subtype. Incidence per 100,000 person-years was 1.8 for ET, 1.7 for PV, 0.5 for PMF, and 0.7 for CML, rising with age, with most cases diagnosed after age 50. PMF remains the outlier for survival: median OS was 48 months, versus 150 to 152 months for PV and ET, although 5-year relative survival improved from 50.9% (2009) to 60.6% (2016). Advancing age was associated with worse survival across all subtypes, and racial and sex variation was noted, so age and demographic stratification should be built into prognostic counseling and trial design.",
+      "article_type": "Observational study",
+      "tldr": "本研究以 SEER-17 登記資料分析 2000 至 2021 年美國 63,242 位 MPN 病人。ET、PV、PMF、CML 的 IR 分別為 1.8、1.7、0.5、0.7 per 100,000 person-years；median OS 依序為 ET 152 months、PV 150 months、PMF 48 months、CML 202 months。主要結論是年齡愈高預後愈差，PMF 的預後明顯最差。",
       "tags": [
-        "MPN epidemiology",
-        "Myelofibrosis survival",
-        "SEER registry analysis",
-        "Racial and sex disparities"
+        "myeloproliferative neoplasms",
+        "SEER database",
+        "incidence and survival",
+        "myelofibrosis prognosis"
       ],
       "key_findings": [
-        "PMF has the shortest median OS (48 months) versus 150 months (PV), 152 months (ET), and 202 months (CML), and 5-year relative survival rose from 50.9% (2009) to 57.4% (2013) and 60.6% (2016). This supports discussing prognosis earlier and referring PMF patients for transplant or novel-agent evaluation sooner. The registry does not capture treatment exposure or driver mutation status (JAK2, CALR, MPL), so the improvement cannot be attributed to specific therapies.",
-        "Incidence is highest for ET (1.8) and PV (1.7) per 100,000 person-years, compared with PMF (0.5) and CML (0.7), and rises with age, with most cases after age 50. Older patients make up the bulk of the MPN population, so trial eligibility criteria should not exclude them by default.",
-        "Advancing age was associated with inferior survival across all MPN subtypes. Age at diagnosis should be a core variable in prognostic counseling and in interpreting subtype-level survival comparisons.",
-        "Racial and sex-based variation in incidence and survival was observed, but the abstract does not state the direction of these differences. Full-text subgroup data must be reviewed before applying these results to our patient population, and registry data alone cannot explain the disparities."
+        "ET 1.8、PV 1.7、PMF 0.5、CML 0.7 per 100,000 person-years，ET 與 PV 的發生率最高。ET、PV 與 MF 的發生率隨年齡上升，多數病例發生於 50 歲以後，臨床上 50 歲以上病人出現血球異常時，應優先列入 MPN 鑑別診斷。",
+        "ET 的 median OS 為 152 months、PV 為 150 months、PMF 為 48 months、CML 為 202 months。年齡愈高，各亞型生存皆愈差；PMF 明顯最短，年齡與風險分層應納入 PMF 病人的預後諮詢與治療決策。",
+        "PMF 的 5-year RS 在 2009 年為 50.9%、2013 年為 57.4%、2016 年為 60.6%，顯示 PMF 生存近年持續改善，支持近年治療進步的方向。但此為登記資料的 population-based 分析，改善原因無法由摘要直接判定，需以治療世代資料進一步確認。",
+        "摘要指出種族與性別間存在重要差異，未來 MPN 的流行病學與預後研究應納入種族與性別的分層分析，避免以單一族群結果推論所有病人。"
       ],
       "has_abstract": true
     },
@@ -1712,19 +1726,20 @@
       "publication_types": [
         "Journal Article"
       ],
-      "tldr": "This preclinical cheminformatic study screened about 4.2 million compounds for molecules predicted to share three functions of the PS127 family: apoptotic agonism, thioredoxin/glutathione reductase inhibition, and autophagic induction. Validated hits selectively killed AML cells, activated apoptosis in an autophagy-dependent manner, and compromised glutathione metabolism through glutathione reductase interference, with raised cytosolic and mitochondrial ROS, reduced oxygen consumption, and lower ATP synthesis. Structurally unrelated compounds reproduced these phenotypes, supporting the predicted-function screening strategy itself. Strong synergy with midostaurin and venetoclax, plus confirmed activity in AML patient-derived primary cells, positions this class for combination development, but the abstract reports no in vivo or clinical data.",
+      "article_type": "Basic / translational",
+      "tldr": "以 cheminformatic screen 篩選 ~4.2 million 個化合物，挑出同時具備 apoptotic agonism、thioredoxin/glutathione reductase inhibition 與 autophagic induction 預測功能的分子。驗證之 hits 可選擇性殺死 AML 細胞，經由干擾 glutathione reductase 抑制 glutathione metabolism，並使 ROS 上升、ATP synthesis 下降。與 midostaurin、venetoclax 併用呈現強 synergy，主要表型亦於 AML patient-derived primary cells 獲確認。",
       "tags": [
-        "AML preclinical therapeutics",
-        "Cheminformatic compound screening",
-        "PS127-family mitochondrial modulators",
-        "Autophagy-dependent apoptosis",
-        "Glutathione reductase inhibition"
+        "AML",
+        "cheminformatic screening",
+        "autophagy induction",
+        "glutathione metabolism",
+        "drug synergy"
       ],
       "key_findings": [
-        "Screening about 4.2 million compounds for three predicted functions (apoptotic agonism, thioredoxin/glutathione reductase inhibition, autophagic induction) yielded hits that selectively killed AML cells, activated apoptosis, and depended on autophagic activation. Predicted-function screening is a viable hit-selection strategy for AML, reinforced by structurally unrelated compounds producing the same phenotypes.",
-        "Hits interfered with glutathione reductase, increased cytosolic and mitochondrial ROS, decreased oxygen consumption, and reduced ATP synthesis. The redox and bioenergetic collapse is the mechanistic basis for further selectivity work, but the abstract does not report a normal-cell selectivity margin, so the therapeutic window remains undefined.",
-        "Strong synergy with midostaurin (FLT3 inhibitor) and venetoclax (BCL-2 inhibitor) was observed. This supports future combination studies in FLT3-mutant AML and venetoclax-based regimens, although the abstract does not quantify synergy (for example, by combination index).",
-        "The glutathione-metabolism phenotype and synergy with doxorubicin and midostaurin were confirmed in AML patient-derived primary cells. Activity in primary blasts is a necessary step beyond cell lines, but in vivo efficacy, pharmacokinetics, and toxicity must be established before clinical translation."
+        "以 ~4.2 million 個化合物進行 cheminformatic screen，篩選同時具備 apoptotic agonism、thioredoxin/glutathione reductase inhibition 與 autophagic induction 預測功能的分子。驗證後的 hits 可選擇性殺死 AML 細胞、活化 apoptosis，其效果依賴 autophagic activation，並與預測相符地干擾 glutathione reductase、損害 glutathione metabolism。臨床意涵：以多重預測功能而非單一 target 作為篩選條件，可有效縮小候選化合物範圍，值得作為 AML 新藥開發的 preclinical 篩選流程。",
+        "hits 處理後，cytosolic 與 mitochondrial ROS 增加、oxygen consumption 下降且 ATP synthesis 減少；結構無關的化合物亦呈現相同表型。臨床意涵：結構不同卻表型一致，支持以 predicted function 作為篩選依據的方法學，並提示 mitochondrial metabolism 與 redox imbalance 可作為 AML 標靶的機制候選。",
+        "與 midostaurin、venetoclax 併用呈現強 synergy。臨床意涵：兩者皆為 AML 治療中已使用的藥物，此類化合物若能與之併用，可為未來 combination 設計提供 preclinical 依據；synergy 的強度與 dose 條件仍需後續研究確認。",
+        "於 AML patient-derived primary cells 中確認 glutathione metabolism 相關表型，且與 doxorubicin、midostaurin 呈現協同。臨床意涵：細胞株結果延伸至病人來源細胞，提高 translational relevance，支持 doxorubicin 與 midostaurin 作為後續病人來源模型的優先組合，但仍需以更多病人樣本驗證其異質性。"
       ],
       "has_abstract": true
     },
@@ -1863,19 +1878,20 @@
       "publication_types": [
         "Journal Article"
       ],
-      "tldr": "This preclinical study compares two CD19-directed CAR-T products that differ only in costimulatory architecture: tisa-cel (CD8α hinge/transmembrane, 4-1BB costimulation) and axi-cel (CD28 throughout), with a focus on CD19 loss in tumor B cells. Repeated exposure to 4-1BB-based CD19 CAR-T cells, but not CD28-based cells, selected for loss of the FMC63 epitope and total CD19 protein. Resistance was linked to aberrant splicing, loss of heterozygosity, and frameshift or missense mutations in FMC63-encoding exons, and mathematical modeling attributed expansion of resistant clones to the failure of 4-1BB CARs to eliminate CD19low cells. These findings suggest that CAR structure, not only antigen density, shapes antigen-negative relapse after CD19 CAR-T therapy. Commonly used anti-CD19 antibodies bind non-FMC63 epitopes, so FMC63-specific assessment is needed to guide diagnosis and therapy selection.",
+      "article_type": "Basic / translational",
+      "tldr": "基礎研究比較 tisa-cel（CD8α/CD8α/4-1BB）與 axi-cel（CD28/CD28/CD28）的 CAR 結構對 CD19 流失的影響。重複暴露於 CD19-4-1BB 型 CAR-T 會驅動 FMC63 epitope 與總 CD19 蛋白流失，CD19-CD28 型則未見此現象；4-1BB 型的抗藥性伴隨 CD19 異常剪接、LOH 與 frameshift／missense 突變。結論是 CAR 結構本身是 CD19 流失的關鍵決定因子，優化對 CD19low 細胞的辨識，可望預防抗藥性 clone 擴增並降低復發。",
       "tags": [
-        "CD19 CAR-T resistance",
-        "Antigen escape and relapse",
-        "4-1BB vs CD28 costimulation",
-        "Tisa-cel vs axi-cel",
-        "FMC63 epitope loss"
+        "CD19 antigen loss",
+        "CAR-T resistance",
+        "CAR costimulatory domain",
+        "FMC63 epitope escape",
+        "CD19 diagnostic antibody"
       ],
       "key_findings": [
-        "Repeated exposure to CD19-4-1BB CAR-T cells, but not CD19-CD28 counterparts, selects for FMC63-epitope and total CD19 protein loss in tumor B cells, identifying CAR costimulatory architecture as a determinant of CD19 escape. Implication: product choice between tisa-cel and axi-cel may influence the mechanism of relapse, and CAR structure should be considered when anticipating antigen-negative relapse.",
-        "4-1BB-selected resistance was associated with aberrant splicing, loss of heterozygosity, and frameshift or missense mutations in CD19 exons encoding the FMC63 epitope, matching the higher CD19 mutation rates reported clinically after tisa-cel. Implication: relapse evaluation should include CD19 splicing and exonic sequencing, not only surface CD19 expression.",
-        "Mathematical modeling indicates that 4-1BB-based CAR-T cells fail to eliminate CD19low cells, whereas CD28-based CARs do, allowing resistant populations to expand under 4-1BB pressure. Implication: enhancing killing of CD19low targets is a rational strategy to prevent clonal escape and should be tested prospectively in trials comparing CAR constructs.",
-        "Commonly used diagnostic anti-CD19 monoclonal antibodies recognize epitopes distinct from FMC63, so they can report CD19-positive results in tumors that have lost the FMC63 epitope. Implication: a positive result with a standard anti-CD19 antibody does not confirm FMC63-directed target availability, and FMC63-specific staining should guide the choice of anti-CD19 therapy at relapse."
+        "重複暴露於 CD19-4-1BB 型 CAR-T 會驅動 FMC63 epitope 與總 CD19 蛋白流失，CD19-CD28 型則未見此現象。臨床資料提示 tisa-cel 的 CD19 突變率高於 axi-cel，本研究提示 CAR 結構可能是 CD19 抗原逃脫的獨立決定因子，未來比較不同 CAR-T 產品的復發模式時，應把共刺激域（costimulatory domain）納入分層。",
+        "4-1BB 型的抗藥性伴隨 CD19 異常剪接、LOH，以及 FMC63 epitope 所在外顯子的 frameshift／missense 突變。提示復發後的 CD19 陰性可能是 CD19 基因層面的真實抗原流失，復發時宜同時評估 CD19 基因變異，而非僅以表面 CD19 判讀。",
+        "數學模型顯示，與 CD28 型不同，4-1BB 型 CAR-T 無法清除 CD19low 細胞，因而促進抗藥性族群擴增。CD19-CAR-T 輸注後 ~50% 病人復發，未來值得探索如何最佳化對 CD19low 細胞的辨識，作為降低復發的新策略方向。",
+        "常用的 anti-CD19 monoclonal antibodies 所辨識的 epitope 與 FMC63 不同，可能造成 CD19 陽性的誤判。臨床上評估 CD19 狀態時宜加做 FMC63 特異性檢測，以避免影響 CD19 標靶治療的診斷與決策。"
       ],
       "has_abstract": true
     },
@@ -2021,20 +2037,21 @@
         "Multicenter Study",
         "Clinical Trial, Phase II"
       ],
-      "tldr": "In this multicenter, non-randomized phase 2 trial (IDIOME, NCT03503409), ivosidenib 500 mg once daily in 28-day cycles was given as monotherapy to 48 patients with IDH1-mutant MDS (median age 76.5 years) across three cohorts: high-risk (HR) MDS relapsed or refractory after azacitidine (cohort A), treatment-naïve HR-MDS (cohort B), and low-risk MDS refractory to ESAs (cohort C). The ORR after 3 cycles was 63.6% in cohort A and 78.3% in cohort B, with 12-month OS of 18.2% and 91.3%, respectively, and no significant toxicity in cohort C. IVO monotherapy is tolerable and active in this frail population, and its strongest signal is in first-line HR-MDS, which requires randomized confirmation against azacitidine-based standards before practice changes on single-arm data.",
+      "article_type": "Clinical trial",
+      "tldr": "這項 multicenter phase 2 trial 以 ivosidenib 500 mg QD 單藥治療 IDH1-mutant MDS，共納入 48 位病人（中位年齡 76.5 歲）。Cohort A（AZA 後 R/R 之 HR-MDS）ORR 為 63.6%（95% CI 40.7-82.8）；cohort B（treatment-naïve HR-MDS）ORR 為 78.3%（95% CI 56.3-92.5）。Cohort B 的 12-month OS 為 91.3%，cohort A 則為 18.2%。Takeaway：ivosidenib 單藥在 treatment-naïve IDH1m HR-MDS 中展現持續的臨床活性，具一線治療潛力。",
       "tags": [
-        "IDH1-mutant MDS",
-        "Ivosidenib monotherapy",
-        "Phase 2 single-arm trial",
-        "Treatment-naïve HR-MDS",
-        "Predictors of response"
+        "ivosidenib",
+        "IDH1 mutation",
+        "myelodysplastic syndrome",
+        "phase 2 trial",
+        "targeted therapy"
       ],
       "key_findings": [
-        "Treatment-naïve HR-MDS (cohort B): ORR 78.3% (95% CI, 56.3-92.5) after 3 cycles and 12-month OS 91.3% (95% CI, 80.5-100). This supports IVO as a first-line option for IDH1m HR-MDS in a frail population, and a randomized comparison against azacitidine is the next step before IVO displaces HMA-based therapy.",
-        "Relapsed or refractory HR-MDS after azacitidine (cohort A): ORR 63.6% (95% CI, 40.7-82.8), but 12-month OS only 18.2% (95% CI, 7.5-44.1). Response in this setting does not translate into durable survival, so IVO monotherapy should not be offered as salvage that alters outcome; combination strategies or transplant evaluation remain the priority.",
-        "Low-risk MDS refractory to ESAs (cohort C): no significant toxicities were reported. The abstract does not report cohort C efficacy, so the safety signal supports feasibility in this group, but activity must be read from the full text before any extension of indication.",
-        "Higher baseline IDH1 mutant clone size predicted response, whereas TP53 or IDH2 co-mutations were associated with resistance. Baseline IDH1 clone size and co-mutation profile should be assessed before starting IVO, and TP53- or IDH2-co-mutated patients warrant alternative approaches or trial enrollment.",
-        "Molecular clearance of IDH1m was not required for clinical benefit. Clinical response, not molecular clearance, should guide continuation decisions, and molecular clearance should not serve as a stopping criterion or a surrogate endpoint in future IVO trials."
+        "Cohort B（treatment-naïve HR-MDS）於 3 個 cycle 後 ORR 為 78.3%（95% CI 56.3-92.5）、12-month OS 為 91.3%（95% CI 80.5-100）；cohort A（AZA 後 R/R HR-MDS）ORR 為 63.6%（95% CI 40.7-82.8）、12-month OS 為 18.2%（95% CI 7.5-44.1）。一線 IDH1m HR-MDS 的獲益明顯較高，支持未來在 treatment-naïve 族群進行 randomized trial 與標準治療直接比較；但樣本數僅 48 位，CI 寬，解讀需保守。",
+        "Cohort C（低風險、ESA-refractory）未報告 significant toxicities，顯示 ivosidenib 在低風險 IDH1m MDS 的安全性可接受，支持後續探討其在此族群的角色。",
+        "IDH1 mutant clone size 較大者反應較好，TP53 或 IDH2 co-mutations 則與 resistance 相關。實務上治療前應同時評估 clone size 與共突變，TP53 共突變病人的療效預期需保守，並可作為未來 trial 的分層因子。",
+        "Molecular clearance 並非獲得臨床獲益的必要條件，提示 IDH1 molecular response 不宜直接作為臨床療效的替代終點，未來 trial 應以臨床終點為主要評估。",
+        "整體 ivosidenib 單藥耐受良好，各 IDH1m 族群皆顯示持續的臨床活性，作者認為對體弱的 MDS 病人可能是治療突破；但本研究為 single-arm phase 2，仍需 randomized phase 3 trial 確認。"
       ],
       "has_abstract": true
     },
@@ -2113,20 +2130,20 @@
       "publication_types": [
         "Journal Article"
       ],
-      "tldr": "A domain-focused CRISPR screen of 3,182 sgRNAs targeting 527 RNA-modifying and RNA-binding domains across 341 RNA-associated proteins identified the splicing factor PTBP1 and the m6A reader RBM15 as dependencies in AML, with a bias toward KMT2A-rearranged (KMT2A-r) disease. PTBP1 suppression induced cell cycle arrest, apoptosis, and myeloid differentiation in AML, whereas PTBP1 was dispensable for normal myelopoiesis, suggesting a potential therapeutic window. CLIP-seq and transcriptomic profiling showed that PTBP1 binds and fine-tunes the expression and splicing of AML-essential transcripts, including IKZF1, MEF2C, EZH2, SIK3, and PBX3. These preclinical findings nominate PTBP1-directed RNA processing as a candidate target in KMT2A-r AML, pending in vivo validation and evidence of pharmacologic tractability.",
+      "article_type": "Basic / translational",
+      "tldr": "以 domain-focused CRISPR screens 篩選 341 個 RNA-associated proteins（3182 sgRNAs，涵蓋 527 個 RNA-enzymatic 與 binding domains），發現 AML 依賴 PTBP1 與 RBM15，且偏向 KMT2A-r 亞型。PTBP1 抑制可誘導 cell cycle arrest、apoptosis 與 myeloid differentiation，但正常 myelopoiesis 不需要 PTBP1。結論：PTBP1 經由調控 AML-essential genes 的表現與 splicing 支持白血病增生，提示其為 KMT2A-r AML 的潛在標靶。",
       "tags": [
-        "PTBP1 in AML",
-        "KMT2A-r AML",
+        "PTBP1",
+        "KMT2A-rearranged AML",
+        "CRISPR screen",
         "RNA-binding proteins",
-        "Splicing dysregulation",
-        "CRISPR dependency screen"
+        "Alternative splicing"
       ],
       "key_findings": [
-        "A domain-focused CRISPR screen identified PTBP1 and RBM15 as AML dependencies, with enrichment in KMT2A-r disease. This makes RNA-binding protein dependencies a targetable layer beyond transcription factors in the aggressive KMT2A-r subgroup and supports genotype-directed hypotheses for future translational work.",
-        "All four RNA-binding domains of PTBP1 were required for KMT2A-r AML proliferation, while PTBP1 was not required for normal myelopoiesis. This domain-specific, lineage-selective dependency suggests a therapeutic window, although it has not yet been tested with a pharmacologic agent or in vivo.",
-        "PTBP1 suppression caused cell cycle arrest, apoptosis, and induction of myeloid differentiation programs in AML. Loss of PTBP1 pushes leukemic blasts toward differentiation as well as death, which provides a rationale for testing PTBP1 inhibition in combination with differentiation-directed approaches.",
-        "PTBP1 loss disrupted the KMT2A-r-essential transcriptional program and caused widespread splicing dysregulation, and CLIP-seq showed preferential binding to IKZF1, MEF2C, EZH2, SIK3, and PBX3. These transcripts are candidate pharmacodynamic readouts for any future PTBP1-directed therapy, and they link splicing control to established leukemia-essential pathways.",
-        "All data are preclinical and derive from cell-line and genetic models; the abstract reports no patient-derived, in vivo, or small-molecule data. Clinical relevance requires validation in primary KMT2A-r AML samples, xenograft models, and evidence that PTBP1 is pharmacologically tractable before patient selection or trial design can be considered."
+        "CRISPR 篩選中 PTBP1 與 RBM15 為 AML 依賴因子，且偏向 KMT2A-r 亞型；基因與細胞實驗證實 PTBP1 的四個 RNA-binding domains 皆為 KMT2A-r AML 增生所必需。臨床意涵：KMT2A-r AML 中的 RNA-binding proteins 可能是可開發的標靶，PTBP1 值得列為後續 target validation 的優先候選。",
+        "PTBP1 抑制造成 cell cycle arrest、apoptosis 與 myeloid differentiation，但 myelopoiesis 並不需要 PTBP1。臨床意涵：相對於正常造血，PTBP1 可能提供 AML 的治療窗口，但仍需以正常造血的毒性資料進一步確認。",
+        "轉錄體分析顯示 PTBP1 喪失會破壞 KMT2A-r 必需的轉錄程式，並造成廣泛的 splicing 失調；CLIP-seq 顯示 PTBP1 優先結合 IKZF1、MEF2C、EZH2、SIK3 與 PBX3 等轉錄本。臨床意涵：PTBP1 同時透過表現量與 splicing 調控 AML 增生，未來開發抑制策略時需同時評估這兩層效應。",
+        "本研究提出系統性註解 RNA-associated protein 依賴性的 workflow，可推廣至其他癌別的 RNA 調控因子篩選。臨床意涵：此方法有助於找出 RNA 層次的新標靶，為未來 KMT2A-r AML 的標靶藥物開發提供候選清單。"
       ],
       "has_abstract": true
     }
