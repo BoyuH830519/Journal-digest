@@ -1,6 +1,1019 @@
 {
-  "generated_at": "2026-12-10T09:07:40+08:00",
+  "generated_at": "2026-12-10T19:24:16+08:00",
   "issues": [
+    {
+      "key": "nejm",
+      "journal": "New England Journal of Medicine",
+      "issn": "0028-4793",
+      "volume": "395",
+      "issue": "23",
+      "archived_at": "2026-12-10T19:24:16+08:00",
+      "articles": [
+        {
+          "title": "Timing of PCI in Patients Undergoing Transcatheter Aortic-Valve Implantation",
+          "authors": [
+            "Barbara E. Stähli",
+            "Frank Ruschitzka",
+            "Dirk Westermann",
+            "Axel Linke",
+            "Norman Mangner",
+            "Nicolas M. Van Mieghem",
+            "Rahel Kesterke",
+            "Laura Oberholzer",
+            "Jürgen Rothe",
+            "Constantin von zur Mühlen",
+            "Tobias Zeus",
+            "Won-Keun Kim",
+            "Philipp Lauten",
+            "Nikos Werner",
+            "Christof Burgdorf",
+            "Hannes Alber",
+            "P. Christian Schulze",
+            "Michael Joner",
+            "Jonathan Michel",
+            "Alessandro Candreva",
+            "Philipp Jakob",
+            "Michael Würdinger",
+            "Julia Stehli",
+            "Alexander Gotschy",
+            "Christian Templin",
+            "Omer Dzemali",
+            "Luise Gaede",
+            "Steffen Massberg",
+            "Alexander Lauten",
+            "Frank van der Kley",
+            "Aydan Ewers",
+            "Thomas Nestelberger",
+            "Mohamed Abdel-Wahab",
+            "Giuseppe Musumeci",
+            "Sebastian Barth",
+            "Michael Hansen",
+            "Andreas Mügge",
+            "Moritz Seiffert",
+            "David M. Leistner",
+            "Thomas Cuisset",
+            "Steffen Schneider",
+            "Adnan Kastrati",
+            "Ian Ford",
+            "Markus A. Kasel"
+          ],
+          "authors_struct": [
+            {
+              "family": "Stähli",
+              "given": "Barbara E."
+            },
+            {
+              "family": "Ruschitzka",
+              "given": "Frank"
+            },
+            {
+              "family": "Westermann",
+              "given": "Dirk"
+            },
+            {
+              "family": "Linke",
+              "given": "Axel"
+            },
+            {
+              "family": "Mangner",
+              "given": "Norman"
+            },
+            {
+              "family": "Van Mieghem",
+              "given": "Nicolas M."
+            },
+            {
+              "family": "Kesterke",
+              "given": "Rahel"
+            },
+            {
+              "family": "Oberholzer",
+              "given": "Laura"
+            },
+            {
+              "family": "Rothe",
+              "given": "Jürgen"
+            },
+            {
+              "family": "von zur Mühlen",
+              "given": "Constantin"
+            },
+            {
+              "family": "Zeus",
+              "given": "Tobias"
+            },
+            {
+              "family": "Kim",
+              "given": "Won-Keun"
+            },
+            {
+              "family": "Lauten",
+              "given": "Philipp"
+            },
+            {
+              "family": "Werner",
+              "given": "Nikos"
+            },
+            {
+              "family": "Burgdorf",
+              "given": "Christof"
+            },
+            {
+              "family": "Alber",
+              "given": "Hannes"
+            },
+            {
+              "family": "Schulze",
+              "given": "P. Christian"
+            },
+            {
+              "family": "Joner",
+              "given": "Michael"
+            },
+            {
+              "family": "Michel",
+              "given": "Jonathan"
+            },
+            {
+              "family": "Candreva",
+              "given": "Alessandro"
+            },
+            {
+              "family": "Jakob",
+              "given": "Philipp"
+            },
+            {
+              "family": "Würdinger",
+              "given": "Michael"
+            },
+            {
+              "family": "Stehli",
+              "given": "Julia"
+            },
+            {
+              "family": "Gotschy",
+              "given": "Alexander"
+            },
+            {
+              "family": "Templin",
+              "given": "Christian"
+            },
+            {
+              "family": "Dzemali",
+              "given": "Omer"
+            },
+            {
+              "family": "Gaede",
+              "given": "Luise"
+            },
+            {
+              "family": "Massberg",
+              "given": "Steffen"
+            },
+            {
+              "family": "Lauten",
+              "given": "Alexander"
+            },
+            {
+              "family": "van der Kley",
+              "given": "Frank"
+            },
+            {
+              "family": "Ewers",
+              "given": "Aydan"
+            },
+            {
+              "family": "Nestelberger",
+              "given": "Thomas"
+            },
+            {
+              "family": "Abdel-Wahab",
+              "given": "Mohamed"
+            },
+            {
+              "family": "Musumeci",
+              "given": "Giuseppe"
+            },
+            {
+              "family": "Barth",
+              "given": "Sebastian"
+            },
+            {
+              "family": "Hansen",
+              "given": "Michael"
+            },
+            {
+              "family": "Mügge",
+              "given": "Andreas"
+            },
+            {
+              "family": "Seiffert",
+              "given": "Moritz"
+            },
+            {
+              "family": "Leistner",
+              "given": "David M."
+            },
+            {
+              "family": "Cuisset",
+              "given": "Thomas"
+            },
+            {
+              "family": "Schneider",
+              "given": "Steffen"
+            },
+            {
+              "family": "Kastrati",
+              "given": "Adnan"
+            },
+            {
+              "family": "Ford",
+              "given": "Ian"
+            },
+            {
+              "family": "Kasel",
+              "given": "Markus A."
+            }
+          ],
+          "doi": "10.1056/nejmoa2606924",
+          "pmid": "42670987",
+          "url": "https://doi.org/10.1056/nejmoa2606924",
+          "page": "2319-2331",
+          "published": "2026-12-10",
+          "date": "2026-12-10",
+          "publication_types": [
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Multicenter Study",
+            "Equivalence Trial",
+            "Comparative Study"
+          ],
+          "article_type": "Clinical trial",
+          "tldr": "國際開放標示、隨機分配的 noninferiority trial，納入 48 個歐洲中心、severe aortic stenosis 合併 coronary artery disease 的病人，隨機分配 TAVI-first 組（498 位）與 PCI-first 組（488 位），主要終點為 1 年 composite of death、nonfatal MI、ischemia-driven revascularization、valve/procedure/heart failure 相關再住院及 major bleeding。TAVI-first 組 22.2%（105 位），PCI-first 組 24.2%（112 位），risk difference -2.0 percentage points（95% CI -7.4 至 3.4），達 noninferiority（P<0.001）。",
+          "tags": [
+            "TAVI",
+            "PCI timing",
+            "severe aortic stenosis",
+            "coronary artery disease",
+            "randomized noninferiority trial"
+          ],
+          "key_findings": [
+            "TAVI-first 組的 1 年 primary end point 發生率為 22.2%（105/498），PCI-first 組為 24.2%（112/488），risk difference -2.0 percentage points（95% CI -7.4 至 3.4），在 6.6 percentage points 的 noninferiority margin 內達 noninferiority（P<0.001）。臨床意義是合併 CAD 的 TAVI 病人可先植入 TAVI，不必一律先做 PCI，術前 PCI 的必要性需重新評估。",
+            "兩組的 serious adverse events 分別為 264 位（TAVI-first 組）與 273 位（PCI-first 組），顯示安全性上兩種策略相近。這支持以 heart team 依個別病人的冠狀動脈病灶與解剖條件決定 PCI 時機，而非套用固定流程。",
+            "本試驗的 noninferiority 設計以 composite end point 評估，個別成分（如 death、MI、bleeding）的差異未在摘要中單獨呈現。後續 trial 或 registry 應檢視各成分與 PCI 時機的關聯，特別是 ischemic 與 bleeding 事件，以確認 TAVI-first 策略對高風險族群是否同樣適用。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Case 35-2026: A 76-Year-Old Woman with Vertigo and a Left Atrial Mass",
+          "authors": [
+            "Amy A. Sarma",
+            "Benjamin M. Kozak",
+            "Safia Chatur",
+            "Priti Mehla",
+            "Nathaniel B. Langer",
+            "Adam S. Fisch"
+          ],
+          "authors_struct": [
+            {
+              "family": "Sarma",
+              "given": "Amy A."
+            },
+            {
+              "family": "Kozak",
+              "given": "Benjamin M."
+            },
+            {
+              "family": "Chatur",
+              "given": "Safia"
+            },
+            {
+              "family": "Mehla",
+              "given": "Priti"
+            },
+            {
+              "family": "Langer",
+              "given": "Nathaniel B."
+            },
+            {
+              "family": "Fisch",
+              "given": "Adam S."
+            }
+          ],
+          "doi": "10.1056/nejmcpc2603188",
+          "pmid": "43159653",
+          "url": "https://doi.org/10.1056/nejmcpc2603188",
+          "page": "2359-2368",
+          "published": "2026-12-10",
+          "date": "2026-12-10",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "article_type": "Case report",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Beyond a Single Tragedy — Rethinking Postpartum Care in the United States",
+          "authors": [
+            "Pervez Sultan"
+          ],
+          "authors_struct": [
+            {
+              "family": "Sultan",
+              "given": "Pervez"
+            }
+          ],
+          "doi": "10.1056/nejmp2613252",
+          "pmid": "43147046",
+          "url": "https://doi.org/10.1056/nejmp2613252",
+          "page": "2285-2287",
+          "published": "2026-12-10",
+          "date": "2026-12-10",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Sibeprenlimab in IgA Nephropathy — Final Phase 3 Trial Analysis",
+          "authors": [
+            "Dana V. Rizk",
+            "Jonathan Barratt",
+            "Yusuke Suzuki",
+            "Hong Zhang",
+            "Muh Geot Wong",
+            "Adrian Liew",
+            "Richard Lafayette",
+            "Vladimír Tesař",
+            "Hernán Trimarchi",
+            "Kevin Carroll",
+            "Ian S.D. Roberts",
+            "Vivekanand Jha",
+            "Alejandra Quevedo",
+            "Seung Hyeok Han",
+            "Rosnawati Yahya",
+            "Chee Kay Cheung",
+            "Raja Ramachandran",
+            "Michael Walsh",
+            "Bobby Chacko",
+            "Manuel Praga",
+            "Jin-Bor Chen",
+            "José Suassuna",
+            "Jing Xia",
+            "Lokesh Shah",
+            "Vlado Perkovic"
+          ],
+          "authors_struct": [
+            {
+              "family": "Rizk",
+              "given": "Dana V."
+            },
+            {
+              "family": "Barratt",
+              "given": "Jonathan"
+            },
+            {
+              "family": "Suzuki",
+              "given": "Yusuke"
+            },
+            {
+              "family": "Zhang",
+              "given": "Hong"
+            },
+            {
+              "family": "Wong",
+              "given": "Muh Geot"
+            },
+            {
+              "family": "Liew",
+              "given": "Adrian"
+            },
+            {
+              "family": "Lafayette",
+              "given": "Richard"
+            },
+            {
+              "family": "Tesař",
+              "given": "Vladimír"
+            },
+            {
+              "family": "Trimarchi",
+              "given": "Hernán"
+            },
+            {
+              "family": "Carroll",
+              "given": "Kevin"
+            },
+            {
+              "family": "Roberts",
+              "given": "Ian S.D."
+            },
+            {
+              "family": "Jha",
+              "given": "Vivekanand"
+            },
+            {
+              "family": "Quevedo",
+              "given": "Alejandra"
+            },
+            {
+              "family": "Han",
+              "given": "Seung Hyeok"
+            },
+            {
+              "family": "Yahya",
+              "given": "Rosnawati"
+            },
+            {
+              "family": "Cheung",
+              "given": "Chee Kay"
+            },
+            {
+              "family": "Ramachandran",
+              "given": "Raja"
+            },
+            {
+              "family": "Walsh",
+              "given": "Michael"
+            },
+            {
+              "family": "Chacko",
+              "given": "Bobby"
+            },
+            {
+              "family": "Praga",
+              "given": "Manuel"
+            },
+            {
+              "family": "Chen",
+              "given": "Jin-Bor"
+            },
+            {
+              "family": "Suassuna",
+              "given": "José"
+            },
+            {
+              "family": "Xia",
+              "given": "Jing"
+            },
+            {
+              "family": "Shah",
+              "given": "Lokesh"
+            },
+            {
+              "family": "Perkovic",
+              "given": "Vlado"
+            }
+          ],
+          "doi": "10.1056/nejmoa2609127",
+          "pmid": "42911185",
+          "url": "https://doi.org/10.1056/nejmoa2609127",
+          "page": "2332-2343",
+          "published": "2026-12-10",
+          "date": "2026-12-10",
+          "publication_types": [
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Multicenter Study",
+            "Clinical Trial, Phase III"
+          ],
+          "article_type": "Clinical trial",
+          "tldr": "510 位 IgA nephropathy 病人隨機分派至 sibeprenlimab 組（皮下注射 400 mg，每 4 週一次）或 placebo 組。24 個月 eGFR 年化斜率：sibeprenlimab 組為 0.3 ml/min/1.73 m2/year（95% CI -0.4 to 0.9），placebo 組為 -4.2 ml/min/1.73 m2/year（95% CI -4.9 to -3.6），顯示 sibeprenlimab 能穩定 eGFR 斜率，與腎功能下降風險降低一致。",
+          "tags": [
+            "IgA nephropathy",
+            "APRIL inhibition",
+            "eGFR slope",
+            "Phase 3 trial",
+            "Kidney failure prevention"
+          ],
+          "key_findings": [
+            "sibeprenlimab 組 24 個月 eGFR 年化斜率為 0.3 ml/min/1.73 m2/year（95% CI -0.4 to 0.9），placebo 組為 -4.2 ml/min/1.73 m2/year（95% CI -4.9 to -3.6），組間差異 4.5 ml/min/1.73 m2/year（95% CI 3.6 to 5.4；P<0.001）。此為 key secondary endpoint 的正向結果，顯示 APRIL 標靶藥物可減緩 IgA nephropathy 病人的腎功能惡化速度，未來試驗應將 eGFR slope 納入長期腎功能保護的評估指標。",
+            "sibeprenlimab 組相對 placebo 組，eGFR 自 baseline 至 24 個月變化量的最小平方平均治療差異為 9.2 ml/min/1.73 m2（95% CI 7.1 to 11.4；P<0.001）。此差異支持 sibeprenlimab 能保留 eGFR 絕對值，可作為腎功能保護的臨床參考，後續試驗應以 eGFR 持續下降或 kidney failure 等 hard endpoint 進一步驗證。",
+            "複合腎臟終點事件發生於 sibeprenlimab 組 1 位（0.4%）、placebo 組 28 位（11.2%），adjusted difference -10.8%，hazard ratio 0.029（95% CI 0.004 to 0.214；P<0.001）。此結果提示 sibeprenlimab 可能大幅降低進展風險，但事件數極少、CI 範圍寬，後續需以更長追蹤與更大樣本數確認其穩定性。",
+            "不良事件發生率兩組相近，sibeprenlimab 組 235 位（90.7%）、placebo 組 226 位（90.0%）；serious adverse events 在 sibeprenlimab 組為 21 位（8.1%）、placebo 組為 32 位（12.7%），serious infections 則為 sibeprenlimab 組 5 位（1.9%）、placebo 組 10 位（4.0%），未報告死亡案例。嚴重不良事件與嚴重感染在 sibeprenlimab 組較低，安全性輪廓可接受，但長期 APRIL 抑制下的感染監測仍是臨床用藥的重點。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Mature Cystic Teratoma of the Ovary",
+          "authors": [
+            "Peng Xie",
+            "Xiaodong Zhang"
+          ],
+          "authors_struct": [
+            {
+              "family": "Xie",
+              "given": "Peng"
+            },
+            {
+              "family": "Zhang",
+              "given": "Xiaodong"
+            }
+          ],
+          "doi": "10.1056/nejmicm2611291",
+          "pmid": "43159652",
+          "url": "https://doi.org/10.1056/nejmicm2611291",
+          "page": "2358-2358",
+          "published": "2026-12-10",
+          "date": "2026-12-10",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "article_type": "Case report",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Bring Back the Storytellers",
+          "authors": [
+            "Jerome P. Kassirer",
+            "Abraham Verghese",
+            "Ralph I. Horwitz"
+          ],
+          "authors_struct": [
+            {
+              "family": "Kassirer",
+              "given": "Jerome P."
+            },
+            {
+              "family": "Verghese",
+              "given": "Abraham"
+            },
+            {
+              "family": "Horwitz",
+              "given": "Ralph I."
+            }
+          ],
+          "doi": "10.1056/nejmp2610481",
+          "pmid": "43147047",
+          "url": "https://doi.org/10.1056/nejmp2610481",
+          "page": "2290-2291",
+          "published": "2026-12-10",
+          "date": "2026-12-10",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer",
+          "authors": [
+            "Charles E. Geyer",
+            "Aditya Bardia",
+            "Sara A. Hurvitz",
+            "Miguel Martín",
+            "Kyung Hae Jung",
+            "Mothaffar F. Rimawi",
+            "Shigehira Saji",
+            "Gustavo Werutsky",
+            "Nadia Harbeck",
+            "Sherene Loi",
+            "Akiko Ogiya",
+            "Manuel Ruiz-Borrego",
+            "Ahmet Alacacıoğlu",
+            "Jiong Wu",
+            "Roberto Iván Romero Díaz",
+            "Flora Zagouri",
+            "Samanta Sarti",
+            "Peter A. Fasching",
+            "Mridula A. George",
+            "Chenglin Ye",
+            "Mario Liste-Hermoso",
+            "Nimali P. Withana",
+            "Mona D. Shah",
+            "Tanja Badovinac Crnjevic",
+            "Pablo Diego Pérez-Moreno",
+            "Peter Schmid"
+          ],
+          "authors_struct": [
+            {
+              "family": "Geyer",
+              "given": "Charles E."
+            },
+            {
+              "family": "Bardia",
+              "given": "Aditya"
+            },
+            {
+              "family": "Hurvitz",
+              "given": "Sara A."
+            },
+            {
+              "family": "Martín",
+              "given": "Miguel"
+            },
+            {
+              "family": "Jung",
+              "given": "Kyung Hae"
+            },
+            {
+              "family": "Rimawi",
+              "given": "Mothaffar F."
+            },
+            {
+              "family": "Saji",
+              "given": "Shigehira"
+            },
+            {
+              "family": "Werutsky",
+              "given": "Gustavo"
+            },
+            {
+              "family": "Harbeck",
+              "given": "Nadia"
+            },
+            {
+              "family": "Loi",
+              "given": "Sherene"
+            },
+            {
+              "family": "Ogiya",
+              "given": "Akiko"
+            },
+            {
+              "family": "Ruiz-Borrego",
+              "given": "Manuel"
+            },
+            {
+              "family": "Alacacıoğlu",
+              "given": "Ahmet"
+            },
+            {
+              "family": "Wu",
+              "given": "Jiong"
+            },
+            {
+              "family": "Díaz",
+              "given": "Roberto Iván Romero"
+            },
+            {
+              "family": "Zagouri",
+              "given": "Flora"
+            },
+            {
+              "family": "Sarti",
+              "given": "Samanta"
+            },
+            {
+              "family": "Fasching",
+              "given": "Peter A."
+            },
+            {
+              "family": "George",
+              "given": "Mridula A."
+            },
+            {
+              "family": "Ye",
+              "given": "Chenglin"
+            },
+            {
+              "family": "Liste-Hermoso",
+              "given": "Mario"
+            },
+            {
+              "family": "Withana",
+              "given": "Nimali P."
+            },
+            {
+              "family": "Shah",
+              "given": "Mona D."
+            },
+            {
+              "family": "Badovinac Crnjevic",
+              "given": "Tanja"
+            },
+            {
+              "family": "Pérez-Moreno",
+              "given": "Pablo Diego"
+            },
+            {
+              "family": "Schmid",
+              "given": "Peter"
+            }
+          ],
+          "doi": "10.1056/nejmoa2608669",
+          "pmid": "43111415",
+          "url": "https://doi.org/10.1056/nejmoa2608669",
+          "page": "2293-2305",
+          "published": "2026-12-10",
+          "date": "2026-12-10",
+          "publication_types": [
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Multicenter Study",
+            "Clinical Trial, Phase III"
+          ],
+          "article_type": "Clinical trial",
+          "tldr": "採隨機分派、開放標籤的 phase 3 lidERA 試驗，納入 ER-positive、HER2-negative、stage I–III 的 intermediate- or high-risk early breast cancer 術後病人（giredestrant 2084 人、standard endocrine therapy 2086 人），以 invasive disease-free survival 為主要終點。預先設定的 interim analysis（median follow-up 32.3 months、336 events）顯示 giredestrant 組 invasive recurrence or death 為 6.7%，standard endocrine therapy 組為 9.4%，stratified HR 0.70（95% CI, 0.57 to 0.87; P = 0.001）。Giredestrant 可望成為 adjuvant endocrine therapy 的新選項。",
+          "tags": [
+            "giredestrant",
+            "early breast cancer",
+            "adjuvant endocrine therapy",
+            "oral SERD",
+            "invasive disease-free survival"
+          ],
+          "key_findings": [
+            "Giredestrant 組 invasive disease-free survival 顯著優於 standard endocrine therapy 組，invasive recurrence or death 分別為 giredestrant 組 140 人（6.7%）、standard endocrine therapy 組 196 人（9.4%），stratified HR 0.70（95% CI, 0.57 to 0.87; P = 0.001）。此結果支持 oral SERD 作為 ER-positive、HER2-negative early breast cancer 術後內分泌治療的潛在升級選項，未來可與 standard endocrine therapy 在中高風險次族群中進一步比較。",
+            "OS 的第一次 interim analysis 中，giredestrant 組 57 人（2.7%）死亡、standard endocrine therapy 組 71 人（3.4%）死亡，stratified HR 0.79（95% CI, 0.56 to 1.12），目前尚未達統計顯著。臨床上應將此視為早期訊號，待 OS 成熟後再判斷 giredestrant 是否真正帶來生存獲益。",
+            "全組 adverse events 發生率相近（giredestrant 組 94.9%、standard endocrine therapy 組 94.4%），因治療而停藥的比例為 giredestrant 組 5.3%、standard endocrine therapy 組 8.2%，顯示整體耐受性可接受。",
+            "Arthralgia 在 giredestrant 組為 48.0%，aromatase inhibitors 組為 50.1%，tamoxifen 組為 31.0%；Bradycardia 在 giredestrant 組為 11.3%，standard endocrine therapy 組為 3.2%。Bradycardia 的差異值得臨床上特別監測心率，並在病人選擇與共病評估時納入考量。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Coronary-Artery Bypass Grafting",
+          "authors": [
+            "Mario Gaudino",
+            "Sigrid Sandner"
+          ],
+          "authors_struct": [
+            {
+              "family": "Gaudino",
+              "given": "Mario"
+            },
+            {
+              "family": "Sandner",
+              "given": "Sigrid"
+            }
+          ],
+          "doi": "10.1056/nejmra2516382",
+          "pmid": "43159651",
+          "url": "https://doi.org/10.1056/nejmra2516382",
+          "page": "2344-2357",
+          "published": "2026-12-10",
+          "date": "2026-12-10",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "article_type": "Review / Guideline",
+          "tldr": "本篇 review 涵蓋 CABG 的術式演進，包括 median sternotomy、cardiopulmonary bypass 下 left internal thoracic artery 接 LAD，以及 saphenous vein 接其餘冠狀動脈。手術死亡率仍偏低，結局主要由病人的 risk profile 決定；多數病人的症狀與 quality of life 明顯且持久改善。Multiple arterial grafts、no-touch harvesting、off-pump 與 minimally invasive 等技術變化，並未一致轉化為更好的臨床結局。",
+          "tags": [
+            "CABG",
+            "coronary surgery",
+            "postoperative complications",
+            "surgical technique variations",
+            "sex and race disparities"
+          ],
+          "key_findings": [
+            "手術死亡率仍偏低，但結局主要反映病人的 risk profile，而非術式本身；面對日益高齡、合併症增加的 CABG 病人，術前 risk stratification 仍是病人選擇與風險溝通的核心。",
+            "主要術後併發症包括 myocardial infarction、stroke、delirium、acute kidney injury、postoperative atrial fibrillation、surgical-wound complications 與早期再入院；這些事件應納入術後照護路徑與品質指標，並於術前向病人充分說明。",
+            "多數病人的症狀獲得明顯且持久的改善，生活品質亦隨之提升，支持 CABG 作為症狀性冠狀動脈疾病的長期治療選項；臨床上仍需在術前與病人討論術後改善幅度與併發症風險的取捨。",
+            "多重動脈 graft、no-touch saphenous vein harvesting、off-pump 與 minimally invasive 等術式變化，並未一致轉化為更好的臨床結局；後續採用新術式應以臨床結局為判準，而非僅因技術本身的吸引力。女性與 non-White 病人的 CABG 結局仍有待改善，低收入國家的資料也相對缺乏，未來研究應納入性別與族群分層的結局分析，並擴大低收入國家的 registry 資料。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Chemical Ocular Injury from Acid",
+          "authors": [
+            "Shaolei Han",
+            "Tingting Wang"
+          ],
+          "authors_struct": [
+            {
+              "family": "Han",
+              "given": "Shaolei"
+            },
+            {
+              "family": "Wang",
+              "given": "Tingting"
+            }
+          ],
+          "doi": "10.1056/nejmicm2609707",
+          "pmid": "43147033",
+          "url": "https://doi.org/10.1056/nejmicm2609707",
+          "page": "",
+          "published": "2026-12-10",
+          "date": "2026-12-10",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "article_type": "Case report",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Covering Clinical Trial Costs — Challenging Proposed Boundaries",
+          "authors": [
+            "Udit Singhal",
+            "Kristian D. Stensland",
+            "Joseph M. Unger",
+            "Todd M. Morgan"
+          ],
+          "authors_struct": [
+            {
+              "family": "Singhal",
+              "given": "Udit"
+            },
+            {
+              "family": "Stensland",
+              "given": "Kristian D."
+            },
+            {
+              "family": "Unger",
+              "given": "Joseph M."
+            },
+            {
+              "family": "Morgan",
+              "given": "Todd M."
+            }
+          ],
+          "doi": "10.1056/nejmp2612545",
+          "pmid": "43147043",
+          "url": "https://doi.org/10.1056/nejmp2612545",
+          "page": "2287-2289",
+          "published": "2026-12-10",
+          "date": "2026-12-10",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer",
+          "authors": [
+            "Thomas Powles",
+            "Enrique Grande",
+            "Giuseppe Simone",
+            "Alfonso Gómez de Liaño",
+            "Marco Maruzzo",
+            "Pedro Isaacsson Velho",
+            "Eiji Kikuchi",
+            "Toan Quang Vu",
+            "Lazar Popovic",
+            "Timuçin Çil",
+            "Gwenaelle Gravis",
+            "Robert Radkowski",
+            "Luis Raúl Novelo Hernández",
+            "Hernán Javier Cutuli",
+            "Aristotelis Bamias",
+            "Thomas Bauernhofer",
+            "Michel Pavic",
+            "Yoon Ji Choi",
+            "Chao-Hsiang Chang",
+            "Hiroshi Kitamura",
+            "Jonathan E. Rosenberg",
+            "Jacqui Rowbottom",
+            "Svetlana Ho",
+            "Ashok Gupta",
+            "Alexandra Drakaki"
+          ],
+          "authors_struct": [
+            {
+              "family": "Powles",
+              "given": "Thomas"
+            },
+            {
+              "family": "Grande",
+              "given": "Enrique"
+            },
+            {
+              "family": "Simone",
+              "given": "Giuseppe"
+            },
+            {
+              "family": "Gómez de Liaño",
+              "given": "Alfonso"
+            },
+            {
+              "family": "Maruzzo",
+              "given": "Marco"
+            },
+            {
+              "family": "Velho",
+              "given": "Pedro Isaacsson"
+            },
+            {
+              "family": "Kikuchi",
+              "given": "Eiji"
+            },
+            {
+              "family": "Vu",
+              "given": "Toan Quang"
+            },
+            {
+              "family": "Popovic",
+              "given": "Lazar"
+            },
+            {
+              "family": "Çil",
+              "given": "Timuçin"
+            },
+            {
+              "family": "Gravis",
+              "given": "Gwenaelle"
+            },
+            {
+              "family": "Radkowski",
+              "given": "Robert"
+            },
+            {
+              "family": "Hernández",
+              "given": "Luis Raúl Novelo"
+            },
+            {
+              "family": "Cutuli",
+              "given": "Hernán Javier"
+            },
+            {
+              "family": "Bamias",
+              "given": "Aristotelis"
+            },
+            {
+              "family": "Bauernhofer",
+              "given": "Thomas"
+            },
+            {
+              "family": "Pavic",
+              "given": "Michel"
+            },
+            {
+              "family": "Choi",
+              "given": "Yoon Ji"
+            },
+            {
+              "family": "Chang",
+              "given": "Chao-Hsiang"
+            },
+            {
+              "family": "Kitamura",
+              "given": "Hiroshi"
+            },
+            {
+              "family": "Rosenberg",
+              "given": "Jonathan E."
+            },
+            {
+              "family": "Rowbottom",
+              "given": "Jacqui"
+            },
+            {
+              "family": "Ho",
+              "given": "Svetlana"
+            },
+            {
+              "family": "Gupta",
+              "given": "Ashok"
+            },
+            {
+              "family": "Drakaki",
+              "given": "Alexandra"
+            }
+          ],
+          "doi": "10.1056/nejmoa2608323",
+          "pmid": "42929692",
+          "url": "https://doi.org/10.1056/nejmoa2608323",
+          "page": "2306-2318",
+          "published": "2026-12-10",
+          "date": "2026-12-10",
+          "publication_types": [
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Clinical Trial, Phase III",
+            "Multicenter Study",
+            "Comparative Study"
+          ],
+          "article_type": "Clinical trial",
+          "tldr": "採隨機分配第 3 期 open-label trial，納入 695 位不適合或拒絕 cisplatin-based chemotherapy 的 MIBC 病人，分為 durvalumab-enfortumab vedotin 組（233 人）、durvalumab-tremelimumab-enfortumab vedotin 組（233 人）與 control 組 cystectomy alone（229 人）。durvalumab-enfortumab vedotin 組 24 個月 EFS 為 63.5%，control 組為 45.1%（HR 0.51，95% CI 0.38 至 0.67，P<0.001）；OS 亦顯著改善。",
+          "tags": [
+            "muscle-invasive bladder cancer",
+            "enfortumab vedotin",
+            "durvalumab",
+            "perioperative immunotherapy",
+            "cisplatin-ineligible"
+          ],
+          "key_findings": [
+            "durvalumab-enfortumab vedotin 組 24 個月 EFS 為 63.5%（95% CI，56.5 至 69.7），control 組為 45.1%（95% CI，38.2 至 51.8），HR 0.51（95% CI 0.38 至 0.67，P<0.001）；OS 方面 durvalumab-enfortumab vedotin 組為 78.4%，control 組為 69.4%，HR 0.58（95% CI 0.40 至 0.83，P = 0.003）。對於無法接受 cisplatin 的 MIBC 病人，neoadjuvant EV 加上 perioperative durvalumab 已可作為 radical cystectomy 之外的明確選項，並支持將 EV-based 免疫治療納入 cisplatin-ineligible 的標準治療討論。",
+            "durvalumab-tremelimumab-enfortumab vedotin 組 24 個月 EFS 為 60.1%（95% CI，53.2 至 66.2），相對 control 組 HR 為 0.61（95% CI 0.47 至 0.80，P<0.001），但 grade 3 以上不良事件在該組為 79.5%（treatment-related 為 44.5%），高於 durvalumab-enfortumab vedotin 組的 71.1%（treatment-related 為 30.7%）。加入 tremelimumab 並未在 EFS 上帶來額外益處，反而增加毒性，因此目前較支持 durvalumab-enfortumab vedotin 作為主要雙免疫治療組合，tremelimumab 的價值需待後續研究釐清。",
+            "兩組 durvalumab 組之間並未直接比較，所有比較均以 control 組為基準，因此不能據此判定兩種 durvalumab 方案孰優孰劣。Grade 3 以上不良事件在兩個 durvalumab 組都超過一半（分別為 71.1% 與 79.5%），而 control 組為 50.2%，臨床上在給藥前須審慎評估病人的 performance status 與共病情況，並建立完善的 AE 監測流程。",
+            "此試驗的 primary end point 為 EFS，OS 為 key secondary end point，因此 OS 的改善在解讀上需保留一定空間；未來仍需更長的追蹤資料與 pathologic response 或 MRD 等生物標記的分析，來確認此策略是否能真正轉化為長期存活獲益。"
+          ],
+          "has_abstract": true
+        }
+      ]
+    },
     {
       "key": "nejm",
       "journal": "New England Journal of Medicine",
