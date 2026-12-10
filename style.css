@@ -254,7 +254,6 @@ a { color: var(--link); }
 .card.done .title a, .card.done .title span { opacity: 0.75; }
 .title {
   margin: 0 0 8px;
-  font-family: ui-serif, "New York", Georgia, "Times New Roman", serif;
   font-size: 1.25rem;
   font-weight: 700;
   line-height: 1.2;
