@@ -1,57 +1,89 @@
-/* Journal digest — mobile-first, light/dark, per-journal accents (from send_email.py PALETTE). */
+/* Journal digest — mobile-first, light/dark. Look follows the 2026-12 design mockup:
+   warm off-white page, white cards, serif titles, a short journal-colour bar per card. */
 
 :root {
-  --bg: #ffffff;
-  --surface: #f6f8fa;
-  --text: #24292e;
-  --muted: #586069;
-  --border: #e1e4e8;
-  --link: #0366d6;
+  --page: #F6F5F1;      /* page background */
+  --bg: #FFFFFF;        /* cards, panels, inputs */
+  --surface: #F4F2EC;   /* TL;DR box */
+  --text: #1B1B1F;
+  --text-2: #26262C;
+  --muted: #5C5C66;
+  --faint: #8A8A94;
+  --border: #DEDCD5;
+  --line: #ECEAE4;      /* rules inside a card */
+  --card-border: #E7E5DF;
+  --pill: #EFEDE7;
+  --pill-text: #4A4A52;
+  --label: #6B5B3E;
+  --link: #1F4E8C;
+  --ink: #1B1B1F;       /* primary button, selected chip */
+  --ink-text: #FFFFFF;
+  --kept-bg: #E6F2EC; --kept-text: #0F5E46; --kept-border: #BFDCCD;
+  --done-bg: #E8EEF7; --done-text: #1F3F73; --done-border: #C5D3E8;
   --alert-bg: #fff4e5;
   --alert-text: #8a4b00;
   --error: #b00020;
-  --accent: #0366d6;
-  --soft: #e1ecf4;
+  --serif: ui-serif, "Source Serif 4", "New York", Georgia, "Noto Serif TC", "Songti TC", serif;
   color-scheme: light dark;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0d1117;
-    --surface: #161b22;
-    --text: #e6edf3;
-    --muted: #9da7b3;
-    --border: #30363d;
-    --link: #58a6ff;
+    --page: #121214;
+    --bg: #1C1C1F;
+    --surface: #26252A;
+    --text: #ECECEF;
+    --text-2: #DCDCE0;
+    --muted: #A3A3AD;
+    --faint: #85858F;
+    --border: #34343A;
+    --line: #2C2C31;
+    --card-border: #2E2E33;
+    --pill: #2C2B30;
+    --pill-text: #C9C9D0;
+    --label: #CDBB98;
+    --link: #8DB4F0;
+    --ink: #ECECEF;
+    --ink-text: #1B1B1F;
+    --kept-bg: #173A2E; --kept-text: #9FE0C4; --kept-border: #24543F;
+    --done-bg: #1B2A44; --done-text: #A9C4EE; --done-border: #2C4168;
     --alert-bg: #3d2a00;
     --alert-text: #ffd58a;
     --error: #ff7b72;
   }
 }
 
-/* Per-journal accents keyed by journal key (class j-<key>). */
-.j-blood                       { --accent: #C8102E; --soft: #FCE8EB; }
-.j-lancet_hematology           { --accent: #005A9C; --soft: #E1ECF4; }
-.j-haematologica               { --accent: #7B2D26; --soft: #F4E8E6; }
-.j-leukemia                    { --accent: #1A237E; --soft: #E8EAF6; }
-.j-bone_marrow_transplantation { --accent: #00695C; --soft: #DDF1EE; }
-.j-nejm                        { --accent: #A6192E; --soft: #F8E5E8; }
+/* Per-journal colour keyed by journal key (class j-<key>): card bar, journal name, chip dot. */
+.j-blood                       { --jc: #C8102E; }
+.j-lancet_hematology           { --jc: #005A9C; }
+.j-haematologica               { --jc: #7B2D26; }
+.j-leukemia                    { --jc: #1A237E; }
+.j-bone_marrow_transplantation { --jc: #00695C; }
+.j-nejm                        { --jc: #A6192E; }
+@media (prefers-color-scheme: dark) {
+  .j-blood                       { --jc: #FF6B7D; }
+  .j-lancet_hematology           { --jc: #6FB2F0; }
+  .j-haematologica               { --jc: #E08A80; }
+  .j-leukemia                    { --jc: #9AA6F5; }
+  .j-bone_marrow_transplantation { --jc: #5FD1BE; }
+  .j-nejm                        { --jc: #F07A8C; }
+}
 
 [hidden] { display: none !important; }
 
 * { box-sizing: border-box; }
 
-html { -webkit-text-size-adjust: 100%; height: 100%; }
+html { -webkit-text-size-adjust: 100%; height: 100%; background: var(--page); }
 
-/* App shell: header on top; the card list fills the rest and is the only part that scrolls. */
+/* App shell: header, journal chips, then the card list fills the rest. */
 body {
   margin: 0 auto;
-  padding: 0 12px;
-  padding-left: max(12px, env(safe-area-inset-left));
-  padding-right: max(12px, env(safe-area-inset-right));
-  background: var(--bg);
+  padding: 0 16px;
+  padding-left: max(16px, env(safe-area-inset-left));
+  padding-right: max(16px, env(safe-area-inset-right));
+  background: var(--page);
   color: var(--text);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC",
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC",
     "Microsoft JhengHei", Roboto, "Helvetica Neue", Arial, sans-serif;
   font-size: 16px;
   line-height: 1.5;
@@ -63,33 +95,27 @@ body {
   overflow: hidden;
 }
 
-a { color: var(--link); }
+a { color: var(--link); text-decoration: none; }
 
 /* Header */
 .top {
   flex: none;
-  padding-top: 8px;
-  /* Under the iPhone status bar (home-screen app) the system blurs a strip that reaches
-     below the safe area. The header row starts well below the inset, and the title and the
-     buttons sit on the row's bottom edge, right above the divider, to stay clear of it. */
-  padding-top: max(8px, calc(env(safe-area-inset-top, 0px) * 1.42 + 6px));
-  padding-bottom: 2px;
-  border-bottom: 1px solid var(--border);
+  padding-top: 10px;
+  /* Under the iPhone status bar (home-screen app) the system blurs a strip below the safe area. */
+  padding-top: max(10px, calc(env(safe-area-inset-top, 0px) * 1.42 + 6px));
+  padding-bottom: 10px;
 }
-.top-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; min-height: 44px; }
-.top-title { position: relative; flex: 1 1 auto; min-width: 0; align-self: stretch; display: flex; align-items: flex-end; }
+.top-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; }
+.top-title { position: relative; flex: 1 1 auto; min-width: 0; align-self: stretch; display: flex; align-items: center; }
+.top-title-text { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
 .top-title.noticing .top-title-text { visibility: hidden; }
 .top-buttons { flex: none; display: flex; gap: 8px; }
-.top h1 { margin: 0; font-size: 1.3rem; font-weight: 700; line-height: 1.25; }
-/* 最後更新: a line in the settings panel (a stale or failed run is also shown as a banner). */
+.top h1 { margin: 0; font-family: var(--serif); font-size: 24px; font-weight: 700; letter-spacing: -0.2px; line-height: 1.2; }
+.subline { margin: 0; font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.subline:empty { display: none; }
+/* 最後更新 in the settings panel (a stale or failed run is also shown as a banner). */
 .updated { margin: 8px 0 0; font-size: 0.9rem; color: var(--muted); }
-.updated.alert {
-  color: var(--alert-text);
-  background: var(--alert-bg);
-  padding: 4px 8px;
-  border-radius: 4px;
-  font-weight: 600;
-}
+.updated.alert { color: var(--alert-text); background: var(--alert-bg); padding: 4px 8px; border-radius: 6px; font-weight: 600; }
 
 /* Buttons */
 .btn {
@@ -97,15 +123,66 @@ a { color: var(--link); }
   font-size: 0.9rem;
   padding: 6px 12px;
   min-height: 36px;
-  border-radius: 6px;
+  border-radius: 12px;
   border: 1px solid var(--border);
-  background: var(--surface);
+  background: var(--bg);
   color: var(--text);
   cursor: pointer;
 }
 .btn:disabled { opacity: 0.6; cursor: default; }
-.btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
-.btn-small { min-height: 28px; padding: 2px 8px; font-size: 0.8rem; }
+.btn-primary { background: var(--ink); border-color: var(--ink); color: var(--ink-text); font-weight: 600; }
+.btn-small { min-height: 28px; padding: 2px 8px; font-size: 0.8rem; border-radius: 8px; }
+.icon-btn { position: relative; width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; }
+.icon-btn svg { display: block; }
+.badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 9px;
+  background: var(--ink);
+  color: var(--ink-text);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 18px;
+  text-align: center;
+}
+
+/* Journal chips above the cards (the same choice as in 篩選). */
+.top-chips {
+  flex: none;
+  display: flex;
+  gap: 8px;
+  margin: 0 -16px;
+  padding: 0 16px 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.top-chips::-webkit-scrollbar { display: none; }
+.top-chips:empty { display: none; }
+.top-chip {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-2);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.top-chip .dot { flex: none; width: 8px; height: 8px; border-radius: 4px; background: var(--jc, var(--faint)); }
+.top-chip.on { background: var(--ink); border-color: var(--ink); color: var(--ink-text); }
+.swipe-hint { flex: none; margin: 0 0 6px; font-size: 12px; color: var(--faint); }
 
 /* Banner */
 .banner {
@@ -114,15 +191,15 @@ a { color: var(--link); }
   align-items: flex-start;
   justify-content: space-between;
   gap: 8px;
-  margin: 8px 0;
+  margin: 0 0 8px;
   padding: 8px 12px;
-  border-radius: 6px;
+  border-radius: 12px;
   background: var(--alert-bg);
   color: var(--alert-text);
   font-size: 0.9rem;
   word-break: break-word;
 }
-.banner .btn { flex: none; }  /* a long message wraps; the 關閉 button keeps its width */
+.banner .btn { flex: none; }
 
 /* Stage: the card list, with the settings / filter panels laid over it. */
 .stage { position: relative; flex: 1 1 auto; min-height: 0; }
@@ -136,17 +213,19 @@ a { color: var(--link); }
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
   background: var(--bg);
-  padding: 12px 2px;
+  border: 1px solid var(--card-border);
+  border-radius: 18px;
+  padding: 16px;
   padding-bottom: max(16px, env(safe-area-inset-bottom));
 }
-/* Notice (已確認 + 復原, 儲存中, 已存進 Zotero): shown in the header row in place of the title,
-   so it never covers a card and nothing moves when it comes and goes. */
+/* Notice (已確認 + 復原, 儲存中, 已存進 Zotero): shown in the header row in place of the title. */
 .toast {
   position: absolute;
   right: 0;
-  bottom: 0;
   left: 0;
-  height: 36px;  /* the lower part of the row, like the title */
+  top: 50%;
+  transform: translateY(-50%);
+  height: 36px;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -157,19 +236,19 @@ a { color: var(--link); }
 .toast .btn { flex: none; }
 
 /* Settings */
-.settings h2, .filters h2 { margin: 0 0 8px; font-size: 1.1rem; }
+.settings h2, .filters h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 1.25rem; }
 .settings h3 { margin: 16px 0 4px; font-size: 0.95rem; }
-.settings-msg { margin: 0 0 8px; color: var(--alert-text); background: var(--alert-bg); padding: 6px 8px; border-radius: 4px; }
+.settings-msg { margin: 0 0 8px; color: var(--alert-text); background: var(--alert-bg); padding: 6px 8px; border-radius: 8px; }
 .field { display: block; margin: 8px 0; }
 .field span { display: block; font-size: 0.85rem; color: var(--muted); margin-bottom: 2px; }
 .field input, #search {
   width: 100%;
   font: inherit;
   font-size: 16px; /* prevents iOS zoom on focus */
-  padding: 8px;
+  padding: 10px 12px;
   border: 1px solid var(--border);
-  border-radius: 6px;
-  background: var(--bg);
+  border-radius: 12px;
+  background: var(--page);
   color: var(--text);
 }
 .settings-actions { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -192,14 +271,15 @@ a { color: var(--link); }
   min-height: 36px;
   padding: 4px 12px;
   border-radius: 999px;
-  border: 1px solid var(--accent);
-  background: transparent;
+  border: 1px solid var(--border);
+  background: var(--bg);
   color: var(--text);
   cursor: pointer;
 }
-.chip.on { background: var(--accent); color: #fff; }
+.chip.on { background: var(--ink); border-color: var(--ink); color: var(--ink-text); }
 .filter-row { display: flex; flex-direction: column; gap: 12px; margin: 18px 0 16px; }
 .toggle { font-size: 0.95rem; display: flex; align-items: center; gap: 8px; min-height: 36px; }
+#close-filters { width: 100%; min-height: 48px; border-radius: 14px; font-size: 15px; }
 
 /* Cards: one per screen, side by side. A swipe left or right moves to the next or previous
    card and snaps to it; it never saves or confirms. A card's body scrolls when its text is longer. */
@@ -210,7 +290,7 @@ a { color: var(--link); }
   overflow-x: auto;
   overflow-y: hidden;
   scroll-snap-type: x mandatory;
-  overflow-anchor: none;  /* the script sets the position itself when a card is removed */
+  overflow-anchor: none;
   overscroll-behavior-x: contain;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
@@ -223,110 +303,153 @@ a { color: var(--link); }
   height: 100%;
   scroll-snap-align: start;
   scroll-snap-stop: always;
-  padding: 8px 4px 6px;
+  padding: 2px 3px 6px;
   word-break: break-word;
 }
 .card-box {
   height: 100%;
   display: flex;
   flex-direction: column;
-  border: 1px solid var(--border);
-  border-radius: 16px;
+  border: 1px solid var(--card-border);
+  border-radius: 18px;
   background: var(--bg);
   overflow: hidden;
-  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 1px 2px rgba(20, 20, 24, 0.04), 0 6px 18px rgba(20, 20, 24, 0.06);
 }
-/* Journal name: a band in the journal's colour, white bold text, full name (wraps if long). */
-.card-head { flex: none; padding: 7px 14px; background: var(--accent); }
-.card-journal { display: block; color: #fff; font-size: 1.1rem; font-weight: 700; line-height: 1.25; }
+/* Header row: journal-colour bar, short journal name, type pill, the card's state on the right. */
+.card-head {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 16px 16px 0;
+  font-size: 12px;
+  font-weight: 600;
+}
+.card-bar { flex: none; width: 4px; height: 16px; border-radius: 2px; background: var(--jc, var(--faint)); }
+.card-journal { flex: none; color: var(--jc, var(--text)); white-space: nowrap; }
+.card-type {
+  min-width: 0;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--pill);
+  color: var(--pill-text);
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.card-type:empty { display: none; }
+.card-flag { margin-left: auto; flex: none; color: var(--faint); font-weight: 500; white-space: nowrap; }
+.card-flag:empty { display: none; }
 .card-body {
   flex: 1 1 auto;
   min-height: 0;
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
-  padding: 8px 14px 10px;
-}
-.kicker {
-  margin: 0 0 4px;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 1.2px;
-  text-transform: uppercase;
-  color: var(--accent);
+  padding: 12px 16px 16px;
 }
 .card-empty { display: flex; align-items: center; justify-content: center; padding: 24px; text-align: center; }
 .card.kept .title a, .card.kept .title span,
-.card.done .title a, .card.done .title span { opacity: 0.75; }
-.title {
-  margin: 0 0 8px;
-  font-size: 1.5rem;
-  font-weight: 700;
-  line-height: 1.22;
-}
+.card.done .title a, .card.done .title span { opacity: 0.6; }
+.title { margin: 0 0 10px; font-family: var(--serif); font-size: 24px; font-weight: 700; letter-spacing: -0.2px; line-height: 1.25; }
 .title a, .title span { color: var(--text); text-decoration: none; }
-/* One fact per line under the title: first author, date, citation, PMID. */
-.byline { margin: 0 0 8px; font-size: 0.85rem; line-height: 1.4; color: var(--muted); }
+/* Two lines under the title: authors · date, then citation · PMID. */
+.byline { margin: 0 0 14px; font-size: 12.5px; line-height: 1.5; color: var(--muted); }
 .byline p { margin: 0; }
-.byline .k, .byline .published, .byline .cite { font-weight: 600; color: var(--text); }
-.tldr {
-  margin: 6px 0;
-  padding: 6px 10px;
-  background: var(--soft);
-  border-left: 3px solid var(--accent);
-  border-radius: 4px;
+.tldr { margin: 0 0 4px; padding: 12px 14px; background: var(--surface); border-radius: 12px; }
+.tldr p { margin: 0; font-size: 14.5px; line-height: 1.65; color: var(--text-2); }
+/* Key results in the TL;DR (effect sizes, P values, percentages) in the journal's colour. */
+.tldr .hl { color: var(--jc, var(--text)); white-space: nowrap; }
+.label { margin-bottom: 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.8px; color: var(--label); }
+.findings { margin-top: 10px; border-top: 1px solid var(--line); }
+.findings summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  padding: 0 2px;
+  cursor: pointer;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text-2);
 }
-.tldr p { margin: 0; font-size: 16px; line-height: 1.65; }
-.label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.5px; color: var(--accent); margin-bottom: 2px; }
-.findings { margin-top: 4px; }
-.findings .label { color: var(--muted); }
-.findings summary { cursor: pointer; padding: 10px 0; font-size: 0.85rem; }
-.findings ul { margin: 0; padding-left: 20px; }
-.findings li { margin: 6px 0; line-height: 1.65; }
-.nosummary { margin: 8px 0; color: var(--muted); font-style: italic; }
-.actions {
-  flex: none;
-  padding: 8px 12px 10px;
-  border-top: 1px solid var(--border);
-  background: var(--surface);
+.findings summary::-webkit-details-marker { display: none; }
+.findings .more { font-size: 12px; font-weight: 500; color: var(--faint); }
+.findings .more::after { content: "展開"; }
+.findings[open] .more::after { content: "收合"; }
+.findings ol { margin: 0; padding: 0 0 4px; list-style: none; counter-reset: kf; }
+.findings li {
+  counter-increment: kf;
+  position: relative;
+  margin: 0 0 10px;
+  padding-left: 32px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--text-2);
 }
+.findings li::before {
+  content: counter(kf);
+  position: absolute;
+  left: 0;
+  top: 1px;
+  width: 22px;
+  height: 22px;
+  border-radius: 11px;
+  background: var(--ink);
+  color: var(--ink-text);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 22px;
+  text-align: center;
+}
+.nosummary { margin: 4px 0; font-size: 13px; color: var(--faint); }
+.actions { flex: none; padding: 12px 16px 16px; border-top: 1px solid var(--line); background: var(--bg); }
 .action-row { display: flex; gap: 8px; }
-.action-row .btn { flex: 1 1 0; min-height: 44px; font-size: 1rem; border-radius: 10px; font-weight: 600; }
-.done-btn { background: var(--bg); }
-.status { margin: 0 0 6px; font-size: 0.85rem; color: var(--muted); }
+.action-row .btn { flex: 1 1 0; min-height: 46px; font-size: 14px; font-weight: 600; border-radius: 12px; }
+.keep { background: var(--ink); border-color: var(--ink); color: var(--ink-text); }
+.card.kept .keep { background: var(--kept-bg); border-color: var(--kept-border); color: var(--kept-text); opacity: 1; }
+.done-btn { background: var(--bg); color: var(--text); }
+.card.done .done-btn { background: var(--done-bg); border-color: var(--done-border); color: var(--done-text); }
+.status { margin: 0 0 8px; font-size: 0.85rem; color: var(--muted); }
 .status:empty { display: none; }
 .status.error { color: var(--error); }
 .empty { color: var(--muted); margin: 0; }
 
-/* Pager under the cards: 上一篇, 第 n / N 篇 with a progress line, 下一篇. */
+/* Pager under the cards, kept small: 上一篇, 第 n / N 篇 with dots, 下一篇 on one slim row. */
 .pager {
   flex: none;
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 10px;
-  padding: 2px 4px 8px;
-  padding-bottom: max(8px, env(safe-area-inset-bottom));
+  padding: 0 0 4px;
+  padding-bottom: max(4px, env(safe-area-inset-bottom));
 }
 .pager-btn {
   flex: none;
-  width: 44px;
-  height: 44px;
+  width: 32px;
+  height: 32px;
+  min-height: 0;
   padding: 0;
-  border-radius: 22px;
-  font-size: 1.5rem;
-  line-height: 1;
-  background: var(--bg);
+  border: 0;
+  border-radius: 16px;
+  background: transparent;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
-.pager-mid { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; }
-.pager-pos { font-size: 0.85rem; font-weight: 600; color: var(--muted); }
-.pager-track { display: block; width: 100%; max-width: 220px; height: 4px; border-radius: 2px; background: var(--border); overflow: hidden; }
-.pager-bar { display: block; height: 100%; width: 0; border-radius: 2px; background: var(--text); transition: width 0.2s ease; }
-
-@media (prefers-color-scheme: dark) {
-  /* Light "soft" tints and dark accents do not read on a dark background:
-     keep the accent for borders/chips, use neutral surfaces for text areas. */
-  .tldr { background: var(--surface); }
-  .label, .kicker { color: var(--text); }
-}
+.pager-btn svg { width: 16px; height: 16px; }
+.pager-btn:disabled { opacity: 0.3; }
+.pager-mid { flex: none; min-width: 0; display: flex; flex-direction: row; align-items: center; gap: 8px; }
+.pager-pos { font-size: 11px; font-weight: 500; color: var(--faint); white-space: nowrap; }
+.pager-dots { display: flex; align-items: center; gap: 4px; height: 4px; }
+.pager-dot { width: 4px; height: 4px; border-radius: 2px; background: var(--border); transition: width 0.2s ease; }
+.pager-dot.edge { width: 3px; height: 3px; border-radius: 1.5px; }
+.pager-dot.on { width: 12px; height: 4px; border-radius: 2px; background: var(--muted); }
 
 @media (min-width: 600px) {
   .filter-row { flex-direction: row; align-items: center; }

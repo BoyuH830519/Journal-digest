@@ -473,6 +473,31 @@
       ' ' + p(d.getUTCHours()) + ':' + p(d.getUTCMinutes());
   }
 
+  /**
+   * Split a TL;DR into plain and key parts, for colouring the key results:
+   * effect sizes (HR, OR, RR, risk difference with their number), P values and
+   * percentages (but not the "95%" of a confidence interval). Returns
+   * [{text, key}] whose texts join back to the input.
+   */
+  var TLDR_KEY_RE = new RegExp(
+    '\\b(?:(?:[Ss]tratified|[Aa]djusted|[Uu]nadjusted)\\s+)?' +
+      '(?:HR|aHR|sHR|OR|aOR|RR|IRR|[Hh]azard ratio|[Oo]dds ratio|[Rr]isk ratio|[Rr]isk difference)' +
+      '\\s*[:=]?\\s*[-\u2212]?\\d+(?:\\.\\d+)?(?:\\s*percentage points)?' +
+    '|\\b[Pp]\\s*[<>=\u2264\u2265\uff1c\uff1e]\\s*0?\\.\\d+' +
+    '|[-\u2212]?\\d+(?:\\.\\d+)?\\s*%(?!\\s*CI)', 'g');
+  function tldrParts(text) {
+    var s = String(text == null ? '' : text), out = [], last = 0, m;
+    TLDR_KEY_RE.lastIndex = 0;
+    while ((m = TLDR_KEY_RE.exec(s)) !== null) {
+      if (!m[0]) { TLDR_KEY_RE.lastIndex++; continue; }
+      if (m.index > last) out.push({ text: s.slice(last, m.index), key: false });
+      out.push({ text: m[0], key: true });
+      last = m.index + m[0].length;
+    }
+    if (last < s.length) out.push({ text: s.slice(last), key: false });
+    return out;
+  }
+
   var Logic = {
     normalizeDoi: normalizeDoi,
     doiUrl: doiUrl,
@@ -503,6 +528,7 @@
     findKept: findKept,
     formatAuthors: formatAuthors,
     formatCitation: formatCitation,
+    tldrParts: tldrParts,
     formatTaipei: formatTaipei
   };
 
@@ -586,6 +612,15 @@
     return a;
   }
 
+  // Short journal names for the chips and the card header (full name as the fallback).
+  var JOURNAL_SHORT = {
+    nejm: 'NEJM', blood: 'Blood', leukemia: 'Leukemia', haematologica: 'Haematologica',
+    lancet_hematology: 'Lancet Haematol', bone_marrow_transplantation: 'BMT'
+  };
+  function journalShort(issue) {
+    return JOURNAL_SHORT[str(issue && issue.key).toLowerCase()] || str(issue && (issue.journal || issue.key));
+  }
+
   function journalClass(key) {
     return 'j-' + str(key).toLowerCase().replace(/[^a-z0-9_-]/g, '');
   }
@@ -602,6 +637,7 @@
     showDone: false,  // false: 已確認 and 已存進Zotero articles are left out
     restoredId: '',   // the article last brought back with 復原
     query: '',
+    runAt: '',        // heartbeat run_at, for the line under the title
     ready: false,     // first render done
     log: [],
     cards: [],      // ctx = {id, article, issue, card, btn, doneBtn, status}
@@ -1094,6 +1130,7 @@
     var isDone = isDoneId(ctx.id);
     ctx.doneBtn.textContent = isDone ? '取消確認' : '已確認';
     ctx.card.classList.toggle('done', isDone);
+    if (ctx.flag) ctx.flag.textContent = isDone ? '已確認' : ctx.card.classList.contains('kept') ? '已存 Zotero' : '';
   }
 
   /* ------------------------------------------------------------------ */
@@ -1170,6 +1207,7 @@
     } else {
       applyCardState(live(ctx));
     }
+    renderSubline();
   }
 
   function setStatus(ctx, msg, isError) {
@@ -1557,6 +1595,7 @@
       showBanner(u.textContent);  // the line itself is in the settings panel
       return;
     }
+    state.runAt = hb.run_at;
     var text = '最後更新 ' + formatTaipei(hb.run_at);
     var alert = false;
     var t = Date.parse(hb.run_at);
@@ -1571,6 +1610,7 @@
     u.textContent = text;
     u.classList.toggle('alert', alert);
     if (alert) showBanner(text);
+    renderSubline();
   }
 
   /** filterArticles options for the current filters; withTypes=false ignores the type chips (for their counts). */
@@ -1623,8 +1663,50 @@
       }));
     });
 
+    // The same journal choice as a row of chips above the cards.
+    var top = $('top-chips');
+    if (top) {
+      top.replaceChildren();
+      top.appendChild(topChip('全部', !state.journals.length, '', function () { state.journals = []; render(); }));
+      seen.forEach(function (j) {
+        var issue = { key: j.key, journal: j.name };
+        top.appendChild(topChip(journalShort(issue), state.journals.indexOf(j.key) !== -1, journalClass(j.key), function () {
+          toggleIn(state.journals, j.key);
+          render();
+        }));
+      });
+    }
+
     var active = state.journals.length + state.types.length + (state.showDone ? 1 : 0) + (state.query.trim() ? 1 : 0);
-    $('filter-btn').textContent = active ? '篩選（' + active + '）' : '篩選';
+    var badge = $('filter-count');
+    badge.textContent = active ? String(active) : '';
+    badge.hidden = !active;
+    $('filter-btn').setAttribute('aria-label', active ? '篩選（' + active + ' 項）' : '篩選');
+    renderSubline();
+  }
+
+  function topChip(label, on, cls, onClick) {
+    var b = el('button', 'top-chip' + (cls ? ' ' + cls : '') + (on ? ' on' : ''));
+    b.type = 'button';
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    if (cls) b.appendChild(el('span', 'dot'));
+    b.appendChild(document.createTextNode(label));
+    b.addEventListener('click', onClick);
+    return b;
+  }
+
+  /** 最後更新 … · 未確認 n 篇 under the title. */
+  function renderSubline() {
+    var line = $('subline');
+    if (!line) return;
+    var open = 0;
+    state.issues.forEach(function (issue) {
+      (issue.articles || []).forEach(function (a) { if (!isDoneId(articleId(a, issue))) open += 1; });
+    });
+    var parts = [];
+    if (state.runAt) parts.push('最後更新 ' + formatTaipei(state.runAt));
+    if (state.issues.length) parts.push('未確認 ' + open + ' 篇');
+    line.textContent = parts.join(' · ');
   }
 
   /**
@@ -1636,39 +1718,39 @@
     var box = el('div', 'card-box');
     card.appendChild(box);
 
+    // Header: a short bar in the journal's colour, the journal, the article type and the card's state.
     var head = el('div', 'card-head');
-    head.appendChild(el('span', 'card-journal', issue.journal || issue.key));
+    head.appendChild(el('span', 'card-bar'));
+    var jn = el('span', 'card-journal', journalShort(issue));
+    jn.title = str(issue.journal || issue.key);
+    head.appendChild(jn);
+    head.appendChild(el('span', 'card-type', articleType(article)));
+    var flag = el('span', 'card-flag');
+    head.appendChild(flag);
     box.appendChild(head);
 
     var body = el('div', 'card-body');
     box.appendChild(body);
-
-    body.appendChild(el('p', 'kicker', articleType(article)));
 
     var h = el('h2', 'title');
     var href = doiUrl(article.doi);
     h.appendChild(href ? safeLink(href, article.title) : el('span', null, article.title));
     body.appendChild(h);
 
+    // Two lines under the title: authors · date, then citation · PMID.
     var by = el('div', 'byline');
-    var authors = formatAuthors(article);
-    var authorP = el('p', 'author');
-    if (authors) {
-      authorP.appendChild(el('span', 'k', 'Author: '));
-      authorP.appendChild(document.createTextNode(authors));
-    } else {
-      authorP.textContent = '(authors unavailable)';
-    }
-    by.appendChild(authorP);
+    var authors = formatAuthors(article) || '(authors unavailable)';
     var when = str(article.date || article.published).trim();
-    if (when) by.appendChild(el('p', 'published', 'Published ' + when));
+    by.appendChild(el('p', 'author', when ? authors + ' · ' + when : authors));
     var cite = formatCitation(article, issue);
-    if (cite) by.appendChild(el('p', 'cite', cite));
     var purl = pmidUrl(article.pmid);
-    if (purl || article.pmid) {
-      var pmidP = el('p', 'pmid', 'PMID ');
-      pmidP.appendChild(purl ? safeLink(purl, str(article.pmid).trim()) : document.createTextNode(str(article.pmid)));
-      by.appendChild(pmidP);
+    if (cite || purl || article.pmid) {
+      var citeP = el('p', 'cite', cite || '');
+      if (purl || article.pmid) {
+        citeP.appendChild(document.createTextNode((cite ? ' · ' : '') + 'PMID '));
+        citeP.appendChild(purl ? safeLink(purl, str(article.pmid).trim()) : document.createTextNode(str(article.pmid)));
+      }
+      by.appendChild(citeP);
     }
     body.appendChild(by);
 
@@ -1676,7 +1758,11 @@
     if (tldr) {
       var tb = el('div', 'tldr');
       tb.appendChild(el('div', 'label', 'TL;DR'));
-      tb.appendChild(el('p', null, tldr));
+      var tp = el('p');
+      tldrParts(tldr).forEach(function (part) {  // key results in the journal's colour (style.css .hl)
+        tp.appendChild(part.key ? el('span', 'hl', part.text) : document.createTextNode(part.text));
+      });
+      tb.appendChild(tp);
       body.appendChild(tb);
     } else {
       body.appendChild(el('p', 'nosummary', NO_SUMMARY));
@@ -1685,8 +1771,11 @@
     var findings = (article.key_findings || []).map(str).filter(Boolean);
     if (findings.length) {
       var fb = el('details', 'findings');  // closed until tapped, so the card fits one screen
-      fb.appendChild(el('summary', 'label', 'Key findings（' + findings.length + '）'));
-      var ul = el('ul');
+      var sum = el('summary', 'label');
+      sum.appendChild(el('span', null, 'Key findings（' + findings.length + '）'));
+      sum.appendChild(el('span', 'more'));  // 展開 / 收合 (style.css)
+      fb.appendChild(sum);
+      var ul = el('ol');
       findings.forEach(function (f) { ul.appendChild(el('li', null, f)); });
       fb.appendChild(ul);
       body.appendChild(fb);
@@ -1700,15 +1789,15 @@
     btn.type = 'button';
     var doneBtn = el('button', 'btn done-btn', '已確認');
     doneBtn.type = 'button';
-    row.appendChild(btn);
-    row.appendChild(doneBtn);
+    row.appendChild(doneBtn);  // 已確認 on the left,
+    row.appendChild(btn);      // 存進Zotero on the right, under the thumb
     actions.appendChild(status);
     actions.appendChild(row);
     box.appendChild(actions);
 
     var ctx = {
       id: articleId(article, issue), article: article, issue: issue,
-      card: card, btn: btn, doneBtn: doneBtn, status: status
+      card: card, btn: btn, doneBtn: doneBtn, status: status, flag: flag
     };
     btn.addEventListener('click', function () { onKeep(ctx); });
     doneBtn.addEventListener('click', function () { onDone(ctx); });
@@ -1798,8 +1887,17 @@
     $('pager-pos').textContent = '第 ' + (i + 1) + ' / ' + n + ' 篇';
     $('pager-prev').disabled = i <= 0;
     $('pager-next').disabled = i >= n - 1;
-    var bar = $('pager-bar');
-    if (bar) bar.style.width = (n > 1 ? (i / (n - 1)) * 100 : 100) + '%';
+    // Up to 7 dots around the current card; the one on screen is a wider bar.
+    var dots = $('pager-dots');
+    if (dots) {
+      var show = Math.min(n, 7);
+      var first = Math.max(0, Math.min(i - 3, n - show));
+      dots.replaceChildren();
+      for (var d = first; d < first + show; d++) {
+        var edge = n > show && ((d === first && first > 0) || (d === first + show - 1 && first + show < n));
+        dots.appendChild(el('span', 'pager-dot' + (d === i ? ' on' : '') + (edge ? ' edge' : '')));
+      }
+    }
   }
 
   /* ------------------------------------------------------------------ */

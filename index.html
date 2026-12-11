@@ -21,6 +21,7 @@
       <div class="top-title">
         <div class="top-title-text">
           <h1>Journal Digest</h1>
+          <p id="subline" class="subline"></p>
         </div>
         <div id="toast" class="toast" role="status" hidden>
           <span id="toast-text" class="toast-text"></span>
@@ -28,11 +29,19 @@
         </div>
       </div>
       <div class="top-buttons">
-        <button type="button" id="filter-btn" class="btn" aria-expanded="false" aria-controls="filters">篩選</button>
-        <button type="button" id="settings-btn" class="btn">設定</button>
+        <button type="button" id="filter-btn" class="btn icon-btn" aria-label="篩選" aria-expanded="false" aria-controls="filters">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+          <span id="filter-count" class="badge" hidden></span>
+        </button>
+        <button type="button" id="settings-btn" class="btn icon-btn" aria-label="設定">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+        </button>
       </div>
     </div>
   </header>
+
+  <nav id="top-chips" class="top-chips" aria-label="期刊"></nav>
+  <p id="swipe-hint" class="swipe-hint">左右滑動換文章，存進 Zotero 與已確認請按卡片下方的按鈕</p>
 
   <div id="banner" class="banner" role="alert" hidden>
     <span id="banner-text"></span>
@@ -80,12 +89,12 @@
   </div>
 
   <nav id="pager" class="pager" aria-label="換文章" hidden>
-    <button type="button" id="pager-prev" class="btn pager-btn" aria-label="上一篇">‹</button>
+    <button type="button" id="pager-prev" class="btn pager-btn" aria-label="上一篇"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
     <div class="pager-mid">
       <span id="pager-pos" class="pager-pos" aria-live="polite"></span>
-      <span class="pager-track"><span id="pager-bar" class="pager-bar"></span></span>
+      <span id="pager-dots" class="pager-dots" aria-hidden="true"></span>
     </div>
-    <button type="button" id="pager-next" class="btn pager-btn" aria-label="下一篇">›</button>
+    <button type="button" id="pager-next" class="btn pager-btn" aria-label="下一篇"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
   </nav>
 </body>
 </html>
