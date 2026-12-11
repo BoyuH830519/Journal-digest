@@ -1,7 +1,8 @@
 /* Journal digest page.
  *
  * Reads data.json + heartbeat.json (written by build_page.py) and renders one
- * full-height card per article in a vertical scroll-snap list. "存進Zotero" writes a
+ * full-height card per article in a horizontal scroll-snap list: a swipe left or right
+ * only moves to the next or previous article; 存進Zotero and 已確認 are buttons. "存進Zotero" writes a
  * journalArticle item + child note straight to the Zotero Web API v3 from the browser.
  * "已確認" hides an article for good: the confirmed ids are kept in localStorage and,
  * when a key is set, in one standalone Zotero note (tag jd-state) so every device
@@ -1156,7 +1157,7 @@
     if (!state.cards.length) { render(); return; }
     // Show the card that took the removed one's place (the new last card when the last one
     // was removed). Set explicitly: browsers differ in where they leave the list after a removal.
-    if (i !== -1) $('cards').scrollTop = state.cards[Math.min(i, state.cards.length - 1)].card.offsetTop;
+    if (i !== -1) goTo(Math.min(i, state.cards.length - 1));
     renderChips();
   }
 
@@ -1325,7 +1326,7 @@
     if (!state.showDone) { removeCard(c); return; }
     applyCardState(c);  // 顯示已確認與已存進Zotero is on: the card stays in the list (儲存中…)
     var i = state.cards.indexOf(c);
-    if (i !== -1 && i + 1 < state.cards.length) $('cards').scrollTop = state.cards[i + 1].card.offsetTop;
+    if (i !== -1 && i + 1 < state.cards.length) goTo(i + 1);
   }
 
   /** A queued write has ended, one way or the other. */
@@ -1426,6 +1427,7 @@
     ['settings', 'filters'].forEach(function (p) { $(p).hidden = p !== id; });
     $('filter-btn').setAttribute('aria-expanded', id === 'filters' ? 'true' : 'false');
     if (id) $(id).scrollTop = 0;
+    updatePager();
   }
 
   function openSettings(msg) {
@@ -1733,8 +1735,8 @@
     var anchors = [];
     if (o.focusId) anchors.push(o.focusId);
     // Also when the article to show is not in the new list: stay where the reader is.
-    if ((o.focusId || o.keepPosition) && state.cards.length && box.clientHeight) {
-      var cur = Math.min(state.cards.length - 1, Math.max(0, Math.round(box.scrollTop / box.clientHeight)));
+    if ((o.focusId || o.keepPosition) && state.cards.length && box.clientWidth) {
+      var cur = currentIndex();
       anchors = anchors.concat(state.cards.slice(cur).concat(state.cards.slice(0, cur).reverse())
         .map(function (c) { return c.id; }));
     }
@@ -1757,8 +1759,47 @@
     }
     var target = null;
     for (var k = 0; k < anchors.length && !target; k++) target = state.cardsById[anchors[k]] || null;
-    box.scrollTop = target ? target.card.offsetTop : 0;
+    box.scrollLeft = target ? target.card.offsetLeft : 0;
     renderChips();
+    updatePager();
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* Paging: one card at a time, side by side                             */
+  /* ------------------------------------------------------------------ */
+
+  /** Index of the card now on screen. */
+  function currentIndex() {
+    var box = $('cards');
+    var n = state.cards.length;
+    if (!n || !box.clientWidth) return 0;
+    return Math.min(n - 1, Math.max(0, Math.round(box.scrollLeft / box.clientWidth)));
+  }
+
+  /** Show card i. smooth: slide to it (the 上一篇 / 下一篇 buttons); otherwise jump. */
+  function goTo(i, smooth) {
+    var c = state.cards[i];
+    if (!c) return;
+    var box = $('cards');
+    if (smooth && box.scrollTo) box.scrollTo({ left: c.card.offsetLeft, behavior: 'smooth' });
+    else box.scrollLeft = c.card.offsetLeft;
+    updatePager();
+  }
+
+  /** 第 n / N 篇 and the two buttons; hidden while a panel is open or there is no card. */
+  function updatePager() {
+    var pager = $('pager');
+    if (!pager) return;
+    var n = state.cards.length;
+    var panelOpen = !$('settings').hidden || !$('filters').hidden;
+    pager.hidden = !n || panelOpen;
+    if (!n) return;
+    var i = currentIndex();
+    $('pager-pos').textContent = '第 ' + (i + 1) + ' / ' + n + ' 篇';
+    $('pager-prev').disabled = i <= 0;
+    $('pager-next').disabled = i >= n - 1;
+    var bar = $('pager-bar');
+    if (bar) bar.style.width = (n > 1 ? (i / (n - 1)) * 100 : 100) + '%';
   }
 
   /* ------------------------------------------------------------------ */
@@ -1787,6 +1828,27 @@
     $('show-done').addEventListener('change', function (e) { state.showDone = e.target.checked; render(); });
     $('search').addEventListener('input', function (e) { state.query = e.target.value; render(); });
     $('toast-undo').addEventListener('click', onUndo);
+    $('pager-prev').addEventListener('click', function () { goTo(currentIndex() - 1, true); });
+    $('pager-next').addEventListener('click', function () { goTo(currentIndex() + 1, true); });
+    var pagerFrame = 0;
+    function pagerSoon() {
+      if (pagerFrame) return;
+      pagerFrame = requestAnimationFrame(function () { pagerFrame = 0; updatePager(); });
+    }
+    $('cards').addEventListener('scroll', pagerSoon, { passive: true });
+    // A turn of the phone changes the card width: stay on the same card.
+    var lastIndex = 0;
+    $('cards').addEventListener('scroll', function () { lastIndex = currentIndex(); }, { passive: true });
+    window.addEventListener('resize', function () { goTo(lastIndex); });
+    // Arrow keys move one card, as the buttons do (not inside a text field).
+    document.addEventListener('keydown', function (e) {
+      if (e.altKey || e.ctrlKey || e.metaKey) return;
+      var t = e.target && e.target.tagName;
+      if (t === 'INPUT' || t === 'TEXTAREA' || t === 'SELECT') return;
+      if (!$('settings').hidden || !$('filters').hidden) return;
+      if (e.key === 'ArrowRight') { goTo(currentIndex() + 1, true); e.preventDefault(); }
+      else if (e.key === 'ArrowLeft') { goTo(currentIndex() - 1, true); e.preventDefault(); }
+    });
     // Leaving the page: send any 已確認 change still waiting for the debounce timer.
     document.addEventListener('visibilitychange', function () {
       if (document.visibilityState === 'hidden' && done.timer) {
