@@ -1,0 +1,1674 @@
+{
+  "key": "blood",
+  "journal": "Blood",
+  "issn": "0006-4971",
+  "volume": "148",
+  "issue": "24",
+  "issue_year": "2026",
+  "archived_at": "2026-12-11T20:14:29+08:00",
+  "articles": [
+    {
+      "title": "Pembrolizumab-GVD in relapsed or refractory Hodgkin lymphoma: 5-year update of a multicenter phase 2 trial",
+      "authors": [
+        "Kishan Patel",
+        "Gunjan Shah",
+        "Heiko Schöder",
+        "Nivetha Ganesan",
+        "Esther Drill",
+        "Helen Hancock",
+        "Theresa Davey",
+        "Alayna Santarosa",
+        "Natasha Galasso",
+        "Anita Kumar",
+        "Oscar Lahoud",
+        "Paul Hamlin",
+        "David Straus",
+        "Colette Owens",
+        "Philip Caron",
+        "Andrew Intlekofer",
+        "Steven Horwitz",
+        "Lorenzo Falchi",
+        "Lia Palomba",
+        "Ariela Noy",
+        "Matthew Matasar",
+        "Gilles Salles",
+        "Santosha Vardhana",
+        "Beatriz Wills Sanin",
+        "Joachim Yahalom",
+        "Ahmet Dogan",
+        "Andrew Zelenetz",
+        "Phillip Wong",
+        "Maho Toyomura",
+        "Laure Michaud",
+        "Filiz Sen",
+        "Kimon Argyropoulos",
+        "Craig Moskowitz",
+        "Alison J. Moskowitz"
+      ],
+      "authors_struct": [
+        {
+          "family": "Patel",
+          "given": "Kishan"
+        },
+        {
+          "family": "Shah",
+          "given": "Gunjan"
+        },
+        {
+          "family": "Schöder",
+          "given": "Heiko"
+        },
+        {
+          "family": "Ganesan",
+          "given": "Nivetha"
+        },
+        {
+          "family": "Drill",
+          "given": "Esther"
+        },
+        {
+          "family": "Hancock",
+          "given": "Helen"
+        },
+        {
+          "family": "Davey",
+          "given": "Theresa"
+        },
+        {
+          "family": "Santarosa",
+          "given": "Alayna"
+        },
+        {
+          "family": "Galasso",
+          "given": "Natasha"
+        },
+        {
+          "family": "Kumar",
+          "given": "Anita"
+        },
+        {
+          "family": "Lahoud",
+          "given": "Oscar"
+        },
+        {
+          "family": "Hamlin",
+          "given": "Paul"
+        },
+        {
+          "family": "Straus",
+          "given": "David"
+        },
+        {
+          "family": "Owens",
+          "given": "Colette"
+        },
+        {
+          "family": "Caron",
+          "given": "Philip"
+        },
+        {
+          "family": "Intlekofer",
+          "given": "Andrew"
+        },
+        {
+          "family": "Horwitz",
+          "given": "Steven"
+        },
+        {
+          "family": "Falchi",
+          "given": "Lorenzo"
+        },
+        {
+          "family": "Palomba",
+          "given": "Lia"
+        },
+        {
+          "family": "Noy",
+          "given": "Ariela"
+        },
+        {
+          "family": "Matasar",
+          "given": "Matthew"
+        },
+        {
+          "family": "Salles",
+          "given": "Gilles"
+        },
+        {
+          "family": "Vardhana",
+          "given": "Santosha"
+        },
+        {
+          "family": "Sanin",
+          "given": "Beatriz Wills"
+        },
+        {
+          "family": "Yahalom",
+          "given": "Joachim"
+        },
+        {
+          "family": "Dogan",
+          "given": "Ahmet"
+        },
+        {
+          "family": "Zelenetz",
+          "given": "Andrew"
+        },
+        {
+          "family": "Wong",
+          "given": "Phillip"
+        },
+        {
+          "family": "Toyomura",
+          "given": "Maho"
+        },
+        {
+          "family": "Michaud",
+          "given": "Laure"
+        },
+        {
+          "family": "Sen",
+          "given": "Filiz"
+        },
+        {
+          "family": "Argyropoulos",
+          "given": "Kimon"
+        },
+        {
+          "family": "Moskowitz",
+          "given": "Craig"
+        },
+        {
+          "family": "Moskowitz",
+          "given": "Alison J."
+        }
+      ],
+      "doi": "10.1182/blood.2026035115",
+      "pmid": "42825495",
+      "url": "https://doi.org/10.1182/blood.2026035115",
+      "page": "2944-2949",
+      "published": "2026-12-10",
+      "date": "2026-12-10",
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase II",
+        "Multicenter Study"
+      ],
+      "article_type": "Clinical trial",
+      "tldr": "relapsed or refractory classic Hodgkin lymphoma 的 transplant-eligible 病人接受 pembrolizumab-GVD 後，多中心 phase 2 trial 納入 39 位病人，38 位可評估病人的 CR 為 95%、ORR 為 100%，5-year PFS 為 91%、OS 為 94%（中位追蹤 57 個月）。方案誘導緩解深且快，延長追蹤未見新的 safety signals，並有 95% 病人完成 HDT/ASCR。此結果支持 PD-1 blockade 併用 GVD 作為候選策略，值得進一步於 randomized phase 3 trial 中評估。",
+      "tags": [
+        "Hodgkin lymphoma",
+        "PD-1 inhibitor",
+        "Salvage chemotherapy",
+        "Autologous stem cell transplant",
+        "Phase 2 trial"
+      ],
+      "key_findings": [
+        "38 位可評估病人接受 ≤4 cycles pembrolizumab-GVD 後，CR 為 95%、ORR 為 100%，其中 35 位（92%）僅 2 cycles 即達 CR；誘導速度快且深，提示移植前緩解可在較短療程內取得，未來試驗可評估縮短療程或以早期反應指導後續治療。",
+        "36 位（95%）完成 HDT/ASCR，治療後僅 1 位病人於 per-protocol therapy 後復發，2 位病人死於 nonrelapse- or treatment-related causes；移植銜接可行，對 transplant-eligible 病人而言，此方案是值得考慮的移植前誘導選項。",
+        "延長追蹤後未見新的 safety signals，支持此方案用於 transplant-eligible 病人時的安全性；臨床上仍應持續監測 PD-1 blockade 相關的晚期毒性，尤其是移植後階段。",
+        "5-year PFS 為 91%、OS 為 94%，中位追蹤 57 個月，長期疾病控制與存活結果良好；但樣本數僅 39 位，尚需 randomized phase 3 trial 確認其相對於既有 salvage 方案的優勢。",
+        "41% 為 primary refractory、38% 於一線治療後 1 年內復發，顯示這兩類病人仍可達深度緩解；此方案為這類病人提供可銜接 HDT/ASCR 的路徑，也有助於病人選擇與後續試驗的族群設計。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Epstein-Barr virus–associated chromatin activation and enhancer engagement in T/NK-cell lymphoproliferative diseases",
+      "authors": [
+        "Shuntaro Isogai",
+        "Atsushi Okabe",
+        "Kazusuke Tanaka",
+        "Takuya Nakagawa",
+        "Shintaro Izumi",
+        "Masaki Fukuyo",
+        "Bahityar Rahmutulla",
+        "Natsumi Yoda",
+        "Motoaki Seki",
+        "Takayuki Hoshii",
+        "Hironori Yoshiyama",
+        "Norio Shimizu",
+        "Hiroshi Yasui",
+        "Ayako Arai",
+        "Emiko Sakaida",
+        "Atsushi Kaneda"
+      ],
+      "authors_struct": [
+        {
+          "family": "Isogai",
+          "given": "Shuntaro"
+        },
+        {
+          "family": "Okabe",
+          "given": "Atsushi"
+        },
+        {
+          "family": "Tanaka",
+          "given": "Kazusuke"
+        },
+        {
+          "family": "Nakagawa",
+          "given": "Takuya"
+        },
+        {
+          "family": "Izumi",
+          "given": "Shintaro"
+        },
+        {
+          "family": "Fukuyo",
+          "given": "Masaki"
+        },
+        {
+          "family": "Rahmutulla",
+          "given": "Bahityar"
+        },
+        {
+          "family": "Yoda",
+          "given": "Natsumi"
+        },
+        {
+          "family": "Seki",
+          "given": "Motoaki"
+        },
+        {
+          "family": "Hoshii",
+          "given": "Takayuki"
+        },
+        {
+          "family": "Yoshiyama",
+          "given": "Hironori"
+        },
+        {
+          "family": "Shimizu",
+          "given": "Norio"
+        },
+        {
+          "family": "Yasui",
+          "given": "Hiroshi"
+        },
+        {
+          "family": "Arai",
+          "given": "Ayako"
+        },
+        {
+          "family": "Sakaida",
+          "given": "Emiko"
+        },
+        {
+          "family": "Kaneda",
+          "given": "Atsushi"
+        }
+      ],
+      "doi": "10.1182/blood.2025032640",
+      "pmid": "42685000",
+      "url": "https://doi.org/10.1182/blood.2025032640",
+      "page": "2979-2992",
+      "published": "2026-12-10",
+      "date": "2026-12-10",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Basic / translational",
+      "tldr": "以 EBV+ 細胞株、原代 T/NK 細胞及 chronic active EBV disease 檢體進行 genome-wide 與 single-cell multiome 分析，發現 EBV+ 細胞株的 chromatin compartment 型態不同於原代細胞與病毒陰性癌細胞，且 EBV 交互作用區域富集於 inactive chromatin，並伴隨 enhancer 與 promoter 活化。CACNA2D1 與 RGS1 為具染色質活化的代表性標的，knockdown 可抑制 EBV+ 細胞株生長。結論是 EBV 藉由 3D 染色質重組與宿主基因體的物理交互作用，促成致癌轉錄程式。",
+      "tags": [
+        "EBV",
+        "3D chromatin organization",
+        "enhancer activation",
+        "T/NK-cell lymphoma",
+        "single-cell multiome"
+      ],
+      "key_findings": [
+        "EBV+ 細胞株的 chromatin compartment 型態不同於原代細胞與病毒陰性癌細胞，顯示 EBV 本身即可重塑宿主 3D 染色質架構。由於這些疾病缺乏共同的基因驅動因子，表觀遺傳層級的調控可能是其致病機轉的重要一環，後續研究應納入染色質與表觀基因體的分析。",
+        "從 inactive 轉為 active 的染色質區域，活化型組蛋白標記增加，鄰近基因表現量也較高；EBV 交互作用區域富集於 inactive chromatin 與 inactive-to-active 轉變區域，並含有活化的 promoter 與 enhancer，在 T 細胞與 NK 細胞背景下皆與鄰近基因表現上升相關。這提示 EBV 可能透過與宿主 enhancer 的物理接觸啟動特定轉錄程式，未來可用 enhancer 活性或 EBV 交互作用圖譜來篩選候選標的。",
+        "CACNA2D1 與 RGS1 被鑑定為具染色質活化的代表性標的基因，各自 knockdown 後皆可抑制 EBV+ 細胞株生長，顯示這些基因對病毒陽性細胞的增生具功能性依賴。兩者可作為機轉驗證與標靶治療探索的候選，但仍需在病人檢體與動物模式中確認其臨床意義。",
+        "Single-cell multiome 分析臨床 chronic active EBV disease 檢體，可辨識出帶有 EBV reads 的 T/NK 細胞族群，且與獨立定義的受感染譜系一致，並驗證 EBV 交互作用區域的表觀基因與轉錄重塑。此方法未來有機會用於病人檢體中追蹤病毒感染的 T/NK 細胞，作為疾病監測或分層的探索工具。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Nipocalimab for warm autoimmune hemolytic anemia: results from the phase 2/3 randomized, double-blind ENERGY study",
+      "authors": [
+        "Bruno Fattizzo",
+        "Irina Murakhovskaya",
+        "Yasutaka Ueda",
+        "Doug Schlichting",
+        "Kristen Sweet",
+        "Michael Zelasky",
+        "Jagriti Craig",
+        "Sophia G. Liva",
+        "Jocelyn H. Leu",
+        "Leona E. Ling",
+        "Sheryl Pease",
+        "Amuche Anakor",
+        "Cathye Shu",
+        "Jacques Kaufman",
+        "Andressa Lima Melo",
+        "Marcos Laercio Pontes Reis",
+        "Renato Tavares",
+        "Rong Fu",
+        "Guangsheng He",
+        "Pengcheng He",
+        "Mei Hong",
+        "Zenghua Lin",
+        "Miao Miao",
+        "Hongyan Tong",
+        "Shunqing Wang",
+        "Xiaoqin Wang",
+        "Chenlu Yang",
+        "Jiri Mayer",
+        "Raafat Abdel Fattah",
+        "Ashraf El Ghandour",
+        "Mervat Mattar",
+        "Mohamed Moussa",
+        "Mohamed Samra",
+        "Bernard Bonnotte",
+        "Clément Gourguechon",
+        "Alexander Roth",
+        "Ingo Schwaner",
+        "Argiris Symeonidis",
+        "Arpad Illes",
+        "Zsolt Lázár",
+        "Gabor Mikala",
+        "Zsolt Nagy",
+        "Yariv Carasso",
+        "Chezi Ganzel",
+        "Ilya Kirgner",
+        "Itai Levi",
+        "Galia Spectre",
+        "Inna Tsoran-Rosenthal",
+        "Bruno Fattizzo",
+        "Luana Fianchi",
+        "Andrea Patriarca",
+        "Shunsuke Hatta",
+        "Masaki Iino",
+        "Koji Kawamura",
+        "Yoshitaka Miyakawa",
+        "Takashi Sonoki",
+        "Yasutaka Ueda",
+        "Cheng Lay Teh",
+        "Sen Mui Tan",
+        "Josephine Vos",
+        "Jadwiga Dwilewicz-Trojaczek",
+        "Sebastian Grosicki",
+        "Tadeusz Robak",
+        "Jun Ho Jang",
+        "Maria Aranzazu Alonso",
+        "Maria del Mar Urbano Ramos",
+        "Jose Angel Hernandez Rivas",
+        "Maria Eva Mingot Castellano",
+        "Gemma Moreno Jimenez",
+        "Irene Zamanillo",
+        "Quentin Hill",
+        "Sue Pavord",
+        "Syed Rashid Saeed Kazmi",
+        "David Simcox",
+        "Thomas Derrick Wayne",
+        "Gowthami Arepally",
+        "Troy Guthrie",
+        "Sung Ho Brian Lee",
+        "Darla Liles",
+        "Allyson Pishko"
+      ],
+      "authors_struct": [
+        {
+          "family": "Fattizzo",
+          "given": "Bruno"
+        },
+        {
+          "family": "Murakhovskaya",
+          "given": "Irina"
+        },
+        {
+          "family": "Ueda",
+          "given": "Yasutaka"
+        },
+        {
+          "family": "Schlichting",
+          "given": "Doug"
+        },
+        {
+          "family": "Sweet",
+          "given": "Kristen"
+        },
+        {
+          "family": "Zelasky",
+          "given": "Michael"
+        },
+        {
+          "family": "Craig",
+          "given": "Jagriti"
+        },
+        {
+          "family": "Liva",
+          "given": "Sophia G."
+        },
+        {
+          "family": "Leu",
+          "given": "Jocelyn H."
+        },
+        {
+          "family": "Ling",
+          "given": "Leona E."
+        },
+        {
+          "family": "Pease",
+          "given": "Sheryl"
+        },
+        {
+          "family": "Anakor",
+          "given": "Amuche"
+        },
+        {
+          "family": "Shu",
+          "given": "Cathye"
+        },
+        {
+          "family": "Kaufman",
+          "given": "Jacques"
+        },
+        {
+          "family": "Melo",
+          "given": "Andressa Lima"
+        },
+        {
+          "family": "Pontes Reis",
+          "given": "Marcos Laercio"
+        },
+        {
+          "family": "Tavares",
+          "given": "Renato"
+        },
+        {
+          "family": "Fu",
+          "given": "Rong"
+        },
+        {
+          "family": "He",
+          "given": "Guangsheng"
+        },
+        {
+          "family": "He",
+          "given": "Pengcheng"
+        },
+        {
+          "family": "Hong",
+          "given": "Mei"
+        },
+        {
+          "family": "Lin",
+          "given": "Zenghua"
+        },
+        {
+          "family": "Miao",
+          "given": "Miao"
+        },
+        {
+          "family": "Tong",
+          "given": "Hongyan"
+        },
+        {
+          "family": "Wang",
+          "given": "Shunqing"
+        },
+        {
+          "family": "Wang",
+          "given": "Xiaoqin"
+        },
+        {
+          "family": "Yang",
+          "given": "Chenlu"
+        },
+        {
+          "family": "Mayer",
+          "given": "Jiri"
+        },
+        {
+          "family": "Fattah",
+          "given": "Raafat Abdel"
+        },
+        {
+          "family": "El Ghandour",
+          "given": "Ashraf"
+        },
+        {
+          "family": "Mattar",
+          "given": "Mervat"
+        },
+        {
+          "family": "Moussa",
+          "given": "Mohamed"
+        },
+        {
+          "family": "Samra",
+          "given": "Mohamed"
+        },
+        {
+          "family": "Bonnotte",
+          "given": "Bernard"
+        },
+        {
+          "family": "Gourguechon",
+          "given": "Clément"
+        },
+        {
+          "family": "Roth",
+          "given": "Alexander"
+        },
+        {
+          "family": "Schwaner",
+          "given": "Ingo"
+        },
+        {
+          "family": "Symeonidis",
+          "given": "Argiris"
+        },
+        {
+          "family": "Illes",
+          "given": "Arpad"
+        },
+        {
+          "family": "Lázár",
+          "given": "Zsolt"
+        },
+        {
+          "family": "Mikala",
+          "given": "Gabor"
+        },
+        {
+          "family": "Nagy",
+          "given": "Zsolt"
+        },
+        {
+          "family": "Carasso",
+          "given": "Yariv"
+        },
+        {
+          "family": "Ganzel",
+          "given": "Chezi"
+        },
+        {
+          "family": "Kirgner",
+          "given": "Ilya"
+        },
+        {
+          "family": "Levi",
+          "given": "Itai"
+        },
+        {
+          "family": "Spectre",
+          "given": "Galia"
+        },
+        {
+          "family": "Tsoran-Rosenthal",
+          "given": "Inna"
+        },
+        {
+          "family": "Fattizzo",
+          "given": "Bruno"
+        },
+        {
+          "family": "Fianchi",
+          "given": "Luana"
+        },
+        {
+          "family": "Patriarca",
+          "given": "Andrea"
+        },
+        {
+          "family": "Hatta",
+          "given": "Shunsuke"
+        },
+        {
+          "family": "Iino",
+          "given": "Masaki"
+        },
+        {
+          "family": "Kawamura",
+          "given": "Koji"
+        },
+        {
+          "family": "Miyakawa",
+          "given": "Yoshitaka"
+        },
+        {
+          "family": "Sonoki",
+          "given": "Takashi"
+        },
+        {
+          "family": "Ueda",
+          "given": "Yasutaka"
+        },
+        {
+          "family": "Teh",
+          "given": "Cheng Lay"
+        },
+        {
+          "family": "Tan",
+          "given": "Sen Mui"
+        },
+        {
+          "family": "Vos",
+          "given": "Josephine"
+        },
+        {
+          "family": "Dwilewicz-Trojaczek",
+          "given": "Jadwiga"
+        },
+        {
+          "family": "Grosicki",
+          "given": "Sebastian"
+        },
+        {
+          "family": "Robak",
+          "given": "Tadeusz"
+        },
+        {
+          "family": "Jang",
+          "given": "Jun Ho"
+        },
+        {
+          "family": "Alonso",
+          "given": "Maria Aranzazu"
+        },
+        {
+          "family": "Ramos",
+          "given": "Maria del Mar Urbano"
+        },
+        {
+          "family": "Hernandez Rivas",
+          "given": "Jose Angel"
+        },
+        {
+          "family": "Mingot Castellano",
+          "given": "Maria Eva"
+        },
+        {
+          "family": "Jimenez",
+          "given": "Gemma Moreno"
+        },
+        {
+          "family": "Zamanillo",
+          "given": "Irene"
+        },
+        {
+          "family": "Hill",
+          "given": "Quentin"
+        },
+        {
+          "family": "Pavord",
+          "given": "Sue"
+        },
+        {
+          "family": "Saeed Kazmi",
+          "given": "Syed Rashid"
+        },
+        {
+          "family": "Simcox",
+          "given": "David"
+        },
+        {
+          "family": "Wayne",
+          "given": "Thomas Derrick"
+        },
+        {
+          "family": "Arepally",
+          "given": "Gowthami"
+        },
+        {
+          "family": "Guthrie",
+          "given": "Troy"
+        },
+        {
+          "family": "Brian Lee",
+          "given": "Sung Ho"
+        },
+        {
+          "family": "Liles",
+          "given": "Darla"
+        },
+        {
+          "family": "Pishko",
+          "given": "Allyson"
+        }
+      ],
+      "doi": "10.1182/blood.2026034036",
+      "pmid": "42664110",
+      "url": "https://doi.org/10.1182/blood.2026034036",
+      "page": "2932-2943",
+      "published": "2026-12-10",
+      "date": "2026-12-10",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase II",
+        "Clinical Trial, Phase III",
+        "Multicenter Study"
+      ],
+      "article_type": "Clinical trial",
+      "tldr": "本 phase 2/3 randomized, double-blind ENERGY study 納入 wAIHA 病人，隨機分派至 nipocalimab 30 mg/kg IV every 4 weeks 組、15 mg/kg IV every 2 weeks 組與 placebo 組，治療 24 週。Primary endpoint durable hemoglobin response 在 30 mg/kg 組為 9/38 [23.7%]，placebo 組為 3/39 [7.7%]（1-sided P = .015），達統計顯著；15 mg/kg 組為 8/38 [21.1%]（P = .044），未達顯著。整體結論是 FcRn blocker 為 wAIHA 的潛在治療選項，但僅 30 mg/kg 組達成主要終點。",
+      "tags": [
+        "warm autoimmune hemolytic anemia",
+        "FcRn blocker",
+        "nipocalimab",
+        "randomized phase 2/3 trial",
+        "hemoglobin response"
+      ],
+      "key_findings": [
+        "主要終點僅 30 mg/kg every 4 weeks 組達統計顯著：durable hemoglobin response 為 9/38 [23.7%]，placebo 組為 3/39 [7.7%]（1-sided P = .015）；15 mg/kg every 2 weeks 組為 8/38 [21.1%]（P = .044，未達統計顯著）。臨床意義在於提供 nipocalimab 治療 wAIHA 的隨機對照證據，後續試驗的劑量設計宜以 30 mg/kg every 4 weeks 為主要參考。",
+        "FACIT-Fatigue 於 week 24 的平均改善分別為 30 mg/kg every 4 weeks 組 3.4 分（SD 7.29）、15 mg/kg every 2 weeks 組 1.2 分（SD 6.07），placebo 組為 0.6 分（SD 3.42），僅屬名目上的改善。臨床上疲勞改善目前只能視為探索性訊號，未來試驗需以預先設定的疲勞終點驗證其對病人生活品質的實際效益。",
+        "平均每日 prednisone 劑量減少比例分別為 30 mg/kg every 4 weeks 組 15.1%（SD 28.2）、15 mg/kg every 2 weeks 組 14.0%（SD 30.4），placebo 組為 3.9%（SD 16.33）。Glucocorticoid-sparing 效果是 wAIHA 治療的重要臨床目標，此結果提示 nipocalimab 可能協助減少 glucocorticoid 用量，但組內變異大，個別病人的獲益需以相同終點於後續試驗中界定。",
+        "安全性與 nipocalimab 既知安全性特性及 wAIHA 相關風險一致，未見新的安全性訊號。臨床上這支持在 wAIHA 病人中沿用既有的 FcRn blocker 監測策略，並為長期給藥的可行性提供初步依據。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "You are already trained for this: the hematologist/oncologist’s role in radiation mass casualty response",
+      "authors": [
+        "Nelson Chao",
+        "Leif Stenke",
+        "Ann Jakubowski"
+      ],
+      "authors_struct": [
+        {
+          "family": "Chao",
+          "given": "Nelson"
+        },
+        {
+          "family": "Stenke",
+          "given": "Leif"
+        },
+        {
+          "family": "Jakubowski",
+          "given": "Ann"
+        }
+      ],
+      "doi": "10.1182/blood.2026035692",
+      "pmid": "42789495",
+      "url": "https://doi.org/10.1182/blood.2026035692",
+      "page": "2901-2907",
+      "published": "2026-12-10",
+      "date": "2026-12-10",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "article_type": "Review / Guideline",
+      "tldr": "本篇為 review，主張血液科與腫瘤科醫師在輻射事故中無須大規模再訓練，只需啟動既有專業。作者以 RITN、EBMT 與 Radiation Emergency Medical Management 網站的更新資源為核心，並強調 treatment-related cytopenias、bone marrow failure 與 opportunistic infections 的處置經驗可轉用於 radiation-induced marrow suppression。重點在於將照護延伸至 outpatient 網路。",
+      "tags": [
+        "radiation mass casualty",
+        "acute radiation syndrome",
+        "hematologic complications",
+        "outpatient management",
+        "disaster preparedness"
+      ],
+      "key_findings": [
+        "RITN、EBMT 與 Radiation Emergency Medical Management 網站已提供可立即使用的 point-of-care 資源，包括新更新的 order sets 與 just-in-time training modules，可供臨床支援團隊即時調用。實務上醫院應預先將這些資源納入災難備援流程並定期演練，而非另建獨立體系。",
+        "作者指出，大量暴露但病況穩定的個案可轉入 outpatient 照護，文中討論其後勤與管理問題。未來醫院需事先規劃門診容量、追蹤機制與分流標準，讓 inpatient 與 outpatient 網路能共同運作。",
+        "血液科與腫瘤科醫師日常處理 treatment-related cytopenias、bone marrow failure 與 opportunistic infections 的經驗，可直接套用於 radiation-induced marrow suppression。這表示專科人力不需大規模再訓練，應熟悉如何啟動與應用既有能力，在應變中扮演關鍵角色。",
+        "作者認為血液科與腫瘤科醫師的積極參與仍受到障礙影響，並主張應善用既有架構降低這些門檻，使專科醫師在國家層級的輻射應變中被納入。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Human precursor labeling in situ reveals a conveyor belt differentiation trajectory and a 6-day neutrophil life span",
+      "authors": [
+        "Erinke van Grinsven",
+        "Tamar Tak",
+        "Marwan Hassani",
+        "Selma van Staveren",
+        "Suzanne Bongers",
+        "Joris E. J. Bekkers",
+        "Guus P. Leijte",
+        "Niklas Bruse",
+        "Matthijs Kox",
+        "Lucie S. P. Hustin",
+        "Corneli W. van Aalst",
+        "Peter Pickkers",
+        "Kiki Tesselaar",
+        "Nienke Vrisekoop",
+        "Leo Koenderman"
+      ],
+      "authors_struct": [
+        {
+          "family": "van Grinsven",
+          "given": "Erinke"
+        },
+        {
+          "family": "Tak",
+          "given": "Tamar"
+        },
+        {
+          "family": "Hassani",
+          "given": "Marwan"
+        },
+        {
+          "family": "van Staveren",
+          "given": "Selma"
+        },
+        {
+          "family": "Bongers",
+          "given": "Suzanne"
+        },
+        {
+          "family": "Bekkers",
+          "given": "Joris E. J."
+        },
+        {
+          "family": "Leijte",
+          "given": "Guus P."
+        },
+        {
+          "family": "Bruse",
+          "given": "Niklas"
+        },
+        {
+          "family": "Kox",
+          "given": "Matthijs"
+        },
+        {
+          "family": "Hustin",
+          "given": "Lucie S. P."
+        },
+        {
+          "family": "van Aalst",
+          "given": "Corneli W."
+        },
+        {
+          "family": "Pickkers",
+          "given": "Peter"
+        },
+        {
+          "family": "Tesselaar",
+          "given": "Kiki"
+        },
+        {
+          "family": "Vrisekoop",
+          "given": "Nienke"
+        },
+        {
+          "family": "Koenderman",
+          "given": "Leo"
+        }
+      ],
+      "doi": "10.1182/blood.2026033801",
+      "pmid": "42485667",
+      "url": "https://doi.org/10.1182/blood.2026033801",
+      "page": "3005-3012",
+      "published": "2026-12-10",
+      "date": "2026-12-10",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Basic / translational",
+      "tldr": "以 6 hours 口服含 deuterium 的 glucose 進行短期 in situ DNA 標記，追蹤健康志願者 bone marrow 中 neutrophil 前驅細胞的成熟動力學。Promyelocytes 很快出現 deuterium 併入 DNA，成熟 neutrophils 則要到 6 days 後才出現標記，各階段曲線整體符合 linear conveyor belt model（first-in/first-out）。推估成熟 neutrophil 的 life span 至少 6 days。",
+      "tags": [
+        "Neutrophil granulopoiesis",
+        "In situ deuterium labeling",
+        "Neutrophil life span",
+        "Myelocyte postmitotic pool",
+        "Bone marrow kinetics"
+      ],
+      "key_findings": [
+        "Promyelocytes 在標記後很快出現 deuterium 併入 DNA，成熟 neutrophils 則要到 6 days 後才出現標記，前驅細胞與成熟細胞之間存在明確的時間差。此結果可作為評估 granulopoiesis 相關療法時程的動力學基準，設計 targeting granulopoiesis 的治療策略時，應以各分化階段的時間點判讀療效，而非只看單一時間點的 CBC。",
+        "Myelocytes、metamyelocytes、banded neutrophils 與成熟 neutrophils 的 enrichment curves 形狀與 promyelocytes 相似、僅在時間上平移，支持 linear conveyor belt model（first-in/first-out）。這代表骨髓內 neutrophil 是單向、依序推進的流程，解讀骨髓 kinetic 數據或建立 neutrophil 生成模型時，應採用線性推進的假設，而非多次分裂擴增的假設。",
+        "Myelocytes 未見分裂，被歸入 postmitotic pool，與既有 dogma 相反。未來評估 cell cycle 相關藥物對 neutrophil 生成的影響時，應把增殖作用主要置於 promyelocyte 等前期階段來思考，不宜再假設 myelocyte 仍會增殖。",
+        "成熟 neutrophils 的 deuterium 曲線顯示其在 bone marrow、blood 與 tissue 之間持續交換，life span 估計至少 6 days。臨床上，循環血液中的 neutrophil 數量無法完整代表全身的 neutrophil 池，設計與 recruitment of mature neutrophils 相關的治療時，應同時考量骨髓與組織中的池子。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "1F10, a λ light chain amyloid−specific monoclonal antibody for targeted therapy for AL amyloidosis",
+      "authors": [
+        "Jing Fu",
+        "Michael S. Hughes",
+        "Gavreel F. Kalantarov",
+        "Huihui Ma",
+        "Shirong Li",
+        "Guifen Liu",
+        "Miroslav Sekulic",
+        "Glen S. Markowitz",
+        "Tatiana Prokaeva",
+        "Vaishali Sanchorawala",
+        "Sorina Badelita",
+        "Daniel Coriu",
+        "Markus Y. Mapara",
+        "Suzanne Lentzsch"
+      ],
+      "authors_struct": [
+        {
+          "family": "Fu",
+          "given": "Jing"
+        },
+        {
+          "family": "Hughes",
+          "given": "Michael S."
+        },
+        {
+          "family": "Kalantarov",
+          "given": "Gavreel F."
+        },
+        {
+          "family": "Ma",
+          "given": "Huihui"
+        },
+        {
+          "family": "Li",
+          "given": "Shirong"
+        },
+        {
+          "family": "Liu",
+          "given": "Guifen"
+        },
+        {
+          "family": "Sekulic",
+          "given": "Miroslav"
+        },
+        {
+          "family": "Markowitz",
+          "given": "Glen S."
+        },
+        {
+          "family": "Prokaeva",
+          "given": "Tatiana"
+        },
+        {
+          "family": "Sanchorawala",
+          "given": "Vaishali"
+        },
+        {
+          "family": "Badelita",
+          "given": "Sorina"
+        },
+        {
+          "family": "Coriu",
+          "given": "Daniel"
+        },
+        {
+          "family": "Mapara",
+          "given": "Markus Y."
+        },
+        {
+          "family": "Lentzsch",
+          "given": "Suzanne"
+        }
+      ],
+      "doi": "10.1182/blood.2026033437",
+      "pmid": "42526048",
+      "url": "https://doi.org/10.1182/blood.2026033437",
+      "page": "2967-2978",
+      "published": "2026-12-10",
+      "date": "2026-12-10",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Basic / translational",
+      "tldr": "研究團隊開發出 1F10 這款 λ subtype-specific 高親和力單株抗體，不與 soluble native λ 或 κ LCs 交叉反應。相較於 birtamimab 與 anselamimab，1F10 對 λ AL amyloid fibrils 具有較高的 binding affinity，並顯著增強 antibody-dependent phagocytosis。在 AL amyloidoma 小鼠模型中，1F10 可加速 λ amyloid fibrils 清除，支持其作為 λ 型 AL amyloidosis 標靶免疫治療的候選藥物。",
+      "tags": [
+        "AL amyloidosis",
+        "λ light chain",
+        "monoclonal antibody",
+        "antibody-dependent phagocytosis",
+        "amyloid immunotherapy"
+      ],
+      "key_findings": [
+        "1F10 對 λ AL amyloid fibrils 的 binding affinity 優於 birtamimab 與 anselamimab，且不與 soluble native λ 或 κ LCs 交叉反應。birtamimab 與 anselamimab 在 phase 3 試驗未達主要終點，推測與對 λ amyloid 結合親和力不足有關，而 λ 型發生於 ∼80% 病人，因此 1F10 的 subtype-specific 設計有望補足多數病人的標靶治療缺口。",
+        "經由 antibody-dependent phagocytosis，1F10 對 λ AL amyloid 的促進效果顯著優於 birtamimab 與 anselamimab。此結果提示 ADCP 是 1F10 發揮清除作用的重要機制，未來可將 ADCP 活性納入抗體最佳化與候選藥物篩選的評估指標。",
+        "1F10 經 patient-derived tissue biopsies 的 IHC 染色證實可特異結合病人的 λ amyloid 沉積。此結果支持 1F10 在人體組織層面具標靶性，未來可探討以組織檢驗評估 λ 型沉積，作為 patient selection 的參考。",
+        "在 AL amyloidoma 小鼠模型中，1F10 可加速 λ amyloid fibrils 的清除，顯示 in vivo 活性。此結果支持 1F10 推進至 IND-enabling 研究與後續人體試驗，是其由臨床前走向 first-in-human 評估的重要依據。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Neutrophil-dependent interferonopathy contributes to joint damage in hemophilia",
+      "authors": [
+        "Tomasz W. Kaminski",
+        "Nicholas Swendrowski",
+        "Omika Katoch",
+        "Samuel Triulzi",
+        "Ravi Vats",
+        "Tomasz Brzoska",
+        "Megan Lemanczyk",
+        "Karen Stephany",
+        "Brian Branchford",
+        "Alan E. Mast",
+        "Qizhen Shi",
+        "Tirthadipa Pradhan-Sundd",
+        "Lynn Malec",
+        "Margaret V. Ragni",
+        "Prithu Sundd"
+      ],
+      "authors_struct": [
+        {
+          "family": "Kaminski",
+          "given": "Tomasz W."
+        },
+        {
+          "family": "Swendrowski",
+          "given": "Nicholas"
+        },
+        {
+          "family": "Katoch",
+          "given": "Omika"
+        },
+        {
+          "family": "Triulzi",
+          "given": "Samuel"
+        },
+        {
+          "family": "Vats",
+          "given": "Ravi"
+        },
+        {
+          "family": "Brzoska",
+          "given": "Tomasz"
+        },
+        {
+          "family": "Lemanczyk",
+          "given": "Megan"
+        },
+        {
+          "family": "Stephany",
+          "given": "Karen"
+        },
+        {
+          "family": "Branchford",
+          "given": "Brian"
+        },
+        {
+          "family": "Mast",
+          "given": "Alan E."
+        },
+        {
+          "family": "Shi",
+          "given": "Qizhen"
+        },
+        {
+          "family": "Pradhan-Sundd",
+          "given": "Tirthadipa"
+        },
+        {
+          "family": "Malec",
+          "given": "Lynn"
+        },
+        {
+          "family": "Ragni",
+          "given": "Margaret V."
+        },
+        {
+          "family": "Sundd",
+          "given": "Prithu"
+        }
+      ],
+      "doi": "10.1182/blood.2026034670",
+      "pmid": "42728031",
+      "url": "https://doi.org/10.1182/blood.2026034670",
+      "page": "3013-3020",
+      "published": "2026-12-10",
+      "date": "2026-12-10",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Basic / translational",
+      "tldr": "以 F8TKO 小鼠模型及 hemophilia A 病人血液檢體，探討關節出血如何促成 hemophilic arthropathy。急性關節出血會形成發炎環境，使 neutrophil 啟動 type I interferon 訊號並促使 NETs 全身性釋出。以標靶阻斷 type I interferon receptor 可減少 NETs 釋出，並減輕 F8TKO 小鼠的關節損傷。此結果提示 neutrophil 相關的 type I interferon 訊號可能是 hemophilic arthropathy 的治療標靶。",
+      "tags": [
+        "hemophilic arthropathy",
+        "neutrophil extracellular traps",
+        "type I interferon signaling",
+        "hemophilia A",
+        "joint bleeding"
+      ],
+      "key_findings": [
+        "急性關節出血會形成發炎環境，觸發 type I interferon 反應並活化 neutrophil 的下游訊號，研究以 F8TKO 小鼠及 hemophilia A 病人血液檢體佐證此現象。意涵：關節出血本身可能就是 hemophilic arthropathy 的驅動因子，而非單純的結果，未來應把出血後的發炎反應列為介入重點。",
+        "出血後 NETs 會全身性釋出，是本研究的關鍵下游現象，且為首次將 NETs 與 hemophilic arthropathy 的致病機轉連結。意涵：NETs 可能成為評估關節損傷的新指標，值得在後續 hemophilia A 研究中探討其臨床價值。",
+        "以 type I interferon receptor 標靶阻斷後，NETs 釋出減少且 F8TKO 小鼠的關節損傷減輕，顯示 neutrophil-dependent type I interferon 訊號具有治療潛力。意涵：此路徑可能是現行 factor VIII 替代及 factor VIII-mimetic 治療之外的輔助策略，用來延緩 hemophilic arthropathy 進展，但仍需臨床試驗驗證。",
+        "現行 factor VIII 替代及 factor VIII-mimetic 治療只能部分防止關節出血，hemophilic arthropathy 仍是臨床未滿足需求。意涵：未來 hemophilia A 的關節保護策略，可能需要同時針對出血及出血後的 neutrophil 發炎反應。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "How I use MRD testing to personalize allogeneic HCT for adults with AML",
+      "authors": [
+        "Hatem A. Ellaithy",
+        "Yi-Bin Chen",
+        "Christopher S. Hourigan"
+      ],
+      "authors_struct": [
+        {
+          "family": "Ellaithy",
+          "given": "Hatem A."
+        },
+        {
+          "family": "Chen",
+          "given": "Yi-Bin"
+        },
+        {
+          "family": "Hourigan",
+          "given": "Christopher S."
+        }
+      ],
+      "doi": "10.1182/blood.2025032501",
+      "pmid": "42771584",
+      "url": "https://doi.org/10.1182/blood.2025032501",
+      "page": "2922-2931",
+      "published": "2026-12-10",
+      "date": "2026-12-10",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "article_type": "Review / Guideline",
+      "tldr": "本文為臨床 review，以 4 個代表性病例說明成人 AML 病人在 allo-HCT 前後如何運用 MRD 檢測進行個人化決策。MRD 可協助判斷是否適合移植、調整 conditioning 強度、早期監測移植後復發，並在部分病人中辨識可能受惠於 maintenance 或 preemptive therapy 者。作者提醒 MRD 檢測仍有許多限制，臨床解讀需謹慎，並應以穩健且可重現的結果指導治療決策。",
+      "tags": [
+        "MRD testing",
+        "allogeneic HCT",
+        "acute myeloid leukemia",
+        "posttransplant relapse surveillance",
+        "personalized transplant strategy"
+      ],
+      "key_findings": [
+        "移植前 MRD 狀態可用於篩選 AML 緩解期病人是否適合接受 allo-HCT，並與移植後復發及死亡風險分層相關。實務上可將 MRD 作為移植決策的參考依據之一，對高風險病人的移植適應症做更細緻的評估。",
+        "MRD 結果可用於決定 conditioning regimen 的強度，使前處理強度依個別病人的殘餘白血病負荷調整。臨床意義在於避免一刀切的前處理策略，讓強度選擇更有依據。",
+        "移植後以 MRD 進行定期監測，可在血液學復發出現前及早辨識復發跡象，為早期介入保留時間窗。實務上需建立標準化的追蹤時程與檢測流程，才能讓監測結果真正轉化為治療行動。",
+        "部分病人可經由 MRD 辨識可能受惠於 posttransplant maintenance 或 preemptive therapy 的對象，以利決定介入的時機與人選。此方向仍需前瞻性 trial 驗證，未來試驗設計應納入 MRD 導向的治療策略比較。",
+        "作者強調 MRD 檢測的方法學限制、結果可重現性及解讀不確定性仍是挑戰，應區分轉譯研究的主張與實際可執行的檢測條件。目前 MRD 較適合在特定臨床情境下使用，而非一律套用於所有 allo-HCT 病人。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "The origins of rare glycosylphosphatidylinositol-deficient cells in normal and immune-mediated hematopoiesis",
+      "authors": [
+        "Yoshitaka Zaimoku",
+        "Dung Cao Tran",
+        "Kazuyoshi Hosomichi",
+        "Hiroki Mizumaki",
+        "Yui Kano",
+        "Miku Kobayashi",
+        "Eriko Morishita",
+        "Tatsuya Imi",
+        "Kohei Hosokawa",
+        "Yasuhito Nannya",
+        "Seishi Ogawa",
+        "Hirohito Yamazaki",
+        "Toshihiro Miyamoto",
+        "Shinji Nakao"
+      ],
+      "authors_struct": [
+        {
+          "family": "Zaimoku",
+          "given": "Yoshitaka"
+        },
+        {
+          "family": "Tran",
+          "given": "Dung Cao"
+        },
+        {
+          "family": "Hosomichi",
+          "given": "Kazuyoshi"
+        },
+        {
+          "family": "Mizumaki",
+          "given": "Hiroki"
+        },
+        {
+          "family": "Kano",
+          "given": "Yui"
+        },
+        {
+          "family": "Kobayashi",
+          "given": "Miku"
+        },
+        {
+          "family": "Morishita",
+          "given": "Eriko"
+        },
+        {
+          "family": "Imi",
+          "given": "Tatsuya"
+        },
+        {
+          "family": "Hosokawa",
+          "given": "Kohei"
+        },
+        {
+          "family": "Nannya",
+          "given": "Yasuhito"
+        },
+        {
+          "family": "Ogawa",
+          "given": "Seishi"
+        },
+        {
+          "family": "Yamazaki",
+          "given": "Hirohito"
+        },
+        {
+          "family": "Miyamoto",
+          "given": "Toshihiro"
+        },
+        {
+          "family": "Nakao",
+          "given": "Shinji"
+        }
+      ],
+      "doi": "10.1182/blood.2026033685",
+      "pmid": "42842329",
+      "url": "https://doi.org/10.1182/blood.2026033685",
+      "page": "3021-3025",
+      "published": "2026-12-10",
+      "date": "2026-12-10",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Basic / translational",
+      "tldr": "以單細胞解析度的 PIGA sequencing 分析健康人與 acquired aplastic anemia 病人的 GPI-deficient 細胞。健康人的 GPI-deficient 細胞為 polyclonal，含長期存活的 HSPC 衍生 clone 與非持續性族群。AA 病人的 GPI-deficient 細胞則反映 multipotent PIGA-mutant stem/progenitor cells 在 myeloid 與 lymphoid 譜系中的選擇性擴增。重點是 AA 中的 PIGA 突變 clone 源自多能幹細胞層級的擴增，與健康人的多株分布不同。",
+      "tags": [
+        "PIGA mutation",
+        "GPI-deficient cells",
+        "clonal hematopoiesis",
+        "aplastic anemia",
+        "single-cell sequencing"
+      ],
+      "key_findings": [
+        "健康人的 GPI-deficient 細胞呈 polyclonal 分布，同時包含長期存活的 HSPC 衍生 clone 與非持續性族群。臨床解讀上，不宜將健康人檢出的 PIGA 突變細胞一律視為異常擴增，需區分持久性 clone 與短暫性族群。",
+        "AA 病人的 GPI-deficient 細胞反映 multipotent PIGA-mutant stem/progenitor cells 在 myeloid 與 lymphoid 譜系中的選擇性擴增，代表 PIGA 突變的影響已達多能幹細胞層級。因此，解讀 AA 病人的 PIGA 突變時，應考慮其跨譜系意義，而非僅視為單一譜系的表現。",
+        "此研究以單細胞解析度的 PIGA sequencing 區分 clone 結構與譜系分布，未來 AA 的追蹤與分層研究可採用此方法作為基礎。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Ferroptotic stress promotes hematopoietic stem cell aging through S1P-dependent epigenetic and lipid remodeling",
+      "authors": [
+        "Yijun Zhao",
+        "Yishan Li",
+        "Xiaobin Tian",
+        "Jingjing Guan",
+        "Yixin Ma",
+        "Xiaoqi Wang",
+        "Hongjian Zhang",
+        "Kaitao Wang",
+        "Kaizheng Jiang",
+        "Yalan Yang",
+        "Yuan Pan",
+        "Weiwei Liu",
+        "Xianzhe Hu",
+        "Jiafan Cao",
+        "Weiming Liu",
+        "Mengyun Xie",
+        "Kexin Sun",
+        "Jiayin Zheng",
+        "Ying Wang",
+        "Yucan Zheng",
+        "Yanjun Ling",
+        "Keyue Yang",
+        "Xuying Pei",
+        "Xiangyu Zhao",
+        "Xi Zhang",
+        "Pengxu Qian",
+        "Changzheng Li",
+        "Tian Lan",
+        "Linjia Jiang",
+        "Meng Zhao"
+      ],
+      "authors_struct": [
+        {
+          "family": "Zhao",
+          "given": "Yijun"
+        },
+        {
+          "family": "Li",
+          "given": "Yishan"
+        },
+        {
+          "family": "Tian",
+          "given": "Xiaobin"
+        },
+        {
+          "family": "Guan",
+          "given": "Jingjing"
+        },
+        {
+          "family": "Ma",
+          "given": "Yixin"
+        },
+        {
+          "family": "Wang",
+          "given": "Xiaoqi"
+        },
+        {
+          "family": "Zhang",
+          "given": "Hongjian"
+        },
+        {
+          "family": "Wang",
+          "given": "Kaitao"
+        },
+        {
+          "family": "Jiang",
+          "given": "Kaizheng"
+        },
+        {
+          "family": "Yang",
+          "given": "Yalan"
+        },
+        {
+          "family": "Pan",
+          "given": "Yuan"
+        },
+        {
+          "family": "Liu",
+          "given": "Weiwei"
+        },
+        {
+          "family": "Hu",
+          "given": "Xianzhe"
+        },
+        {
+          "family": "Cao",
+          "given": "Jiafan"
+        },
+        {
+          "family": "Liu",
+          "given": "Weiming"
+        },
+        {
+          "family": "Xie",
+          "given": "Mengyun"
+        },
+        {
+          "family": "Sun",
+          "given": "Kexin"
+        },
+        {
+          "family": "Zheng",
+          "given": "Jiayin"
+        },
+        {
+          "family": "Wang",
+          "given": "Ying"
+        },
+        {
+          "family": "Zheng",
+          "given": "Yucan"
+        },
+        {
+          "family": "Ling",
+          "given": "Yanjun"
+        },
+        {
+          "family": "Yang",
+          "given": "Keyue"
+        },
+        {
+          "family": "Pei",
+          "given": "Xuying"
+        },
+        {
+          "family": "Zhao",
+          "given": "Xiangyu"
+        },
+        {
+          "family": "Zhang",
+          "given": "Xi"
+        },
+        {
+          "family": "Qian",
+          "given": "Pengxu"
+        },
+        {
+          "family": "Li",
+          "given": "Changzheng"
+        },
+        {
+          "family": "Lan",
+          "given": "Tian"
+        },
+        {
+          "family": "Jiang",
+          "given": "Linjia"
+        },
+        {
+          "family": "Zhao",
+          "given": "Meng"
+        }
+      ],
+      "doi": "10.1182/blood.2026034204",
+      "pmid": "42636157",
+      "url": "https://doi.org/10.1182/blood.2026034204",
+      "page": "2950-2966",
+      "published": "2026-12-10",
+      "date": "2026-12-10",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Basic / translational",
+      "tldr": "以小鼠與人類 HSC 進行的機制研究中，老化 HSC 的 sphingosine metabolism 增加，使 S1P 上升。S1P 抑制 HDAC 並提高 H3K9 acetylation，上調 Lpcat2，促使 proferroptotic phospholipids 在老化 HSC 中堆積。抑制 Sphk2 可降低 S1P 濃度與 Lpcat2 表現量、減緩 ferroptotic stress，並改善小鼠 HSC 功能與免疫恆定，提示 Sphk2 為 HSC 老化的潛在標靶。",
+      "tags": [
+        "HSC aging",
+        "ferroptosis",
+        "sphingosine-1-phosphate signaling",
+        "epigenetic lipid remodeling",
+        "Sphk2 inhibition"
+      ],
+      "key_findings": [
+        "S1P 透過抑制 HDAC 活性、提高 H3K9 acetylation 上調 Lpcat2，促使 proferroptotic phospholipids 在老化 HSC 中堆積，將 epigenetic 調控與 lipid remodeling 串連成同一條路徑。這提示 ferroptosis 相關脂質代謝可能是 HSC 老化的新機轉，未來臨床前研究可把 S1P、Lpcat2 與 proferroptotic phospholipids 含量納入老化模型的評估指標。",
+        "Sphk2 基因或藥理抑制可降低 S1P 濃度、抑制 Lpcat2 表現量，並減緩老化小鼠與人類 HSC 的 ferroptotic stress。此結果顯示 Sphk2 可作為 HSC 老化的標靶，且機制在人類細胞中亦成立，為 Sphk2 抑制劑進入 translational 研究提供依據。",
+        "Sphk2 抑制改善老化 HSC 功能、恢復免疫恆定，並小幅延長老化小鼠壽命。對老化相關免疫失衡而言，這是從 HSC 內在代謝介入的新策略，但壽命延長幅度有限，後續需以更完整的臨床前與安全性研究驗證，才能評估轉譯至臨床的可行性。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "A framework to challenge the dogma of incurability in follicular lymphoma",
+      "authors": [
+        "Laura Magnano",
+        "Armando López-Guillermo",
+        "Matthew Maurer"
+      ],
+      "authors_struct": [
+        {
+          "family": "Magnano",
+          "given": "Laura"
+        },
+        {
+          "family": "López-Guillermo",
+          "given": "Armando"
+        },
+        {
+          "family": "Maurer",
+          "given": "Matthew"
+        }
+      ],
+      "doi": "10.1182/blood.2026035096",
+      "pmid": "42684986",
+      "url": "https://doi.org/10.1182/blood.2026035096",
+      "page": "2908-2921",
+      "published": "2026-12-10",
+      "date": "2026-12-10",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "article_type": "Review / Guideline",
+      "tldr": "本篇 review 提出 FL functional cure 的概念架構，挑戰 FL 必然反覆復發、無法治癒的傳統觀念。rituximab 時代 median overall survival 接近 20 年，只有 35% 至 40% 的病人需要 >1 treatment line。作者主張，停藥後持續緩解、以 minimal residual disease 與 PET/CT 評估的深度緩解，以及存活回復至一般人群水準，可作為判斷 functional cure 機率的依據。",
+      "tags": [
+        "follicular lymphoma",
+        "functional cure",
+        "treatment-free remission",
+        "minimal residual disease",
+        "survivorship"
+      ],
+      "key_findings": [
+        "rituximab 時代 FL 的 median overall survival 接近 20 年，且只有 35% 至 40% 的病人需要 >1 treatment line。這代表多數病人的疾病走向遠比傳統的反覆復發敘事溫和，治療目標應從單純控制疾病進展，逐步拓展到 functional cure。",
+        "functional cure 的判定依據包括停藥後無臨床上有意義的 progression、以 minimal residual disease 與 PET/CT 評估的持續深度緩解，以及 survival 回到一般人群水準並搭配病人報告的生活品質。未來試驗應納入停藥策略與敏感生物標記，不宜只以 response rate 作為終點。",
+        "作者提出 event-free survival at 24 months 與 complete remission at 30 months 兩個早期里程碑，用以辨識長期預後特別良好的病人。這可作為 patient selection 的參考，也能用來設計 future trials 中的減量或停藥分層。",
+        "作者借鏡 chronic viral infections、chronic myeloid leukemia 與 multiple myeloma 的 cure 與 functional cure 框架，主張重新檢視 FL 的 natural history 假設。實務上，這將影響 survivor follow-up 策略、biomarker development 的方向，以及個人化治療的規劃。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Epigenetic markers expand genetic risk estimation in acute myeloid leukemia",
+      "authors": [
+        "Salma B. Abdelbaky",
+        "Brian Giacopelli",
+        "Jessica Kohlschmidt",
+        "Kyoko Yamaguchi",
+        "Krzysztof Mrózek",
+        "Ada Cleary",
+        "Yue-Zhong Wu",
+        "Shelley Orwick",
+        "Deedra Nicolet",
+        "Kevin R. Coombes",
+        "James S. Blachly",
+        "Bayard L. Powell",
+        "Jonathan E. Kolitz",
+        "William Blum",
+        "Maria R. Baer",
+        "Andrew J. Carroll",
+        "Richard M. Stone",
+        "Ann-Kathrin Eisfeld",
+        "John C. Byrd",
+        "Christopher C. Oakes"
+      ],
+      "authors_struct": [
+        {
+          "family": "Abdelbaky",
+          "given": "Salma B."
+        },
+        {
+          "family": "Giacopelli",
+          "given": "Brian"
+        },
+        {
+          "family": "Kohlschmidt",
+          "given": "Jessica"
+        },
+        {
+          "family": "Yamaguchi",
+          "given": "Kyoko"
+        },
+        {
+          "family": "Mrózek",
+          "given": "Krzysztof"
+        },
+        {
+          "family": "Cleary",
+          "given": "Ada"
+        },
+        {
+          "family": "Wu",
+          "given": "Yue-Zhong"
+        },
+        {
+          "family": "Orwick",
+          "given": "Shelley"
+        },
+        {
+          "family": "Nicolet",
+          "given": "Deedra"
+        },
+        {
+          "family": "Coombes",
+          "given": "Kevin R."
+        },
+        {
+          "family": "Blachly",
+          "given": "James S."
+        },
+        {
+          "family": "Powell",
+          "given": "Bayard L."
+        },
+        {
+          "family": "Kolitz",
+          "given": "Jonathan E."
+        },
+        {
+          "family": "Blum",
+          "given": "William"
+        },
+        {
+          "family": "Baer",
+          "given": "Maria R."
+        },
+        {
+          "family": "Carroll",
+          "given": "Andrew J."
+        },
+        {
+          "family": "Stone",
+          "given": "Richard M."
+        },
+        {
+          "family": "Eisfeld",
+          "given": "Ann-Kathrin"
+        },
+        {
+          "family": "Byrd",
+          "given": "John C."
+        },
+        {
+          "family": "Oakes",
+          "given": "Christopher C."
+        }
+      ],
+      "doi": "10.1182/blood.2025031899",
+      "pmid": "42640858",
+      "url": "https://doi.org/10.1182/blood.2025031899",
+      "page": "2993-3004",
+      "published": "2026-12-10",
+      "date": "2026-12-10",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Observational study",
+      "tldr": "本研究納入 1262 位 de novo AML 病人，以 unsupervised clustering 分出 13 種 epitypes。部分缺乏 cardinal alterations 的病人，其 DNA methylation 型態與真正基因異常者相似，預後亦接近。STAT hypomethylation signature（SHS）陽性者預後較差，且 methylation 特徵可在基因、人口學與臨床指標之外，額外提升 remission、relapse 與 OS 的預測，可與標準基因標記併用。",
+      "tags": [
+        "AML",
+        "DNA methylation",
+        "epitypes",
+        "FLT3-ITD",
+        "prognostic biomarkers"
+      ],
+      "key_findings": [
+        "多數 epitypes 主要對應單一優勢基因異常，但部分病人缺乏 cardinal alterations，卻呈現 genetic alteration-like epitypes，其預後與帶有 CEBPA bZIP、FLT3-ITD、core-binding factor、KMT2A rearrangements 等異常的病人相似。臨床上對這類病人做預後評估時，宜依 methylation 分群對應的風險層級處理，避免僅因基因檢測未見關鍵突變就低估其風險。",
+        "在 FLT3-ITD 相關的 DNA methylation 特徵中，衍生出涉及 STAT binding sites 低甲基化的 SHS；SHS 陽性者預後較差，且此預後意義是在 FLT3-ITD 既有預後價值之外額外增加的。FLT3-ITD 陽性病人可再以 SHS 進一步分層，未來試驗可評估其能否協助挑選需要強化治療或加入 FLT3 標靶治療的族群。",
+        "機器學習模型顯示，DNA methylation signatures 併同基因、人口學及臨床指標後，顯著增加對 remission、relapse 與 OS 的預測價值。未來建立 AML 風險模型時，宜將 methylation 檢測與 FLT3-ITD 等基因標記一併納入評估。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Lower-intensity therapies for AML",
+      "authors": [
+        "Selina M. Luger"
+      ],
+      "authors_struct": [
+        {
+          "family": "Luger",
+          "given": "Selina M."
+        }
+      ],
+      "doi": "10.1182/blood.2026036057",
+      "pmid": "43165207",
+      "url": "https://doi.org/10.1182/blood.2026036057",
+      "page": "2885-2886",
+      "published": "2026-12-10",
+      "date": "2026-12-10",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Letter / Commentary",
+      "tldr": "本文為 Blood 創刊 80 週年系列社論「Evolving Paradigms in Hematology」之一，由 Selina Luger 撰寫，主題為 AML 的 lower-intensity therapies 與照護演變。作者指出，口服 oral targeted therapies 不僅改善治療結果，也改變了照護地點，醫療服務因此必須重新組織。文章最後以個人觀點回應 AML 是否因此變得較容易治療的問題。",
+      "tags": [
+        "acute myeloid leukemia",
+        "lower-intensity therapy",
+        "oral targeted therapy",
+        "care delivery",
+        "hematology editorial"
+      ],
+      "key_findings": [
+        "口服 oral targeted therapies 已改善 AML 病人的治療結果，同時改變了照護的地點。臨床團隊需重新規劃服務組織與流程，以配合照護地點的改變。",
+        "AML 各年齡層病人的治療模式正經歷重大改變，本文即以 lower-intensity therapies 為核心主題。臨床上應依病人年齡與整體狀況，重新檢視治療選擇與策略。",
+        "作者以個人觀點探討 AML 是否真的變得較容易治療，並表示結論可能令讀者意外。這提醒評估治療進展時，不宜只看藥物本身，還需納入照護模式與資源配置的改變。"
+      ],
+      "has_abstract": true
+    }
+  ]
+}

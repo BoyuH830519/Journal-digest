@@ -1,6 +1,8 @@
 {
-  "run_at": "2026-12-10T22:39:29+08:00",
-  "new_keys": [],
+  "run_at": "2026-12-11T20:14:29+08:00",
+  "new_keys": [
+    "blood"
+  ],
   "status": "OK",
-  "detail": "archived 0 issue(s); data.json lists 7 issue(s)"
+  "detail": "archived 1 issue(s); data.json lists 8 issue(s)"
 }
