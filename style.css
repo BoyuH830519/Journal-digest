@@ -201,25 +201,29 @@ a { color: var(--link); }
 .filter-row { display: flex; flex-direction: column; gap: 12px; margin: 18px 0 16px; }
 .toggle { font-size: 0.95rem; display: flex; align-items: center; gap: 8px; min-height: 36px; }
 
-/* Cards: one per screen. The list snaps to a card; a card's body scrolls when its text is longer. */
+/* Cards: one per screen, side by side. A swipe left or right moves to the next or previous
+   card and snaps to it; it never saves or confirms. A card's body scrolls when its text is longer. */
 .cards {
   position: relative;
   height: 100%;
-  overflow-y: auto;
-  scroll-snap-type: y mandatory;
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
   overflow-anchor: none;  /* the script sets the position itself when a card is removed */
-  overscroll-behavior-y: contain;
+  overscroll-behavior-x: contain;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
   outline: none;
 }
 .cards::-webkit-scrollbar { display: none; }
 .card {
+  flex: 0 0 100%;
+  width: 100%;
   height: 100%;
   scroll-snap-align: start;
   scroll-snap-stop: always;
-  padding: 8px 0;
-  padding-bottom: max(10px, env(safe-area-inset-bottom));
+  padding: 8px 4px 6px;
   word-break: break-word;
 }
 .card-box {
@@ -227,9 +231,10 @@ a { color: var(--link); }
   display: flex;
   flex-direction: column;
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 16px;
   background: var(--bg);
   overflow: hidden;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06);
 }
 /* Journal name: a band in the journal's colour, white bold text, full name (wraps if long). */
 .card-head { flex: none; padding: 7px 14px; background: var(--accent); }
@@ -254,9 +259,9 @@ a { color: var(--link); }
 .card.done .title a, .card.done .title span { opacity: 0.75; }
 .title {
   margin: 0 0 8px;
-  font-size: 1.25rem;
+  font-size: 1.5rem;
   font-weight: 700;
-  line-height: 1.2;
+  line-height: 1.22;
 }
 .title a, .title span { color: var(--text); text-decoration: none; }
 /* One fact per line under the title: first author, date, citation, PMID. */
@@ -285,12 +290,36 @@ a { color: var(--link); }
   background: var(--surface);
 }
 .action-row { display: flex; gap: 8px; }
-.action-row .btn { flex: 1 1 0; min-height: 44px; font-size: 1rem; }
+.action-row .btn { flex: 1 1 0; min-height: 44px; font-size: 1rem; border-radius: 10px; font-weight: 600; }
 .done-btn { background: var(--bg); }
 .status { margin: 0 0 6px; font-size: 0.85rem; color: var(--muted); }
 .status:empty { display: none; }
 .status.error { color: var(--error); }
 .empty { color: var(--muted); margin: 0; }
+
+/* Pager under the cards: 上一篇, 第 n / N 篇 with a progress line, 下一篇. */
+.pager {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 2px 4px 8px;
+  padding-bottom: max(8px, env(safe-area-inset-bottom));
+}
+.pager-btn {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 22px;
+  font-size: 1.5rem;
+  line-height: 1;
+  background: var(--bg);
+}
+.pager-mid { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.pager-pos { font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+.pager-track { display: block; width: 100%; max-width: 220px; height: 4px; border-radius: 2px; background: var(--border); overflow: hidden; }
+.pager-bar { display: block; height: 100%; width: 0; border-radius: 2px; background: var(--text); transition: width 0.2s ease; }
 
 @media (prefers-color-scheme: dark) {
   /* Light "soft" tints and dark accents do not read on a dark background:
