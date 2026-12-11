@@ -642,8 +642,14 @@
     ready: false,     // first render done
     log: [],
     cards: [],      // ctx = {id, article, issue, card, btn, doneBtn, status}
-    cardsById: {}   // articleId -> ctx of the card currently in the DOM
+    cardsById: {},  // articleId -> ctx of the card currently in the DOM
+    openId: ''      // the card on screen (phone) or opened in full (computer)
   };
+
+  // Computer layout (style.css, same width): journal and type list on the left, the articles
+  // as one list on the right, one opened in full and the rest as one-line rows.
+  var desktopMq = window.matchMedia ? window.matchMedia('(min-width: 1024px)') : null;
+  function isDesktop() { return !!(desktopMq && desktopMq.matches); }
 
   // Per-article transient state, keyed by articleId(); survives re-renders.
   var perArticle = {};   // id -> {noteKey, unsure, busy, msg, isError}
@@ -1192,6 +1198,7 @@
     if (i !== -1) state.cards.splice(i, 1);
     delete state.cardsById[c.id];
     c.card.remove();
+    tidyIssueHeads();
     if (!state.cards.length) { render(); return; }
     // Show the card that took the removed one's place (the new last card when the last one
     // was removed). Set explicitly: browsers differ in where they leave the list after a removal.
@@ -1625,8 +1632,10 @@
     };
   }
 
-  function chip(label, on, cls, onClick) {
-    var b = el('button', 'chip' + (cls ? ' ' + cls : '') + (on ? ' on' : ''), label);
+  function chip(label, on, cls, onClick, count) {
+    var b = el('button', 'chip' + (cls ? ' ' + cls : '') + (on ? ' on' : ''));
+    b.appendChild(el('span', 'name', label));
+    if (count !== undefined) b.appendChild(el('span', 'n', String(count)));  // （n） on a phone
     b.type = 'button';
     b.setAttribute('aria-pressed', on ? 'true' : 'false');
     b.addEventListener('click', onClick);
@@ -1645,7 +1654,7 @@
     state.issues.forEach(function (i) {
       if (seen.every(function (s) { return s.key !== i.key; })) seen.push({ key: i.key, name: i.journal || i.key });
     });
-    box.appendChild(chip('全部', !state.journals.length, '', function () { state.journals = []; render(); }));
+    box.appendChild(chip('全部', !state.journals.length, 'all', function () { state.journals = []; render(); }));
     seen.forEach(function (j) {
       box.appendChild(chip(j.name, state.journals.indexOf(j.key) !== -1, journalClass(j.key), function () {
         toggleIn(state.journals, j.key);
@@ -1656,12 +1665,13 @@
     var counts = countByType(filterArticles(state.issues, filterOpts(false)));
     var typeBox = $('type-chips');
     typeBox.replaceChildren();
-    typeBox.appendChild(chip('全部', !state.types.length, '', function () { state.types = []; render(); }));
+    var allTypes = ARTICLE_TYPES.reduce(function (n, t) { return n + (counts[t] || 0); }, 0);
+    typeBox.appendChild(chip('全部', !state.types.length, 'all', function () { state.types = []; render(); }, allTypes));
     ARTICLE_TYPES.forEach(function (t) {
-      typeBox.appendChild(chip(t + '（' + counts[t] + '）', state.types.indexOf(t) !== -1, '', function () {
+      typeBox.appendChild(chip(t, state.types.indexOf(t) !== -1, '', function () {
         toggleIn(state.types, t);
         render();
-      }));
+      }, counts[t]));
     });
 
     // The same journal choice as a row of chips above the cards.
@@ -1726,6 +1736,12 @@
     jn.title = str(issue.journal || issue.key);
     head.appendChild(jn);
     head.appendChild(el('span', 'card-type', articleType(article)));
+    // On a computer, a closed row says what opening it shows.
+    var nFind = (article.key_findings || []).map(str).filter(Boolean).length;
+    var hasTldr = !!str(article.tldr).trim();
+    head.appendChild(el('span', 'card-note', hasTldr
+      ? 'TL;DR' + (nFind ? ' + ' + nFind + ' key findings' : '')
+      : nFind ? nFind + ' key findings' : '沒有摘要'));
     var flag = el('span', 'card-flag');
     head.appendChild(flag);
     box.appendChild(head);
@@ -1802,6 +1818,13 @@
     };
     btn.addEventListener('click', function () { onKeep(ctx); });
     doneBtn.addEventListener('click', function () { onDone(ctx); });
+    // Computer: a click on a closed row opens it (links and buttons keep their own action).
+    card.addEventListener('click', function (e) {
+      if (!isDesktop() || card.classList.contains('open')) return;
+      if (e.target.closest && e.target.closest('a, button, summary, input')) return;
+      var k = state.cards.indexOf(state.cardsById[ctx.id]);
+      if (k !== -1) goTo(k, false);
+    });
     state.cards.push(ctx);
     state.cardsById[ctx.id] = ctx;
     applyCardState(ctx);
@@ -1845,11 +1868,20 @@
         : state.showDone ? '沒有文章'
         : '目前沒有待處理的文章。要回頭看已確認或已存進Zotero的文章，請到「篩選」勾選顯示。'));
     } else {
-      flat.forEach(function (x) { box.appendChild(renderCard(x.article, x.issue)); });
+      var lastIssue = null;
+      flat.forEach(function (x) {
+        if (x.issue !== lastIssue) {  // 日期 · 期刊 above each issue's articles (computer only)
+          lastIssue = x.issue;
+          var day = x.issue.archived_at ? formatTaipei(x.issue.archived_at).slice(0, 10) + ' · ' : '';
+          box.appendChild(el('h2', 'issue-head', day + str(x.issue.journal || x.issue.key)));
+        }
+        box.appendChild(renderCard(x.article, x.issue));
+      });
     }
     var target = null;
     for (var k = 0; k < anchors.length && !target; k++) target = state.cardsById[anchors[k]] || null;
     box.scrollLeft = target ? target.card.offsetLeft : 0;
+    if (state.cards.length) openAt(target ? state.cards.indexOf(target) : 0, !!target, false);
     renderChips();
     updatePager();
   }
@@ -1860,6 +1892,7 @@
 
   /** Index of the card now on screen. */
   function currentIndex() {
+    if (isDesktop()) return Math.max(0, indexOfOpen());
     var box = $('cards');
     var n = state.cards.length;
     if (!n || !box.clientWidth) return 0;
@@ -1870,9 +1903,52 @@
   function goTo(i, smooth) {
     var c = state.cards[i];
     if (!c) return;
+    if (isDesktop()) { openAt(i, true, smooth); updatePager(); return; }
     var box = $('cards');
     if (smooth && box.scrollTo) box.scrollTo({ left: c.card.offsetLeft, behavior: 'smooth' });
     else box.scrollLeft = c.card.offsetLeft;
+    updatePager();
+  }
+
+  function indexOfOpen() {
+    for (var k = 0; k < state.cards.length; k++) if (state.cards[k].id === state.openId) return k;
+    return -1;
+  }
+
+  /**
+   * Mark card i as the current one. On a computer it opens in full (key findings shown) and
+   * the others close to one-line rows; scroll: bring it into view.
+   */
+  function openAt(i, scroll, smooth) {
+    var c = state.cards[Math.max(0, i)];
+    if (!c) return;
+    state.openId = c.id;
+    state.cards.forEach(function (x) { x.card.classList.toggle('open', x === c); });
+    if (!isDesktop()) return;
+    var d = c.card.querySelector('details.findings');
+    if (d) d.open = true;
+    if (scroll && c.card.scrollIntoView) c.card.scrollIntoView({ block: 'nearest', behavior: smooth ? 'smooth' : 'auto' });
+  }
+
+  /** Take out a 日期 · 期刊 heading whose articles have all left the list. */
+  function tidyIssueHeads() {
+    var kids = Array.prototype.slice.call($('cards').children);
+    kids.forEach(function (node, k) {
+      var next = kids[k + 1];
+      if (node.classList.contains('issue-head') && (!next || next.classList.contains('issue-head') || !next.isConnected)) node.remove();
+    });
+  }
+
+  /** Computer or phone layout after a change of window width: same article, search box in place. */
+  function onLayoutChange() {
+    var s = $('search');
+    var slot = isDesktop() ? $('top-search') : document.querySelector('#filters .filter-row');
+    if (s && slot && s.parentNode !== slot) slot.appendChild(s);
+    if (isDesktop() && !$('filters').hidden) showPanel(null);
+    if (!state.cards.length) { updatePager(); return; }
+    var i = Math.max(0, indexOfOpen());
+    if (isDesktop()) openAt(i, true, false);
+    else $('cards').scrollLeft = state.cards[i].card.offsetLeft;
     updatePager();
   }
 
@@ -1885,6 +1961,8 @@
     pager.hidden = !n || panelOpen;
     if (!n) return;
     var i = currentIndex();
+    if (isDesktop()) return;  // no pager on a computer (style.css)
+    if (state.cards[i] && state.cards[i].id !== state.openId) openAt(i, false);
     // The swipe hint is for a first visit: once a second card has been shown, it goes for good.
     if (i > 0 && lsGet(LS_HINT) !== '1') { lsSet(LS_HINT, '1'); $('swipe-hint').hidden = true; }
     $('pager-pos').textContent = '第 ' + (i + 1) + ' / ' + n + ' 篇';
@@ -1940,8 +2018,13 @@
     $('cards').addEventListener('scroll', pagerSoon, { passive: true });
     // A turn of the phone changes the card width: stay on the same card.
     var lastIndex = 0;
-    $('cards').addEventListener('scroll', function () { lastIndex = currentIndex(); }, { passive: true });
-    window.addEventListener('resize', function () { goTo(lastIndex); });
+    $('cards').addEventListener('scroll', function () { if (!isDesktop()) lastIndex = currentIndex(); }, { passive: true });
+    window.addEventListener('resize', function () { if (!isDesktop()) goTo(lastIndex); });
+    if (desktopMq) {
+      if (desktopMq.addEventListener) desktopMq.addEventListener('change', onLayoutChange);
+      else if (desktopMq.addListener) desktopMq.addListener(onLayoutChange);
+    }
+    onLayoutChange();
     // Arrow keys move one card, as the buttons do (not inside a text field).
     document.addEventListener('keydown', function (e) {
       if (e.altKey || e.ctrlKey || e.metaKey) return;
