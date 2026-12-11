@@ -1870,10 +1870,11 @@
     } else {
       var lastIssue = null;
       flat.forEach(function (x) {
-        if (x.issue !== lastIssue) {  // 日期 · 期刊 above each issue's articles (computer only)
+        if (x.issue !== lastIssue) {  // 期刊 · 卷期 above each issue's articles (computer only)
           lastIssue = x.issue;
-          var day = x.issue.archived_at ? formatTaipei(x.issue.archived_at).slice(0, 10) + ' · ' : '';
-          box.appendChild(el('h2', 'issue-head', day + str(x.issue.journal || x.issue.key)));
+          var vol = str(x.issue.volume).trim(), no = str(x.issue.issue).trim();
+          var where = (vol ? 'Vol ' + vol : '') + (no ? (vol ? ' No ' : 'No ') + no : '');
+          box.appendChild(el('h2', 'issue-head', str(x.issue.journal || x.issue.key) + (where ? ' · ' + where : '')));
         }
         box.appendChild(renderCard(x.article, x.issue));
       });
@@ -1930,7 +1931,7 @@
     if (scroll && c.card.scrollIntoView) c.card.scrollIntoView({ block: 'nearest', behavior: smooth ? 'smooth' : 'auto' });
   }
 
-  /** Take out a 日期 · 期刊 heading whose articles have all left the list. */
+  /** Take out a 期刊 · 卷期 heading whose articles have all left the list. */
   function tidyIssueHeads() {
     var kids = Array.prototype.slice.call($('cards').children);
     kids.forEach(function (node, k) {
