@@ -540,6 +540,7 @@
   /* ------------------------------------------------------------------ */
 
   var LS_KEY = 'jd.apiKey';
+  var LS_HINT = 'jd.swipeHintSeen';
   var LS_UID = 'jd.userId';
   var LS_COLL = 'jd.collectionKey';
   var memory = {};      // fallback when localStorage is unavailable
@@ -1884,6 +1885,8 @@
     pager.hidden = !n || panelOpen;
     if (!n) return;
     var i = currentIndex();
+    // The swipe hint is for a first visit: once a second card has been shown, it goes for good.
+    if (i > 0 && lsGet(LS_HINT) !== '1') { lsSet(LS_HINT, '1'); $('swipe-hint').hidden = true; }
     $('pager-pos').textContent = '第 ' + (i + 1) + ' / ' + n + ' 篇';
     $('pager-prev').disabled = i <= 0;
     $('pager-next').disabled = i >= n - 1;
@@ -1914,6 +1917,7 @@
   var ZOTERO_WAIT_MS = 4000;  // the first render waits this long at most for the Zotero lists
 
   function init() {
+    if (lsGet(LS_HINT) === '1') $('swipe-hint').hidden = true;
     $('settings-btn').addEventListener('click', function () {
       if ($('settings').hidden) openSettings(); else showPanel(null);
     });

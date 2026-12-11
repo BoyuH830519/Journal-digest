@@ -102,16 +102,16 @@ a { color: var(--link); text-decoration: none; }
   flex: none;
   padding-top: 10px;
   /* Under the iPhone status bar (home-screen app) the system blurs a strip below the safe area. */
-  padding-top: max(10px, calc(env(safe-area-inset-top, 0px) * 1.42 + 6px));
-  padding-bottom: 10px;
+  padding-top: max(12px, calc(env(safe-area-inset-top, 0px) * 1.42 + 18px));  /* the title now sits at the top of its row */
+  padding-bottom: 6px;
 }
-.top-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; }
+.top-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 40px; }
 .top-title { position: relative; flex: 1 1 auto; min-width: 0; align-self: stretch; display: flex; align-items: center; }
 .top-title-text { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
 .top-title.noticing .top-title-text { visibility: hidden; }
 .top-buttons { flex: none; display: flex; gap: 8px; }
-.top h1 { margin: 0; font-family: var(--serif); font-size: 24px; font-weight: 700; letter-spacing: -0.2px; line-height: 1.2; }
-.subline { margin: 0; font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.top h1 { margin: 0; font-family: var(--serif); font-size: 21px; font-weight: 700; letter-spacing: -0.2px; line-height: 1.2; }
+.subline { margin: 0; font-size: 11.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .subline:empty { display: none; }
 /* 最後更新 in the settings panel (a stale or failed run is also shown as a banner). */
 .updated { margin: 8px 0 0; font-size: 0.9rem; color: var(--muted); }
@@ -132,7 +132,7 @@ a { color: var(--link); text-decoration: none; }
 .btn:disabled { opacity: 0.6; cursor: default; }
 .btn-primary { background: var(--ink); border-color: var(--ink); color: var(--ink-text); font-weight: 600; }
 .btn-small { min-height: 28px; padding: 2px 8px; font-size: 0.8rem; border-radius: 8px; }
-.icon-btn { position: relative; width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; }
+.icon-btn { position: relative; width: 40px; height: 40px; padding: 0; display: flex; align-items: center; justify-content: center; }
 .icon-btn svg { display: block; }
 .badge {
   position: absolute;
@@ -156,7 +156,7 @@ a { color: var(--link); text-decoration: none; }
   display: flex;
   gap: 8px;
   margin: 0 -16px;
-  padding: 0 16px 10px;
+  padding: 0 16px 8px;
   overflow-x: auto;
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
@@ -168,21 +168,21 @@ a { color: var(--link); text-decoration: none; }
   display: flex;
   align-items: center;
   gap: 6px;
-  min-height: 36px;
-  padding: 0 14px;
+  min-height: 32px;
+  padding: 0 12px;
   border-radius: 999px;
   border: 1px solid var(--border);
   background: var(--bg);
   color: var(--text-2);
   font: inherit;
-  font-size: 13px;
+  font-size: 12.5px;
   font-weight: 600;
   white-space: nowrap;
   cursor: pointer;
 }
 .top-chip .dot { flex: none; width: 8px; height: 8px; border-radius: 4px; background: var(--jc, var(--faint)); }
 .top-chip.on { background: var(--ink); border-color: var(--ink); color: var(--ink-text); }
-.swipe-hint { flex: none; margin: 0 0 6px; font-size: 12px; color: var(--faint); }
+.swipe-hint { flex: none; margin: -2px 0 6px; font-size: 12px; color: var(--faint); }
 
 /* Banner */
 .banner {
@@ -303,7 +303,7 @@ a { color: var(--link); text-decoration: none; }
   height: 100%;
   scroll-snap-align: start;
   scroll-snap-stop: always;
-  padding: 2px 3px 6px;
+  padding: 0 3px 4px;
   word-break: break-word;
 }
 .card-box {
@@ -323,7 +323,7 @@ a { color: var(--link); text-decoration: none; }
   align-items: center;
   gap: 8px;
   min-width: 0;
-  padding: 16px 16px 0;
+  padding: 12px 16px 0;
   font-size: 12px;
   font-weight: 600;
 }
@@ -348,15 +348,16 @@ a { color: var(--link); text-decoration: none; }
   min-height: 0;
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
-  padding: 12px 16px 16px;
+  padding: 8px 16px 12px;
 }
 .card-empty { display: flex; align-items: center; justify-content: center; padding: 24px; text-align: center; }
 .card.kept .title a, .card.kept .title span,
 .card.done .title a, .card.done .title span { opacity: 0.6; }
-.title { margin: 0 0 10px; font-family: var(--serif); font-size: 24px; font-weight: 700; letter-spacing: -0.2px; line-height: 1.25; }
+/* 24px on a wide screen, about 20px on a phone, so a long title does not fill the card. */
+.title { margin: 0 0 8px; font-family: var(--serif); font-size: clamp(19px, 4.6vw + 2px, 24px); font-weight: 700; letter-spacing: -0.2px; line-height: 1.22; }
 .title a, .title span { color: var(--text); text-decoration: none; }
 /* Two lines under the title: authors · date, then citation · PMID. */
-.byline { margin: 0 0 14px; font-size: 12.5px; line-height: 1.5; color: var(--muted); }
+.byline { margin: 0 0 10px; font-size: 12.5px; line-height: 1.5; color: var(--muted); }
 .byline p { margin: 0; }
 .tldr { margin: 0 0 4px; padding: 12px 14px; background: var(--surface); border-radius: 12px; }
 .tldr p { margin: 0; font-size: 14.5px; line-height: 1.65; color: var(--text-2); }
@@ -406,9 +407,9 @@ a { color: var(--link); text-decoration: none; }
   text-align: center;
 }
 .nosummary { margin: 4px 0; font-size: 13px; color: var(--faint); }
-.actions { flex: none; padding: 12px 16px 16px; border-top: 1px solid var(--line); background: var(--bg); }
+.actions { flex: none; padding: 10px 14px 12px; border-top: 1px solid var(--line); background: var(--bg); }
 .action-row { display: flex; gap: 8px; }
-.action-row .btn { flex: 1 1 0; min-height: 46px; font-size: 14px; font-weight: 600; border-radius: 12px; }
+.action-row .btn { flex: 1 1 0; min-height: 42px; font-size: 14px; font-weight: 600; border-radius: 12px; }
 .keep { background: var(--ink); border-color: var(--ink); color: var(--ink-text); }
 .card.kept .keep { background: var(--kept-bg); border-color: var(--kept-border); color: var(--kept-text); opacity: 1; }
 .done-btn { background: var(--bg); color: var(--text); }
@@ -425,13 +426,13 @@ a { color: var(--link); text-decoration: none; }
   align-items: center;
   justify-content: center;
   gap: 10px;
-  padding: 0 0 4px;
-  padding-bottom: max(4px, env(safe-area-inset-bottom));
+  padding: 2px 0 0;
+  padding-bottom: max(2px, calc(env(safe-area-inset-bottom, 0px) * 0.35));  /* the row sits just above the home bar */
 }
 .pager-btn {
   flex: none;
-  width: 32px;
-  height: 32px;
+  width: 30px;
+  height: 30px;
   min-height: 0;
   padding: 0;
   border: 0;
