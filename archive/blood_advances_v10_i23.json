@@ -1,0 +1,2360 @@
+{
+  "key": "blood_advances",
+  "journal": "Blood Advances",
+  "issn": "2473-9529",
+  "volume": "10",
+  "issue": "23",
+  "issue_year": "2026",
+  "archived_at": "2026-12-12T16:22:49+08:00",
+  "articles": [
+    {
+      "title": "Cumulative stress measured by allostatic load is associated with vaso-occlusive episodes in sickle cell disease",
+      "authors": [
+        "Marisol Miranda-Galvis",
+        "Kellen Tjioe",
+        "Siera Gollan",
+        "Natasha Alford",
+        "Jorge E. Cortes",
+        "Abdullah Kutlar",
+        "Avirup Guha",
+        "Betty S. Pace"
+      ],
+      "authors_struct": [
+        {
+          "family": "Miranda-Galvis",
+          "given": "Marisol"
+        },
+        {
+          "family": "Tjioe",
+          "given": "Kellen"
+        },
+        {
+          "family": "Gollan",
+          "given": "Siera"
+        },
+        {
+          "family": "Alford",
+          "given": "Natasha"
+        },
+        {
+          "family": "Cortes",
+          "given": "Jorge E."
+        },
+        {
+          "family": "Kutlar",
+          "given": "Abdullah"
+        },
+        {
+          "family": "Guha",
+          "given": "Avirup"
+        },
+        {
+          "family": "Pace",
+          "given": "Betty S."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021001",
+      "pmid": "42759139",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021001",
+      "page": "8081-8089",
+      "published": "2026-12-8",
+      "date": "2026-12-08",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Observational study",
+      "tldr": "本研究納入 129 位成人 SCD 病人，以 27 項 biomarkers 建構 allostatic load（AL）綜合指標，分析其與 VOE 頻率的關聯。最高 AL 組發生 pain-related VOE 的 odds 為 4.1-fold，emergency department utilization 的 odds 為 6.3-fold，且 AL 與不良 SDHs 高度相關。AL 可望作為整合性生物標記，協助 SCD 風險分層與高風險族群辨識。",
+      "tags": [
+        "sickle cell disease",
+        "allostatic load",
+        "vaso-occlusive episodes",
+        "social determinants of health"
+      ],
+      "key_findings": [
+        "最高 AL 組發生 pain-related VOE 的 odds 為 4.1-fold，emergency department utilization 的 odds 為 6.3-fold，顯示 AL 與疼痛發作及急診就醫高度相關。臨床上可用於辨識高風險病人，作為門診分層、加強追蹤與預防性介入的依據。",
+        "AL 由 27 項 biomarkers 組成 composite index，量化 multisystem physiological dysregulation，並與較高的 SCD-related morbidity 獨立相關。這把 preclinical 研究中慢性生理壓力的 cellular and molecular pathways 延伸到臨床情境，使 cumulative stress burden 首度可被量化，為後續研究提供可操作的指標。",
+        "AL 與就業狀態較差、社會支持較少、貧窮負擔較高、教育程度較低，以及居住於結構性弱勢社區密切相關。這符合 biologic embedding 的概念，提示 SDHs 應納入 SCD 照護評估，介入策略需同時處理疾病生物學與社會結構性因素。",
+        "作者主張將 AL 納入研究與臨床框架，作為整合性 biologic biomarker。臨床意義在於改善 risk stratification、辨識高風險個體，並為同時針對疾病生物學與 SDHs 的 targeted interventions 提供設計依據，未來試驗可考慮以 AL 作為分層或評估指標。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Induction intensity in transplant-eligible primary CNS lymphoma: no survival benefit despite increased toxicity",
+      "authors": [
+        "Vanja Zeremski",
+        "Jeong-Ok Lee",
+        "Robert Puckrin",
+        "Farah Yassine",
+        "Colin Stewart",
+        "Mehdi Hamadani",
+        "Tobias R. Haage",
+        "Louisa Adolph",
+        "Sina A. Beer",
+        "Fabian Goerke",
+        "Jens Panse",
+        "Jessica Schneider",
+        "Ulf Schnetzke",
+        "Vladan Vučinić",
+        "Jeanette Walter",
+        "Hanno Witte",
+        "Dimitrios Mougiakakos"
+      ],
+      "authors_struct": [
+        {
+          "family": "Zeremski",
+          "given": "Vanja"
+        },
+        {
+          "family": "Lee",
+          "given": "Jeong-Ok"
+        },
+        {
+          "family": "Puckrin",
+          "given": "Robert"
+        },
+        {
+          "family": "Yassine",
+          "given": "Farah"
+        },
+        {
+          "family": "Stewart",
+          "given": "Colin"
+        },
+        {
+          "family": "Hamadani",
+          "given": "Mehdi"
+        },
+        {
+          "family": "Haage",
+          "given": "Tobias R."
+        },
+        {
+          "family": "Adolph",
+          "given": "Louisa"
+        },
+        {
+          "family": "Beer",
+          "given": "Sina A."
+        },
+        {
+          "family": "Goerke",
+          "given": "Fabian"
+        },
+        {
+          "family": "Panse",
+          "given": "Jens"
+        },
+        {
+          "family": "Schneider",
+          "given": "Jessica"
+        },
+        {
+          "family": "Schnetzke",
+          "given": "Ulf"
+        },
+        {
+          "family": "Vučinić",
+          "given": "Vladan"
+        },
+        {
+          "family": "Walter",
+          "given": "Jeanette"
+        },
+        {
+          "family": "Witte",
+          "given": "Hanno"
+        },
+        {
+          "family": "Mougiakakos",
+          "given": "Dimitrios"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021352",
+      "pmid": "42782308",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021352",
+      "page": "8092-8100",
+      "published": "2026-12-8",
+      "date": "2026-12-08",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "article_type": "Observational study",
+      "tldr": "11 中心回顧性研究納入 355 位 transplant-eligible primary CNS lymphoma 病人，比較三種誘導方案：MATRix（n = 164）、R-MPV/R-MT（n = 121）、Alberta protocol（n = 70）。2-year OS 分別為 MATRix 組 79.0%、R-MPV/R-MT 組 89.0%、Alberta 組 82.1%（P = .32），三組存活相近，但 MATRix 組毒性明顯較高。較不強化的誘導方案可達相近存活，且耐受性較佳。",
+      "tags": [
+        "Primary CNS lymphoma",
+        "MATRix regimen",
+        "Induction chemotherapy",
+        "Autologous stem cell transplantation",
+        "Treatment-related toxicity"
+      ],
+      "key_findings": [
+        "MATRix 組、R-MPV/R-MT 組與 Alberta 組的 2-year OS 分別為 79.0%、89.0%、82.1%（P = .32），2-year PFS 分別為 MATRix 組 63.7%、R-MPV/R-MT 組 72.6%、Alberta 組 75.3%（P = .26），三組無顯著差異，經 IPTW 校正基線不平衡後存活結果仍相近。意涵為 MATRix 目前沒有存活上的證據優勢，較不強化的方案可作為 transplant-eligible 病人的合理選項。",
+        "整體 ORR 為 89.5%、CR rate 為 50.1%，R-MPV/R-MT 組的 complete response rate 較高，但接受移植的比例三組相近：MATRix 組 74.4%、R-MPV/R-MT 組 69.4%、Alberta 組 78.6%（P = .36），移植病人（n = 261）中的存活結果亦相近。意涵為較高的 CR 並未轉化為移植可及性或存活優勢，選擇誘導方案時應把毒性與合併症納入考量，不必因 CR 差異而偏向強化方案。",
+        "MATRix 組的 dose reduction（P = .006）、ICU admission（P < .001）與 treatment-related mortality（P = .006）皆較高，經 IPTW 校正後仍保有較不利的毒性 profile。意涵為 MATRix 的額外毒性是實際的臨床負擔，未來評估誘導方案時應把 treatment-related mortality 與 ICU admission 等毒性指標列為重要終點，而非只看 CR。",
+        "本研究為 11 中心回顧性設計，IPTW 校正後存活仍相近，但殘留混雜無法完全排除。意涵為此研究屬 hypothesis-generating，尚不足以直接改寫既有誘導方案，需以 randomized phase 3 trial 比較 MATRix 與減量方案的 OS、PFS 與毒性。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "CD55 promotes hematopoietic stem and progenitor cell survival in a mouse model of immune-mediated aplastic anemia",
+      "authors": [
+        "Foteini Kalampalika",
+        "Raúl Sánchez-Lanzas",
+        "Amanda Jiménez-Pompa",
+        "Abigail Hateley",
+        "Miguel Ganuza"
+      ],
+      "authors_struct": [
+        {
+          "family": "Kalampalika",
+          "given": "Foteini"
+        },
+        {
+          "family": "Sánchez-Lanzas",
+          "given": "Raúl"
+        },
+        {
+          "family": "Jiménez-Pompa",
+          "given": "Amanda"
+        },
+        {
+          "family": "Hateley",
+          "given": "Abigail"
+        },
+        {
+          "family": "Ganuza",
+          "given": "Miguel"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2025018656",
+      "pmid": "42623670",
+      "url": "https://doi.org/10.1182/bloodadvances.2025018656",
+      "page": "8066-8078",
+      "published": "2026-12-8",
+      "date": "2026-12-08",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Basic / translational",
+      "tldr": "以免疫介導的小鼠 AA 模型，將供者 splenocytes 與 congenic 標記的 HSPCs 共同移植至 allogeneic 受體小鼠。Cd55 缺損的 HSPCs 相較於對照 HSPCs 在 AA 小鼠體內被負向選擇，顯示其較易遭受 complement 攻擊；給予 pharmacological complement inhibition 後，此選擇性劣勢得以挽回。結論支持 complement pathway 參與 immune-mediated AA 的致病機轉，為合併 standard immunosuppressive therapy 的策略提供依據。",
+      "tags": [
+        "idiopathic aplastic anemia",
+        "complement activation",
+        "Cd55",
+        "hematopoietic stem and progenitor cells",
+        "murine model"
+      ],
+      "key_findings": [
+        "Allogeneic splenocyte 移植可誘發 BM failure，並伴隨 complement 活化，表現為血漿 C3 與 C5 濃度上升。這支持 complement 在 immune-mediated AA 中確實被活化，可作為後續 AA 病人研究的探索方向。",
+        "在同一受體小鼠中共同移植 congenic HSPCs，可區分 cytotoxic T-cell 的直接作用與 complement 的間接機制。Cd55 缺損 HSPCs 被負向選擇，代表 Cd55 缺失使 HSPCs 對 complement 攻擊更敏感，臨床上意味著 complement 調控可能影響造血幹細胞的存活與 marrow reserve。",
+        "給予 pharmacological complement inhibition 後，AA 小鼠中 Cd55 缺損 HSPCs 的選擇性劣勢得以挽回，證實 complement activation 對 HSPCs 施加負向選擇壓力。這為 complement inhibitor 作為 AA 輔助治療的機轉依據，提示其可能與 standard immunosuppressive therapy 合併使用。",
+        "本研究為小鼠模型的基礎研究，相關機轉需以 AA 病人檢體與臨床試驗驗證後，才能轉化為治療決策。complement inhibition 合併 standard immunosuppressive therapy 的治療潛力，仍有待後續研究評估。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "An electronic frailty index is associated with outcomes in older adults receiving CAR T-cell therapy",
+      "authors": [
+        "Justine P. Enns",
+        "Mark R. Korst",
+        "Nora Horick",
+        "Isabel Neckermann",
+        "Olivia Y. Cheung",
+        "Bharati Kochar",
+        "Ariela R. Orkaby",
+        "Matthew J. Frigault",
+        "Jeremy S. Abramson",
+        "Areej El-Jawahri",
+        "Richard A. Newcomb",
+        "P. Connor Johnson"
+      ],
+      "authors_struct": [
+        {
+          "family": "Enns",
+          "given": "Justine P."
+        },
+        {
+          "family": "Korst",
+          "given": "Mark R."
+        },
+        {
+          "family": "Horick",
+          "given": "Nora"
+        },
+        {
+          "family": "Neckermann",
+          "given": "Isabel"
+        },
+        {
+          "family": "Cheung",
+          "given": "Olivia Y."
+        },
+        {
+          "family": "Kochar",
+          "given": "Bharati"
+        },
+        {
+          "family": "Orkaby",
+          "given": "Ariela R."
+        },
+        {
+          "family": "Frigault",
+          "given": "Matthew J."
+        },
+        {
+          "family": "Abramson",
+          "given": "Jeremy S."
+        },
+        {
+          "family": "El-Jawahri",
+          "given": "Areej"
+        },
+        {
+          "family": "Newcomb",
+          "given": "Richard A."
+        },
+        {
+          "family": "Johnson",
+          "given": "P. Connor"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021361",
+      "pmid": "42826706",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021361",
+      "page": "8103-8111",
+      "published": "2026-12-8",
+      "date": "2026-12-08",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Observational study",
+      "tldr": "回溯性 cohort 研究納入 260 位年齡 65 歲以上、接受商業 CAR-T 治療的 multiple myeloma 與 B-cell NHL 病人，依 eFI 分為 robust/prefrail、frail、very frail 三組。Very frail 組 OS 較差（HR 1.65、P< 0.05）、EFS 亦較差（HR 2.02、P< .01）。frail 組 grade 3+ toxicity 的 OR 為 3.28（P< .05），very frail 組為 OR 4.84（P< .01）。eFI 有潛力作為 CAR-T 的自動化風險分層工具。",
+      "tags": [
+        "CAR-T cell therapy",
+        "frailty",
+        "electronic frailty index",
+        "older adults",
+        "toxicity risk stratification"
+      ],
+      "key_findings": [
+        "Very frail 組 OS 較差（HR 1.65、P< 0.05）、EFS 亦較差（HR 2.02、P< .01），frail 組則與 OS 及 EFS 皆無顯著關聯。臨床上 very frail 病人應列為 CAR-T 前的優先風險評估對象，未來 trial 也可考慮以 eFI 作為分層因子。",
+        "frail 組 grade 3+ toxicity（CRS 及/或 ICANS）的 OR 為 3.28（P< .05），very frail 組為 OR 4.84（P< .01），顯示 eFI 可辨識 CRS/ICANS 高風險族群。實務上應對高 eFI 病人加強毒性監測，並在治療前規劃相應的照護資源。",
+        "frail 組 days alive and out of hospital（DAOH）β = -2.47（P = .02）、very frail 組 β = -3.90（P< .01），表示前 30 天內 DAOH 較少、health care utilization 較多。eFI 可用於預估住院與照護資源需求，對床位與門診規劃具參考價值。",
+        "robust 10%、prefrail 25%、frail 28%、very frail 37%，顯示 frailty 在接受 CAR-T 的 older adults 中相當常見。eFI 由電子病歷自動計算，CAR-T 前常規篩檢具實際可行性，但本研究為回溯性設計，結果屬相關性，仍需前瞻性驗證後才能正式用於病人選擇。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Collaborative models to expand equitable access to curative therapies for sickle cell disease",
+      "authors": [
+        "Jeffrey G. Edwards",
+        "Atinuke Dosunmu-Ogunbi",
+        "Morohuntodun O. Oni",
+        "Robert Sheppard Nickel",
+        "Kelly Lyons Snelling",
+        "Ann E. Haight",
+        "Timothy Olson",
+        "Shalini Shenoy",
+        "Monica L. Hulbert",
+        "Natasha M. Archer"
+      ],
+      "authors_struct": [
+        {
+          "family": "Edwards",
+          "given": "Jeffrey G."
+        },
+        {
+          "family": "Dosunmu-Ogunbi",
+          "given": "Atinuke"
+        },
+        {
+          "family": "Oni",
+          "given": "Morohuntodun O."
+        },
+        {
+          "family": "Nickel",
+          "given": "Robert Sheppard"
+        },
+        {
+          "family": "Snelling",
+          "given": "Kelly Lyons"
+        },
+        {
+          "family": "Haight",
+          "given": "Ann E."
+        },
+        {
+          "family": "Olson",
+          "given": "Timothy"
+        },
+        {
+          "family": "Shenoy",
+          "given": "Shalini"
+        },
+        {
+          "family": "Hulbert",
+          "given": "Monica L."
+        },
+        {
+          "family": "Archer",
+          "given": "Natasha M."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026020711",
+      "pmid": "43117310",
+      "url": "https://doi.org/10.1182/bloodadvances.2026020711",
+      "page": "8026-8034",
+      "published": "2026-12-1",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "以 >40 家北美機構組成的聯盟進行多機構問卷調查，共 30 家機構參與。各機構在組織架構、patient selection、volume 與 infrastructure 上差異明顯，pretreatment evaluation、衛教與 post-CTT support 是最常被指出的待改善領域。Exemplary centers 以 joint clinic 與具文化回應性的衛教材料支持 shared decision making，顯示 hematology 與 transplant 團隊的深度整合是 CTT 公平取得的關鍵。",
+      "tags": [
+        "sickle cell disease",
+        "hematopoietic cell transplant",
+        "health equity",
+        "multi-institutional survey"
+      ],
+      "key_findings": [
+        "30 家機構參與問卷，各機構在組織架構、patient selection、volume 與 infrastructure 上差異明顯。這代表目前 CTT 的執行能力並不一致，各院在推動 care pathway 標準化前，需先檢視自身的 patient selection 與 volume 條件。",
+        "教育病人與家屬、pretreatment evaluation 與 post-CTT support 是最常被指出的待改善領域。對臨床實務而言，衛教、移植前評估與移植後支持應視為 CTT 計畫的必備模組，而非附屬工作。",
+        "Exemplary centers 以文化回應性的衛教材料與 joint clinic 模式，支持 shared decision making 並維持長期照護的連續性。對 SCD 病人而言，此類合作模式可降低血液科與移植團隊之間交接時的斷層，新設計畫可參考其架構。",
+        "integrated SCD-CTT clinics 與 post-CTT surveillance and support clinics 被列為典範，作者強調 hematology 與 transplant 團隊的深度整合與多專科持續合作，是 CTT 能否落實公平取得的基礎。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "American Society of Hematology 2026 guidelines for the management of myelofibrosis in adults",
+      "authors": [
+        "Brady L. Stein",
+        "Maya M. Abdallah",
+        "Gregory A. Abel",
+        "Ghaith Abu-Zeinah",
+        "Rupali Roy Bhave",
+        "Francisca Ferrer-Marín",
+        "Arpita Gandhi",
+        "Vikas Gupta",
+        "Juan Carlos Hernández-Boluda",
+        "Anthony Michael Hunter",
+        "Donal P. McLornan",
+        "Olatoyosi Odenike",
+        "Kristen M. Pettit",
+        "William Shomali",
+        "Shireen Sirhan",
+        "Andrew Srisuwananukorn",
+        "Natasha Szuber",
+        "Roni Tamari",
+        "Douglas Tremblay",
+        "Alessandro Maria Vannucchi",
+        "Kelley Clark",
+        "Lisa Jenkins",
+        "Bashar Hasan",
+        "M. Hassan Murad"
+      ],
+      "authors_struct": [
+        {
+          "family": "Stein",
+          "given": "Brady L."
+        },
+        {
+          "family": "Abdallah",
+          "given": "Maya M."
+        },
+        {
+          "family": "Abel",
+          "given": "Gregory A."
+        },
+        {
+          "family": "Abu-Zeinah",
+          "given": "Ghaith"
+        },
+        {
+          "family": "Bhave",
+          "given": "Rupali Roy"
+        },
+        {
+          "family": "Ferrer-Marín",
+          "given": "Francisca"
+        },
+        {
+          "family": "Gandhi",
+          "given": "Arpita"
+        },
+        {
+          "family": "Gupta",
+          "given": "Vikas"
+        },
+        {
+          "family": "Hernández-Boluda",
+          "given": "Juan Carlos"
+        },
+        {
+          "family": "Hunter",
+          "given": "Anthony Michael"
+        },
+        {
+          "family": "McLornan",
+          "given": "Donal P."
+        },
+        {
+          "family": "Odenike",
+          "given": "Olatoyosi"
+        },
+        {
+          "family": "Pettit",
+          "given": "Kristen M."
+        },
+        {
+          "family": "Shomali",
+          "given": "William"
+        },
+        {
+          "family": "Sirhan",
+          "given": "Shireen"
+        },
+        {
+          "family": "Srisuwananukorn",
+          "given": "Andrew"
+        },
+        {
+          "family": "Szuber",
+          "given": "Natasha"
+        },
+        {
+          "family": "Tamari",
+          "given": "Roni"
+        },
+        {
+          "family": "Tremblay",
+          "given": "Douglas"
+        },
+        {
+          "family": "Vannucchi",
+          "given": "Alessandro Maria"
+        },
+        {
+          "family": "Clark",
+          "given": "Kelley"
+        },
+        {
+          "family": "Jenkins",
+          "given": "Lisa"
+        },
+        {
+          "family": "Hasan",
+          "given": "Bashar"
+        },
+        {
+          "family": "Murad",
+          "given": "M. Hassan"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021650",
+      "pmid": "42873117",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021650",
+      "page": "8035-8063",
+      "published": "2026-11-30",
+      "date": "2026-11-30",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "article_type": "Review / Guideline",
+      "tldr": "ASH 2026 發布 adult myelofibrosis（MF）管理指引，依 GRADE 方法並以 Mayo Clinic Evidence-based Practice Center 文獻回顧（檢索至 31 January 2025）為基礎，共提出 10 項建議。指引涵蓋 prognostic testing、interferon 與 JAK inhibitor 適應症、MF-associated anemia、HCT 時機、antiplatelet therapy 與 iron chelation。核心建議為對 symptomatic lower-risk MF 使用 JAK inhibitor、延伸 molecular genetic testing，並提出 HCT 轉介時機與術前優化的建議。",
+      "tags": [
+        "myelofibrosis",
+        "ASH guideline",
+        "JAK inhibitor",
+        "MF-associated anemia",
+        "hematopoietic cell transplantation"
+      ],
+      "key_findings": [
+        "建議對 symptomatic lower-risk MF 病人使用 JAK inhibitor，不再僅以風險分層決定是否用藥；臨床上應以症狀負荷作為起始治療的主要依據。",
+        "建議進行 extended molecular genetic testing，診斷時即應擴大基因檢測範圍，讓預後評估與後續移植決策的依據更完整。",
+        "針對 MF-associated anemia 與 JAK inhibitor-induced anemia 提出治療策略，代表貧血管理需與 JAK inhibitor 使用同步規劃，用藥後應主動監測血色素並調整治療。",
+        "HCT 建議涵蓋轉介時機與術前優化，臨床上應及早轉介移植評估，並在移植前處理可優化的因子，而非待疾病惡化才轉介；另外 antiplatelet therapy 與 iron chelation 亦列入 10 項建議，血栓出血與鐵過載須納入常規決策。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Advancing sickle cell disease care through collaboration: the HHS and ASH Registry Leaders’ Roundtable initiative",
+      "authors": [
+        "William A. Wood",
+        "Ted Wun",
+        "Alexis A. Thompson"
+      ],
+      "authors_struct": [
+        {
+          "family": "Wood",
+          "given": "William A."
+        },
+        {
+          "family": "Wun",
+          "given": "Ted"
+        },
+        {
+          "family": "Thompson",
+          "given": "Alexis A."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2025017965",
+      "pmid": "42896181",
+      "url": "https://doi.org/10.1182/bloodadvances.2025017965",
+      "page": "8016-8021",
+      "published": "2026-11-30",
+      "date": "2026-11-30",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Letter / Commentary",
+      "tldr": "本篇為 HHS 與 ASH 合作的觀點文章，回顧 2022 至 2023 年 3 次 SCD Registry Leaders' Roundtable 會議。作者指出，manual data capture 資料品質高但難以擴展，claims 與 EHR-based databases 擴展快速卻受限於可靠性與效度。核心主張是，國家級 SCD 數據基礎建設需要 interoperability framework、既有計畫之間的 linkages，以及由臨床專業引導的 targeted curation。",
+      "tags": [
+        "SCD data infrastructure",
+        "Registry and EHR data",
+        "Interoperability and linkage",
+        "Federal health policy",
+        "Real-world data quality"
+      ],
+      "key_findings": [
+        "HHS 與 ASH 於 2022 與 2023 年共召開 3 次 SCD Registry Leaders' Roundtable，HHS 隨後啟動 SCD 專屬的 US Core Data for Interoperability Plus 計畫。此舉顯示聯邦層級已將 SCD 數據整合列為國家政策議題，未來 registry 與其他數據來源有機會在共通標準下協作，減少各計畫重複投入的成本。",
+        "作者指出，manual data capture 的 registry 資料經過精心整理但難以擴展，claims 與 EHR-based databases 擴展迅速卻在可靠性與效度上面臨挑戰。這代表單一數據來源無法同時兼顧規模與品質，臨床與研究團隊應採取混合策略，依研究問題選擇合適的資料來源。",
+        "文章主張，國家級 SCD 數據基礎建設需要三個要素：interoperability framework、既有數據計畫之間的 linkages，以及 targeted curation。對實務的意義在於，標準化的資料交換與計畫間串聯可減少臨床醫師、研究者與病人的負擔，讓既有資料重複利用。",
+        "作者強調 targeted curation 應以臨床專業知識為基礎，確保收錄的變項能回應 SCD 照護的實際問題。對未來 registry 與試驗設計的啟示是，臨床醫師應及早參與變項定義，避免數據與臨床決策脫節。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "The impact of platelet transfusion before lumbar puncture: do the risks of transfusion exceed potential benefits?",
+      "authors": [
+        "Ryan A. Metcalf",
+        "Paula Dhiman",
+        "Yoshimi Anzai",
+        "Gordon Guyatt",
+        "Simon Stanworth"
+      ],
+      "authors_struct": [
+        {
+          "family": "Metcalf",
+          "given": "Ryan A."
+        },
+        {
+          "family": "Dhiman",
+          "given": "Paula"
+        },
+        {
+          "family": "Anzai",
+          "given": "Yoshimi"
+        },
+        {
+          "family": "Guyatt",
+          "given": "Gordon"
+        },
+        {
+          "family": "Stanworth",
+          "given": "Simon"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021889",
+      "pmid": "42837665",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021889",
+      "page": "7998-8000",
+      "published": "2026-11-30",
+      "date": "2026-11-30",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Persistent thromboxane biosynthesis despite aspirin therapy predicts preeclampsia",
+      "authors": [
+        "Paola G. Simeone",
+        "Rossella Liani",
+        "Margherita Alfonsetti",
+        "Alessia Ricci",
+        "Valerio Cianci",
+        "Zeeba Saeed",
+        "Marina Molino",
+        "Stefano Palma",
+        "Raniero Malizia",
+        "Myriam Luongo",
+        "Augusto Di Castelnuovo",
+        "Sabina Gallina",
+        "Francesco Cipollone",
+        "Fabrizio Ricci",
+        "Giulia Renda",
+        "Francesco D’Antonio",
+        "Francesca Santilli"
+      ],
+      "authors_struct": [
+        {
+          "family": "Simeone",
+          "given": "Paola G."
+        },
+        {
+          "family": "Liani",
+          "given": "Rossella"
+        },
+        {
+          "family": "Alfonsetti",
+          "given": "Margherita"
+        },
+        {
+          "family": "Ricci",
+          "given": "Alessia"
+        },
+        {
+          "family": "Cianci",
+          "given": "Valerio"
+        },
+        {
+          "family": "Saeed",
+          "given": "Zeeba"
+        },
+        {
+          "family": "Molino",
+          "given": "Marina"
+        },
+        {
+          "family": "Palma",
+          "given": "Stefano"
+        },
+        {
+          "family": "Malizia",
+          "given": "Raniero"
+        },
+        {
+          "family": "Luongo",
+          "given": "Myriam"
+        },
+        {
+          "family": "Di Castelnuovo",
+          "given": "Augusto"
+        },
+        {
+          "family": "Gallina",
+          "given": "Sabina"
+        },
+        {
+          "family": "Cipollone",
+          "given": "Francesco"
+        },
+        {
+          "family": "Ricci",
+          "given": "Fabrizio"
+        },
+        {
+          "family": "Renda",
+          "given": "Giulia"
+        },
+        {
+          "family": "D’Antonio",
+          "given": "Francesco"
+        },
+        {
+          "family": "Santilli",
+          "given": "Francesca"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021230",
+      "pmid": "42879741",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021230",
+      "page": "8001-8010",
+      "published": "2026-11-30",
+      "date": "2026-11-30",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Observational study",
+      "tldr": "以 observational study 比較 25 位接受 low-dose aspirin（ASA）的 high-risk pregnancies 與 12 位 physiological pregnancies 的 platelet 指標。PE 組 TXM 抑制率為 51%、無 PE 組為 81%；reduced inhibition（<75%）組 PE 發生率 44.4%、非 reduced inhibition 組為 14.3%，OR 4.8。結果提示 TXM 有潛力改善高風險孕婦的 PE 風險分層。",
+      "tags": [
+        "preeclampsia prediction",
+        "aspirin resistance",
+        "thromboxane A2",
+        "platelet activation",
+        "high-risk pregnancy"
+      ],
+      "key_findings": [
+        "ASA 治療下，PE 組在 T4 的 TXM 較高（adjusted P = .014），TXM 抑制率 PE 組為 51%、無 PE 組為 81%（P = .020）。reduced inhibition（<75%）組 PE 發生率 44.4%、非 reduced inhibition 組 14.3%，OR 4.8。臨床意涵：high-risk 孕婦服用 ASA 後應追蹤 urinary TXM 與 percentage inhibition，抑制不足者可列為需加強監測的族群。",
+        "ASA 治療的 high-risk 孕婦 TXM 仍高於 physiological 組（P = .009），且在 T4 與 T5 差異更明顯（P< .0001）。這顯示標準劑量 ASA 未必能充分抑制 thromboxane 生成，未來可探討以 platelet 指標導向的 ASA 劑量調整策略是否能降低 PE。",
+        "TPO 的縱向變化型態因 PE 發生而異（time-by-outcome interaction, P = .036）。GC 在 baseline 時 PE 組較高（P = .048），但經 Holm 校正後 time-specific contrast 減弱（adjusted P = .19）。兩者趨勢相反，提示 platelet turnover 可能改變；但 GC 證據目前薄弱，不宜直接用於臨床分層，需以更大樣本的世代研究驗證。",
+        "late-onset PE 在 high-risk 組發生於 6 of 25（24%），對照組無病例。樣本數小，TXM 抑制率 <75% 的切點與 OR 4.8 需於更大 cohort 驗證後，才能考慮納入風險評估流程或 prevention protocol。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "The total serum N -glycome landscape of hematological malignancies",
+      "authors": [
+        "Yueyi Xu",
+        "Xiaoqing Dong",
+        "Junli Zhang",
+        "Jue Wang",
+        "Cuiling Zhang",
+        "Hongming Huang",
+        "Xiaofeng Shi",
+        "Xuejun Zhu",
+        "Xuezhong Zhang",
+        "Lei Xu",
+        "Yuwen Zhou",
+        "Chao Zhang",
+        "Xiaoyan Shao",
+        "Peipei Xu",
+        "Yong Xu",
+        "Yonggong Yang",
+        "Jing Wang",
+        "Yan Xu",
+        "Di Zhou",
+        "Hua Bai",
+        "Dongming Zhou",
+        "Cuiying Chitty Chen",
+        "Bing Chen",
+        "Jian Ouyang"
+      ],
+      "authors_struct": [
+        {
+          "family": "Xu",
+          "given": "Yueyi"
+        },
+        {
+          "family": "Dong",
+          "given": "Xiaoqing"
+        },
+        {
+          "family": "Zhang",
+          "given": "Junli"
+        },
+        {
+          "family": "Wang",
+          "given": "Jue"
+        },
+        {
+          "family": "Zhang",
+          "given": "Cuiling"
+        },
+        {
+          "family": "Huang",
+          "given": "Hongming"
+        },
+        {
+          "family": "Shi",
+          "given": "Xiaofeng"
+        },
+        {
+          "family": "Zhu",
+          "given": "Xuejun"
+        },
+        {
+          "family": "Zhang",
+          "given": "Xuezhong"
+        },
+        {
+          "family": "Xu",
+          "given": "Lei"
+        },
+        {
+          "family": "Zhou",
+          "given": "Yuwen"
+        },
+        {
+          "family": "Zhang",
+          "given": "Chao"
+        },
+        {
+          "family": "Shao",
+          "given": "Xiaoyan"
+        },
+        {
+          "family": "Xu",
+          "given": "Peipei"
+        },
+        {
+          "family": "Xu",
+          "given": "Yong"
+        },
+        {
+          "family": "Yang",
+          "given": "Yonggong"
+        },
+        {
+          "family": "Wang",
+          "given": "Jing"
+        },
+        {
+          "family": "Xu",
+          "given": "Yan"
+        },
+        {
+          "family": "Zhou",
+          "given": "Di"
+        },
+        {
+          "family": "Bai",
+          "given": "Hua"
+        },
+        {
+          "family": "Zhou",
+          "given": "Dongming"
+        },
+        {
+          "family": "Chen",
+          "given": "Cuiying Chitty"
+        },
+        {
+          "family": "Chen",
+          "given": "Bing"
+        },
+        {
+          "family": "Ouyang",
+          "given": "Jian"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026020546",
+      "pmid": "42837669",
+      "url": "https://doi.org/10.1182/bloodadvances.2026020546",
+      "page": "7984-7997",
+      "published": "2026-11-30",
+      "date": "2026-11-30",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Observational study",
+      "tldr": "以多中心 retrospective（n = 1370）與 prospective（n = 130）longitudinal cohorts 分析 multiple myeloma、lymphoma 與 acute leukemia 的 total serum N-glycome（TSNG）。三類疾病於診斷時各有共通與疾病特異的 TSNG 特徵，具 diagnosis 與 subtyping 潛力。TSNG 可區分疾病狀態，CR 組的 key glycans 顯著下降，復發組則再度上升，支持其用於 treatment monitoring。",
+      "tags": [
+        "Total serum N-glycome",
+        "Hematological malignancies",
+        "Glycomics biomarker",
+        "Treatment response monitoring",
+        "Diagnosis and subtyping"
+      ],
+      "key_findings": [
+        "三類疾病於診斷時各有共通與疾病特異的 TSNG 特徵，提示 TSNG 具 diagnosis 與 subtyping 的潛力。臨床上可考慮作為 multiple myeloma、lymphoma 與 acute leukemia 初步鑑別的輔助 biomarker，但需在獨立 cohort 中確認其 subtype 層級的鑑別效能。",
+        "TSNG 特徵隨疾病狀態改變：CR 組的 key glycans 顯著下降，復發組則再度上升。這代表 TSNG 有機會作為 treatment response 的非侵入性監測指標，未來前瞻性 trial 可評估其偵測 relapse 的時效性是否優於 conventional markers。",
+        "以 receiver operating characteristic curve（ROC）分析，TSNG 特徵能區分不同疾病狀態，支持其在治療反應評估中的應用。不過 glycan 表現量也可能受感染或發炎等非惡性因素影響，後續研究應納入校正，才能確立其 treatment monitoring 的臨床價值。",
+        "研究整合 retrospective（n = 1370）與 prospective（n = 130）縱向資料，涵蓋多中心 cohorts，使跨疾病比較具一定基礎。對實務的啟示是此 framework 可推進 glycomics-based 的疾病理解與管理，並為以 TSNG 為基礎的前瞻性 trial 設計提供依據。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Phase 1/2 study of favezelimab plus pembrolizumab in anti–PD-1–naive relapsed or refractory classical Hodgkin lymphoma",
+      "authors": [
+        "Nathalie A. Johnson",
+        "David Lavie",
+        "Peter Borchmann",
+        "Gareth P. Gregory",
+        "Alex F. Herrera",
+        "Leonard Minuk",
+        "Vladan Vucinic",
+        "Philippe Armand",
+        "Abraham Avigdor",
+        "Robin Gasiorowski",
+        "Yair Herishanu",
+        "Colm Keane",
+        "John Kuruvilla",
+        "Rachel Marceau West",
+        "Pallavi Pillai",
+        "Patricia Marinello",
+        "John M. Timmerman"
+      ],
+      "authors_struct": [
+        {
+          "family": "Johnson",
+          "given": "Nathalie A."
+        },
+        {
+          "family": "Lavie",
+          "given": "David"
+        },
+        {
+          "family": "Borchmann",
+          "given": "Peter"
+        },
+        {
+          "family": "Gregory",
+          "given": "Gareth P."
+        },
+        {
+          "family": "Herrera",
+          "given": "Alex F."
+        },
+        {
+          "family": "Minuk",
+          "given": "Leonard"
+        },
+        {
+          "family": "Vucinic",
+          "given": "Vladan"
+        },
+        {
+          "family": "Armand",
+          "given": "Philippe"
+        },
+        {
+          "family": "Avigdor",
+          "given": "Abraham"
+        },
+        {
+          "family": "Gasiorowski",
+          "given": "Robin"
+        },
+        {
+          "family": "Herishanu",
+          "given": "Yair"
+        },
+        {
+          "family": "Keane",
+          "given": "Colm"
+        },
+        {
+          "family": "Kuruvilla",
+          "given": "John"
+        },
+        {
+          "family": "Marceau West",
+          "given": "Rachel"
+        },
+        {
+          "family": "Pillai",
+          "given": "Pallavi"
+        },
+        {
+          "family": "Marinello",
+          "given": "Patricia"
+        },
+        {
+          "family": "Timmerman",
+          "given": "John M."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2025018506",
+      "pmid": "42826707",
+      "url": "https://doi.org/10.1182/bloodadvances.2025018506",
+      "page": "7975-7983",
+      "published": "2026-11-30",
+      "date": "2026-11-30",
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase I",
+        "Clinical Trial, Phase II",
+        "Multicenter Study"
+      ],
+      "article_type": "Clinical trial",
+      "tldr": "在 anti-PD-1-naive 的 R/R cHL 病人中，phase 1/2 試驗（MK-4280-003）以 favezelimab 800 mg 加 pembrolizumab 200 mg IV q3w 為 RP2D，cohort 1 納入 30 位病人，ORR 83%（95% CI, 65-94），CR rate 37%（95% CI, 20-56）。Median PFS 19.4 個月（95% CI, 9.5-28.5），24-month OS rate 93%。結論是 LAG-3 加 PD-1 雙重阻斷有一定抗腫瘤活性，安全性可接受，但仍需與單用 PD-1 抑制劑的 control 比較後才能定位。",
+      "tags": [
+        "classical Hodgkin lymphoma",
+        "LAG-3 blockade",
+        "anti-PD-1 naive",
+        "phase 1/2 trial"
+      ],
+      "key_findings": [
+        "Safety lead-in 中 21 位病人僅 1 位出現 DLT（grade 4 autoimmune hepatitis），據此確立 favezelimab 800 mg 加 pembrolizumab 200 mg IV q3w 為 RP2D；cohort 1 的 treatment-related AE 為 90%，grade 3 或 4 為 23%，無 grade 5。實務上提示 LAG-3 加 PD-1 併用需監測免疫相關肝炎，作為後續 trial 的安全監測重點。",
+        "Cohort 1 的 ORR 為 83%（95% CI, 65-94），CR rate 為 37%（95% CI, 20-56）。在 anti-PD-1-naive R/R cHL 中，這個反應率與既有 PD-1 單藥資料相比是否有額外優勢尚不明確，需要 randomized design 才能判定。",
+        "Median DOR 為 17.0 個月（range, 2.6 to 33.3+），估計 44% 的 responders 在 24 個月時仍維持反應。持久性是此方案較具潛力的部分，但樣本數只有 30 位，估計誤差大，不宜直接外推。",
+        "Median PFS 為 19.4 個月（95% CI, 9.5-28.5），24-month PFS rate 為 46%；median OS 尚未達到（NR；95% CI, 46.9 to NR），24-month OS rate 為 93%。對臨床的意義是 favezelimab 可作為 PD-1 抑制劑 failure 後或 anti-PD-1-naive 病人的候選併用策略，但未來 trial 應以 PFS 與 OS 為主要 endpoint 並納入 control 組。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Maintenance ALK inhibitor after hematopoietic cell transplantation in patients with anaplastic large cell lymphoma",
+      "authors": [
+        "Michelle Choe",
+        "Neel S. Bhatt",
+        "Camille Keenan",
+        "Julie Rivers",
+        "Kasey J. Leger",
+        "Katherine Tarlock",
+        "Jennifer Wilkes",
+        "Corinne Summers",
+        "Marie Bleakley",
+        "Ann Dahlberg",
+        "Monica S. Thakar"
+      ],
+      "authors_struct": [
+        {
+          "family": "Choe",
+          "given": "Michelle"
+        },
+        {
+          "family": "Bhatt",
+          "given": "Neel S."
+        },
+        {
+          "family": "Keenan",
+          "given": "Camille"
+        },
+        {
+          "family": "Rivers",
+          "given": "Julie"
+        },
+        {
+          "family": "Leger",
+          "given": "Kasey J."
+        },
+        {
+          "family": "Tarlock",
+          "given": "Katherine"
+        },
+        {
+          "family": "Wilkes",
+          "given": "Jennifer"
+        },
+        {
+          "family": "Summers",
+          "given": "Corinne"
+        },
+        {
+          "family": "Bleakley",
+          "given": "Marie"
+        },
+        {
+          "family": "Dahlberg",
+          "given": "Ann"
+        },
+        {
+          "family": "Thakar",
+          "given": "Monica S."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026022085",
+      "pmid": "42907166",
+      "url": "https://doi.org/10.1182/bloodadvances.2026022085",
+      "page": "8022-8025",
+      "published": "2026-11-30",
+      "date": "2026-11-30",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Resolving structural variants in hemophilia: insights from long-read sequencing and molecular and clinical implications",
+      "authors": [
+        "Nina Borràs",
+        "Iris Garcia-Martínez",
+        "Belén de la Morena-Barrio",
+        "Laia Closa",
+        "Lorena Ramírez",
+        "Noemí González",
+        "Natàlia Comes",
+        "Carina Lera",
+        "Elisenda Farssac",
+        "Rafael Parra",
+        "Carmen Altisent",
+        "Olga Benítez",
+        "Marina Carrasco",
+        "Maria del Carmen Gómez del Castillo",
+        "Inmaculada Soto",
+        "Mario A. Rios de Paz",
+        "Rubén Berrueco",
+        "María Falcón-Rodríguez",
+        "Ramiro Núñez",
+        "Francisco-José López-Jaime",
+        "Violeta Martínez-Robles",
+        "Carlos Hobeich",
+        "Javier Corral",
+        "Irene Corrales",
+        "Francisco Vidal"
+      ],
+      "authors_struct": [
+        {
+          "family": "Borràs",
+          "given": "Nina"
+        },
+        {
+          "family": "Garcia-Martínez",
+          "given": "Iris"
+        },
+        {
+          "family": "de la Morena-Barrio",
+          "given": "Belén"
+        },
+        {
+          "family": "Closa",
+          "given": "Laia"
+        },
+        {
+          "family": "Ramírez",
+          "given": "Lorena"
+        },
+        {
+          "family": "González",
+          "given": "Noemí"
+        },
+        {
+          "family": "Comes",
+          "given": "Natàlia"
+        },
+        {
+          "family": "Lera",
+          "given": "Carina"
+        },
+        {
+          "family": "Farssac",
+          "given": "Elisenda"
+        },
+        {
+          "family": "Parra",
+          "given": "Rafael"
+        },
+        {
+          "family": "Altisent",
+          "given": "Carmen"
+        },
+        {
+          "family": "Benítez",
+          "given": "Olga"
+        },
+        {
+          "family": "Carrasco",
+          "given": "Marina"
+        },
+        {
+          "family": "Gómez del Castillo",
+          "given": "Maria del Carmen"
+        },
+        {
+          "family": "Soto",
+          "given": "Inmaculada"
+        },
+        {
+          "family": "Rios de Paz",
+          "given": "Mario A."
+        },
+        {
+          "family": "Berrueco",
+          "given": "Rubén"
+        },
+        {
+          "family": "Falcón-Rodríguez",
+          "given": "María"
+        },
+        {
+          "family": "Núñez",
+          "given": "Ramiro"
+        },
+        {
+          "family": "López-Jaime",
+          "given": "Francisco-José"
+        },
+        {
+          "family": "Martínez-Robles",
+          "given": "Violeta"
+        },
+        {
+          "family": "Hobeich",
+          "given": "Carlos"
+        },
+        {
+          "family": "Corral",
+          "given": "Javier"
+        },
+        {
+          "family": "Corrales",
+          "given": "Irene"
+        },
+        {
+          "family": "Vidal",
+          "given": "Francisco"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021414",
+      "pmid": "42815157",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021414",
+      "page": "7959-7974",
+      "published": "2026-11-30",
+      "date": "2026-11-30",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Observational study",
+      "tldr": "分析 25 個無親緣關係家族（HA n = 20、HB n = 5）的 nonrecurrent SVs，HA 中以 15 個 partial F8 deletions 最常見，HB 中以 3 個 large F9 deletions 為主。WGS-LRS 在 4 位 MLPA 結果不完整或誤導的病人中，解出標準流程漏掉的斷點。臨床上，WGS-LRS 適合作為 unresolved 或 atypical 分子結果病人的 higher-tier test。",
+      "tags": [
+        "hemophilia A",
+        "F8 F9 structural variants",
+        "long-read sequencing",
+        "microhomology-mediated end joining",
+        "X-chromosome inactivation"
+      ],
+      "key_findings": [
+        "WGS-LRS 在 4 位 MLPA 結果不完整或誤導的病人中，找出 standard workflows 漏掉的 breakpoints 與結構。實務上，當 MLPA 結果與臨床表現不符時，應考慮升級至 WGS-LRS 判讀。",
+        "HA 的 SVs 包括 1 個 tandem duplication 與 4 個 complex rearrangements，HB 的 F9 SVs 包括 2 個 whole-gene deletions 與 2 個 exonic Alu insertions。遇到複雜重組、cryptic insertions 或延伸至 F8／F9 以外的缺失時，臨床上應優先以 WGS-LRS 確認，不宜僅依 MLPA 下結論。",
+        "22/25 個 SVs 的至少一處斷點含 repetitive elements，具 microhomologies 者 F8 為 18/20、F9 為 3/5，支持 microhomology-mediated end joining 或 replication-based mechanisms 為主要途徑。這提示局部基因體架構可作為解讀 SV 成因與家族風險評估的線索。",
+        "WGS-LRS 的 methylation 分析可評估 Xq28 deletion 攜帶者的 skewed X-chromosome inactivation。臨床上，這可為女性攜帶者的表現型解讀與生殖諮詢提供額外分子資訊，並輔助 carrier testing 與家族研究。",
+        "可評估的 HA 病人中 inhibitors 為 4 of 16，HB 病人中為 3 of 4，提示 SV 型態與 inhibitor 風險的關聯值得前瞻性研究。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Long-term outcomes in patients with relapsed or refractory severe aplastic anemia after immunosuppression",
+      "authors": [
+        "Fieke W. Hoff",
+        "Luiz F. Bazzo Catto",
+        "Ruba N. Shalhoub",
+        "Olga Rios",
+        "Colin O. Wu",
+        "Neal S. Young",
+        "Bhavisha A. Patel",
+        "Emma M. Groarke"
+      ],
+      "authors_struct": [
+        {
+          "family": "Hoff",
+          "given": "Fieke W."
+        },
+        {
+          "family": "Bazzo Catto",
+          "given": "Luiz F."
+        },
+        {
+          "family": "Shalhoub",
+          "given": "Ruba N."
+        },
+        {
+          "family": "Rios",
+          "given": "Olga"
+        },
+        {
+          "family": "Wu",
+          "given": "Colin O."
+        },
+        {
+          "family": "Young",
+          "given": "Neal S."
+        },
+        {
+          "family": "Patel",
+          "given": "Bhavisha A."
+        },
+        {
+          "family": "Groarke",
+          "given": "Emma M."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021514",
+      "pmid": "42896197",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021514",
+      "page": "8011-8015",
+      "published": "2026-11-30",
+      "date": "2026-11-30",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Late venous thromboembolic events in survivors of childhood cancer: a report from the St Jude Lifetime Cohort Study",
+      "authors": [
+        "Rohith Jesudas",
+        "Lei Wang",
+        "Yan Chen",
+        "Sedigheh Mirzaei",
+        "Siddhant Taneja",
+        "Kirsten K. Ness",
+        "Matthew J. Ehrhardt",
+        "Stephanie B. Dixon",
+        "Bonnie Ky",
+        "Melissa M. Hudson",
+        "Clifford M. Takemoto",
+        "Angela Delaney",
+        "Daniel M. Green",
+        "Daniel A. Mulrooney"
+      ],
+      "authors_struct": [
+        {
+          "family": "Jesudas",
+          "given": "Rohith"
+        },
+        {
+          "family": "Wang",
+          "given": "Lei"
+        },
+        {
+          "family": "Chen",
+          "given": "Yan"
+        },
+        {
+          "family": "Mirzaei",
+          "given": "Sedigheh"
+        },
+        {
+          "family": "Taneja",
+          "given": "Siddhant"
+        },
+        {
+          "family": "Ness",
+          "given": "Kirsten K."
+        },
+        {
+          "family": "Ehrhardt",
+          "given": "Matthew J."
+        },
+        {
+          "family": "Dixon",
+          "given": "Stephanie B."
+        },
+        {
+          "family": "Ky",
+          "given": "Bonnie"
+        },
+        {
+          "family": "Hudson",
+          "given": "Melissa M."
+        },
+        {
+          "family": "Takemoto",
+          "given": "Clifford M."
+        },
+        {
+          "family": "Delaney",
+          "given": "Angela"
+        },
+        {
+          "family": "Green",
+          "given": "Daniel M."
+        },
+        {
+          "family": "Mulrooney",
+          "given": "Daniel A."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026020935",
+      "pmid": "42815881",
+      "url": "https://doi.org/10.1182/bloodadvances.2026020935",
+      "page": "7918-7925",
+      "published": "2026-11-25",
+      "date": "2026-11-25",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Observational study",
+      "tldr": "本篇為 St Jude Lifetime Cohort Study 的 observational study，納入 5229 位 childhood cancer survivors 與 737 位 community controls，比較 late VTE（≥5 years from diagnosis）盛行率。Survivors 為 1.8%，高於 controls 的 0.7%（P = .02），其中 Hodgkin lymphoma survivors 於 35 years 的 cumulative incidence 最高，達 7.6%。調整後，chest radiation（OR 2.0）、abdominal radiation（OR 2.2）與 sex hormone use（OR 2.2）均與 late VTE 相關，提示納入這些因子於風險評估，可協助決定 monitoring 與 prophylaxis。",
+      "tags": [
+        "late venous thromboembolism",
+        "childhood cancer survivors",
+        "St Jude Lifetime Cohort",
+        "radiation exposure",
+        "sex hormone use"
+      ],
+      "key_findings": [
+        "Survivors 的 late VTE 盛行率為 1.8%（95% CI, 1.5-2.2），共 108 次 VTE；controls 為 0.7%（95% CI, 0.2-1.6）（P = .02）。Survivors 的 VTE 負擔高於一般人群，長期 survivorship 照護應把 VTE 納入 late effect 的監測項目。",
+        "Hodgkin lymphoma survivors 於 35 years 的 cumulative incidence 為 7.6%（95% CI, 4.5-11.8），為各診斷中最高。臨床上應將此群列為 VTE 高風險 subgroup，長期追蹤時特別留意。",
+        "Survivors 的 late VTE 中，extremity 占 58 of 108（53.7%），其中 upper 7、lower 51；pulmonary 為 38（35.2%）。下肢 DVT 是主要表現，症狀出現時應及早以影像評估，不能只聚焦於 pulmonary embolism。",
+        "Chest radiation 暴露者 OR 2.0（95% CI, 1.01-4.0），abdominal radiation 暴露者 OR 2.2（95% CI, 1.04-4.8），兩者與 late VTE 相關；combined radiation fields 為 OR 1.2（95% CI, 0.7-2.0），未見顯著關聯。未來風險分層宜依照射野細分，而非以 combined radiation fields 概括。",
+        "Sex hormone use 暴露者 OR 2.2（95% CI, 1.2-3.7），與 late VTE 相關。Early VTE（<5 years from diagnosis）與各項治療及臨床因子無顯著關聯（P = .7），顯示風險在診斷後較晚期才逐漸顯現，VTE 監測應延續至 5 years 以後。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Prognosis and treatment-related toxicities in Down syndrome acute lymphoblastic leukemia in JCCG ALL-B12",
+      "authors": [
+        "Shunsuke Yamamoto",
+        "Motohiro Kato",
+        "Yuka Iijima-Yamashita",
+        "Masashi Sanada",
+        "Toshihiko Imamura",
+        "Akiko Kada",
+        "Akiko M. Saito",
+        "Katsuyoshi Koh",
+        "Yasuhiro Okamoto"
+      ],
+      "authors_struct": [
+        {
+          "family": "Yamamoto",
+          "given": "Shunsuke"
+        },
+        {
+          "family": "Kato",
+          "given": "Motohiro"
+        },
+        {
+          "family": "Iijima-Yamashita",
+          "given": "Yuka"
+        },
+        {
+          "family": "Sanada",
+          "given": "Masashi"
+        },
+        {
+          "family": "Imamura",
+          "given": "Toshihiko"
+        },
+        {
+          "family": "Kada",
+          "given": "Akiko"
+        },
+        {
+          "family": "Saito",
+          "given": "Akiko M."
+        },
+        {
+          "family": "Koh",
+          "given": "Katsuyoshi"
+        },
+        {
+          "family": "Okamoto",
+          "given": "Yasuhiro"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021259",
+      "pmid": "42879745",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021259",
+      "page": "7942-7950",
+      "published": "2026-11-25",
+      "date": "2026-11-25",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Clinical trial",
+      "tldr": "本研究以 JCCG ALL-B12 試驗的 1804 位病人為對象，其中 44 位為 Down syndrome ALL（DS-ALL）。DS-ALL 組的 5-year EFS 為 70.5%、5-year OS 為 81.8%，non-DS-ALL 組則為 <85.6% 與 94.6%（P < .001），差距在 standard-risk 病人中最為明顯。DS-ALL 的治療相關毒性也較常見，整體結論是其預後仍明顯較差，療程需進一步最佳化，以同時降低復發與毒性。",
+      "tags": [
+        "Down syndrome ALL",
+        "Pediatric B-ALL",
+        "CRLF2 rearrangement",
+        "Treatment-related toxicity",
+        "Relapse pattern"
+      ],
+      "key_findings": [
+        "DS-ALL 組的 5-year EFS 為 70.5%、5-year OS 為 81.8%，non-DS-ALL 組則為 <85.6% 與 94.6%（P < .001），差異在 standard-risk 病人中最明顯。提示 standard-risk 的 Down syndrome 病人不應被視為低復發風險，風險分層時需特別考量 DS 本身對預後的影響。",
+        "DS-ALL 的 favorable genetics 較少，復發型態以 isolated bone marrow events 為主，且無 CNS relapse。提示未來 DS-ALL 的復發監測與療程設計應以骨髓為核心，並需前瞻性研究確認是否可據此調整中樞預防策略。",
+        "43 位可評估 CRLF2 rearrangement 的 DS-ALL 病人中，15 of 43（34.9%）為陽性。排除 canonical favorable 或 unfavorable subtype 後（n = 36）的探索性分析中，有 CRLF2 rearrangement 組 5-year EFS 為 57.1%、無 CRLF2 rearrangement 組為 81.8%（P = .300）；5-year OS 則為有 CRLF2 rearrangement 組 78.6%、無 CRLF2 rearrangement 組 86.4%（P = .331）。雖未達統計顯著，CRLF2 rearrangement 仍值得作為 DS-ALL 的風險因子探索，並可作為後續標靶研究的候選族群。",
+        "DS-ALL 組的 mucositis 為 27.3%、hyperglycemia 為 25.0%、pulmonary infections 為 20.5%，non-DS-ALL 組分別為 7.1%、6.9% 與 7.4%。提示 DS-ALL 的治療計畫需前置支持性照護，包括口腔黏膜保護、血糖監測與肺部感染預防，並在試驗設計時納入毒性評估。",
+        "time point 2 MRD ≥10-4 的 DS-ALL 病人僅 3 位，全數復發並於 3 年內死亡。樣本數雖小，但提示 time point 2 MRD 高者可能是高風險族群，未來需以更大樣本驗證，並評估是否需要調整治療強度。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "The thrombin receptor PAR1 is activated during mouse megakaryopoiesis",
+      "authors": [
+        "Max T. Frankfurter",
+        "Alan T. Tang",
+        "Zihan Zhang",
+        "Jisheng Yang",
+        "Sweta Narayan",
+        "Erica Nguyen",
+        "Lun Li",
+        "Patricia Mericko-Ishizuka",
+        "Mei Chen",
+        "Anna R. Dahlgren",
+        "Yotis Senis",
+        "Stephen F. Traynelis",
+        "Hasina Outtz Reed",
+        "Jordan A. Shavit",
+        "Mark L. Kahn"
+      ],
+      "authors_struct": [
+        {
+          "family": "Frankfurter",
+          "given": "Max T."
+        },
+        {
+          "family": "Tang",
+          "given": "Alan T."
+        },
+        {
+          "family": "Zhang",
+          "given": "Zihan"
+        },
+        {
+          "family": "Yang",
+          "given": "Jisheng"
+        },
+        {
+          "family": "Narayan",
+          "given": "Sweta"
+        },
+        {
+          "family": "Nguyen",
+          "given": "Erica"
+        },
+        {
+          "family": "Li",
+          "given": "Lun"
+        },
+        {
+          "family": "Mericko-Ishizuka",
+          "given": "Patricia"
+        },
+        {
+          "family": "Chen",
+          "given": "Mei"
+        },
+        {
+          "family": "Dahlgren",
+          "given": "Anna R."
+        },
+        {
+          "family": "Senis",
+          "given": "Yotis"
+        },
+        {
+          "family": "Traynelis",
+          "given": "Stephen F."
+        },
+        {
+          "family": "Reed",
+          "given": "Hasina Outtz"
+        },
+        {
+          "family": "Shavit",
+          "given": "Jordan A."
+        },
+        {
+          "family": "Kahn",
+          "given": "Mark L."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021537",
+      "pmid": "42843320",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021537",
+      "page": "7954-7958",
+      "published": "2026-11-25",
+      "date": "2026-11-25",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Platelet GPVI drives fibrotic lung remodeling",
+      "authors": [
+        "Raphael Martos",
+        "Jonas Salfati",
+        "Carlotta Turnaturi",
+        "Irvin Sautet",
+        "Eloise Pascal",
+        "Stéphane Loyau",
+        "Rudy Fuentes",
+        "Craig Fletcher",
+        "Aurelie Cazes",
+        "Bruno Crestani",
+        "Bernhard Nieswandt",
+        "Pierre Mangin",
+        "David S. Paul",
+        "Martine Jandrot-Perrus",
+        "Marie-Christine Bouton",
+        "Véronique Arocas",
+        "Yacine Boulaftali"
+      ],
+      "authors_struct": [
+        {
+          "family": "Martos",
+          "given": "Raphael"
+        },
+        {
+          "family": "Salfati",
+          "given": "Jonas"
+        },
+        {
+          "family": "Turnaturi",
+          "given": "Carlotta"
+        },
+        {
+          "family": "Sautet",
+          "given": "Irvin"
+        },
+        {
+          "family": "Pascal",
+          "given": "Eloise"
+        },
+        {
+          "family": "Loyau",
+          "given": "Stéphane"
+        },
+        {
+          "family": "Fuentes",
+          "given": "Rudy"
+        },
+        {
+          "family": "Fletcher",
+          "given": "Craig"
+        },
+        {
+          "family": "Cazes",
+          "given": "Aurelie"
+        },
+        {
+          "family": "Crestani",
+          "given": "Bruno"
+        },
+        {
+          "family": "Nieswandt",
+          "given": "Bernhard"
+        },
+        {
+          "family": "Mangin",
+          "given": "Pierre"
+        },
+        {
+          "family": "Paul",
+          "given": "David S."
+        },
+        {
+          "family": "Jandrot-Perrus",
+          "given": "Martine"
+        },
+        {
+          "family": "Bouton",
+          "given": "Marie-Christine"
+        },
+        {
+          "family": "Arocas",
+          "given": "Véronique"
+        },
+        {
+          "family": "Boulaftali",
+          "given": "Yacine"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026020665",
+      "pmid": "42826704",
+      "url": "https://doi.org/10.1182/bloodadvances.2026020665",
+      "page": "7874-7886",
+      "published": "2026-11-25",
+      "date": "2026-11-25",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Basic / translational",
+      "tldr": "以 IPF 病人肺組織與 bleomycin 小鼠模型為對象，platelets 在纖維化區域聚集，並呈現 P-selectin 外露與 integrin αIIbβ3 活化的 preactivated 表型。GPVI 基因剔除或藥理抑制可保護小鼠免於死亡並減少肺纖維化，integrin β3 與 P2Y12 路徑則非必要。機轉上，GPVI 依賴的 PF4 釋放驅動纖維化，且獨立於 platelet aggregation，提示 GPVI 可能是抗纖維化標靶。",
+      "tags": [
+        "GPVI platelet receptor",
+        "Pulmonary fibrosis",
+        "PF4 chemokine",
+        "Platelet activation",
+        "Bleomycin mouse model"
+      ],
+      "key_findings": [
+        "IPF 病人肺組織與 bleomycin 小鼠的纖維化區域可見 platelets 聚集，且呈現 P-selectin 外露與 integrin αIIbβ3 活化的 preactivated 表型。這顯示 platelet 活化狀態可能參與肺纖維化的血管發炎與組織重塑，未來 IPF 機轉與生物標記研究應納入 platelet 活化指標。",
+        "GPVI 基因剔除與藥理抑制皆可保護 bleomycin 小鼠免於死亡並明顯減輕肺纖維化；相對地，integrin β3 與 P2Y12 路徑對纖維化並非必要。提示若要以抗血小板策略治療纖維化，GPVI 比 integrin β3 或 P2Y12 路徑更值得優先評估。",
+        "GPVI 抑制減少早期 PF4 釋放至 BAL fluid，TGF-β1 濃度則未受影響；PF4 缺乏小鼠同樣受保護，且 PF4 可直接促進纖維母細胞分化與 collagen 基因表現。這指出 PF4 而非 TGF-β1 是 GPVI 依賴纖維化的關鍵介質，可作為後續標靶或生物標記的研究方向。",
+        "證據目前多來自小鼠與體外實驗，GPVI-PF4 軸在人類 IPF 中的因果關係仍待驗證。若後續在人類證實，GPVI 抑制劑或 PF4 中和策略可能成為 IPF 臨床試驗的新設計方向。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Chromatin-informed cell-free DNA approach for detection of clinically measurable disease in multiple myeloma",
+      "authors": [
+        "Palak Bajaj",
+        "Dor D. Abelman",
+        "Ping Luo",
+        "Michele Ceccarelli",
+        "Jonathan H. Schatz",
+        "Dionysios C. Watson",
+        "Chrissy Baker",
+        "Ava Amidei",
+        "Edus H. Warren",
+        "Benjamin Diamond",
+        "Alexander Lesokhin",
+        "Neha Korde",
+        "Urvi A. Shah",
+        "Sham Mailankody",
+        "Hani Hassoun",
+        "Eric L. Smith",
+        "Dickran Kazandjian",
+        "Sacha Gnjatic",
+        "Trevor J. Pugh",
+        "Damian J. Green",
+        "Ola Landgren",
+        "David G. Coffey"
+      ],
+      "authors_struct": [
+        {
+          "family": "Bajaj",
+          "given": "Palak"
+        },
+        {
+          "family": "Abelman",
+          "given": "Dor D."
+        },
+        {
+          "family": "Luo",
+          "given": "Ping"
+        },
+        {
+          "family": "Ceccarelli",
+          "given": "Michele"
+        },
+        {
+          "family": "Schatz",
+          "given": "Jonathan H."
+        },
+        {
+          "family": "Watson",
+          "given": "Dionysios C."
+        },
+        {
+          "family": "Baker",
+          "given": "Chrissy"
+        },
+        {
+          "family": "Amidei",
+          "given": "Ava"
+        },
+        {
+          "family": "Warren",
+          "given": "Edus H."
+        },
+        {
+          "family": "Diamond",
+          "given": "Benjamin"
+        },
+        {
+          "family": "Lesokhin",
+          "given": "Alexander"
+        },
+        {
+          "family": "Korde",
+          "given": "Neha"
+        },
+        {
+          "family": "Shah",
+          "given": "Urvi A."
+        },
+        {
+          "family": "Mailankody",
+          "given": "Sham"
+        },
+        {
+          "family": "Hassoun",
+          "given": "Hani"
+        },
+        {
+          "family": "Smith",
+          "given": "Eric L."
+        },
+        {
+          "family": "Kazandjian",
+          "given": "Dickran"
+        },
+        {
+          "family": "Gnjatic",
+          "given": "Sacha"
+        },
+        {
+          "family": "Pugh",
+          "given": "Trevor J."
+        },
+        {
+          "family": "Green",
+          "given": "Damian J."
+        },
+        {
+          "family": "Landgren",
+          "given": "Ola"
+        },
+        {
+          "family": "Coffey",
+          "given": "David G."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026022335",
+      "pmid": "42837666",
+      "url": "https://doi.org/10.1182/bloodadvances.2026022335",
+      "page": "7887-7900",
+      "published": "2026-11-25",
+      "date": "2026-11-25",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Observational study",
+      "tldr": "以獨立 MM 世代的 snATAC-seq 定義固定的 myeloma-specific chromatin-accessible regions，建立 MATADOR 框架，直接分析血漿 cfDNA fragmentation，免除個別病人的 tumor profiling。held-out test set 中，僅用這些 locus-specific features 就能區分 clinically measurable 與 unmeasurable disease，AUC 為 0.94。核心結論是 cfDNA fragmentomics 可作為微創的 MM 疾病評估工具，不受 bone marrow sampling 限制。",
+      "tags": [
+        "multiple myeloma",
+        "cell-free DNA",
+        "fragmentomics",
+        "minimal residual disease",
+        "chromatin accessibility"
+      ],
+      "key_findings": [
+        "MATADOR 以固定的 myeloma-specific chromatin-accessible regions 量測 cfDNA fragmentation，不需 patient-specific tumor profiling，在 held-out test set 中區分 clinically measurable 與 unmeasurable disease 的 AUC 為 0.94。實務意義是血液檢體即可啟動疾病評估，無需先完成腫瘤定序，有助於減少前置作業。",
+        "區域來自 snATAC-seq 的獨立 MM cohort，屬於 cohort-level 的固定特徵，而非單一病人的 genomic alterations。這讓 assay 較容易標準化並跨病人套用，未來應以多中心前瞻性 cohort 驗證其再現性與跨實驗室的穩定性。",
+        "相較於 bone marrow-based MRD assays 的高敏感度，cfDNA 可重複採樣，且不受單一解剖部位限制，可望涵蓋骨髓以外的疾病評估。臨床意涵是 plasma-based monitoring 可補足部分反覆骨髓穿刺，適合用於治療反應追蹤與 surveillance。",
+        "下一步需將 MATADOR 與 bone marrow MRD 直接比對，並在前瞻性試驗中檢驗其與 PFS 及 OS 的關聯，才能決定是否納入臨床常規。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Sintilimab, pegaspargase, and anlotinib as induction therapy for advanced-stage NKTCL: a multicenter phase 2 study",
+      "authors": [
+        "Dahui Li",
+        "Chuanxu Liu",
+        "Jiangbo Wan",
+        "Wenhao Zhang",
+        "Yujie Ma",
+        "Yang Zhu",
+        "Liyuan Ma",
+        "Shu Tian",
+        "Hao Ding",
+        "Rong Tao"
+      ],
+      "authors_struct": [
+        {
+          "family": "Li",
+          "given": "Dahui"
+        },
+        {
+          "family": "Liu",
+          "given": "Chuanxu"
+        },
+        {
+          "family": "Wan",
+          "given": "Jiangbo"
+        },
+        {
+          "family": "Zhang",
+          "given": "Wenhao"
+        },
+        {
+          "family": "Ma",
+          "given": "Yujie"
+        },
+        {
+          "family": "Zhu",
+          "given": "Yang"
+        },
+        {
+          "family": "Ma",
+          "given": "Liyuan"
+        },
+        {
+          "family": "Tian",
+          "given": "Shu"
+        },
+        {
+          "family": "Ding",
+          "given": "Hao"
+        },
+        {
+          "family": "Tao",
+          "given": "Rong"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2025018720",
+      "pmid": "41774854",
+      "url": "https://doi.org/10.1182/bloodadvances.2025018720",
+      "page": "7926-7933",
+      "published": "2026-11-25",
+      "date": "2026-11-25",
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase II",
+        "Multicenter Study"
+      ],
+      "article_type": "Clinical trial",
+      "tldr": "針對新診斷 stage IV NKTCL 的多中心 single-arm phase 2 試驗，37 位病人接受 LEAP 方案（sintilimab、pegaspargase、anlotinib）誘導治療，CR rate 為 72.9%（27/37），超過預設的 55% 門檻，4-year PFS 為 56.6%、OS 為 75.2%。對於不適合 HD-MTX 誘導的晚期病人，LEAP 具高 CR rate 與持久療效且毒性可控，值得以 randomized trial 進一步驗證。",
+      "tags": [
+        "Extranodal NK/T-cell lymphoma",
+        "PD-1 inhibitor induction",
+        "Asparaginase-based regimen",
+        "Autologous HSCT",
+        "Phase 2 trial"
+      ],
+      "key_findings": [
+        "CR rate 為 72.9%（27/37），超過預設的 55% 門檻，顯示 LEAP 在 stage IV NKTCL 的初始反應率達到預設目標；對於無法接受 HD-MTX 的病人，這提供一個不含 HD-MTX 的誘導選項。",
+        "中位追蹤 48 months 下，4-year PFS 為 56.6%、OS 為 75.2%，顯示部分病人可獲得長期存活，但仍有不少病人復發或進展，後續需搭配鞏固策略並持續追蹤 durability。",
+        "CR 病人中，auto-HSCT 組（n = 17）復發率為 17.6%，未接受 auto-HSCT 組為 60.0%，auto-HSCT 組 PFS HR 0.23（P< .05）。此為非隨機、依醫師與病人意願決定的比較，選擇偏差需納入考量，但這支持在 CR 後評估 auto-HSCT 的角色，應以隨機試驗驗證。",
+        "Grade ≥3 不良事件僅見 neutropenia 10.8% 與 hyperbilirubinemia 10.8%，且無因毒性停藥或治療相關死亡，顯示 LEAP 毒性可控，有助於病人接受 curative-intent 治療。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Alveolar distribution of ruxolitinib in pulmonary alveolar proteinosis developing during the treatment of chronic GVHD",
+      "authors": [
+        "Souichi Shiratori",
+        "Yuki Tazawa",
+        "Reiki Ogasawara",
+        "Munehiro Matsumoto",
+        "Shuhei Yoshikawa",
+        "Yui Moritsugu",
+        "Keiko Yasuda",
+        "Mitsuru Sugawara",
+        "Yoh Takekuma",
+        "Daigo Hashimoto",
+        "Takanori Teshima"
+      ],
+      "authors_struct": [
+        {
+          "family": "Shiratori",
+          "given": "Souichi"
+        },
+        {
+          "family": "Tazawa",
+          "given": "Yuki"
+        },
+        {
+          "family": "Ogasawara",
+          "given": "Reiki"
+        },
+        {
+          "family": "Matsumoto",
+          "given": "Munehiro"
+        },
+        {
+          "family": "Yoshikawa",
+          "given": "Shuhei"
+        },
+        {
+          "family": "Moritsugu",
+          "given": "Yui"
+        },
+        {
+          "family": "Yasuda",
+          "given": "Keiko"
+        },
+        {
+          "family": "Sugawara",
+          "given": "Mitsuru"
+        },
+        {
+          "family": "Takekuma",
+          "given": "Yoh"
+        },
+        {
+          "family": "Hashimoto",
+          "given": "Daigo"
+        },
+        {
+          "family": "Teshima",
+          "given": "Takanori"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021990",
+      "pmid": "42842873",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021990",
+      "page": "7901-7904",
+      "published": "2026-11-25",
+      "date": "2026-11-25",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Infection risk in myelodysplastic syndromes is dynamic and immune driven",
+      "authors": [
+        "Alyssa Pradhan",
+        "Rakchha Chhetri",
+        "Philip Selby",
+        "Aidan Sapio",
+        "Michelle Maritz",
+        "Carla Toop",
+        "Chung Hoow Kok",
+        "Monika Kutyna",
+        "Anoop Enjeti",
+        "Nirmal Robinson",
+        "Emmanuel Gnanamanickam",
+        "Morgyn Warner",
+        "Renjy Nelson",
+        "Devendra Hiwase"
+      ],
+      "authors_struct": [
+        {
+          "family": "Pradhan",
+          "given": "Alyssa"
+        },
+        {
+          "family": "Chhetri",
+          "given": "Rakchha"
+        },
+        {
+          "family": "Selby",
+          "given": "Philip"
+        },
+        {
+          "family": "Sapio",
+          "given": "Aidan"
+        },
+        {
+          "family": "Maritz",
+          "given": "Michelle"
+        },
+        {
+          "family": "Toop",
+          "given": "Carla"
+        },
+        {
+          "family": "Kok",
+          "given": "Chung Hoow"
+        },
+        {
+          "family": "Kutyna",
+          "given": "Monika"
+        },
+        {
+          "family": "Enjeti",
+          "given": "Anoop"
+        },
+        {
+          "family": "Robinson",
+          "given": "Nirmal"
+        },
+        {
+          "family": "Gnanamanickam",
+          "given": "Emmanuel"
+        },
+        {
+          "family": "Warner",
+          "given": "Morgyn"
+        },
+        {
+          "family": "Nelson",
+          "given": "Renjy"
+        },
+        {
+          "family": "Hiwase",
+          "given": "Devendra"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026019689",
+      "pmid": "42678914",
+      "url": "https://doi.org/10.1182/bloodadvances.2026019689",
+      "page": "7905-7917",
+      "published": "2026-11-25",
+      "date": "2026-11-25",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Observational study",
+      "tldr": "708 位 MDS 病人的回溯性 observational study 顯示，558 位（78.8%）病人曾需住院，其中 69.9% 為感染相關併發症；接受 azacitidine 治療者中 71.4% 發生感染相關住院，近四分之三集中於前 6 cycles。結論是感染在 MDS 中具動態性且影響預後，需依 cytopenia、治療階段與免疫功能進行時序化風險分層與早期預防。",
+      "tags": [
+        "Myelodysplastic syndromes",
+        "Infection risk",
+        "Azacitidine early window",
+        "Immune dysfunction",
+        "Antimicrobial resistance"
+      ],
+      "key_findings": [
+        "558 位（78.8%）病人需住院，其中 69.9% 為感染相關併發症，且感染相關住院獨立與較差的 overall survival 相關。臨床上應將感染負擔納入 MDS 預後評估與風險分層。",
+        "多變項 Cox proportional hazards model 中，comorbidity burden、red blood cell transfusion dependence、較高的 Revised International Prognostic Scoring System 風險、chemotherapy 或 stem cell transplantation 暴露，以及 severe neutropenia 皆為感染的獨立預測因子。這些指標可在治療前辨識高風險病人，並作為預防策略與病人選擇的依據。",
+        "接受 azacitidine 治療者中 71.4% 發生感染相關住院，且近四分之三發生於前 6 cycles，顯示治療初期為明確的脆弱期。臨床上應在這段時間加強感染監測與預防，臨床試驗設計也應納入此時間窗。",
+        "neutropenia 仍是感染的主要驅動因子，但低 monocyte count、cytokine dysregulation 與 TP53 mutation 可在 neutrophil count 正常時辨識高風險病人，反映 myeloid reserve 受損。近期感染或 severe neutropenia（<0.5 × 109/L）使後續感染風險增加 2.47-fold，臨床上不能僅以中性球數判斷安全性，近期感染後應提高警覺並縮短追蹤間隔。",
+        "Gram-negative 感染中 14% 產生 extended-spectrum β-lactamases，21% 的 Pseudomonas aeruginosa 分離株對 piperacillin-tazobactam 具抗藥性，vancomycin-resistant enterococci 比例在過去 2 decades 由 14% 升至 46%。經驗性抗生素選擇需參考當地抗藥性趨勢，並強化 antimicrobial stewardship。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Richter transformation: emerging immunologic strategies beyond chemoimmunotherapy",
+      "authors": [
+        "Jian Li",
+        "Mark R. Dowling",
+        "Constantine S. Tam",
+        "Mary Ann Anderson",
+        "Philip A. Thompson"
+      ],
+      "authors_struct": [
+        {
+          "family": "Li",
+          "given": "Jian"
+        },
+        {
+          "family": "Dowling",
+          "given": "Mark R."
+        },
+        {
+          "family": "Tam",
+          "given": "Constantine S."
+        },
+        {
+          "family": "Anderson",
+          "given": "Mary Ann"
+        },
+        {
+          "family": "Thompson",
+          "given": "Philip A."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026020197",
+      "pmid": "42623679",
+      "url": "https://doi.org/10.1182/bloodadvances.2026020197",
+      "page": "7847-7860",
+      "published": "2026-11-25",
+      "date": "2026-11-25",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "article_type": "Review / Guideline",
+      "tldr": "Richter transformation (RT) 對 chemoimmunotherapy 療效差，這篇 review 整理 alloHCT、CAR T-cell therapy、bispecific T-cell-directing antibodies 與 checkpoint inhibition 的免疫療法證據。BTK 或 BCL2 抑制劑等標靶藥物在 RT 雖有療效，但仍難達成 durable disease control。alloHCT 可為部分選定病人帶來長期緩解，但受限於 fitness 與 pretransplant disease control。未來重點為免疫療法前最佳化 disease control、測試 novel combination 並進行 correlative studies。",
+      "tags": [
+        "Richter transformation",
+        "CAR T-cell therapy",
+        "allogeneic stem cell transplantation",
+        "bispecific antibodies",
+        "checkpoint inhibition"
+      ],
+      "key_findings": [
+        "alloHCT 可為部分選定病人帶來長期緩解，但 adequate patient fitness 與 pretransplant disease control 是主要障礙。臨床上需先篩選病人並控制疾病，才能判斷其是否適合進行 alloHCT。",
+        "CAR T-cell therapy 的 postapproval observational studies 提供了療效與安全性的證據，但 immunologic toxicity 風險仍需關注。實務上應將免疫毒性的監測與處置納入 CAR T 治療流程。",
+        "bispecific T-cell-directing antibodies 與 checkpoint inhibition 的 early-phase studies 已顯示 disease activity，多項 combination strategies 仍在進行中。目前兩者仍屬研究性策略，待 combination 研究結果後才能定位其在 RT 的角色。",
+        "BTK 或 BCL2 抑制劑雖在 RT 有療效，但 durable disease control 仍難達成，這凸顯單靠標靶藥物的限制。未來 RT 的治療設計需要納入更多免疫導向的策略。",
+        "未來研究重點包括在免疫療法前最佳化 disease control、測試 novel combination，並透過 correlative studies 協助設計更好的治療策略。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Perspectives on FDA guidance for myelodysplastic syndromes",
+      "authors": [
+        "Asha Kodan",
+        "Amy E. DeZern",
+        "Mikkael A. Sekeres",
+        "Joseph T. Kannarkat"
+      ],
+      "authors_struct": [
+        {
+          "family": "Kodan",
+          "given": "Asha"
+        },
+        {
+          "family": "DeZern",
+          "given": "Amy E."
+        },
+        {
+          "family": "Sekeres",
+          "given": "Mikkael A."
+        },
+        {
+          "family": "Kannarkat",
+          "given": "Joseph T."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026022255",
+      "pmid": "42879744",
+      "url": "https://doi.org/10.1182/bloodadvances.2026022255",
+      "page": "7951-7953",
+      "published": "2026-11-25",
+      "date": "2026-11-25",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "PTPN2 deletion enhances CAR-T effector function and CNS trafficking in a nonhuman primate model",
+      "authors": [
+        "Francesca Alvarez Calderon",
+        "Ryan A. Fleming",
+        "Marlana Winschel",
+        "Lev Gorfinkel",
+        "Rebecca Sutherland",
+        "Katherine Michaelis",
+        "James Kaminski",
+        "Elisa Rojas Palato",
+        "Kayleigh Ingersoll Omdahl",
+        "Lorenzo Cagnin",
+        "Jennifer Lane",
+        "Victor Tkachev",
+        "Leslie S. Kean",
+        "Ulrike Gerdemann"
+      ],
+      "authors_struct": [
+        {
+          "family": "Alvarez Calderon",
+          "given": "Francesca"
+        },
+        {
+          "family": "Fleming",
+          "given": "Ryan A."
+        },
+        {
+          "family": "Winschel",
+          "given": "Marlana"
+        },
+        {
+          "family": "Gorfinkel",
+          "given": "Lev"
+        },
+        {
+          "family": "Sutherland",
+          "given": "Rebecca"
+        },
+        {
+          "family": "Michaelis",
+          "given": "Katherine"
+        },
+        {
+          "family": "Kaminski",
+          "given": "James"
+        },
+        {
+          "family": "Rojas Palato",
+          "given": "Elisa"
+        },
+        {
+          "family": "Ingersoll Omdahl",
+          "given": "Kayleigh"
+        },
+        {
+          "family": "Cagnin",
+          "given": "Lorenzo"
+        },
+        {
+          "family": "Lane",
+          "given": "Jennifer"
+        },
+        {
+          "family": "Tkachev",
+          "given": "Victor"
+        },
+        {
+          "family": "Kean",
+          "given": "Leslie S."
+        },
+        {
+          "family": "Gerdemann",
+          "given": "Ulrike"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026019744",
+      "pmid": "42685352",
+      "url": "https://doi.org/10.1182/bloodadvances.2026019744",
+      "page": "7861-7873",
+      "published": "2026-11-25",
+      "date": "2026-11-25",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Basic / translational",
+      "tldr": "以 nonhuman primate 模型進行 CD20 CAR-T 劑量遞增研究，比較 PTPN2-KO 組與 WT 組。PTPN2-KO 組的 in vivo expansion 較高、B-cell depletion 較明顯且呈劑量依賴，但 ICANS 毒性也增加，與 CNS infiltration 增加有關。重點在於 PTPN2 deletion 可增強 CAR-T 效應，但須同步評估神經毒性。",
+      "tags": [
+        "CAR-T",
+        "PTPN2 knockout",
+        "ICANS",
+        "nonhuman primate model",
+        "CNS infiltration"
+      ],
+      "key_findings": [
+        "PTPN2-KO CD19 CAR-T 在 in vitro 呈現較高的 cytokine production、增生、cytotoxicity，以及 TCR 與 CAR functional avidity，對低 CD19 表現白血病細胞的消除效果優於 WT 組。臨床意義：PTPN2 deletion 可能是針對低抗原表現腫瘤提升 CAR-T 效果的候選策略，值得後續 trial 驗證。",
+        "在 nonhuman primate 劑量遞增研究中，PTPN2-KO 組的 in vivo expansion 與 B-cell depletion 均優於 WT 組，且呈劑量依賴。臨床意義：PTPN2-KO 的療效增益可能隨劑量放大，劑量設計須同時權衡療效與毒性。",
+        "PTPN2-KO 組的 CAR-T 擴增後毒性增加，尤其是 ICANS，且此差異由 CNS infiltration 增加所驅動。臨床意義：對 genetically enhanced CAR-T，臨床前與早期試驗應納入神經學監測，並將 CNS 浸潤納入風險評估。",
+        "轉錄體分析顯示 PTPN2-KO CAR-T 以 effector 與 proliferative signature 為主；CNS 浸潤的 cytotoxic CD8+ PTPN2-KO CAR-T 被認為參與 ICANS 發病機轉。臨床意義：未來可探討 CD8+ 效應細胞或 CNS 浸潤指標作為神經毒性的生物標記，並納入工程設計的風險評估。"
+      ],
+      "has_abstract": true
+    }
+  ]
+}

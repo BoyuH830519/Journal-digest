@@ -435,6 +435,7 @@
   var JOURNAL_ABBR = {
     nejm: 'N Engl J Med',
     blood: 'Blood',
+    blood_advances: 'Blood Adv',
     lancet_hematology: 'Lancet Haematol',
     haematologica: 'Haematologica',
     leukemia: 'Leukemia',
@@ -616,7 +617,8 @@
   // Short journal names for the chips and the card header (full name as the fallback).
   var JOURNAL_SHORT = {
     nejm: 'NEJM', blood: 'Blood', leukemia: 'Leukemia', haematologica: 'Haematologica',
-    lancet_hematology: 'Lancet Haematol', bone_marrow_transplantation: 'BMT'
+    lancet_hematology: 'Lancet Haematol', bone_marrow_transplantation: 'BMT',
+    blood_advances: 'Blood Adv'
   };
   function journalShort(issue) {
     return JOURNAL_SHORT[str(issue && issue.key).toLowerCase()] || str(issue && (issue.journal || issue.key));

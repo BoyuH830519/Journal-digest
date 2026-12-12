@@ -55,6 +55,7 @@
 
 /* Per-journal colour keyed by journal key (class j-<key>): card bar, journal name, chip dot. */
 .j-blood                       { --jc: #C8102E; }
+.j-blood_advances              { --jc: #6A1B9A; }
 .j-lancet_hematology           { --jc: #005A9C; }
 .j-haematologica               { --jc: #7B2D26; }
 .j-leukemia                    { --jc: #1A237E; }
@@ -62,6 +63,7 @@
 .j-nejm                        { --jc: #A6192E; }
 @media (prefers-color-scheme: dark) {
   .j-blood                       { --jc: #FF6B7D; }
+  .j-blood_advances              { --jc: #CE93D8; }
   .j-lancet_hematology           { --jc: #6FB2F0; }
   .j-haematologica               { --jc: #E08A80; }
   .j-leukemia                    { --jc: #9AA6F5; }
