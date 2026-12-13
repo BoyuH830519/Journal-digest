@@ -27,8 +27,12 @@
   color-scheme: light dark;
 }
 
+/* Dark page. theme.js puts data-theme="light" or "dark" on <html>: the reader's choice in
+   設定 > 外觀, or the system's setting when no choice was made. The first list below is for a
+   page on which theme.js has not run; the second is the same list for data-theme="dark".
+   The two must stay the same (tests/test_app_logic.mjs compares them). */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme]) {
     --page: #121214;
     --bg: #1C1C1F;
     --surface: #26252A;
@@ -52,28 +56,49 @@
     --error: #ff7b72;
   }
 }
-
-/* Per-journal colour keyed by journal key (class j-<key>): card bar, journal name, chip dot. */
-.j-blood                       { --jc: #C8102E; }
-.j-blood_advances              { --jc: #6A1B9A; }
-.j-ajh                         { --jc: #AA4D08; }
-.j-lancet_hematology           { --jc: #005A9C; }
-.j-haematologica               { --jc: #7B2D26; }
-.j-leukemia                    { --jc: #1A237E; }
-.j-bone_marrow_transplantation { --jc: #00695C; }
-.j-nejm                        { --jc: #A6192E; }
-.j-jama_network                { --jc: #455A64; }
-@media (prefers-color-scheme: dark) {
-  .j-blood                       { --jc: #FF6B7D; }
-  .j-blood_advances              { --jc: #CE93D8; }
-  .j-ajh                         { --jc: #FFB74D; }
-  .j-lancet_hematology           { --jc: #6FB2F0; }
-  .j-haematologica               { --jc: #E08A80; }
-  .j-leukemia                    { --jc: #9AA6F5; }
-  .j-bone_marrow_transplantation { --jc: #5FD1BE; }
-  .j-nejm                        { --jc: #F07A8C; }
-  .j-jama_network                { --jc: #B0BEC5; }
+:root[data-theme="dark"] {
+  --page: #121214;
+  --bg: #1C1C1F;
+  --surface: #26252A;
+  --text: #ECECEF;
+  --text-2: #DCDCE0;
+  --muted: #A3A3AD;
+  --faint: #85858F;
+  --border: #34343A;
+  --line: #2C2C31;
+  --card-border: #2E2E33;
+  --pill: #2C2B30;
+  --pill-text: #C9C9D0;
+  --label: #CDBB98;
+  --link: #8DB4F0;
+  --ink: #ECECEF;
+  --ink-text: #1B1B1F;
+  --kept-bg: #173A2E; --kept-text: #9FE0C4; --kept-border: #24543F;
+  --done-bg: #1B2A44; --done-text: #A9C4EE; --done-border: #2C4168;
+  --alert-bg: #3d2a00;
+  --alert-text: #ffd58a;
+  --error: #ff7b72;
 }
+/* Form controls and scrollbars follow the page. */
+:root[data-theme="dark"] { color-scheme: dark; }
+:root[data-theme="light"] { color-scheme: light; }
+
+/* Per-journal colour keyed by journal key (class j-<key>): card bar, journal name, chip dot.
+   --jc-l is the colour on the light page, --jc-d the one on the dark page. */
+.j-blood                       { --jc-l: #C8102E; --jc-d: #FF6B7D; }
+.j-blood_advances              { --jc-l: #6A1B9A; --jc-d: #CE93D8; }
+.j-ajh                         { --jc-l: #AA4D08; --jc-d: #FFB74D; }
+.j-lancet_hematology           { --jc-l: #005A9C; --jc-d: #6FB2F0; }
+.j-haematologica               { --jc-l: #7B2D26; --jc-d: #E08A80; }
+.j-leukemia                    { --jc-l: #1A237E; --jc-d: #9AA6F5; }
+.j-bone_marrow_transplantation { --jc-l: #00695C; --jc-d: #5FD1BE; }
+.j-nejm                        { --jc-l: #A6192E; --jc-d: #F07A8C; }
+.j-jama_network                { --jc-l: #455A64; --jc-d: #B0BEC5; }
+[class^="j-"], [class*=" j-"] { --jc: var(--jc-l); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) [class^="j-"], :root:not([data-theme]) [class*=" j-"] { --jc: var(--jc-d); }
+}
+:root[data-theme="dark"] [class^="j-"], :root[data-theme="dark"] [class*=" j-"] { --jc: var(--jc-d); }
 
 [hidden] { display: none !important; }
 
@@ -188,6 +213,10 @@ a { color: var(--link); text-decoration: none; }
 }
 .top-chip .dot { flex: none; width: 8px; height: 8px; border-radius: 4px; background: var(--jc, var(--faint)); }
 .top-chip.on { background: var(--ink); border-color: var(--ink); color: var(--ink-text); }
+/* 已存: the switch to the list of articles that are in Zotero, set a little apart from the journals. */
+.top-chip.kept-chip { margin-right: 6px; }
+.top-chip.kept-chip .dot { background: var(--kept-text); }
+.top-chip.kept-chip.on { background: var(--kept-bg); border-color: var(--kept-border); color: var(--kept-text); }
 .swipe-hint { flex: none; margin: -2px 0 6px; font-size: 12px; color: var(--faint); }
 
 /* Banner */
@@ -258,6 +287,10 @@ a { color: var(--link); text-decoration: none; }
   color: var(--text);
 }
 .settings-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+/* 外觀: three buttons in one row, the chosen one filled. */
+.seg { display: flex; gap: 8px; margin: 6px 0 4px; }
+.seg-btn { flex: 1 1 0; min-height: 40px; padding: 6px 8px; }
+.seg-btn.on { background: var(--ink); border-color: var(--ink); color: var(--ink-text); font-weight: 600; }
 .key-status { margin: 8px 0 0; font-size: 0.9rem; word-break: break-word; }
 .diag {
   margin: 0;
@@ -284,7 +317,10 @@ a { color: var(--link); text-decoration: none; }
 }
 .chip.on { background: var(--ink); border-color: var(--ink); color: var(--ink-text); }
 .filter-row { display: flex; flex-direction: column; gap: 12px; margin: 18px 0 16px; }
+.toggles { display: flex; flex-direction: column; gap: 2px; }
+.toggles h3 { margin: 0 0 2px; }
 .toggle { font-size: 0.95rem; display: flex; align-items: center; gap: 8px; min-height: 36px; }
+.toggle:has(input:disabled) { color: var(--faint); }
 #close-filters { width: 100%; min-height: 48px; border-radius: 14px; font-size: 15px; }
 
 /* Cards: one per screen, side by side. A swipe left or right moves to the next or previous
@@ -313,6 +349,7 @@ a { color: var(--link); text-decoration: none; }
   word-break: break-word;
 }
 .card-box {
+  position: relative;
   height: 100%;
   display: flex;
   flex-direction: column;
@@ -425,6 +462,45 @@ a { color: var(--link); text-decoration: none; }
 .status.error { color: var(--error); }
 .empty { color: var(--muted); margin: 0; }
 
+/* 已確認 / 存進Zotero: a mark comes up over the card while its text dims. A card that leaves
+   the list then fades out (.leaving) and the next one fades in (.arriving); a card that stays
+   keeps the mark for a moment (.stamped). The lengths match LEAVE_MS, FLASH_MS and ARRIVE_MS
+   in app.js. With "reduce motion" set in the system, app.js adds none of these classes. */
+.stamp {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 12px 22px;
+  border: 2px solid var(--border);  /* one plain grey for both marks: the text says which */
+  border-radius: 16px;
+  background: var(--pill);
+  color: var(--pill-text);
+  font-size: 20px;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 0 8px 28px rgba(20, 20, 24, 0.2);
+  pointer-events: none;
+  animation: stamp-in 0.18s ease-out both;
+}
+.card-head, .card-body, .actions { transition: opacity 0.15s ease; }
+.card.leaving .card-head, .card.leaving .card-body, .card.leaving .actions,
+.card.stamped .card-head, .card.stamped .card-body, .card.stamped .actions { opacity: 0.3; }
+.card.leaving .card-box { animation: card-leave 0.42s ease-in both; }
+.card.stamped .stamp { animation: stamp-in 0.18s ease-out both, stamp-out 0.2s ease-in 0.7s forwards; }
+.card.arriving .card-box { animation: card-arrive 0.24s ease-out both; }
+@keyframes stamp-in {
+  from { opacity: 0; transform: translate(-50%, -50%) scale(0.7); }
+  to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+}
+@keyframes stamp-out { to { opacity: 0; } }
+@keyframes card-leave {
+  0%, 55% { opacity: 1; transform: none; }
+  100% { opacity: 0; transform: scale(0.96); }
+}
+@keyframes card-arrive { from { opacity: 0; transform: translateY(6px); } }
+
 /* Pager under the cards, kept small: 上一篇, 第 n / N 篇 with dots, 下一篇 on one slim row. */
 .pager {
   flex: none;
@@ -464,27 +540,19 @@ a { color: var(--link); text-decoration: none; }
 }
 
 /* Parts that only the computer layout shows. */
-.top-search, .btn-label, .issue-head, .card-note { display: none; }
+.top-search, .btn-label { display: none; }
 .chip .n::before { content: "（"; }
 .chip .n::after { content: "）"; }
 .chip.all .n { display: none; }
 
-/* Computer: header across the top, journals and article types on the left, the articles as
-   one list on the right. One article is open in full; the others are one-line rows that open
-   with a click. The phone layout above is unchanged. */
+/* Computer: header across the top, journals and article types on the left, and on the right
+   one card at a time - the same cards and the same paging as on a phone (上一篇 / 下一篇 under
+   the card, or the arrow keys). */
 @media (min-width: 1024px) {
-  body {
-    display: block;
-    height: auto;
-    min-height: 100vh;
-    overflow: visible;
-    overflow-x: clip;
-    max-width: 1240px;
-    padding: 0 32px 48px;
-  }
+  body { max-width: 1096px; padding: 0 32px 16px; }
 
   /* Header: a white band the width of the window. */
-  .top { position: relative; isolation: isolate; padding: 16px 0; margin-bottom: 28px; }
+  .top { position: relative; isolation: isolate; padding: 16px 0; margin-bottom: 24px; }
   .top::before {
     content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: 50%;
     width: 100vw; transform: translateX(-50%);
@@ -507,29 +575,30 @@ a { color: var(--link); text-decoration: none; }
   #settings-btn { width: auto; height: 40px; padding: 0 14px; gap: 8px; border-radius: 10px; }
   #settings-btn .btn-label { display: inline; font-size: 14px; }
 
-  .top-chips, .swipe-hint, .pager { display: none !important; }
+  .top-chips, .swipe-hint { display: none !important; }
   .banner { margin-bottom: 16px; }
 
   .stage {
     display: grid;
     grid-template-columns: 240px minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
     column-gap: 32px;
-    align-items: start;
   }
 
-  /* Left column: the 篩選 choices, always shown. */
+  /* Left column: the 篩選 choices, always shown, the two 顯示 switches first; in a low window
+     the column scrolls by itself. */
   #filters.panel, #filters.panel[hidden] {
-    display: block !important;
+    display: flex !important; flex-direction: column;
     grid-column: 1; grid-row: 1;
-    position: sticky; top: 20px; z-index: auto;
-    overflow: visible;
-    padding: 0; border: 0; border-radius: 0; background: transparent;
+    position: static; z-index: auto;
+    overflow-y: auto;
+    padding: 0 6px 0 0; border: 0; border-radius: 0; background: transparent;
   }
   #filters h2, #close-filters { display: none; }
   #filters h3 { margin: 0 0 6px; font-size: 12px; font-weight: 600; letter-spacing: 0.6px; color: var(--muted); }
   #filters .chips { flex-direction: column; flex-wrap: nowrap; gap: 2px; margin-bottom: 22px; }
   #filters .chip {
-    display: flex; align-items: center; gap: 10px; width: 100%; min-height: 36px; padding: 0 10px;
+    display: flex; align-items: center; gap: 10px; width: 100%; min-height: 32px; padding: 0 10px;
     border: 0; border-radius: 8px; background: transparent; color: var(--text-2);
     font-size: 14px; text-align: left;
   }
@@ -545,73 +614,45 @@ a { color: var(--link); text-decoration: none; }
   }
   #journal-chips .chip.all .name::after { content: "期刊"; }
   #type-chips .chip.all .name::after { content: "類型"; }
-  #filters .filter-row { margin: 0; }
-  #filters .toggle { align-items: flex-start; font-size: 13.5px; line-height: 1.5; color: var(--text-2); }
-  #filters .toggle input { width: 18px; height: 18px; margin: 1px 0 0; accent-color: var(--ink); }
+  #filters > * { flex: none; }
+  #filters .filter-row { order: -1; margin: 0 0 22px; }
+  #filters .toggles { gap: 6px; }
+  #filters .toggle { align-items: flex-start; min-height: 0; font-size: 13.5px; line-height: 1.5; color: var(--text-2); }
+  #filters .toggle:has(input:disabled) { color: var(--faint); }
+  #filters .toggle input { flex: none; width: 18px; height: 18px; margin: 1px 0 0; accent-color: var(--ink); }
 
-  /* Settings: a panel at the top right over the list. */
+  /* Settings: a panel at the top right over the card. */
   #settings.panel {
     position: fixed; z-index: 20;
     top: 84px; bottom: auto; left: auto;
-    right: max(32px, calc((100vw - 1240px) / 2 + 32px));
+    right: max(32px, calc((100vw - 1096px) / 2 + 32px));
     width: 440px; max-height: calc(100vh - 110px);
     box-shadow: 0 12px 40px rgba(20, 20, 24, 0.16);
   }
 
-  /* Right column: the articles. */
-  #cards.cards {
-    grid-column: 2; grid-row: 1;
-    display: flex; flex-direction: column; gap: 12px;
-    height: auto; overflow: visible; scroll-snap-type: none;
-  }
-  .issue-head { display: block; margin: 14px 0 2px; font-size: 13px; font-weight: 600; color: var(--muted); }
-  .issue-head:first-child { margin-top: 0; }
-  .card { flex: none; height: auto; padding: 0; scroll-snap-align: none; scroll-margin: 16px; }
-  .card-box { height: auto; box-shadow: none; }
-  .card-body { overflow: visible; }
+  /* Right column: the card, with more room around its text than on a phone. */
+  #cards.cards { grid-column: 2; grid-row: 1; height: auto; min-height: 0; }
+  .card-head { padding: 20px 28px 0; font-size: 13px; }
+  .card-body { padding: 12px 28px 16px; }
+  .title { margin: 0 0 10px; line-height: 1.3; }
+  .byline { margin: 0 0 16px; font-size: 13.5px; }
   .byline p { display: inline; }
   .byline .cite::before { content: " · "; }
-  .card-empty { min-height: 200px; }
+  .tldr { padding: 16px 18px; }
+  .tldr p { font-size: 15px; line-height: 1.7; }
+  .findings li { font-size: 14px; }
+  .actions { padding: 14px 28px 16px; }
+  .status { text-align: right; }
+  .action-row { justify-content: flex-end; gap: 10px; }
+  .action-row .btn { flex: none; min-height: 40px; padding: 0 18px; border-radius: 10px; }
 
-  /* A closed article: one row, its two buttons on the right. */
-  .card:not(.open) .card-box {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas: "head actions" "body actions";
-    align-items: center; column-gap: 16px;
-    padding: 16px 20px; border-radius: 14px; cursor: pointer;
+  /* Pager: under the card (not under the left column), its two buttons with their names. */
+  .pager { gap: 16px; padding: 10px 0 0 272px; }
+  .pager-btn {
+    width: auto; height: 36px; padding: 0 12px; gap: 6px;
+    border: 1px solid var(--border); border-radius: 10px;
+    background: var(--bg); color: var(--text-2);
   }
-  .card:not(.open) .card-box:hover { border-color: var(--border); }
-  .card:not(.open) .card-head { grid-area: head; padding: 0; }
-  .card:not(.open) .card-note { display: inline; color: var(--faint); font-weight: 500; white-space: nowrap; }
-  .card:not(.open) .card-body { grid-area: body; padding: 6px 0 0; }
-  .card:not(.open) .title { margin: 0 0 4px; font-size: 18px; line-height: 1.35; font-weight: 600; }
-  .card:not(.open) .byline { margin: 0; font-size: 13px; }
-  .card:not(.open) .tldr, .card:not(.open) .findings, .card:not(.open) .nosummary { display: none; }
-  .card:not(.open) .actions { grid-area: actions; padding: 0; border: 0; background: transparent; }
-  .card:not(.open) .status { max-width: 220px; margin: 0 0 6px; }
-  .card:not(.open) .action-row .btn { flex: none; min-height: 36px; padding: 0 14px; font-size: 13px; border-radius: 10px; }
-
-  /* The open article: TL;DR and key findings side by side. */
-  .card.open .card-box { padding: 24px 28px; border-radius: 16px; }
-  .card.open .card-head { padding: 0; font-size: 13px; }
-  .card.open .card-body {
-    display: grid;
-    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-    column-gap: 22px; align-items: start;
-    padding: 14px 0 0;
-  }
-  .card.open .title, .card.open .byline, .card.open .nosummary { grid-column: 1 / -1; }
-  .card.open .title { margin: 0 0 10px; font-size: 24px; line-height: 1.3; font-weight: 600; }
-  .card.open .byline { margin: 0 0 16px; font-size: 13.5px; }
-  .card.open .tldr { margin: 0; padding: 16px 18px; }
-  .card.open .tldr p { font-size: 15px; line-height: 1.7; }
-  .card.open .findings { margin: 0; border-top: 0; }
-  .card.open .findings summary { min-height: 0; padding: 0 0 10px; font-size: 13px; color: var(--text); }
-  .card.open .findings .more { display: none; }
-  .card.open .findings li { font-size: 14px; }
-  .card.open .actions { margin-top: 18px; padding: 14px 0 0; border-top: 1px solid var(--line); background: transparent; }
-  .card.open .status { text-align: right; }
-  .card.open .action-row { justify-content: flex-end; gap: 10px; }
-  .card.open .action-row .btn { flex: none; min-height: 40px; padding: 0 18px; font-size: 14px; border-radius: 10px; }
+  .pager-btn .btn-label { display: inline; font-size: 13px; }
+  .pager-pos { font-size: 13px; }
 }

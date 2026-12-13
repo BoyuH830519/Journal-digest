@@ -12,6 +12,7 @@
   <meta name="color-scheme" content="light dark">
   <title>Journal Digest</title>
   <link rel="icon" href="data:,">
+  <script src="theme.js"></script>
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
 </head>
@@ -54,6 +55,15 @@
   <section id="settings" class="settings panel" hidden>
     <h2>設定</h2>
     <p id="settings-msg" class="settings-msg" hidden></p>
+    <div id="theme-field">
+      <h3>外觀</h3>
+      <div id="theme-choice" class="seg" role="group" aria-label="外觀">
+        <button type="button" class="btn seg-btn" data-theme-choice="system">跟隨系統</button>
+        <button type="button" class="btn seg-btn" data-theme-choice="light">淺色</button>
+        <button type="button" class="btn seg-btn" data-theme-choice="dark">深色</button>
+      </div>
+    </div>
+    <h3>Zotero</h3>
     <label class="field">
       <span>Zotero API 金鑰</span>
       <input type="password" id="api-key" autocomplete="off" autocapitalize="off" spellcheck="false">
@@ -81,7 +91,11 @@
     <h3>文章類型</h3>
     <div id="type-chips" class="chips"></div>
     <div class="filter-row">
-      <label class="toggle"><input type="checkbox" id="show-done"> 顯示已確認與已存進Zotero的文章</label>
+      <div class="toggles">
+        <h3>顯示</h3>
+        <label class="toggle"><input type="checkbox" id="kept-only"> 只看已存進Zotero的文章</label>
+        <label class="toggle"><input type="checkbox" id="show-done"> 顯示已確認與已存進Zotero的文章</label>
+      </div>
       <input type="search" id="search" placeholder="搜尋（標題、標籤、TL;DR）" autocomplete="off">
     </div>
     <button type="button" id="close-filters" class="btn btn-primary">看文章</button>
@@ -91,12 +105,12 @@
   </div>
 
   <nav id="pager" class="pager" aria-label="換文章" hidden>
-    <button type="button" id="pager-prev" class="btn pager-btn" aria-label="上一篇"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+    <button type="button" id="pager-prev" class="btn pager-btn" aria-label="上一篇"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg><span class="btn-label">上一篇</span></button>
     <div class="pager-mid">
       <span id="pager-pos" class="pager-pos" aria-live="polite"></span>
       <span id="pager-dots" class="pager-dots" aria-hidden="true"></span>
     </div>
-    <button type="button" id="pager-next" class="btn pager-btn" aria-label="下一篇"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+    <button type="button" id="pager-next" class="btn pager-btn" aria-label="下一篇"><span class="btn-label">下一篇</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
   </nav>
 </body>
 </html>

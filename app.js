@@ -411,6 +411,7 @@
    * types: array of ARTICLE_TYPES entries (empty = all),
    * hideKept: bool, kept: index from buildKeptIndex, isKept: optional
    * function(article, issue) overriding the index lookup,
+   * onlyKept: bool - only the articles isKept says yes to (hideKept and hideDone then do not apply),
    * hideDone: bool, isDone: function(article, issue) for 已確認, query: string}.
    * Returns [{issue, articles}] with empty issues dropped.
    */
@@ -426,8 +427,12 @@
       if (journals && journals.indexOf(issue.key) === -1) return;
       var arts = (issue.articles || []).filter(function (a) {
         if (types && types.indexOf(articleType(a)) === -1) return false;
-        if (o.hideKept && isKept(a, issue)) return false;
-        if (o.hideDone && isDone(a, issue)) return false;
+        if (o.onlyKept) {
+          if (!isKept(a, issue)) return false;
+        } else {
+          if (o.hideKept && isKept(a, issue)) return false;
+          if (o.hideDone && isDone(a, issue)) return false;
+        }
         if (!terms.length) return true;
         var hay = [str(a.title), (a.tags || []).map(str).join(' '), str(a.tldr)].join(' ').toLowerCase();
         return terms.every(function (t) { return hay.indexOf(t) !== -1; });
@@ -661,6 +666,7 @@
     journals: [],
     types: [],        // selected ARTICLE_TYPES entries (empty = all)
     showDone: false,  // false: 已確認 and 已存進Zotero articles are left out
+    keptOnly: false,  // true: the 已存 list - only the articles that are in Zotero
     restoredId: '',   // the article last brought back with 復原
     query: '',
     runAt: '',        // heartbeat run_at, for the line under the title
@@ -668,11 +674,11 @@
     log: [],
     cards: [],      // ctx = {id, article, issue, card, btn, doneBtn, status}
     cardsById: {},  // articleId -> ctx of the card currently in the DOM
-    openId: ''      // the card on screen (phone) or opened in full (computer)
+    openId: ''      // the card on screen
   };
 
-  // Computer layout (style.css, same width): journal and type list on the left, the articles
-  // as one list on the right, one opened in full and the rest as one-line rows.
+  // Computer layout (style.css, same width): journal and type list on the left, one card at
+  // a time on the right, paged like on a phone.
   var desktopMq = window.matchMedia ? window.matchMedia('(min-width: 1024px)') : null;
   function isDesktop() { return !!(desktopMq && desktopMq.matches); }
 
@@ -1219,26 +1225,90 @@
   /** Take a card out of the list without re-rendering: the next card moves into its place. */
   function removeCard(ctx) {
     var c = live(ctx);
+    var cur = currentIndex();
     var i = state.cards.indexOf(c);
     if (i !== -1) state.cards.splice(i, 1);
     delete state.cardsById[c.id];
     c.card.remove();
-    tidyIssueHeads();
     if (!state.cards.length) { render(); return; }
-    // Show the card that took the removed one's place (the new last card when the last one
-    // was removed). Set explicitly: browsers differ in where they leave the list after a removal.
-    if (i !== -1) goTo(Math.min(i, state.cards.length - 1));
+    // Stay on the card the reader is looking at. When that is the removed one, the card that
+    // took its place is shown (the new last card when the last one was removed). Set
+    // explicitly: browsers differ in where they leave the list after a removal.
+    if (i !== -1) goTo(Math.min(cur > i ? cur - 1 : cur, state.cards.length - 1));
     renderChips();
   }
 
+  /** True while a card stays in the list after 已確認 or 存進Zotero: every article is shown, or the 已存 list. */
+  function staysListed() {
+    return state.showDone || state.keptOnly;
+  }
+
+  // 已確認 / 存進Zotero: a mark comes up over the card's text, then the card fades out of the
+  // list (style.css: .stamp, .card.leaving, .card.stamped). LEAVE_MS is the length of the
+  // card-leave animation there.
+  var LEAVE_MS = 420;
+  var FLASH_MS = 900;
+  var ARRIVE_MS = 240;
+  var STAMP_TEXT = { done: '✓ 已確認', keep: '↓ 存進 Zotero' };
+  var motionMq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+  function reducedMotion() { return !!(motionMq && motionMq.matches); }
+
+  /** Put the mark on a card. False (and no mark) when the system asks for less motion. */
+  function stampCard(c, kind) {
+    var box = c.card.querySelector('.card-box');
+    if (!box || reducedMotion()) return false;
+    var old = box.querySelector('.stamp');
+    if (old) old.remove();
+    var s = el('div', 'stamp stamp-' + kind, STAMP_TEXT[kind]);
+    s.setAttribute('aria-hidden', 'true');  // the notice in the header row says it to a screen reader
+    box.appendChild(s);
+    return true;
+  }
+
+  /**
+   * The card leaves the list: the mark, the fade, then `remove`. Without motion: `remove` at once.
+   * When the list was rebuilt in the meantime it already shows the new state, and `remove` is not called.
+   */
+  function leaveCard(ctx, kind, remove) {
+    var c = live(ctx);
+    if (!stampCard(c, kind)) { remove(); return; }
+    c.leaving = true;  // its two buttons do nothing more (onDone, onKeep)
+    c.card.classList.add('leaving');
+    setTimeout(function () {
+      if (!c.card.isConnected) return;
+      remove();
+      var next = state.cards[currentIndex()];
+      if (!next) return;
+      next.card.classList.add('arriving');
+      setTimeout(function () { next.card.classList.remove('arriving'); }, ARRIVE_MS);
+    }, LEAVE_MS);
+  }
+
+  /** The card stays in the list: only the mark, for a moment. False when the system asks for less motion. */
+  function flashCard(ctx, kind) {
+    var c = live(ctx);
+    if (!stampCard(c, kind)) return false;
+    c.card.classList.add('stamped');
+    if (c.flashTimer) clearTimeout(c.flashTimer);
+    c.flashTimer = setTimeout(function () {
+      c.flashTimer = null;
+      c.card.classList.remove('stamped');
+      var s = c.card.querySelector('.stamp');
+      if (s) s.remove();
+    }, FLASH_MS);
+    return true;
+  }
+
   function onDone(ctx) {
+    if (live(ctx).leaving) return;
     var on = !isDoneId(ctx.id);
     markDone(ctx.id, on);
-    if (on && !state.showDone) {
-      removeCard(ctx);
+    if (on && !staysListed()) {
+      leaveCard(ctx, 'done', function () { removeCard(ctx); });
       showToast('已確認', ctx.id);
     } else {
       applyCardState(live(ctx));
+      if (on) flashCard(ctx, 'done');
     }
     renderSubline();
   }
@@ -1374,7 +1444,7 @@
       return;
     }
     var s = pa(ctx.id);
-    if (s.busy) return;
+    if (s.busy || live(ctx).leaving) return;
     s.busy = true;
     s.msg = '';
     s.isError = false;
@@ -1394,10 +1464,13 @@
   /** Bring up the card after this one. */
   function advanceFrom(ctx) {
     var c = live(ctx);
-    if (!state.showDone) { removeCard(c); return; }
-    applyCardState(c);  // 顯示已確認與已存進Zotero is on: the card stays in the list (儲存中…)
-    var i = state.cards.indexOf(c);
-    if (i !== -1 && i + 1 < state.cards.length) goTo(i + 1);
+    if (!staysListed()) { leaveCard(c, 'keep', function () { removeCard(c); }); return; }
+    applyCardState(c);  // the card stays in the list (儲存中…)
+    function next() {  // not when the reader has moved to another card meanwhile
+      var i = state.cards.indexOf(live(c));
+      if (i !== -1 && i === currentIndex() && i + 1 < state.cards.length) goTo(i + 1);
+    }
+    if (flashCard(c, 'keep')) setTimeout(next, LEAVE_MS); else next();
   }
 
   /** A queued write has ended, one way or the other. */
@@ -1499,6 +1572,32 @@
     $('filter-btn').setAttribute('aria-expanded', id === 'filters' ? 'true' : 'false');
     if (id) $(id).scrollTop = 0;
     updatePager();
+  }
+
+  /**
+   * 外觀 in 設定: 跟隨系統 / 淺色 / 深色. theme.js (loaded before the stylesheet) keeps the choice
+   * and applies it; without it the three buttons are not shown and the page follows the system.
+   */
+  function initTheme() {
+    var box = $('theme-choice');
+    var theme = window.JDTheme;
+    if (!box) return;
+    if (!theme) { $('theme-field').hidden = true; return; }
+    function paint() {
+      var now = theme.choice();
+      Array.prototype.forEach.call(box.querySelectorAll('[data-theme-choice]'), function (b) {
+        var on = b.getAttribute('data-theme-choice') === now;
+        b.classList.toggle('on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('[data-theme-choice]') : null;
+      if (!b) return;
+      theme.set(b.getAttribute('data-theme-choice'));
+      paint();
+    });
+    paint();
   }
 
   function openSettings(msg) {
@@ -1651,7 +1750,9 @@
     return {
       journals: state.journals,
       types: withTypes ? state.types : [],
-      hideKept: !state.showDone, isKept: isKeptForFilter,
+      // The 已存 list takes every article that is in Zotero, 已確認 or not, its note written or not.
+      onlyKept: state.keptOnly,
+      hideKept: !state.showDone, isKept: state.keptOnly ? isKept : isKeptForFilter,
       hideDone: !state.showDone, isDone: function (a, iss) { return isDoneId(articleId(a, iss)); },
       query: state.query
     };
@@ -1681,10 +1782,13 @@
     });
     box.appendChild(chip('全部', !state.journals.length, 'all', function () { state.journals = []; render(); }));
     seen.forEach(function (j) {
-      box.appendChild(chip(j.name, state.journals.indexOf(j.key) !== -1, journalClass(j.key), function () {
+      // The short name, as on the chips above the cards; the full name shows on hover.
+      var b = chip(journalShort({ key: j.key, journal: j.name }), state.journals.indexOf(j.key) !== -1, journalClass(j.key), function () {
         toggleIn(state.journals, j.key);
         render();
-      }));
+      });
+      b.title = j.name;
+      box.appendChild(b);
     });
 
     var counts = countByType(filterArticles(state.issues, filterOpts(false)));
@@ -1699,10 +1803,11 @@
       }, counts[t]));
     });
 
-    // The same journal choice as a row of chips above the cards.
+    // The same journal choice as a row of chips above the cards, after the 已存 switch.
     var top = $('top-chips');
     if (top) {
       top.replaceChildren();
+      top.appendChild(topChip('已存', state.keptOnly, 'kept-chip', function () { state.keptOnly = !state.keptOnly; render(); }));
       top.appendChild(topChip('全部', !state.journals.length, '', function () { state.journals = []; render(); }));
       seen.forEach(function (j) {
         var issue = { key: j.key, journal: j.name };
@@ -1713,7 +1818,11 @@
       });
     }
 
-    var active = state.journals.length + state.types.length + (state.showDone ? 1 : 0) + (state.query.trim() ? 1 : 0);
+    // The two switches in 篩選. 已存 on: 顯示已確認與已存進Zotero has no effect, so it is greyed out.
+    if ($('kept-only')) $('kept-only').checked = state.keptOnly;
+    $('show-done').disabled = state.keptOnly;
+
+    var active = state.journals.length + state.types.length + (staysListed() ? 1 : 0) + (state.query.trim() ? 1 : 0);
     var badge = $('filter-count');
     badge.textContent = active ? String(active) : '';
     badge.hidden = !active;
@@ -1763,12 +1872,6 @@
     jn.title = own.abbr ? own.journal : str(issue.journal || issue.key);
     head.appendChild(jn);
     head.appendChild(el('span', 'card-type', articleType(article)));
-    // On a computer, a closed row says what opening it shows.
-    var nFind = (article.key_findings || []).map(str).filter(Boolean).length;
-    var hasTldr = !!str(article.tldr).trim();
-    head.appendChild(el('span', 'card-note', hasTldr
-      ? 'TL;DR' + (nFind ? ' + ' + nFind + ' key findings' : '')
-      : nFind ? nFind + ' key findings' : '沒有摘要'));
     var flag = el('span', 'card-flag');
     head.appendChild(flag);
     box.appendChild(head);
@@ -1814,7 +1917,8 @@
 
     var findings = (article.key_findings || []).map(str).filter(Boolean);
     if (findings.length) {
-      var fb = el('details', 'findings');  // closed until tapped, so the card fits one screen
+      var fb = el('details', 'findings');  // on a phone closed until tapped, so the card fits one screen
+      if (isDesktop()) fb.open = true;
       var sum = el('summary', 'label');
       sum.appendChild(el('span', null, 'Key findings（' + findings.length + '）'));
       sum.appendChild(el('span', 'more'));  // 展開 / 收合 (style.css)
@@ -1845,13 +1949,6 @@
     };
     btn.addEventListener('click', function () { onKeep(ctx); });
     doneBtn.addEventListener('click', function () { onDone(ctx); });
-    // Computer: a click on a closed row opens it (links and buttons keep their own action).
-    card.addEventListener('click', function (e) {
-      if (!isDesktop() || card.classList.contains('open')) return;
-      if (e.target.closest && e.target.closest('a, button, summary, input')) return;
-      var k = state.cards.indexOf(state.cardsById[ctx.id]);
-      if (k !== -1) goTo(k, false);
-    });
     state.cards.push(ctx);
     state.cardsById[ctx.id] = ctx;
     applyCardState(ctx);
@@ -1891,27 +1988,19 @@
       var total = state.issues.reduce(function (n, i) { return n + (i.articles || []).length; }, 0);
       var filtered = state.journals.length || state.types.length || state.query.trim();
       box.appendChild(emptyCard(!total ? '目前沒有資料'
+        : state.keptOnly ? (!creds() ? '尚未設定 Zotero API 金鑰，無法列出已存進Zotero的文章'
+          : filtered ? '沒有符合條件的已存文章'
+          : '目前頁面上的期別裡，沒有已存進Zotero的文章')
         : filtered ? '沒有符合條件的文章'
         : state.showDone ? '沒有文章'
         : '目前沒有待處理的文章。要回頭看已確認或已存進Zotero的文章，請到「篩選」勾選顯示。'));
     } else {
-      var lastIssue = null;
-      flat.forEach(function (x) {
-        if (x.issue !== lastIssue) {  // 期刊 · 卷期 above each issue's articles (computer only)
-          lastIssue = x.issue;
-          var vol = str(x.issue.volume).trim(), no = str(x.issue.issue).trim();
-          var where = (vol ? 'Vol ' + vol : '') + (no ? (vol ? ' No ' : 'No ') + no : '');
-          var bt = x.issue.batch;  // a weekly batch: its week and dates, not a volume and number
-          if (bt) where = str(bt.label) + (bt.from && bt.to ? '（' + str(bt.from) + ' 至 ' + str(bt.to) + ' 進入 PubMed）' : '');
-          box.appendChild(el('h2', 'issue-head', str(x.issue.journal || x.issue.key) + (where ? ' · ' + where : '')));
-        }
-        box.appendChild(renderCard(x.article, x.issue));
-      });
+      flat.forEach(function (x) { box.appendChild(renderCard(x.article, x.issue)); });
     }
     var target = null;
     for (var k = 0; k < anchors.length && !target; k++) target = state.cardsById[anchors[k]] || null;
     box.scrollLeft = target ? target.card.offsetLeft : 0;
-    if (state.cards.length) openAt(target ? state.cards.indexOf(target) : 0, !!target, false);
+    if (state.cards.length) openAt(target ? state.cards.indexOf(target) : 0);
     renderChips();
     updatePager();
   }
@@ -1922,7 +2011,6 @@
 
   /** Index of the card now on screen. */
   function currentIndex() {
-    if (isDesktop()) return Math.max(0, indexOfOpen());
     var box = $('cards');
     var n = state.cards.length;
     if (!n || !box.clientWidth) return 0;
@@ -1933,7 +2021,6 @@
   function goTo(i, smooth) {
     var c = state.cards[i];
     if (!c) return;
-    if (isDesktop()) { openAt(i, true, smooth); updatePager(); return; }
     var box = $('cards');
     if (smooth && box.scrollTo) box.scrollTo({ left: c.card.offsetLeft, behavior: 'smooth' });
     else box.scrollLeft = c.card.offsetLeft;
@@ -1945,28 +2032,10 @@
     return -1;
   }
 
-  /**
-   * Mark card i as the current one. On a computer it opens in full (key findings shown) and
-   * the others close to one-line rows; scroll: bring it into view.
-   */
-  function openAt(i, scroll, smooth) {
+  /** Note card i as the one on screen: the article to come back to when the window changes width. */
+  function openAt(i) {
     var c = state.cards[Math.max(0, i)];
-    if (!c) return;
-    state.openId = c.id;
-    state.cards.forEach(function (x) { x.card.classList.toggle('open', x === c); });
-    if (!isDesktop()) return;
-    var d = c.card.querySelector('details.findings');
-    if (d) d.open = true;
-    if (scroll && c.card.scrollIntoView) c.card.scrollIntoView({ block: 'nearest', behavior: smooth ? 'smooth' : 'auto' });
-  }
-
-  /** Take out a 期刊 · 卷期 heading whose articles have all left the list. */
-  function tidyIssueHeads() {
-    var kids = Array.prototype.slice.call($('cards').children);
-    kids.forEach(function (node, k) {
-      var next = kids[k + 1];
-      if (node.classList.contains('issue-head') && (!next || next.classList.contains('issue-head') || !next.isConnected)) node.remove();
-    });
+    if (c) state.openId = c.id;
   }
 
   /** Computer or phone layout after a change of window width: same article, search box in place. */
@@ -1975,10 +2044,13 @@
     var slot = isDesktop() ? $('top-search') : document.querySelector('#filters .filter-row');
     if (s && slot && s.parentNode !== slot) slot.appendChild(s);
     if (isDesktop() && !$('filters').hidden) showPanel(null);
+    // Key findings: shown on a computer, closed until tapped on a phone.
+    state.cards.forEach(function (c) {
+      var d = c.card.querySelector('details.findings');
+      if (d) d.open = isDesktop();
+    });
     if (!state.cards.length) { updatePager(); return; }
-    var i = Math.max(0, indexOfOpen());
-    if (isDesktop()) openAt(i, true, false);
-    else $('cards').scrollLeft = state.cards[i].card.offsetLeft;
+    $('cards').scrollLeft = state.cards[Math.max(0, indexOfOpen())].card.offsetLeft;
     updatePager();
   }
 
@@ -1991,8 +2063,7 @@
     pager.hidden = !n || panelOpen;
     if (!n) return;
     var i = currentIndex();
-    if (isDesktop()) return;  // no pager on a computer (style.css)
-    if (state.cards[i] && state.cards[i].id !== state.openId) openAt(i, false);
+    if (state.cards[i] && state.cards[i].id !== state.openId) openAt(i);
     // The swipe hint is for a first visit: once a second card has been shown, it goes for good.
     if (i > 0 && lsGet(LS_HINT) !== '1') { lsSet(LS_HINT, '1'); $('swipe-hint').hidden = true; }
     $('pager-pos').textContent = '第 ' + (i + 1) + ' / ' + n + ' 篇';
@@ -2036,6 +2107,8 @@
     $('clear-key').addEventListener('click', onClearKey);
     $('banner-close').addEventListener('click', function () { $('banner').hidden = true; });
     $('show-done').addEventListener('change', function (e) { state.showDone = e.target.checked; render(); });
+    if ($('kept-only')) $('kept-only').addEventListener('change', function (e) { state.keptOnly = e.target.checked; render(); });
+    initTheme();
     $('search').addEventListener('input', function (e) { state.query = e.target.value; render(); });
     $('toast-undo').addEventListener('click', onUndo);
     $('pager-prev').addEventListener('click', function () { goTo(currentIndex() - 1, true); });
@@ -2046,10 +2119,10 @@
       pagerFrame = requestAnimationFrame(function () { pagerFrame = 0; updatePager(); });
     }
     $('cards').addEventListener('scroll', pagerSoon, { passive: true });
-    // A turn of the phone changes the card width: stay on the same card.
+    // A turn of the phone or a resized window changes the card width: stay on the same card.
     var lastIndex = 0;
-    $('cards').addEventListener('scroll', function () { if (!isDesktop()) lastIndex = currentIndex(); }, { passive: true });
-    window.addEventListener('resize', function () { if (!isDesktop()) goTo(lastIndex); });
+    $('cards').addEventListener('scroll', function () { lastIndex = currentIndex(); }, { passive: true });
+    window.addEventListener('resize', function () { goTo(lastIndex); });
     if (desktopMq) {
       if (desktopMq.addEventListener) desktopMq.addEventListener('change', onLayoutChange);
       else if (desktopMq.addListener) desktopMq.addListener(onLayoutChange);
