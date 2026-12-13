@@ -102,10 +102,28 @@
     return out;
   }
 
+  /**
+   * Journal, volume, issue, ISSN and issue year that describe `article`. In an ordinary issue they
+   * are the issue's. An issue with `batch` is a weekly batch across several journals: its `volume`
+   * and `issue` are the ISO year and week, so every value is the article's own, and stays empty
+   * for an article that is ahead of print. `abbr` is set only for a batch.
+   */
+  function biblio(article, issue) {
+    var a = article || {};
+    var i = issue || {};
+    if (i.batch) {
+      return {
+        journal: str(a.journal || a.journal_abbr).trim(), abbr: str(a.journal_abbr || a.journal).trim(),
+        volume: str(a.volume), issue: str(a.issue), issn: str(a.issn), year: str(a.issue_year)
+      };
+    }
+    return { journal: str(i.journal), abbr: '', volume: str(i.volume), issue: str(i.issue), issn: str(i.issn), year: str(i.issue_year) };
+  }
+
   /** Zotero journalArticle item; field names match /items/new?itemType=journalArticle. */
   function buildItem(article, issue, collectionKey) {
     var a = article || {};
-    var iss = issue || {};
+    var b = biblio(a, issue);
     var tags = [{ tag: KEPT_TAG }];
     (a.tags || []).forEach(function (t) {
       var s = str(t).trim();
@@ -115,13 +133,13 @@
       itemType: 'journalArticle',
       title: str(a.title),
       creators: buildCreators(a),
-      publicationTitle: str(iss.journal),
-      volume: str(iss.volume),
-      issue: str(iss.issue),
+      publicationTitle: b.journal,
+      volume: b.volume,
+      issue: b.issue,
       pages: str(a.page),
       date: str(a.date || a.published),
       DOI: stripDoiPrefix(a.doi),
-      ISSN: str(iss.issn),
+      ISSN: b.issn,
       url: /^https?:\/\//i.test(str(a.url).trim()) ? str(a.url).trim() : doiUrl(a.doi),
       tags: tags,
       collections: collectionKey ? [collectionKey] : []
@@ -161,8 +179,8 @@
     if (d) return 'doi:' + d;
     var p = articlePmid(article);
     if (p) return 'pmid:' + p;
-    var iss = issue || {};
-    return 'title:' + titleKey(iss.journal, iss.volume, iss.issue, article && article.title);
+    var b = biblio(article, issue);
+    return 'title:' + titleKey(b.journal, b.volume, b.issue, article && article.title);
   }
 
   /**
@@ -207,8 +225,8 @@
     if (doi) return hasOwn(index.doi, doi) ? index.doi[doi] : null;
     var pmid = articlePmid(article);
     if (pmid) return hasOwn(index.pmid, pmid) ? index.pmid[pmid] : null;
-    var iss = issue || {};
-    var t = titleKey(iss.journal, iss.volume, iss.issue, article && article.title);
+    var b = biblio(article, issue);
+    var t = titleKey(b.journal, b.volume, b.issue, article && article.title);
     return t && hasOwn(index.title, t) ? index.title[t] : null;
   }
 
@@ -436,6 +454,7 @@
     nejm: 'N Engl J Med',
     blood: 'Blood',
     blood_advances: 'Blood Adv',
+    ajh: 'Am J Hematol',
     lancet_hematology: 'Lancet Haematol',
     haematologica: 'Haematologica',
     leukemia: 'Leukemia',
@@ -448,16 +467,19 @@
    * A journal without an abbreviation here is shown by its full name.
    * The year is the issue's own (issue.issue_year, from PubMed). Only an issue archived without
    * it falls back to the year of the article's online date, which can be the year before.
+   * In a weekly batch (see biblio) the journal, year and volume are the article's own; an article
+   * ahead of print then reads 'JAMA Netw Open 2026'.
    */
   function formatCitation(article, issue) {
     var a = article || {};
     var i = issue || {};
-    var m = /^\s*(\d{4})\s*$/.exec(str(i.issue_year)) || /^\s*(\d{4})/.exec(str(a.date || a.published));
+    var b = biblio(a, i);
+    var m = /^\s*(\d{4})\s*$/.exec(b.year) || /^\s*(\d{4})/.exec(str(a.date || a.published));
     var year = m ? m[1] : '';
-    var vol = str(i.volume).trim();
+    var vol = b.volume.trim();
     var page = str(a.page).trim();
     if (!year && !vol && !page) return '';
-    var s = hasOwn(JOURNAL_ABBR, str(i.key)) ? JOURNAL_ABBR[str(i.key)] : str(i.journal || i.key).trim();
+    var s = b.abbr || (hasOwn(JOURNAL_ABBR, str(i.key)) ? JOURNAL_ABBR[str(i.key)] : str(i.journal || i.key).trim());
     if (year) s += ' ' + year;
     if (vol) s += (year ? ';' : ' ') + vol;
     if (page) s += (year || vol ? ':' : ' ') + page;
@@ -529,6 +551,7 @@
     findKept: findKept,
     formatAuthors: formatAuthors,
     formatCitation: formatCitation,
+    biblio: biblio,
     tldrParts: tldrParts,
     formatTaipei: formatTaipei
   };
@@ -618,7 +641,7 @@
   var JOURNAL_SHORT = {
     nejm: 'NEJM', blood: 'Blood', leukemia: 'Leukemia', haematologica: 'Haematologica',
     lancet_hematology: 'Lancet Haematol', bone_marrow_transplantation: 'BMT',
-    blood_advances: 'Blood Adv'
+    blood_advances: 'Blood Adv', ajh: 'AJH', jama_network: 'JAMA'
   };
   function journalShort(issue) {
     return JOURNAL_SHORT[str(issue && issue.key).toLowerCase()] || str(issue && (issue.journal || issue.key));
@@ -1734,8 +1757,10 @@
     // Header: a short bar in the journal's colour, the journal, the article type and the card's state.
     var head = el('div', 'card-head');
     head.appendChild(el('span', 'card-bar'));
-    var jn = el('span', 'card-journal', journalShort(issue));
-    jn.title = str(issue.journal || issue.key);
+    // In a weekly batch across several journals the card names the article's own journal.
+    var own = biblio(article, issue);
+    var jn = el('span', 'card-journal', own.abbr || journalShort(issue));
+    jn.title = own.abbr ? own.journal : str(issue.journal || issue.key);
     head.appendChild(jn);
     head.appendChild(el('span', 'card-type', articleType(article)));
     // On a computer, a closed row says what opening it shows.
@@ -1876,6 +1901,8 @@
           lastIssue = x.issue;
           var vol = str(x.issue.volume).trim(), no = str(x.issue.issue).trim();
           var where = (vol ? 'Vol ' + vol : '') + (no ? (vol ? ' No ' : 'No ') + no : '');
+          var bt = x.issue.batch;  // a weekly batch: its week and dates, not a volume and number
+          if (bt) where = str(bt.label) + (bt.from && bt.to ? '（' + str(bt.from) + ' 至 ' + str(bt.to) + ' 進入 PubMed）' : '');
           box.appendChild(el('h2', 'issue-head', str(x.issue.journal || x.issue.key) + (where ? ' · ' + where : '')));
         }
         box.appendChild(renderCard(x.article, x.issue));

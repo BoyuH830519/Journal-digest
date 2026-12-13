@@ -56,19 +56,23 @@
 /* Per-journal colour keyed by journal key (class j-<key>): card bar, journal name, chip dot. */
 .j-blood                       { --jc: #C8102E; }
 .j-blood_advances              { --jc: #6A1B9A; }
+.j-ajh                         { --jc: #AA4D08; }
 .j-lancet_hematology           { --jc: #005A9C; }
 .j-haematologica               { --jc: #7B2D26; }
 .j-leukemia                    { --jc: #1A237E; }
 .j-bone_marrow_transplantation { --jc: #00695C; }
 .j-nejm                        { --jc: #A6192E; }
+.j-jama_network                { --jc: #455A64; }
 @media (prefers-color-scheme: dark) {
   .j-blood                       { --jc: #FF6B7D; }
   .j-blood_advances              { --jc: #CE93D8; }
+  .j-ajh                         { --jc: #FFB74D; }
   .j-lancet_hematology           { --jc: #6FB2F0; }
   .j-haematologica               { --jc: #E08A80; }
   .j-leukemia                    { --jc: #9AA6F5; }
   .j-bone_marrow_transplantation { --jc: #5FD1BE; }
   .j-nejm                        { --jc: #F07A8C; }
+  .j-jama_network                { --jc: #B0BEC5; }
 }
 
 [hidden] { display: none !important; }

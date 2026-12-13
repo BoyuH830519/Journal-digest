@@ -1,6 +1,1331 @@
 {
-  "generated_at": "2026-12-12T20:23:38+08:00",
+  "generated_at": "2026-12-13T16:21:41+08:00",
   "issues": [
+    {
+      "key": "ajh",
+      "journal": "American Journal of Hematology",
+      "issn": "0361-8609",
+      "volume": "101",
+      "issue": "12",
+      "issue_year": "2026",
+      "archived_at": "2026-12-13T16:21:41+08:00",
+      "articles": [
+        {
+          "title": "Radiation-Free Haploidentical Transplantation With PTCy and Extended Abatacept in Pediatric Nonmalignant Disorders",
+          "authors": [
+            "Thomas Pfeiffer",
+            "Alexander Ngwube",
+            "Rachel E. Granberg",
+            "Ian Snyder",
+            "Ginny Schulz",
+            "Allison A. King",
+            "Melissa Mavers",
+            "Robert J. Hayashi",
+            "Jeffrey J. Bednarski",
+            "Yvonne Suessmuth",
+            "Emi Caywood",
+            "Troy C. Quigg",
+            "Rebecca A. Marsh",
+            "Leslie S. Kean",
+            "Shalini Shenoy"
+          ],
+          "authors_struct": [
+            {
+              "family": "Pfeiffer",
+              "given": "Thomas"
+            },
+            {
+              "family": "Ngwube",
+              "given": "Alexander"
+            },
+            {
+              "family": "Granberg",
+              "given": "Rachel E."
+            },
+            {
+              "family": "Snyder",
+              "given": "Ian"
+            },
+            {
+              "family": "Schulz",
+              "given": "Ginny"
+            },
+            {
+              "family": "King",
+              "given": "Allison A."
+            },
+            {
+              "family": "Mavers",
+              "given": "Melissa"
+            },
+            {
+              "family": "Hayashi",
+              "given": "Robert J."
+            },
+            {
+              "family": "Bednarski",
+              "given": "Jeffrey J."
+            },
+            {
+              "family": "Suessmuth",
+              "given": "Yvonne"
+            },
+            {
+              "family": "Caywood",
+              "given": "Emi"
+            },
+            {
+              "family": "Quigg",
+              "given": "Troy C."
+            },
+            {
+              "family": "Marsh",
+              "given": "Rebecca A."
+            },
+            {
+              "family": "Kean",
+              "given": "Leslie S."
+            },
+            {
+              "family": "Shenoy",
+              "given": "Shalini"
+            }
+          ],
+          "doi": "10.1002/ajh.70514",
+          "pmid": "42823785",
+          "url": "https://doi.org/10.1002/ajh.70514",
+          "page": "3082-3086",
+          "published": "2026-10-1",
+          "date": "2026-10-01",
+          "publication_types": [
+            "Letter"
+          ],
+          "article_type": "Letter / Commentary",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Soluble Transferrin Receptor and the sTfR /Log Ferritin Index May Not Be Better Than Ferritin Alone for Diagnosis of Anemia of Chronic Disease and Iron Deficiency Anemia",
+          "authors": [
+            "Brett G. Fischer",
+            "Jay Canarick"
+          ],
+          "authors_struct": [
+            {
+              "family": "Fischer",
+              "given": "Brett G."
+            },
+            {
+              "family": "Canarick",
+              "given": "Jay"
+            }
+          ],
+          "doi": "10.1002/ajh.70513",
+          "pmid": "42816117",
+          "url": "https://doi.org/10.1002/ajh.70513",
+          "page": "3079-3081",
+          "published": "2026-9-30",
+          "date": "2026-09-30",
+          "publication_types": [
+            "Letter"
+          ],
+          "article_type": "Letter / Commentary",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Response to “Undetectable Hydroxyurea in an Untimed Blood Sample Does Not Establish Nonadherence”",
+          "authors": [
+            "Sigrid van der Veen",
+            "Eduard J. van Beers"
+          ],
+          "authors_struct": [
+            {
+              "family": "van der Veen",
+              "given": "Sigrid"
+            },
+            {
+              "family": "van Beers",
+              "given": "Eduard J."
+            }
+          ],
+          "doi": "10.1002/ajh.70515",
+          "pmid": "42811435",
+          "url": "https://doi.org/10.1002/ajh.70515",
+          "page": "3077-3078",
+          "published": "2026-9-29",
+          "date": "2026-09-29",
+          "publication_types": [
+            "Letter"
+          ],
+          "article_type": "Letter / Commentary",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Overall Survival Benefit and Long-Term Safety of Romiplostim in Persistent Chemotherapy-Induced Thrombocytopenia",
+          "authors": [
+            "Andrew B. Song",
+            "Gerald A. Soff"
+          ],
+          "authors_struct": [
+            {
+              "family": "Song",
+              "given": "Andrew B."
+            },
+            {
+              "family": "Soff",
+              "given": "Gerald A."
+            }
+          ],
+          "doi": "10.1002/ajh.70510",
+          "pmid": "42803509",
+          "url": "https://doi.org/10.1002/ajh.70510",
+          "page": "2957-2960",
+          "published": "2026-9-28",
+          "date": "2026-09-28",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "What Does “Non-Transfusion-Dependent” Measure in Clinical Trials?",
+          "authors": [
+            "Ruixuan Ai",
+            "Zhenyu Yang",
+            "Guanbang Hong",
+            "Yajun Wang"
+          ],
+          "authors_struct": [
+            {
+              "family": "Ai",
+              "given": "Ruixuan"
+            },
+            {
+              "family": "Yang",
+              "given": "Zhenyu"
+            },
+            {
+              "family": "Hong",
+              "given": "Guanbang"
+            },
+            {
+              "family": "Wang",
+              "given": "Yajun"
+            }
+          ],
+          "doi": "10.1002/ajh.70509",
+          "pmid": "42791496",
+          "url": "https://doi.org/10.1002/ajh.70509",
+          "page": "3074-3076",
+          "published": "2026-9-25",
+          "date": "2026-09-25",
+          "publication_types": [
+            "Letter"
+          ],
+          "article_type": "Letter / Commentary",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Ferritin Alone Is Not Sufficient to Diagnose Iron Deficiency in Patients With Anemia due to Chronic Disease",
+          "authors": [
+            "B. S. Skikne",
+            "P. C. Southwick"
+          ],
+          "authors_struct": [
+            {
+              "family": "Skikne",
+              "given": "B. S."
+            },
+            {
+              "family": "Southwick",
+              "given": "P. C."
+            }
+          ],
+          "doi": "10.1002/ajh.70511",
+          "pmid": "42785809",
+          "url": "https://doi.org/10.1002/ajh.70511",
+          "page": "3072-3073",
+          "published": "2026-9-24",
+          "date": "2026-09-24",
+          "publication_types": [
+            "Letter"
+          ],
+          "article_type": "Letter / Commentary",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Immune Effector Cell Therapies for Immune Thrombocytopenia Concurrent With Hematologic Malignancy",
+          "authors": [
+            "Saarang R. Deshpande",
+            "Debbie Jiang",
+            "Rebecca K. Leaf",
+            "Andrew Song",
+            "P. Connor Johnson",
+            "Caron Jacobson",
+            "Jeremy Abramson",
+            "Hanny Al‐Samkari"
+          ],
+          "authors_struct": [
+            {
+              "family": "Deshpande",
+              "given": "Saarang R."
+            },
+            {
+              "family": "Jiang",
+              "given": "Debbie"
+            },
+            {
+              "family": "Leaf",
+              "given": "Rebecca K."
+            },
+            {
+              "family": "Song",
+              "given": "Andrew"
+            },
+            {
+              "family": "Johnson",
+              "given": "P. Connor"
+            },
+            {
+              "family": "Jacobson",
+              "given": "Caron"
+            },
+            {
+              "family": "Abramson",
+              "given": "Jeremy"
+            },
+            {
+              "family": "Al‐Samkari",
+              "given": "Hanny"
+            }
+          ],
+          "doi": "10.1002/ajh.70505",
+          "pmid": "42775792",
+          "url": "https://doi.org/10.1002/ajh.70505",
+          "page": "3067-3071",
+          "published": "2026-9-23",
+          "date": "2026-09-23",
+          "publication_types": [
+            "Letter"
+          ],
+          "article_type": "Letter / Commentary",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Cerebral Small Vessel Disease in Immune-Mediated Thrombotic Thrombocytopenic Purpura Patients During the Acute Phase and Disease Remission",
+          "authors": [
+            "Addolorata Truma",
+            "Francesco Maria Lo Russo",
+            "Giorgio Conte",
+            "Ilaria Mancini",
+            "Andrea Artoni",
+            "Juri Alessandro Giannotta",
+            "Barbara Ferrari",
+            "Pasquale Agosti",
+            "Maria Abbattista",
+            "Matteo Gagliardi",
+            "Eleonora Piccin",
+            "Marco Stroppi",
+            "Fabio Maria Triulzi",
+            "Flora Peyvandi"
+          ],
+          "authors_struct": [
+            {
+              "family": "Truma",
+              "given": "Addolorata"
+            },
+            {
+              "family": "Russo",
+              "given": "Francesco Maria Lo"
+            },
+            {
+              "family": "Conte",
+              "given": "Giorgio"
+            },
+            {
+              "family": "Mancini",
+              "given": "Ilaria"
+            },
+            {
+              "family": "Artoni",
+              "given": "Andrea"
+            },
+            {
+              "family": "Giannotta",
+              "given": "Juri Alessandro"
+            },
+            {
+              "family": "Ferrari",
+              "given": "Barbara"
+            },
+            {
+              "family": "Agosti",
+              "given": "Pasquale"
+            },
+            {
+              "family": "Abbattista",
+              "given": "Maria"
+            },
+            {
+              "family": "Gagliardi",
+              "given": "Matteo"
+            },
+            {
+              "family": "Piccin",
+              "given": "Eleonora"
+            },
+            {
+              "family": "Stroppi",
+              "given": "Marco"
+            },
+            {
+              "family": "Triulzi",
+              "given": "Fabio Maria"
+            },
+            {
+              "family": "Peyvandi",
+              "given": "Flora"
+            }
+          ],
+          "doi": "10.1002/ajh.70506",
+          "pmid": "42773548",
+          "url": "https://doi.org/10.1002/ajh.70506",
+          "page": "3001-3009",
+          "published": "2026-9-22",
+          "date": "2026-09-22",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Observational study",
+          "tldr": "本前瞻性研究連續納入 25 位急性期 iTTP 病人與年齡配對對照組，以 MRI 0-4 分評分評估 cSVD。急性期病人 cSVD 盛行率為 48%，對照組為 27%；iTTP 與較高 cSVD 分數相關（OR 3.19，95% CI 1.00-10.14）。22 位完成追蹤者在 hematological remission 後 cSVD 仍持續進展，1 年時病人組負荷仍高於對照組。提示 iTTP 的腦部微血管損傷需在緩解後長期追蹤。",
+          "tags": [
+            "immune-mediated TTP",
+            "cerebral small vessel disease",
+            "brain MRI",
+            "hematological remission",
+            "neurological sequelae"
+          ],
+          "key_findings": [
+            "急性期 iTTP 病人 cSVD 盛行率為 48%，對照組為 27%；中度負荷（分數 ≥ 2）在病人組為 24%，對照組為無。13 位（52%）病人可見急性局部缺血病灶。提示急性期 brain MRI 除評估缺血病灶外，也應納入 cSVD 負荷判讀。",
+            "校正傳統心血管危險因子後，iTTP 與較高 cSVD 分數仍相關（OR 3.19，95% CI 1.00-10.14）。提示 iTTP 本身可能是獨立於傳統心血管危險因子之外的腦部微血管損傷風險因子，但信賴區間下界為 1.00，證據強度有限，需更大樣本數確認。",
+            "完成追蹤 MRI 者為 22 位（88%）。同批病人的 cSVD 盛行率由基線 50% 升至追蹤時 64%，中度至高度負荷由基線 27% 升至追蹤時 41%，6 位（27%）分數進展。提示 hematological remission 並不代表腦部微血管損傷停止，緩解後仍需持續影像追蹤，並可將 cSVD 進展納入未來試驗的 endpoint。",
+            "1 年時病人組 cSVD 負荷高於對照組，經年齡與性別校正後的 ordinal OR 為 7.00（95% CI 1.65-29.74）。提示 iTTP 的腦部影響在血液學緩解後仍持續，臨床上應將 cSVD 納入長期神經認知與心血管風險管理，但樣本數僅 25 位，效應量估計仍不精確。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Superficial Vein Thrombosis During Pregnancy and Postpartum—Findings From the French Multicenter Cohort “ HEMOTHEPP ” Study",
+          "authors": [
+            "Eloïse Laouenan",
+            "Brigitte Pan‐Petesch",
+            "Karine Morcel",
+            "Claire de Moreuil",
+            "Emmanuelle Courtois‐Communier",
+            "Marie‐Antoinette Sevestre",
+            "Sara Robin",
+            "François Anouilh",
+            "Cécile Tromeur",
+            "Christophe Leroyer",
+            "Francis Couturaud",
+            "Emmanuelle Le Moigne"
+          ],
+          "authors_struct": [
+            {
+              "family": "Laouenan",
+              "given": "Eloïse"
+            },
+            {
+              "family": "Pan‐Petesch",
+              "given": "Brigitte"
+            },
+            {
+              "family": "Morcel",
+              "given": "Karine"
+            },
+            {
+              "family": "de Moreuil",
+              "given": "Claire"
+            },
+            {
+              "family": "Courtois‐Communier",
+              "given": "Emmanuelle"
+            },
+            {
+              "family": "Sevestre",
+              "given": "Marie‐Antoinette"
+            },
+            {
+              "family": "Robin",
+              "given": "Sara"
+            },
+            {
+              "family": "Anouilh",
+              "given": "François"
+            },
+            {
+              "family": "Tromeur",
+              "given": "Cécile"
+            },
+            {
+              "family": "Leroyer",
+              "given": "Christophe"
+            },
+            {
+              "family": "Couturaud",
+              "given": "Francis"
+            },
+            {
+              "family": "Le Moigne",
+              "given": "Emmanuelle"
+            }
+          ],
+          "doi": "10.1002/ajh.70503",
+          "pmid": "42764595",
+          "url": "https://doi.org/10.1002/ajh.70503",
+          "page": "3059-3066",
+          "published": "2026-9-20",
+          "date": "2026-09-20",
+          "publication_types": [
+            "Letter"
+          ],
+          "article_type": "Letter / Commentary",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Real-World Experience of Mitapivat in Pyruvate Kinase Deficiency",
+          "authors": [
+            "Giacinto Luca Pedone",
+            "Paolo Ricchi",
+            "Michela Ribersani",
+            "Francesco Arcioni",
+            "Teresa Ceglie",
+            "Filippo Mazzi",
+            "Antonella Sau",
+            "Maria Pia Solfrizzi",
+            "Caterina Giovanna Valentini",
+            "Anna Marcello",
+            "Paola Bianchi",
+            "Marta Bortolotti",
+            "Francesco Passamonti",
+            "Wilma Barcellini",
+            "Bruno Fattizzo"
+          ],
+          "authors_struct": [
+            {
+              "family": "Pedone",
+              "given": "Giacinto Luca"
+            },
+            {
+              "family": "Ricchi",
+              "given": "Paolo"
+            },
+            {
+              "family": "Ribersani",
+              "given": "Michela"
+            },
+            {
+              "family": "Arcioni",
+              "given": "Francesco"
+            },
+            {
+              "family": "Ceglie",
+              "given": "Teresa"
+            },
+            {
+              "family": "Mazzi",
+              "given": "Filippo"
+            },
+            {
+              "family": "Sau",
+              "given": "Antonella"
+            },
+            {
+              "family": "Solfrizzi",
+              "given": "Maria Pia"
+            },
+            {
+              "family": "Valentini",
+              "given": "Caterina Giovanna"
+            },
+            {
+              "family": "Marcello",
+              "given": "Anna"
+            },
+            {
+              "family": "Bianchi",
+              "given": "Paola"
+            },
+            {
+              "family": "Bortolotti",
+              "given": "Marta"
+            },
+            {
+              "family": "Passamonti",
+              "given": "Francesco"
+            },
+            {
+              "family": "Barcellini",
+              "given": "Wilma"
+            },
+            {
+              "family": "Fattizzo",
+              "given": "Bruno"
+            }
+          ],
+          "doi": "10.1002/ajh.70504",
+          "pmid": "42757831",
+          "url": "https://doi.org/10.1002/ajh.70504",
+          "page": "3054-3058",
+          "published": "2026-9-18",
+          "date": "2026-09-18",
+          "publication_types": [
+            "Letter"
+          ],
+          "article_type": "Letter / Commentary",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Venetoclax Plus Hypomethylating Agent for 7- Versus 14- Versus 21- Versus 28-Day Cycles in Newly-Diagnosed Acute Myeloid Leukemia: ELN and Mayo Genetic Risk–Stratified Analysis in 540 Patients",
+          "authors": [
+            "Sudhesh Kumar",
+            "Momna Warraich",
+            "Mahnoor Fatima",
+            "Kristen McCullough",
+            "Aref Al‐Kali",
+            "Hassan B. Alkhateeb",
+            "Kebede H. Begna",
+            "Abhishek A. Mangaonkar",
+            "Antoine N. Saliba",
+            "Mark R. Litzow",
+            "William Hogan",
+            "Mithun Shah",
+            "Mrinal M. Patnaik",
+            "Animesh Pardanani",
+            "Talha Badar",
+            "James Foran",
+            "Jeanne Palmer",
+            "Cecilia Arana Yi",
+            "Ayalew Tefferi",
+            "Naseema Gangat"
+          ],
+          "authors_struct": [
+            {
+              "family": "Kumar",
+              "given": "Sudhesh"
+            },
+            {
+              "family": "Warraich",
+              "given": "Momna"
+            },
+            {
+              "family": "Fatima",
+              "given": "Mahnoor"
+            },
+            {
+              "family": "McCullough",
+              "given": "Kristen"
+            },
+            {
+              "family": "Al‐Kali",
+              "given": "Aref"
+            },
+            {
+              "family": "Alkhateeb",
+              "given": "Hassan B."
+            },
+            {
+              "family": "Begna",
+              "given": "Kebede H."
+            },
+            {
+              "family": "Mangaonkar",
+              "given": "Abhishek A."
+            },
+            {
+              "family": "Saliba",
+              "given": "Antoine N."
+            },
+            {
+              "family": "Litzow",
+              "given": "Mark R."
+            },
+            {
+              "family": "Hogan",
+              "given": "William"
+            },
+            {
+              "family": "Shah",
+              "given": "Mithun"
+            },
+            {
+              "family": "Patnaik",
+              "given": "Mrinal M."
+            },
+            {
+              "family": "Pardanani",
+              "given": "Animesh"
+            },
+            {
+              "family": "Badar",
+              "given": "Talha"
+            },
+            {
+              "family": "Foran",
+              "given": "James"
+            },
+            {
+              "family": "Palmer",
+              "given": "Jeanne"
+            },
+            {
+              "family": "Yi",
+              "given": "Cecilia Arana"
+            },
+            {
+              "family": "Tefferi",
+              "given": "Ayalew"
+            },
+            {
+              "family": "Gangat",
+              "given": "Naseema"
+            }
+          ],
+          "doi": "10.1002/ajh.70500",
+          "pmid": "42755126",
+          "url": "https://doi.org/10.1002/ajh.70500",
+          "page": "2990-3000",
+          "published": "2026-9-17",
+          "date": "2026-09-17",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Observational study",
+          "tldr": "Mayo Clinic cohort 納入 540 位 ND-AML 病人，接受 venetoclax 加 HMA 治療，依 Cycle 1 的 Ven 天數分為 7 天組、14 天組、21 天組與 28 天組。四組 ASCT 率（7 天組 15%、14 天組 18%、21 天組 18%、28 天組 20%，p = 0.86）與 transplant-censored survival 中位數（7 天組 13.3 months、14 天組 11.9 months、21 天組 16.8 months、28 天組 13.2 months，p = 0.65）皆無顯著差異。預後主要由 ELN 2024 與 Mayo genetic risk 決定，而非 Ven 天數。",
+          "tags": [
+            "venetoclax",
+            "HMA",
+            "ND-AML",
+            "ELN 2024 risk",
+            "Mayo genetic risk"
+          ],
+          "key_findings": [
+            "ELN 2024 高風險病人中，14 天 Ven 組的 transplant-censored survival 劣於 21 天組與 28 天組（p < 0.01）。ELN 高風險組、中間風險組與低風險組的中位數分別為 6.3 months、11.5 months 與 18.3 months（p < 0.01）。此結果提示 ELN 高風險病人不宜採用 14 天 Ven 排程，仍需前瞻性試驗確認。",
+            "ELN 中間風險與低風險病人，以及所有 Mayo genetic risk 分層中，各 Ven 天數之間的存活差異均不顯著。Mayo genetic risk 分層之間的存活差異則達顯著（p < 0.01）。臨床上決定 Ven 天數前，應先依 ELN 2024 與 Mayo genetic risk 進行風險分層。",
+            "7 天組與 14 天組的 30 天與 60 天死亡率高於 28 天組。7 天組為 9% 與 18%，14 天組為 7% 與 15%，28 天組為 2% 與 6%。作者認為此差異可能反映治療選擇偏差，因此不宜直接歸因於 Ven 天數，但選擇短排程時仍需審慎評估早期死亡風險。",
+            "整體而言，本研究未發現 ND-AML 在 7、14、21 與 28 天 Ven 排程之間的 transplant-censored survival 差異，預後主要由風險分層決定。後續需要前瞻性試驗建立依風險調整的 Ven 給藥策略。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Hairy Cell Leukemia: 2026 Update on Diagnosis, Risk-Stratification, and Treatment",
+          "authors": [
+            "Xavier Troussard",
+            "Elsa Maître",
+            "Jérôme Paillassa"
+          ],
+          "authors_struct": [
+            {
+              "family": "Troussard",
+              "given": "Xavier"
+            },
+            {
+              "family": "Maître",
+              "given": "Elsa"
+            },
+            {
+              "family": "Paillassa",
+              "given": "Jérôme"
+            }
+          ],
+          "doi": "10.1002/ajh.70441",
+          "pmid": "42740575",
+          "url": "https://doi.org/10.1002/ajh.70441",
+          "page": "3010-3031",
+          "published": "2026-9-15",
+          "date": "2026-09-15",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "article_type": "Review / Guideline",
+          "tldr": "本篇為 HCL 2026 update review，涵蓋 HCL、HCL-V 與 SDRPL 的診斷、風險分層與治療。診斷需整合 hairy cell 形態、flow cytometric immunophenotype、Annexin A1 與 BRAFV600E。僅有症狀者才需治療，first-line 以 purine analogs 為主，cladribine 併用 rituximab 日益常用；復發難治者可考慮 BRAFi 併用 R、MEKi、BTKi 或 Bcl-2i，最佳治療順序尚待確立。",
+          "tags": [
+            "hairy cell leukemia",
+            "BRAFV600E",
+            "IGHV mutation status",
+            "relapsed refractory HCL",
+            "treatment sequencing"
+          ],
+          "key_findings": [
+            "診斷需同時完成 hairy cell 形態、CD11c、CD103、CD123、CD25 免疫表型、bone marrow trephine biopsy 評估浸潤程度、Annexin A1 IHC 與 BRAFV600E 檢測。臨床上應將這些檢查一併納入 workup，才能正確區分 HCL 與 HCL-V、SDRPL 等 HCL-like disorders，避免誤判。",
+            "進展風險由 large splenomegaly、leukocytosis、周邊血液 hairy cell 數量高，以及 unmutated IGHV 所決定。實務上這些指標可用來辨識需密切追蹤的病人，並協助判斷治療時機。",
+            "VH4-34 陽性 HCL、TP53 mutation HCL 與 HCL-V 被列為預後不良族群。這些病人應在風險分層中明確標示，未來 trial 設計與治療選擇也應以此分層為基礎。",
+            "僅對有症狀的 HCL 病人治療，初治首選 purine analogs；cladribine 併用 rituximab 的 chemo-immunotherapy 日益常用。這使 cladribine 加 R 成為值得考慮的初治選項，但仍需依病人條件個別評估。",
+            "復發難治病人可選 BRAFi 併用 R、MEKi、BTKi 或 Bcl-2i，但最佳治療順序尚未確立。臨床上目前需依既往治療與病人條件個別化選擇，未來 trial 應直接比較不同治療順序。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Could Mixed CAR T-Cell Products and Overlapping Patients Overestimate the Risk of HLH With Tisagenlecleucel?",
+          "authors": [
+            "Wenqiang Chen",
+            "Qiuhong Ma",
+            "Zhenzhen Chen"
+          ],
+          "authors_struct": [
+            {
+              "family": "Chen",
+              "given": "Wenqiang"
+            },
+            {
+              "family": "Ma",
+              "given": "Qiuhong"
+            },
+            {
+              "family": "Chen",
+              "given": "Zhenzhen"
+            }
+          ],
+          "doi": "10.1002/ajh.70493",
+          "pmid": "42732974",
+          "url": "https://doi.org/10.1002/ajh.70493",
+          "page": "3052-3053",
+          "published": "2026-9-13",
+          "date": "2026-09-13",
+          "publication_types": [
+            "Letter"
+          ],
+          "article_type": "Letter / Commentary",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Splenic Tropism and Spleen-Modulated Systemic Inflammation in Acute Plasmodium vivax Malaria",
+          "authors": [
+            "Steven Kho",
+            "Hasrini Rini",
+            "Noy N. Kambuaya",
+            "Syawal Satria",
+            "Freis Candrawati",
+            "Putu A. I. Shanti",
+            "King Alexander",
+            "Benediktus Andries",
+            "Aisah R. Amelia",
+            "Anjana Rai",
+            "Kim A. Piera",
+            "Agatha M. Puspitasari",
+            "Ristya Amalia",
+            "Pak Prayoga",
+            "Leo Leonardo",
+            "Maulina Hafidzah",
+            "Theo Situmorang",
+            "Dewi S. Margayani",
+            "Desandra A. Rahmayenti",
+            "Pengxing Cao",
+            "Enny Kenangalem",
+            "Leily Trianty",
+            "Damian Oyong",
+            "Julie A. Simpson",
+            "Rintis Noviyanti",
+            "Pierre A. Buffet",
+            "Jeanne R. Poespoprodjo",
+            "Nicholas M. Anstey"
+          ],
+          "authors_struct": [
+            {
+              "family": "Kho",
+              "given": "Steven"
+            },
+            {
+              "family": "Rini",
+              "given": "Hasrini"
+            },
+            {
+              "family": "Kambuaya",
+              "given": "Noy N."
+            },
+            {
+              "family": "Satria",
+              "given": "Syawal"
+            },
+            {
+              "family": "Candrawati",
+              "given": "Freis"
+            },
+            {
+              "family": "Shanti",
+              "given": "Putu A. I."
+            },
+            {
+              "family": "Alexander",
+              "given": "King"
+            },
+            {
+              "family": "Andries",
+              "given": "Benediktus"
+            },
+            {
+              "family": "Amelia",
+              "given": "Aisah R."
+            },
+            {
+              "family": "Rai",
+              "given": "Anjana"
+            },
+            {
+              "family": "Piera",
+              "given": "Kim A."
+            },
+            {
+              "family": "Puspitasari",
+              "given": "Agatha M."
+            },
+            {
+              "family": "Amalia",
+              "given": "Ristya"
+            },
+            {
+              "family": "Prayoga",
+              "given": "Pak"
+            },
+            {
+              "family": "Leonardo",
+              "given": "Leo"
+            },
+            {
+              "family": "Hafidzah",
+              "given": "Maulina"
+            },
+            {
+              "family": "Situmorang",
+              "given": "Theo"
+            },
+            {
+              "family": "Margayani",
+              "given": "Dewi S."
+            },
+            {
+              "family": "Rahmayenti",
+              "given": "Desandra A."
+            },
+            {
+              "family": "Cao",
+              "given": "Pengxing"
+            },
+            {
+              "family": "Kenangalem",
+              "given": "Enny"
+            },
+            {
+              "family": "Trianty",
+              "given": "Leily"
+            },
+            {
+              "family": "Oyong",
+              "given": "Damian"
+            },
+            {
+              "family": "Simpson",
+              "given": "Julie A."
+            },
+            {
+              "family": "Noviyanti",
+              "given": "Rintis"
+            },
+            {
+              "family": "Buffet",
+              "given": "Pierre A."
+            },
+            {
+              "family": "Poespoprodjo",
+              "given": "Jeanne R."
+            },
+            {
+              "family": "Anstey",
+              "given": "Nicholas M."
+            }
+          ],
+          "doi": "10.1002/ajh.70498",
+          "pmid": "42723150",
+          "url": "https://doi.org/10.1002/ajh.70498",
+          "page": "2976-2989",
+          "published": "2026-9-10",
+          "date": "2026-09-10",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Observational study",
+          "tldr": "以印尼 Papua 的 acute uncomplicated vivax malaria 病人為對象，比較 24 位 spleen-intact 與 25 位 splenectomy 病人。splenectomized 組循環 parasitaemia 高出 spleen-intact 組 4 倍，但全身 Pv biomass（PvLDH）低 3 倍，顯示急性感染時 Pv 具明顯 splenic tropism。校正後 spleen-intact 組 PvLDH 濃度高 8.1 倍，推估脾臟佔 89% 全身寄生蟲，脾臟是急性 vivax malaria 的主要寄生蟲庫。",
+          "tags": [
+            "Plasmodium vivax",
+            "Splenic tropism",
+            "Hemolysis and inflammation",
+            "Splenectomy",
+            "Parasite biomass"
+          ],
+          "key_findings": [
+            "經 circulating parasitaemia、age、sex 與 fever duration 校正後，spleen-intact 組 PvLDH 濃度高 8.1 倍，對應 89% 脾臟寄生蟲負荷。臨床意涵：循環血中寄生蟲數無法代表全身負荷，未來 vivax 的病況評估與分層研究應納入脾臟寄生蟲負荷或 PvLDH。",
+            "spleen-intact 組中 splenic biomass 與 disease intensity、endothelial activation 及 systemic inflammation 呈強相關，circulating parasitaemia 僅弱相關或無相關。臨床意涵：脾臟寄生蟲負荷比血中寄生蟲數更能反映 acute vivax 的疾病嚴重度，未來 trials 可考慮以 splenic biomass 作為 severity 的評估指標。",
+            "splenectomized 組的 cell-free hemoglobin、endothelial activation 與 systemic inflammation 高於 spleen-intact 組，inflammasome-dependent responses 則較低。臨床意涵：脾臟可能調節 inflammatory pathways 與 heme-associated pathology，無脾病人在 acute vivax 期間的 heme 相關病變風險需特別留意。",
+            "splenectomized 病人的 parasite staging 與較明顯的 organ-specific symptoms 提示寄生蟲在無脾時重新分布。臨床意涵：無脾病人的寄生蟲可能分布至其他器官，治療與追蹤時不宜只看周邊血液的寄生蟲數。",
+            "單一未治療、於急性 vivax malaria 期間行 splenectomy 的病人，Giemsa-based splenic histology 顯示 spleen-to-blood biomass ratio 為 10.7。臨床意涵：此為單一病例的佐證，支持脾臟為主要寄生蟲庫，但外推仍需更大樣本數的組織學研究確認。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Basophilic Stippling Unmasks Pyrimidine 5′-Nucleotidase Deficiency in a G6PD -Deficient Patient",
+          "authors": [
+            "Victor Bobée",
+            "Stéphane Moutereau",
+            "Maïssa Souissi",
+            "Pierre Lebreton",
+            "Loïc Garcon"
+          ],
+          "authors_struct": [
+            {
+              "family": "Bobée",
+              "given": "Victor"
+            },
+            {
+              "family": "Moutereau",
+              "given": "Stéphane"
+            },
+            {
+              "family": "Souissi",
+              "given": "Maïssa"
+            },
+            {
+              "family": "Lebreton",
+              "given": "Pierre"
+            },
+            {
+              "family": "Garcon",
+              "given": "Loïc"
+            }
+          ],
+          "doi": "10.1002/ajh.70495",
+          "pmid": "42719883",
+          "url": "https://doi.org/10.1002/ajh.70495",
+          "page": "3032-3033",
+          "published": "2026-9-10",
+          "date": "2026-09-10",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "article_type": "Case report",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Noninvasive Diagnosis of Splenosis Using Tc-99m Heat-Denatured Red Blood Cell Scintigraphy",
+          "authors": [
+            "Natacha Dewarrat",
+            "Katharina Auf der Springe",
+            "Francesco Grandoni",
+            "Rami Hajri",
+            "Mathilde Gavillet"
+          ],
+          "authors_struct": [
+            {
+              "family": "Dewarrat",
+              "given": "Natacha"
+            },
+            {
+              "family": "Auf der Springe",
+              "given": "Katharina"
+            },
+            {
+              "family": "Grandoni",
+              "given": "Francesco"
+            },
+            {
+              "family": "Hajri",
+              "given": "Rami"
+            },
+            {
+              "family": "Gavillet",
+              "given": "Mathilde"
+            }
+          ],
+          "doi": "10.1002/ajh.70501",
+          "pmid": "42717419",
+          "url": "https://doi.org/10.1002/ajh.70501",
+          "page": "3034-3035",
+          "published": "2026-9-9",
+          "date": "2026-09-09",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "article_type": "Case report",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "The Presence and Percentage of Circulating Nucleated Red Blood Cells Reveal Distinct Characteristics in Adults With Sickle Cell Disease",
+          "authors": [
+            "Ugo Boccadifuoco",
+            "Ivan Lerner",
+            "Auria Godard",
+            "Luc Darnige",
+            "Laure Joseph",
+            "Wassim El Nemer",
+            "Geoffrey Cheminet",
+            "Jean‐Benoit Arlet"
+          ],
+          "authors_struct": [
+            {
+              "family": "Boccadifuoco",
+              "given": "Ugo"
+            },
+            {
+              "family": "Lerner",
+              "given": "Ivan"
+            },
+            {
+              "family": "Godard",
+              "given": "Auria"
+            },
+            {
+              "family": "Darnige",
+              "given": "Luc"
+            },
+            {
+              "family": "Joseph",
+              "given": "Laure"
+            },
+            {
+              "family": "El Nemer",
+              "given": "Wassim"
+            },
+            {
+              "family": "Cheminet",
+              "given": "Geoffrey"
+            },
+            {
+              "family": "Arlet",
+              "given": "Jean‐Benoit"
+            }
+          ],
+          "doi": "10.1002/ajh.70497",
+          "pmid": "42717434",
+          "url": "https://doi.org/10.1002/ajh.70497",
+          "page": "2961-2975",
+          "published": "2026-9-9",
+          "date": "2026-09-09",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": true
+        },
+        {
+          "title": "Anticoagulant Therapy and Bleeding-Related Hospitalizations in Patients With Cancer: A National Cohort Study",
+          "authors": [
+            "Amber Afzal",
+            "Luo Suhong",
+            "Amir Mahmoud",
+            "Brian F. Gage",
+            "Kristen M. Sanfilippo"
+          ],
+          "authors_struct": [
+            {
+              "family": "Afzal",
+              "given": "Amber"
+            },
+            {
+              "family": "Suhong",
+              "given": "Luo"
+            },
+            {
+              "family": "Mahmoud",
+              "given": "Amir"
+            },
+            {
+              "family": "Gage",
+              "given": "Brian F."
+            },
+            {
+              "family": "Sanfilippo",
+              "given": "Kristen M."
+            }
+          ],
+          "doi": "10.1002/ajh.70491",
+          "pmid": "42706619",
+          "url": "https://doi.org/10.1002/ajh.70491",
+          "page": "3047-3051",
+          "published": "2026-9-7",
+          "date": "2026-09-07",
+          "publication_types": [
+            "Letter"
+          ],
+          "article_type": "Letter / Commentary",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": true
+        },
+        {
+          "title": "Obesity-Related Inflammation Masks Iron Deficiency in US Women",
+          "authors": [
+            "Sixtus Aguree",
+            "Sai Chakrri Tadikonda"
+          ],
+          "authors_struct": [
+            {
+              "family": "Aguree",
+              "given": "Sixtus"
+            },
+            {
+              "family": "Tadikonda",
+              "given": "Sai Chakrri"
+            }
+          ],
+          "doi": "10.1002/ajh.70496",
+          "pmid": "42702832",
+          "url": "https://doi.org/10.1002/ajh.70496",
+          "page": "3043-3046",
+          "published": "2026-9-6",
+          "date": "2026-09-06",
+          "publication_types": [
+            "Letter"
+          ],
+          "article_type": "Letter / Commentary",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Clonally Related Chronic Lymphocytic Leukemia and Malignant Histiocytic Neoplasm (Histiocytic Sarcoma With Overlapping Langerhans Cell Phenotype): Divergent Evolution From a Shared Cell-Of-Origin",
+          "authors": [
+            "Adelaide J. Kwon",
+            "Lindsay K. Hill",
+            "Reiko Tachibana",
+            "Estelle Oertling",
+            "Lin He",
+            "Jeffrey Gagan",
+            "Prasad Koduru",
+            "Franklin Fuda",
+            "Jing Xu",
+            "Miguel Cantu",
+            "Stephen Chung",
+            "Benjamin Kroger",
+            "Praveen Ramakrishnan Geethakumari",
+            "Weina Chen"
+          ],
+          "authors_struct": [
+            {
+              "family": "Kwon",
+              "given": "Adelaide J."
+            },
+            {
+              "family": "Hill",
+              "given": "Lindsay K."
+            },
+            {
+              "family": "Tachibana",
+              "given": "Reiko"
+            },
+            {
+              "family": "Oertling",
+              "given": "Estelle"
+            },
+            {
+              "family": "He",
+              "given": "Lin"
+            },
+            {
+              "family": "Gagan",
+              "given": "Jeffrey"
+            },
+            {
+              "family": "Koduru",
+              "given": "Prasad"
+            },
+            {
+              "family": "Fuda",
+              "given": "Franklin"
+            },
+            {
+              "family": "Xu",
+              "given": "Jing"
+            },
+            {
+              "family": "Cantu",
+              "given": "Miguel"
+            },
+            {
+              "family": "Chung",
+              "given": "Stephen"
+            },
+            {
+              "family": "Kroger",
+              "given": "Benjamin"
+            },
+            {
+              "family": "Geethakumari",
+              "given": "Praveen Ramakrishnan"
+            },
+            {
+              "family": "Chen",
+              "given": "Weina"
+            }
+          ],
+          "doi": "10.1002/ajh.70494",
+          "pmid": "42699978",
+          "url": "https://doi.org/10.1002/ajh.70494",
+          "page": "3036-3042",
+          "published": "2026-9-5",
+          "date": "2026-09-05",
+          "publication_types": [
+            "Letter"
+          ],
+          "article_type": "Letter / Commentary",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        }
+      ]
+    },
     {
       "key": "blood_advances",
       "journal": "Blood Advances",
