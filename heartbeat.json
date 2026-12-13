@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-13T18:06:05+08:00",
-  "new_keys": [],
+  "run_at": "2026-12-13T18:23:47+08:00",
+  "new_keys": [
+    "ajh"
+  ],
   "status": "OK",
-  "detail": "archived 0 issue(s); data.json lists 10 issue(s)",
-  "started_at": "2026-12-13T18:04:07+08:00",
-  "trigger": "schedule"
+  "detail": "archived 1 issue(s); data.json lists 10 issue(s)"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:06:05+08:00",
+  "generated_at": "2026-12-13T18:23:47+08:00",
   "issues": [
     {
       "key": "ajh",
@@ -1150,10 +1150,22 @@
           "publication_types": [
             "Journal Article"
           ],
-          "article_type": "Other",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "article_type": "Observational study",
+          "tldr": "回顧性研究納入 270 位 SS 或 Sβ0-thalassemia 成人 SCD 病人，於 steady state 計數 cNRBCs，65.6% 病人可測得 cNRBCs。cNRBC+ 病人 hemoglobin 低於 cNRBC- 病人（p = 0.024），high cNRBC+ 組較常使用 hydroxyurea（p = 0.024）。cNRBCs 是常見且易測的指標，可辨識貧血較重並伴有 dyserythropoiesis 的表型。",
+          "tags": [
+            "sickle cell disease",
+            "circulating nucleated RBC",
+            "dyserythropoiesis",
+            "erythroid differentiation",
+            "acute chest syndrome"
+          ],
+          "key_findings": [
+            "cNRBCs 於 steady state 成人 SCD 中有 65.6% 可測得，且涵蓋所有 terminal erythroid stages。此現象並不罕見，建議在周邊血液檢體計數時常規留意，作為 erythroid 活性異常的常見觀察項目。",
+            "high cNRBC+ 組 hemoglobin 以 median [IQR] 表示為 8.8 [7.8-10]，low cNRBC+ 組為 8.4 [7.4-9.4]，cNRBC- 組為 9.3 [8.3-9.9] g/dL（p = 0.024）。cNRBC+ 百分比與 reticulocyte、WBC 呈負相關，與 MCV、ferritin 呈正相關。臨床上 cNRBC+ 病人貧血程度較重，cNRBC 百分比可作為評估貧血嚴重度的補充指標。",
+            "high cNRBC+ 組較常接受 hydroxyurea 治療（p = 0.024）。hydroxyurea 會影響 MCV 與 erythropoiesis，解讀 cNRBC 百分比時需將用藥狀態納入校正，並於未來研究中進行分層分析。",
+            "high cNRBC+ 病人的 CD34+ cells 於 in vitro 呈現加速的 erythroid differentiation，符合 dyserythropoiesis。此結果提示 cNRBC 百分比可能反映無效造血，未來可探討其作為 dyserythropoiesis 治療療效評估指標的價值。",
+            "cNRBC+ 病人 acute chest syndrome 有較高的趨勢，屬探索性觀察。臨床上需以前瞻性研究確認 cNRBC 百分比能否預測疾病嚴重度，並指引 dyserythropoiesis 的治療。"
+          ],
           "has_abstract": true
         },
         {
@@ -1196,10 +1208,21 @@
           "publication_types": [
             "Letter"
           ],
-          "article_type": "Letter / Commentary",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "article_type": "Observational study",
+          "tldr": "這是一項以 US veterans 為對象的 retrospective cohort study，聚焦 cancer 病人接受 anticoagulant therapy 後的 bleeding-related hospitalizations 發生率。研究以住院層級的出血事件作為核心安全性指標，提供真實世界的出血負擔數據。臨床重點在於，癌症病人使用抗凝血劑時，出血住院風險應納入處方前後的評估。",
+          "tags": [
+            "Anticoagulant therapy",
+            "Cancer-associated bleeding",
+            "Bleeding hospitalization",
+            "Veterans cohort",
+            "Retrospective cohort"
+          ],
+          "key_findings": [
+            "研究設計為 retrospective cohort study，族群為 US veterans 中的 cancer 病人，暴露為 anticoagulant therapy，主要結果為 bleeding-related hospitalizations 發生率。臨床意義在於，以住院作為終點可反映出血事件的照護負擔，適合用來評估抗凝血治療在癌症病人的實際安全性。",
+            "研究焦點是 anticoagulant therapy 相關的出血住院率。臨床上，抗凝血治療的血栓預防效益與出血風險應在同一框架下權衡，尤其在 cancer-associated thrombosis 的治療決策中。",
+            "研究族群為癌症病人，外推時需考量腫瘤本身與治療相關的出血因子，例如 thrombocytopenia 與腫瘤部位，不宜直接套用一般族群的出血風險模型。",
+            "研究族群為 US veterans，醫療體系與人口結構和台灣不同。外推至國內癌症病人時需謹慎，建議以本土登錄資料或前瞻性研究加以驗證。"
+          ],
           "has_abstract": true
         },
         {
