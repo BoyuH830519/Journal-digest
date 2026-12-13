@@ -2132,7 +2132,8 @@
     document.addEventListener('keydown', function (e) {
       if (e.altKey || e.ctrlKey || e.metaKey) return;
       var t = e.target && e.target.tagName;
-      if (t === 'INPUT' || t === 'TEXTAREA' || t === 'SELECT') return;
+      // A text field keeps its arrow keys; a checkbox (the 顯示 switches) has no use for them.
+      if (t === 'TEXTAREA' || t === 'SELECT' || (t === 'INPUT' && e.target.type !== 'checkbox')) return;
       if (!$('settings').hidden || !$('filters').hidden) return;
       if (e.key === 'ArrowRight') { goTo(currentIndex() + 1, true); e.preventDefault(); }
       else if (e.key === 'ArrowLeft') { goTo(currentIndex() - 1, true); e.preventDefault(); }
