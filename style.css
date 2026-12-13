@@ -501,6 +501,34 @@ a { color: var(--link); text-decoration: none; }
 }
 @keyframes card-arrive { from { opacity: 0; transform: translateY(6px); } }
 
+/* 已確認 by a swipe up (phone width, touch; dragStart / dragMove / dragEnd in app.js). The card
+   follows the finger (.dragging, --drag-y). From SWIPE_DONE_PX on the mark shows and the text
+   dims (.armed). Let go there and the card goes on upwards out of the list (.leaving.swiped);
+   let go earlier and it goes back (.settling, SETTLE_MS in app.js). */
+.card.dragging .card-box { transform: translateY(var(--drag-y, 0px)); }
+.card.dragging .stamp { animation: none; opacity: 0; transition: opacity 0.12s ease; }
+.card.dragging.armed .stamp { opacity: 1; }
+.card.armed .card-head, .card.armed .card-body, .card.armed .actions { opacity: 0.3; }
+.card.settling .card-box { transition: transform 0.18s ease-out; }
+.card.leaving.swiped .card-box { animation: card-leave-up 0.42s ease-out both; }
+.card.swiped .stamp { animation: none; }
+@keyframes card-leave-up {
+  from { opacity: 1; transform: translateY(var(--drag-y, 0px)); }
+  to { opacity: 0; transform: translateY(calc(var(--drag-y, 0px) - 45%)); }
+}
+@media (max-width: 1023.98px) {
+  /* A touch that begins on the button row never scrolls the page up or down: it is the swipe. */
+  .actions { touch-action: pan-x; }
+}
+/* Phone width with a touch screen: an article that is not yet 已確認 shows only 存進Zotero.
+   The 已確認 button is kept for a screen reader, out of sight; 取消確認 stays as it was. */
+@media (max-width: 1023.98px) and (pointer: coarse) {
+  .card:not(.done) .done-btn {
+    position: absolute; width: 1px; height: 1px; min-height: 0; padding: 0; border: 0;
+    overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+  }
+}
+
 /* Pager under the cards, kept small: 上一篇, 第 n / N 篇 with dots, 下一篇 on one slim row. */
 .pager {
   flex: none;

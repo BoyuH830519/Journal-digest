@@ -526,6 +526,16 @@
     return out;
   }
 
+  /**
+   * First movement of a touch on a card (dx, dy in px from where it began): 'up' = the 已確認
+   * swipe, 'other' = left to the browser (scrolling the text, the next card), '' = too small to tell.
+   */
+  var SWIPE_DONE_PX = 90;  // how far up a card is dragged before letting go means 已確認
+  function swipeIntent(dx, dy) {
+    if (Math.abs(dx) < 3 && Math.abs(dy) < 3) return '';
+    return dy < 0 && -dy > Math.abs(dx) ? 'up' : 'other';
+  }
+
   var Logic = {
     normalizeDoi: normalizeDoi,
     doiUrl: doiUrl,
@@ -558,6 +568,8 @@
     formatCitation: formatCitation,
     biblio: biblio,
     tldrParts: tldrParts,
+    swipeIntent: swipeIntent,
+    SWIPE_DONE_PX: SWIPE_DONE_PX,
     formatTaipei: formatTaipei
   };
 
@@ -570,6 +582,7 @@
 
   var LS_KEY = 'jd.apiKey';
   var LS_HINT = 'jd.swipeHintSeen';
+  var LS_UP_HINT = 'jd.upHintSeen';  // set by the first 已確認 swipe (see swipeUi)
   var LS_UID = 'jd.userId';
   var LS_COLL = 'jd.collectionKey';
   var memory = {};      // fallback when localStorage is unavailable
@@ -681,6 +694,12 @@
   // a time on the right, paged like on a phone.
   var desktopMq = window.matchMedia ? window.matchMedia('(min-width: 1024px)') : null;
   function isDesktop() { return !!(desktopMq && desktopMq.matches); }
+  // Phone width with a touch screen: 已確認 is a swipe up on the card, and style.css shows no
+  // 已確認 button on an article that is not yet 已確認 (the same two conditions there).
+  var coarseMq = window.matchMedia ? window.matchMedia('(pointer: coarse)') : null;
+  function swipeUi() { return !isDesktop() && !!(coarseMq && coarseMq.matches); }
+  var HINT_SWIPE = '卡片往上滑＝已確認，左右滑＝換文章';
+  function hintSeen() { return lsGet(swipeUi() ? LS_UP_HINT : LS_HINT) === '1'; }
 
   // Per-article transient state, keyed by articleId(); survives re-renders.
   var perArticle = {};   // id -> {noteKey, unsure, busy, msg, isError}
@@ -1311,6 +1330,84 @@
       if (on) flashCard(ctx, 'done');
     }
     renderSubline();
+  }
+
+  // 已確認 by a swipe up (phone width, touch). A touch that begins where the card's text cannot
+  // scroll further down (or does not scroll at all), or on the row with 存進Zotero, and that first
+  // moves upwards, drags the card along. Let go SWIPE_DONE_PX or more above the start: 已確認.
+  // Let go earlier: the card goes back. Any other first movement is left to the browser
+  // (scrolling the text, the next card). An article that is already 已確認 is not dragged.
+  var SETTLE_MS = 180;  // the way back; the length of .card.settling in style.css
+  var drag = null;      // {c, x0, y0, on, dy} from touchstart until the touch ends
+
+  function dragStart(e) {
+    if (drag && drag.on) { dragEnd(false); return; }  // a second finger during the drag: the card goes back
+    drag = null;
+    if (isDesktop() || !e.touches || e.touches.length !== 1) return;
+    var t = e.target;
+    var cardEl = t && t.closest ? t.closest('.card') : null;
+    var c = null;
+    for (var k = 0; cardEl && k < state.cards.length; k++) {
+      if (state.cards[k].card === cardEl) { c = state.cards[k]; break; }
+    }
+    if (!c || c.leaving || isDoneId(c.id)) return;
+    var body = cardEl.querySelector('.card-body');
+    var atEnd = !body || body.scrollHeight - body.scrollTop - body.clientHeight <= 1;
+    if (!atEnd && !t.closest('.actions')) return;
+    drag = { c: c, x0: e.touches[0].clientX, y0: e.touches[0].clientY, on: false, dy: 0 };
+  }
+
+  function dragMove(e) {
+    if (!drag) return;
+    if (e.touches.length !== 1) { dragEnd(false); return; }
+    var dx = e.touches[0].clientX - drag.x0;
+    var dy = e.touches[0].clientY - drag.y0;
+    var cardEl = drag.c.card;
+    if (!drag.on) {
+      if (!e.cancelable) { drag = null; return; }  // the browser already scrolls with this touch
+      var intent = swipeIntent(dx, dy);
+      if (!intent) return;
+      if (intent !== 'up') { drag = null; return; }
+      drag.on = true;
+      if (drag.c.flashTimer) { clearTimeout(drag.c.flashTimer); drag.c.flashTimer = null; }
+      var old = cardEl.querySelector('.stamp');
+      if (old) old.remove();
+      var mark = el('div', 'stamp stamp-done', STAMP_TEXT.done);  // shown from SWIPE_DONE_PX on (.armed)
+      mark.setAttribute('aria-hidden', 'true');
+      cardEl.querySelector('.card-box').appendChild(mark);
+      cardEl.classList.remove('settling', 'stamped');
+      cardEl.classList.add('dragging');
+    }
+    if (e.cancelable) e.preventDefault();  // ours: no scrolling, no next card
+    drag.dy = Math.min(0, dy);
+    cardEl.style.setProperty('--drag-y', drag.dy + 'px');
+    cardEl.classList.toggle('armed', -drag.dy >= SWIPE_DONE_PX);
+  }
+
+  /** The touch is over. commit: false when the system took it away (touchcancel, a second finger). */
+  function dragEnd(commit) {
+    var d = drag;
+    drag = null;
+    if (!d || !d.on) return;
+    var c = d.c;
+    var cardEl = c.card;
+    var go = commit && -d.dy >= SWIPE_DONE_PX && cardEl.isConnected && !c.leaving && !isDoneId(c.id);
+    var mark = cardEl.querySelector('.stamp');
+    if (mark) mark.remove();
+    cardEl.classList.remove('dragging', 'armed');
+    if (go && !staysListed() && !reducedMotion()) {
+      cardEl.classList.add('swiped');  // .leaving goes on upwards from --drag-y (style.css)
+    } else {
+      // Back to its place: after letting go too early, and when the card stays in the list.
+      cardEl.style.removeProperty('--drag-y');
+      if (!reducedMotion()) {
+        cardEl.classList.add('settling');
+        setTimeout(function () { cardEl.classList.remove('settling'); }, SETTLE_MS);
+      }
+    }
+    if (!go) return;
+    if (lsGet(LS_UP_HINT) !== '1') { lsSet(LS_UP_HINT, '1'); $('swipe-hint').hidden = true; }
+    onDone(c);
   }
 
   function setStatus(ctx, msg, isError) {
@@ -2065,7 +2162,8 @@
     var i = currentIndex();
     if (state.cards[i] && state.cards[i].id !== state.openId) openAt(i);
     // The swipe hint is for a first visit: once a second card has been shown, it goes for good.
-    if (i > 0 && lsGet(LS_HINT) !== '1') { lsSet(LS_HINT, '1'); $('swipe-hint').hidden = true; }
+    // (With the 已確認 swipe the hint names it and stays until the first such swipe: dragEnd.)
+    if (!swipeUi() && i > 0 && lsGet(LS_HINT) !== '1') { lsSet(LS_HINT, '1'); $('swipe-hint').hidden = true; }
     $('pager-pos').textContent = '第 ' + (i + 1) + ' / ' + n + ' 篇';
     $('pager-prev').disabled = i <= 0;
     $('pager-next').disabled = i >= n - 1;
@@ -2096,7 +2194,12 @@
   var ZOTERO_WAIT_MS = 4000;  // the first render waits this long at most for the Zotero lists
 
   function init() {
-    if (lsGet(LS_HINT) === '1') $('swipe-hint').hidden = true;
+    if (swipeUi()) $('swipe-hint').textContent = HINT_SWIPE;
+    if (hintSeen()) $('swipe-hint').hidden = true;
+    $('cards').addEventListener('touchstart', dragStart, { passive: true });
+    $('cards').addEventListener('touchmove', dragMove, { passive: false });  // dragMove may cancel it
+    $('cards').addEventListener('touchend', function () { dragEnd(true); });
+    $('cards').addEventListener('touchcancel', function () { dragEnd(false); });
     $('settings-btn').addEventListener('click', function () {
       if ($('settings').hidden) openSettings(); else showPanel(null);
     });
