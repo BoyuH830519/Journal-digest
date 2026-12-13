@@ -397,7 +397,7 @@ a { color: var(--link); text-decoration: none; }
 .card.kept .title a, .card.kept .title span,
 .card.done .title a, .card.done .title span { opacity: 0.6; }
 /* 24px on a wide screen, about 20px on a phone, so a long title does not fill the card. */
-.title { margin: 0 0 8px; font-family: var(--serif); font-size: clamp(19px, 4.6vw + 2px, 24px); font-weight: 700; letter-spacing: -0.2px; line-height: 1.22; }
+.title { margin: 0 0 8px; font-family: var(--serif); font-size: clamp(19px, 4.6vw + 2px, 24px); font-weight: 700; letter-spacing: -0.2px; line-height: 1.3; }
 .title a, .title span { color: var(--text); text-decoration: none; }
 /* Two lines under the title: authors · date, then citation · PMID. */
 .byline { margin: 0 0 10px; font-size: 12.5px; line-height: 1.5; color: var(--muted); }
