@@ -529,10 +529,36 @@
   /**
    * First movement of a touch on a card (dx, dy in px from where it began): 'up' = the 已確認
    * swipe, 'other' = left to the browser (scrolling the text, the next card), '' = too small to tell.
+   * `slop`: the movement that is still too small (3 px; SWIPE_TAP_SLOP_PX from the button row, so
+   * that a tap on 存進Zotero whose finger slips a little stays a tap).
    */
+  /**
+   * The choices of 存入的資料夾 in 設定: every collection of the library (subcollections too),
+   * labelled with its path ("Hematology › Lymphoma") and sorted by that label. `list` is the
+   * answer of GET /users/<id>/collections (objects with key and data.name / data.parentCollection).
+   */
+  function collectionOptions(list) {
+    var byKey = {};
+    (Array.isArray(list) ? list : []).forEach(function (c) {
+      var d = (c && c.data) || {};
+      var k = (c && c.key) || d.key;
+      if (k) byKey[k] = { key: k, name: str(d.name) || k, parent: d.parentCollection || '' };
+    });
+    function label(c) {
+      var parts = [];
+      var seen = {};
+      for (var x = c; x && !seen[x.key]; x = byKey[x.parent]) { seen[x.key] = true; parts.unshift(x.name); }
+      return parts.join(' › ');
+    }
+    return Object.keys(byKey).map(function (k) { return { key: k, label: label(byKey[k]) }; })
+      .sort(function (a, b) { return a.label < b.label ? -1 : a.label > b.label ? 1 : 0; });
+  }
+
   var SWIPE_DONE_PX = 90;  // how far up a card is dragged before letting go means 已確認
-  function swipeIntent(dx, dy) {
-    if (Math.abs(dx) < 3 && Math.abs(dy) < 3) return '';
+  var SWIPE_TAP_SLOP_PX = 12;
+  function swipeIntent(dx, dy, slop) {
+    var min = slop || 3;
+    if (Math.abs(dx) < min && Math.abs(dy) < min) return '';
     return dy < 0 && -dy > Math.abs(dx) ? 'up' : 'other';
   }
 
@@ -569,7 +595,9 @@
     biblio: biblio,
     tldrParts: tldrParts,
     swipeIntent: swipeIntent,
+    collectionOptions: collectionOptions,
     SWIPE_DONE_PX: SWIPE_DONE_PX,
+    SWIPE_TAP_SLOP_PX: SWIPE_TAP_SLOP_PX,
     formatTaipei: formatTaipei
   };
 
@@ -585,6 +613,9 @@
   var LS_UP_HINT = 'jd.upHintSeen';  // set by the first 已確認 swipe (see swipeUi)
   var LS_UID = 'jd.userId';
   var LS_COLL = 'jd.collectionKey';
+  // 存入的資料夾 chosen in 設定: absent = the collection COLLECTION_NAME (found or created), 'root' =
+  // no collection (My Library), any other value = that collection's key. Kept per browser.
+  var LS_COLL_PICK = 'jd.collectionPick';
   var memory = {};      // fallback when localStorage is unavailable
   var memSession = {};  // fallback when sessionStorage is unavailable
 
@@ -694,6 +725,11 @@
   // a time on the right, paged like on a phone.
   var desktopMq = window.matchMedia ? window.matchMedia('(min-width: 1024px)') : null;
   function isDesktop() { return !!(desktopMq && desktopMq.matches); }
+  // The element that got the focus from the Tab key, not from a click (a key press itself makes
+  // any focused element :focus-visible, so that cannot tell the two apart). See the keydown handler.
+  var focusedByKey = null;
+  var lastInputPointer = true;
+  function focusRing(el) { return !!el && el === focusedByKey; }
   // Phone width with a touch screen: 已確認 is a swipe up on the card, and style.css shows no
   // 已確認 button on an article that is not yet 已確認 (the same two conditions there).
   var coarseMq = window.matchMedia ? window.matchMedia('(pointer: coarse)') : null;
@@ -987,6 +1023,9 @@
   var collectionPromise = null;  // shared in-flight lookup/creation
 
   function ensureCollection() {
+    var pick = lsGet(LS_COLL_PICK);
+    if (pick === 'root') return Promise.resolve('');
+    if (pick) return Promise.resolve(pick);
     var cached = lsGet(LS_COLL);
     if (cached) return Promise.resolve(cached);
     if (collectionPromise) return collectionPromise;
@@ -1188,6 +1227,7 @@
     ctx.doneBtn.textContent = isDone ? '取消確認' : '已確認';
     ctx.card.classList.toggle('done', isDone);
     if (ctx.flag) ctx.flag.textContent = isDone ? '已確認' : ctx.card.classList.contains('kept') ? '已存 Zotero' : '';
+    listRowState(ctx);
   }
 
   /* ------------------------------------------------------------------ */
@@ -1250,6 +1290,7 @@
     delete state.cardsById[c.id];
     c.card.remove();
     if (!state.cards.length) { render(); return; }
+    renderList();
     // Stay on the card the reader is looking at. When that is the removed one, the card that
     // took its place is shown (the new last card when the last one was removed). Set
     // explicitly: browsers differ in where they leave the list after a removal.
@@ -1265,7 +1306,7 @@
   // 已確認 / 存進Zotero: a mark comes up over the card's text, then the card fades out of the
   // list (style.css: .stamp, .card.leaving, .card.stamped). LEAVE_MS is the length of the
   // card-leave animation there.
-  var LEAVE_MS = 420;
+  var LEAVE_MS = 250;
   var FLASH_MS = 900;
   var ARRIVE_MS = 240;
   var STAMP_TEXT = { done: '✓ 已確認', keep: '↓ 存進 Zotero' };
@@ -1341,9 +1382,11 @@
   var drag = null;      // {c, x0, y0, on, dy} from touchstart until the touch ends
 
   function dragStart(e) {
-    if (drag && drag.on) { dragEnd(false); return; }  // a second finger during the drag: the card goes back
+    // Whatever is left of an earlier drag ends here. That is a drag whose card was redrawn under
+    // the finger (render): the touchend of a card that is no longer in the page never reaches #cards.
+    if (drag && drag.on) dragEnd(false);
     drag = null;
-    if (isDesktop() || !e.touches || e.touches.length !== 1) return;
+    if (!swipeUi() || !e.touches || e.touches.length !== 1) return;
     var t = e.target;
     var cardEl = t && t.closest ? t.closest('.card') : null;
     var c = null;
@@ -1354,7 +1397,8 @@
     var body = cardEl.querySelector('.card-body');
     var atEnd = !body || body.scrollHeight - body.scrollTop - body.clientHeight <= 1;
     if (!atEnd && !t.closest('.actions')) return;
-    drag = { c: c, x0: e.touches[0].clientX, y0: e.touches[0].clientY, on: false, dy: 0 };
+    drag = { c: c, x0: e.touches[0].clientX, y0: e.touches[0].clientY, on: false, dy: 0,
+             fromActions: !!t.closest('.actions') };
   }
 
   function dragMove(e) {
@@ -1365,7 +1409,7 @@
     var cardEl = drag.c.card;
     if (!drag.on) {
       if (!e.cancelable) { drag = null; return; }  // the browser already scrolls with this touch
-      var intent = swipeIntent(dx, dy);
+      var intent = swipeIntent(dx, dy, drag.fromActions ? SWIPE_TAP_SLOP_PX : 0);
       if (!intent) return;
       if (intent !== 'up') { drag = null; return; }
       drag.on = true;
@@ -1417,10 +1461,11 @@
     applyCardState(live(ctx));
   }
 
-  function markKept(ctx, msg) {
+  function markKept(ctx, msg, itemKey) {
     var s = pa(ctx.id);
     setPendingNote(ctx.id, null);  // note written / found / not needed
     s.busy = false;
+    s.itemKey = itemKey || '';
     sessionKept[ctx.id] = true;  // stays kept even if the next list refresh lags
     setStatus(ctx, msg || '', false);
   }
@@ -1452,7 +1497,7 @@
   function ensureNote(ctx, itemKey) {
     var c = creds();
     if (!buildNoteHtml(ctx.article)) {
-      markKept(ctx, '已存入 Zotero');
+      markKept(ctx, '已存入 Zotero', itemKey);
       return Promise.resolve();
     }
     return api('GET', '/users/' + encodeURIComponent(c.uid) + '/items/' + encodeURIComponent(itemKey) +
@@ -1462,7 +1507,7 @@
         var kids = Array.isArray(r.json) ? r.json : [];
         var hasNote = kids.some(function (k) { return k && k.data && k.data.itemType === 'note'; });
         if (hasNote) {
-          markKept(ctx, '已存入 Zotero');
+          markKept(ctx, '已存入 Zotero', itemKey);
           return null;
         }
         return postNote(ctx, itemKey);
@@ -1506,7 +1551,7 @@
     var c = creds();
     var html = buildNoteHtml(ctx.article);
     if (!html) {
-      markKept(ctx, '已存入 Zotero（此篇沒有摘要，未建立筆記）');
+      markKept(ctx, '已存入 Zotero（此篇沒有摘要，未建立筆記）', itemKey);
       return Promise.resolve();
     }
     var tokKey = 'jd.nt.' + itemKey;
@@ -1520,7 +1565,7 @@
       })
       .then(function () {
         ssDel(tokKey);
-        markKept(ctx, '已存入 Zotero');
+        markKept(ctx, '已存入 Zotero', itemKey);
       }, function (err) { noteFailed(ctx, itemKey, err); });
   }
 
@@ -1570,12 +1615,30 @@
     if (flashCard(c, 'keep')) setTimeout(next, LEAVE_MS); else next();
   }
 
+  /**
+   * A save started by 存進Zotero has ended with the item (and its note) in Zotero. The page says so
+   * with a DOM event `jd-kept` on document; a browser extension on a computer may listen to it (for
+   * example to add the PDF to that item). `detail` is a JSON string: articleId, itemKey ('' when
+   * not known), userId, doi, pmid, title. Nothing in the page depends on a listener.
+   */
+  function announceKept(ctx) {
+    var c = creds();
+    var a = ctx.article || {};
+    try {
+      document.dispatchEvent(new CustomEvent('jd-kept', { detail: JSON.stringify({
+        articleId: ctx.id, itemKey: pa(ctx.id).itemKey || '', userId: c ? c.uid : '',
+        doi: str(a.doi).trim(), pmid: str(a.pmid).trim(), title: str(a.title).trim()
+      }) }));
+    } catch (e) { /* an old browser without CustomEvent: nothing listens there */ }
+  }
+
   /** A queued write has ended, one way or the other. */
   function keepSettled(ctx) {
     var s = pa(ctx.id);
     s.busy = false;
     if (isKept(ctx.article, ctx.issue) && !noteTarget(ctx.article, ctx.issue) && !s.isError) {
       saveNotice('已存進 Zotero');
+      announceKept(ctx);
       return;
     }
     render({ focusId: ctx.id });  // not saved, or saved without its note: back on screen to retry
@@ -1646,6 +1709,10 @@
               if (!pr.ok) {
                 setPendingNote(ctx.id, null);  // refused: nothing stored
                 lsDel(LS_COLL);  // a stale cached collection is the usual per-object failure
+                if (lsGet(LS_COLL_PICK) && lsGet(LS_COLL_PICK) !== 'root') {
+                  lsDel(LS_COLL_PICK);  // the chosen collection may be gone: back to the default
+                  pr.message = '所選的 Zotero 資料夾可能已刪除，已改回「' + COLLECTION_NAME + '」，請再按一次。' + str(pr.message);
+                }
                 ssDel(tokKey);
                 throw new ApiError('object', pr.code, pr.message);
               }
@@ -1704,6 +1771,59 @@
     showPanel('settings');
     renderKeyStatus();
     renderDoneStatus();
+    renderCollectionField();
+  }
+
+  /**
+   * 存入的資料夾 in 設定: where 存進Zotero puts a new item. The list is read from Zotero each time
+   * 設定 opens; the choice is kept in this browser (LS_COLL_PICK). Items saved earlier stay where
+   * they are, and the 已存 list does not depend on the collection (it reads the KEPT_TAG tag).
+   */
+  var collLoad = 0;  // the newest list request; an older answer is ignored
+  function renderCollectionField() {
+    var field = $('coll-field');
+    var sel = $('coll-pick');
+    if (!field || !sel) return;
+    var c = creds();
+    field.hidden = !c;
+    if (!c) return;
+    var mine = ++collLoad;
+    sel.disabled = true;
+    sel.replaceChildren(new Option('讀取 Zotero 資料夾中…', ''));
+    $('coll-status').textContent = '';
+    getAllPages('/users/' + encodeURIComponent(c.uid) + '/collections').then(function (list) {
+      if (mine !== collLoad) return;
+      var opts = collectionOptions(list);
+      var pick = lsGet(LS_COLL_PICK);
+      var hasDefault = opts.some(function (o) { return o.label === COLLECTION_NAME; });
+      sel.replaceChildren();
+      // The default first: the collection COLLECTION_NAME, made by the first save when missing.
+      sel.appendChild(new Option(COLLECTION_NAME + '（預設' + (hasDefault ? '' : '，第一次存時建立') + '）', ''));
+      sel.appendChild(new Option('不放進資料夾（My Library）', 'root'));
+      opts.forEach(function (o) {
+        if (o.label === COLLECTION_NAME) return;  // that is the default above
+        sel.appendChild(new Option(o.label, o.key));
+      });
+      var known = !pick || pick === 'root' || opts.some(function (o) { return o.key === pick; });
+      if (!known) {  // chosen before, no longer in Zotero
+        lsDel(LS_COLL_PICK);
+        pick = '';
+        $('coll-status').textContent = '先前選的資料夾已不在 Zotero 中，已改回預設。';
+      }
+      sel.value = pick || '';
+      sel.disabled = false;
+    }, function (err) {
+      if (mine !== collLoad) return;
+      sel.replaceChildren(new Option('無法讀取資料夾清單', ''));
+      $('coll-status').textContent = errorMessage(err);
+    });
+  }
+
+  function onPickCollection() {
+    var v = $('coll-pick').value;
+    if (v) lsSet(LS_COLL_PICK, v); else lsDel(LS_COLL_PICK);
+    var label = $('coll-pick').selectedOptions[0] ? $('coll-pick').selectedOptions[0].textContent : '';
+    $('coll-status').textContent = '之後按「存進Zotero」會存到：' + label + '（只影響這個瀏覽器）';
   }
 
   /** After the key changes: load the kept list and the 已確認 note, then show the cards that remain. */
@@ -1725,9 +1845,11 @@
     var okUid = lsSet(LS_UID, String(uid));
     var ok = okKey && okUid;
     lsDel(LS_COLL);
+    lsDel(LS_COLL_PICK);  // a collection belongs to one account
     $('api-key').value = '';
     perArticle = {};  // re-read this user's pending notes
     render();
+    if (!$('settings').hidden) renderCollectionField();
     return ok ? '' : '此瀏覽器無法保存設定（只在本次開啟有效）。' + IPHONE_HINT;
   }
 
@@ -1795,9 +1917,11 @@
     lsDel(LS_KEY);
     lsDel(LS_UID);
     lsDel(LS_COLL);
+    lsDel(LS_COLL_PICK);
     $('api-key').value = '';
     state.kept = buildKeptIndex([]);
     collectionPromise = null;
+    renderCollectionField();  // no key: the field is hidden
     sessionKept = {};       // another account must not inherit 已存進Zotero marks
     perArticle = {};        // pending notes stay stored per user ID (jd.pendingNotes)
     if (done.timer) clearTimeout(done.timer);  // the 已確認 list itself stays on this device
@@ -2099,7 +2223,90 @@
     box.scrollLeft = target ? target.card.offsetLeft : 0;
     if (state.cards.length) openAt(target ? state.cards.indexOf(target) : 0);
     renderChips();
+    renderList();
     updatePager();
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* The list column (a computer 1366 px and wider; style.css .list-col)   */
+  /* ------------------------------------------------------------------ */
+
+  var listRows = {};   // article id -> its row, rebuilt with the list
+  var listOn = null;   // the row of the card on screen
+
+  /** Heading of an issue in the list: "AJH 101(12)", or "JAMA Network 2026-W48" for a weekly batch. */
+  function issueLabel(issue) {
+    var i = issue || {};
+    if (i.batch && str(i.batch.label)) return 'JAMA Network ' + str(i.batch.label);
+    var v = str(i.volume);
+    var n = str(i.issue);
+    return journalShort(i) + (v ? ' ' + v + (n ? '(' + n + ')' : '') : '');
+  }
+
+  /** One row per card, in the order of the cards, under a heading per issue. */
+  function renderList() {
+    var box = $('list');
+    if (!box) return;
+    var keepTop = box.scrollTop;
+    listRows = {};
+    listOn = null;
+    box.replaceChildren();
+    var head = el('div', 'list-head', '清單');
+    head.appendChild(el('span', 'list-n', state.cards.length + ' 篇'));
+    box.appendChild(head);
+    var last = null;
+    state.cards.forEach(function (c) {
+      if (c.issue !== last) {
+        last = c.issue;
+        box.appendChild(el('div', 'list-group', issueLabel(c.issue)));
+      }
+      var row = el('button', 'list-row ' + journalClass(c.issue.key));
+      row.type = 'button';
+      var meta = el('span', 'list-meta');
+      var own = biblio(c.article, c.issue);
+      meta.appendChild(el('b', null, own.abbr || journalShort(c.issue)));
+      meta.appendChild(el('span', null, articleType(c.article)));
+      meta.appendChild(el('span', 'list-state'));
+      row.appendChild(meta);
+      row.appendChild(el('span', 'list-title', str(c.article.title)));
+      row.addEventListener('click', function () {
+        var k = state.cards.indexOf(c);
+        if (k !== -1) goTo(k);
+      });
+      box.appendChild(row);
+      listRows[c.id] = row;
+      listRowState(c);
+    });
+    box.scrollTop = keepTop;
+    markList();
+  }
+
+  /** 已確認 / 已存 Zotero on the article's row. */
+  function listRowState(ctx) {
+    var row = listRows[ctx.id];
+    if (!row) return;
+    var s = row.querySelector('.list-state');
+    var isDone = ctx.card.classList.contains('done');
+    s.textContent = isDone ? '已確認' : ctx.card.classList.contains('kept') ? '已存 Zotero' : '';
+  }
+
+  /** Mark the row of the card on screen and keep it in view in the list. */
+  function markList() {
+    var box = $('list');
+    var c = state.cards[currentIndex()];
+    var row = c ? listRows[c.id] : null;
+    if (!box || row === listOn) return;
+    if (listOn) { listOn.classList.remove('on'); listOn.removeAttribute('aria-current'); }
+    listOn = row;
+    if (!row) return;
+    row.classList.add('on');
+    row.setAttribute('aria-current', 'true');
+    if (!box.clientHeight) return;  // the list is not shown (phone, narrower window)
+    var top = row.offsetTop;
+    var bottom = top + row.offsetHeight;
+    if (top < box.scrollTop + 70 || bottom > box.scrollTop + box.clientHeight) {
+      box.scrollTop = Math.max(0, top - (box.clientHeight - row.offsetHeight) / 2);
+    }
   }
 
   /* ------------------------------------------------------------------ */
@@ -2167,6 +2374,7 @@
     $('pager-pos').textContent = '第 ' + (i + 1) + ' / ' + n + ' 篇';
     $('pager-prev').disabled = i <= 0;
     $('pager-next').disabled = i >= n - 1;
+    markList();
     // Up to 7 dots around the current card; the one on screen is a wider bar.
     var dots = $('pager-dots');
     if (dots) {
@@ -2200,6 +2408,10 @@
     $('cards').addEventListener('touchmove', dragMove, { passive: false });  // dragMove may cancel it
     $('cards').addEventListener('touchend', function () { dragEnd(true); });
     $('cards').addEventListener('touchcancel', function () { dragEnd(false); });
+    // A second finger anywhere on the page ends a running drag: the card goes back.
+    document.addEventListener('touchstart', function (e) {
+      if (e.touches.length > 1 && drag && drag.on) dragEnd(false);
+    }, { passive: true, capture: true });
     $('settings-btn').addEventListener('click', function () {
       if ($('settings').hidden) openSettings(); else showPanel(null);
     });
@@ -2208,6 +2420,7 @@
     $('close-filters').addEventListener('click', function () { showPanel(null); });
     $('save-key').addEventListener('click', onSaveKey);
     $('clear-key').addEventListener('click', onClearKey);
+    $('coll-pick').addEventListener('change', onPickCollection);
     $('banner-close').addEventListener('click', function () { $('banner').hidden = true; });
     $('show-done').addEventListener('change', function (e) { state.showDone = e.target.checked; render(); });
     if ($('kept-only')) $('kept-only').addEventListener('change', function (e) { state.keptOnly = e.target.checked; render(); });
@@ -2231,15 +2444,30 @@
       else if (desktopMq.addListener) desktopMq.addListener(onLayoutChange);
     }
     onLayoutChange();
-    // Arrow keys move one card, as the buttons do (not inside a text field).
+    document.addEventListener('pointerdown', function () { lastInputPointer = true; focusedByKey = null; }, true);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Tab') lastInputPointer = false; }, true);
+    document.addEventListener('focusin', function (e) { focusedByKey = lastInputPointer ? null : e.target; }, true);
+    // Keys (not inside a text field): ← → move one card, as the buttons do; ↑ is 已確認 and Enter
+    // is 存進Zotero for the card on screen, as a click on its button.
     document.addEventListener('keydown', function (e) {
-      if (e.altKey || e.ctrlKey || e.metaKey) return;
+      if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
       var t = e.target && e.target.tagName;
-      // A text field keeps its arrow keys; a checkbox (the 顯示 switches) has no use for them.
+      // A text field keeps its keys; a checkbox (the 顯示 switches) has no use for them.
       if (t === 'TEXTAREA' || t === 'SELECT' || (t === 'INPUT' && e.target.type !== 'checkbox')) return;
       if (!$('settings').hidden || !$('filters').hidden) return;
       if (e.key === 'ArrowRight') { goTo(currentIndex() + 1, true); e.preventDefault(); }
       else if (e.key === 'ArrowLeft') { goTo(currentIndex() - 1, true); e.preventDefault(); }
+      else if (e.key === 'ArrowUp' || e.key === 'Enter') {
+        // A button or link reached with Tab (it shows the focus ring) keeps its own Enter.
+        if (e.key === 'Enter' && (t === 'BUTTON' || t === 'A') && focusRing(e.target)) return;
+        e.preventDefault();
+        if (e.repeat) return;  // a key held down does not run through the list
+        var c = state.cards[currentIndex()];
+        if (!c || c.leaving) return;
+        if (e.key === 'ArrowUp' && isDoneId(c.id)) return;  // 取消確認 stays a button
+        var b = c.card.querySelector(e.key === 'Enter' ? '.keep' : '.done-btn');
+        if (b && !b.disabled) b.click();
+      }
     });
     // Leaving the page: send any 已確認 change still waiting for the debounce timer.
     document.addEventListener('visibilitychange', function () {

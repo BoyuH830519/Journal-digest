@@ -276,7 +276,7 @@ a { color: var(--link); text-decoration: none; }
 .settings-msg { margin: 0 0 8px; color: var(--alert-text); background: var(--alert-bg); padding: 6px 8px; border-radius: 8px; }
 .field { display: block; margin: 8px 0; }
 .field span { display: block; font-size: 0.85rem; color: var(--muted); margin-bottom: 2px; }
-.field input, #search {
+.field input, .field select, #search {
   width: 100%;
   font: inherit;
   font-size: 16px; /* prevents iOS zoom on focus */
@@ -487,7 +487,7 @@ a { color: var(--link); text-decoration: none; }
 .card-head, .card-body, .actions { transition: opacity 0.15s ease; }
 .card.leaving .card-head, .card.leaving .card-body, .card.leaving .actions,
 .card.stamped .card-head, .card.stamped .card-body, .card.stamped .actions { opacity: 0.3; }
-.card.leaving .card-box { animation: card-leave 0.42s ease-in both; }
+.card.leaving .card-box { animation: card-leave 0.25s ease-in both; }
 .card.stamped .stamp { animation: stamp-in 0.18s ease-out both, stamp-out 0.2s ease-in 0.7s forwards; }
 .card.arriving .card-box { animation: card-arrive 0.24s ease-out both; }
 @keyframes stamp-in {
@@ -510,19 +510,18 @@ a { color: var(--link); text-decoration: none; }
 .card.dragging.armed .stamp { opacity: 1; }
 .card.armed .card-head, .card.armed .card-body, .card.armed .actions { opacity: 0.3; }
 .card.settling .card-box { transition: transform 0.18s ease-out; }
-.card.leaving.swiped .card-box { animation: card-leave-up 0.42s ease-out both; }
+.card.leaving.swiped .card-box { animation: card-leave-up 0.25s ease-out both; }
 .card.swiped .stamp { animation: none; }
 @keyframes card-leave-up {
   from { opacity: 1; transform: translateY(var(--drag-y, 0px)); }
   to { opacity: 0; transform: translateY(calc(var(--drag-y, 0px) - 45%)); }
 }
-@media (max-width: 1023.98px) {
-  /* A touch that begins on the button row never scrolls the page up or down: it is the swipe. */
-  .actions { touch-action: pan-x; }
-}
-/* Phone width with a touch screen: an article that is not yet 已確認 shows only 存進Zotero.
-   The 已確認 button is kept for a screen reader, out of sight; 取消確認 stays as it was. */
+/* Phone width with a touch screen (swipeUi in app.js): a touch that begins on the button row
+   never scrolls the page up or down, it is the swipe; and an article that is not yet 已確認
+   shows only 存進Zotero. The 已確認 button is kept for a screen reader, out of sight; 取消確認
+   stays as it was. */
 @media (max-width: 1023.98px) and (pointer: coarse) {
+  .actions { touch-action: pan-x; }
   .card:not(.done) .done-btn {
     position: absolute; width: 1px; height: 1px; min-height: 0; padding: 0; border: 0;
     overflow: hidden; clip-path: inset(50%); white-space: nowrap;
@@ -671,8 +670,19 @@ a { color: var(--link); text-decoration: none; }
   .findings li { font-size: 14px; }
   .actions { padding: 14px 28px 16px; }
   .status { text-align: right; }
-  .action-row { justify-content: flex-end; gap: 10px; }
+  .action-row { justify-content: flex-end; align-items: center; gap: 10px; }
   .action-row .btn { flex: none; min-height: 40px; padding: 0 18px; border-radius: 10px; }
+  /* On a computer 已確認 is the ↑ key and 存進Zotero also the Enter key (keydown in app.js): an
+     article that is not yet 已確認 shows only 存進Zotero, with the keys named on the left. The
+     已確認 button is kept for a screen reader, out of sight; 取消確認 stays as it was. */
+  .card:not(.done) .done-btn {
+    position: absolute; width: 1px; height: 1px; min-height: 0; padding: 0; border: 0;
+    overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+  }
+  .card:not(.done):not(.kept) .action-row::before {
+    content: "↑ 已確認　Enter 存進 Zotero　← → 換文章";
+    margin-right: auto; font-size: 12.5px; color: var(--faint); white-space: nowrap;
+  }
 
   /* Pager: under the card (not under the left column), its two buttons with their names. */
   .pager { gap: 16px; padding: 10px 0 0 272px; }
@@ -683,4 +693,49 @@ a { color: var(--link); text-decoration: none; }
   }
   .pager-btn .btn-label { display: inline; font-size: 13px; }
   .pager-pos { font-size: 13px; }
+}
+
+/* A wide computer screen (1366 px and wider): the list of the articles between the filters and
+   the card (#list, renderList in app.js); a click on a row shows that card. The page grows wider
+   so that the card keeps its width. Narrower windows and phones have no list. */
+.list-col { display: none; }
+@media (min-width: 1366px) {
+  body { max-width: 1520px; }
+  .stage { grid-template-columns: 220px 340px minmax(0, 1fr); column-gap: 24px; }
+  #settings.panel { right: max(32px, calc((100vw - 1520px) / 2 + 32px)); }
+  #cards.cards { grid-column: 3; }
+  .pager { padding-left: 608px; }
+  .list-col {
+    display: block; position: relative; grid-column: 2; grid-row: 1; min-height: 0; overflow-y: auto;
+    padding: 0 6px 8px; border: 1px solid var(--card-border); border-radius: 14px; background: var(--bg);
+  }
+  .list-head {
+    position: sticky; top: 0; z-index: 2; display: flex; justify-content: space-between; align-items: baseline;
+    padding: 12px 8px 8px; background: var(--bg); border-bottom: 1px solid var(--line);
+    font-size: 12px; font-weight: 600; letter-spacing: 0.4px; color: var(--muted);
+  }
+  .list-n { font-weight: 400; color: var(--faint); }
+  .list-group {
+    position: sticky; top: 37px; z-index: 1; padding: 10px 8px 4px; background: var(--bg);
+    font-size: 11.5px; font-weight: 600; color: var(--muted);
+  }
+  .list-row {
+    display: block; position: relative; width: 100%; margin: 1px 0; padding: 7px 10px 8px 16px;
+    border: 0; border-radius: 8px; background: transparent; color: var(--text);
+    font: inherit; text-align: left; cursor: pointer;
+  }
+  .list-row::before {
+    content: ""; position: absolute; left: 6px; top: 9px; bottom: 9px; width: 3px; border-radius: 2px;
+    background: var(--jc, var(--faint));
+  }
+  .list-row:hover { background: var(--pill); }
+  .list-row.on { background: var(--surface); box-shadow: inset 0 0 0 1px var(--border); }
+  .list-meta { display: flex; gap: 6px; align-items: baseline; font-size: 11.5px; color: var(--faint); }
+  .list-meta b { font-weight: 600; color: var(--jc, var(--muted)); }
+  .list-state { margin-left: auto; font-size: 11px; }
+  .list-title {
+    display: -webkit-box; margin-top: 2px; overflow: hidden; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+    font-size: 13.5px; line-height: 1.38; color: var(--text-2);
+  }
+  .list-row.on .list-title { color: var(--text); font-weight: 600; }
 }
