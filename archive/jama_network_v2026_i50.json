@@ -1,0 +1,350 @@
+{
+  "key": "jama_network",
+  "journal": "JAMA Network",
+  "issn": "",
+  "volume": "2026",
+  "issue": "50",
+  "batch": {
+    "kind": "iso_week",
+    "label": "2026-W50",
+    "from": "2026-12-07",
+    "to": "2026-12-13"
+  },
+  "archived_at": "2026-12-15T21:18:26+08:00",
+  "articles": [
+    {
+      "title": "Daratumumab Plus KRd in Newly Diagnosed Myeloma: Research Summary.",
+      "authors": [],
+      "journal": "JAMA Oncology",
+      "journal_abbr": "JAMA Oncol",
+      "issn": "2374-2445",
+      "volume": "",
+      "issue": "",
+      "issue_year": "2026",
+      "doi": "10.1001/jamaoncol.2026.5810",
+      "pmid": "43180178",
+      "url": "https://doi.org/10.1001/jamaoncol.2026.5810",
+      "page": "e265810",
+      "published": "2026-12-12",
+      "date": "2026-12-12",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Daratumumab Plus KRd in Newly Diagnosed Myeloma: The ADVANCE Randomized Clinical Trial.",
+      "authors": [
+        "O Landgren",
+        "C Ye",
+        "J Hillengass",
+        "D Sborov",
+        "MA Durante",
+        "J Hoffman",
+        "B Diamond",
+        "DG Coffey",
+        "A Pandey",
+        "G Hevroni",
+        "R Abonour",
+        "D Lessen",
+        "K Koubek",
+        "S Mompoint",
+        "S Gutierrez",
+        "C Diaz",
+        "M Armogan",
+        "A Kowalski",
+        "L Gallardo",
+        "B Walker",
+        "A Rajanna",
+        "F Ye",
+        "R Irlmeier",
+        "Y Zhou",
+        "K Thoren",
+        "R Baz",
+        "RZ Orlowski",
+        "TA Jandl",
+        "N Korde",
+        "KH Shain",
+        "D Kazandjian"
+      ],
+      "journal": "JAMA Oncology",
+      "journal_abbr": "JAMA Oncol",
+      "issn": "2374-2445",
+      "volume": "",
+      "issue": "",
+      "issue_year": "2026",
+      "authors_struct": [
+        {
+          "family": "Landgren",
+          "given": "Ola"
+        },
+        {
+          "family": "Ye",
+          "given": "Christine"
+        },
+        {
+          "family": "Hillengass",
+          "given": "Jens"
+        },
+        {
+          "family": "Sborov",
+          "given": "Doug"
+        },
+        {
+          "family": "Durante",
+          "given": "Michael A"
+        },
+        {
+          "family": "Hoffman",
+          "given": "James"
+        },
+        {
+          "family": "Diamond",
+          "given": "Ben"
+        },
+        {
+          "family": "Coffey",
+          "given": "David G"
+        },
+        {
+          "family": "Pandey",
+          "given": "Abhishek"
+        },
+        {
+          "family": "Hevroni",
+          "given": "Gil"
+        },
+        {
+          "family": "Abonour",
+          "given": "Rafat"
+        },
+        {
+          "family": "Lessen",
+          "given": "David"
+        },
+        {
+          "family": "Koubek",
+          "given": "Kellye"
+        },
+        {
+          "family": "Mompoint",
+          "given": "Stephanie"
+        },
+        {
+          "family": "Gutierrez",
+          "given": "Sindy"
+        },
+        {
+          "family": "Diaz",
+          "given": "Caterine"
+        },
+        {
+          "family": "Armogan",
+          "given": "Michelle"
+        },
+        {
+          "family": "Kowalski",
+          "given": "Andrew"
+        },
+        {
+          "family": "Gallardo",
+          "given": "Leslie"
+        },
+        {
+          "family": "Walker",
+          "given": "Brian"
+        },
+        {
+          "family": "Rajanna",
+          "given": "Arjun"
+        },
+        {
+          "family": "Ye",
+          "given": "Fei"
+        },
+        {
+          "family": "Irlmeier",
+          "given": "Rebecca"
+        },
+        {
+          "family": "Zhou",
+          "given": "Yi"
+        },
+        {
+          "family": "Thoren",
+          "given": "Katie"
+        },
+        {
+          "family": "Baz",
+          "given": "Rachid"
+        },
+        {
+          "family": "Orlowski",
+          "given": "Robert Z"
+        },
+        {
+          "family": "Jandl",
+          "given": "Thomas A"
+        },
+        {
+          "family": "Korde",
+          "given": "Neha"
+        },
+        {
+          "family": "Shain",
+          "given": "Kenneth H"
+        },
+        {
+          "family": "Kazandjian",
+          "given": "Dickran"
+        }
+      ],
+      "doi": "10.1001/jamaoncol.2026.5351",
+      "pmid": "43180180",
+      "url": "https://doi.org/10.1001/jamaoncol.2026.5351",
+      "page": "",
+      "published": "2026-12-12",
+      "date": "2026-12-12",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Clinical trial",
+      "tldr": "本研究為 phase 2 隨機分派臨床試驗，納入 288 位 NDMM 病人，主要終點為最多 8 個週期後達到 MRD negativity 且 VGPR or better 的比率。daratumumab plus KRd 組為 54.7%（81 例），KRd 組為 27.9%（39 例），adjusted OR 3.18（95% CI 1.94-5.23；P < .001）。相較 KRd，daratumumab plus KRd 的 PFS adjusted HR 為 0.35（95% CI 0.16-0.77），支持在不論移植資格的 NDMM 病人中進一步評估。",
+      "tags": [
+        "multiple myeloma",
+        "MRD negativity",
+        "daratumumab",
+        "KRd regimen",
+        "randomized phase 2 trial"
+      ],
+      "key_findings": [
+        "MRD negativity 且 VGPR or better 的比率在 daratumumab plus KRd 組為 54.7%（81 例），KRd 組為 27.9%（39 例），adjusted OR 3.18（95% CI 1.94-5.23；P < .001）；深度反應率明顯提高，值得作為 NDMM 一線強化方案進一步評估。",
+        "預先設定的探索性分析中，high-risk cytogenetics 病人的 daratumumab plus KRd 組為 48.4%（31 例）、KRd 組為 25.0%（13 例）；standard-risk cytogenetics 病人的 daratumumab plus KRd 組為 59.5%（50 例）、KRd 組為 29.5%（26 例）。兩個風險族群方向一致，支持在不同 cytogenetic 風險中確認此效益，但仍屬探索性結果。",
+        "與 KRd 相比，daratumumab plus KRd 的 EFS adjusted HR 為 0.56（95% CI 0.40-0.77；P < .001），中位潛在追蹤期為 26.7 months（95% CI 24.3-30.3 months）；PFS adjusted HR 為 0.35（95% CI 0.16-0.77；P = .009），但 PFS 事件僅 daratumumab plus KRd 組 9 例、KRd 組 21 例。臨床上 PFS 獲益仍依賴少數事件，需更長追蹤確認，OS 也需待後續資料。",
+        "Grade 3 or 4 neutropenia 在 daratumumab plus KRd 組為 19.9%（29 例），KRd 組為 13.4%（18 例）；因不良事件停藥者 daratumumab plus KRd 組為 4.1%（6 例），KRd 組為 4.5%（6 例）。neutropenia 增加需加強血球監測，但停藥率相近，未見新的安全性訊號。",
+        "本試驗由 7 個美國學術中心執行，為 NDMM 不論移植資格的隨機證據提供初步依據；試驗中 MRD 陽性者於 8 個週期後才提供移植，此策略可作為未來 phase 3 試驗與移植決策設計的參考。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Pooled Evidence Points to Promise for Children With Sickle Cell Disease.",
+      "authors": [
+        "CA Rees",
+        "D Hatabah",
+        "CR Morris"
+      ],
+      "journal": "JAMA Pediatrics",
+      "journal_abbr": "JAMA Pediatr",
+      "issn": "2168-6211",
+      "volume": "",
+      "issue": "",
+      "issue_year": "2026",
+      "authors_struct": [
+        {
+          "family": "Rees",
+          "given": "Chris A"
+        },
+        {
+          "family": "Hatabah",
+          "given": "Dunia"
+        },
+        {
+          "family": "Morris",
+          "given": "Claudia R"
+        }
+      ],
+      "doi": "10.1001/jamapediatrics.2026.5775",
+      "pmid": "43147580",
+      "url": "https://doi.org/10.1001/jamapediatrics.2026.5775",
+      "page": "",
+      "published": "2026-12-07",
+      "date": "2026-12-07",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Adjunctive l-Arginine for Pediatric Sickle Cell Vaso-Occlusive Episodes: A Systematic Review and Meta-Analysis.",
+      "authors": [
+        "M Ibrahim",
+        "A Khalid",
+        "JD Mohnkern",
+        "A Salazar-Riaño",
+        "V Dave",
+        "T Ajibade",
+        "TS Martins Shehan"
+      ],
+      "journal": "JAMA Pediatrics",
+      "journal_abbr": "JAMA Pediatr",
+      "issn": "2168-6211",
+      "volume": "",
+      "issue": "",
+      "issue_year": "2026",
+      "authors_struct": [
+        {
+          "family": "Ibrahim",
+          "given": "Marwa"
+        },
+        {
+          "family": "Khalid",
+          "given": "Ayesha"
+        },
+        {
+          "family": "Mohnkern",
+          "given": "Jonathan D"
+        },
+        {
+          "family": "Salazar-Riaño",
+          "given": "Alexandra"
+        },
+        {
+          "family": "Dave",
+          "given": "Vedanti"
+        },
+        {
+          "family": "Ajibade",
+          "given": "Tolu"
+        },
+        {
+          "family": "Martins Shehan",
+          "given": "Thaís S"
+        }
+      ],
+      "doi": "10.1001/jamapediatrics.2026.5712",
+      "pmid": "43147586",
+      "url": "https://doi.org/10.1001/jamapediatrics.2026.5712",
+      "page": "",
+      "published": "2026-12-07",
+      "date": "2026-12-07",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Review / Guideline",
+      "tldr": "納入 7 項 RCT 與其 post hoc 分析、共 541 位 pediatric SCD 病人的 meta-analysis 顯示，相較於對照組，l-arginine 組的 time to VOE resolution 縮短 14.25 hours（MD，-14.25 hours；95% CI，-19.42 to -9.08；P = .002）。l-arginine 組的 LOS 亦較短（MD，-1.21 days；95% CI，-2.13 to -0.30；P = .02），total opioid use 則無顯著差異。整體而言，adjunctive l-arginine 可縮短 VOE 緩解時間與住院天數，且未增加 serious adverse events。",
+      "tags": [
+        "sickle cell disease",
+        "vaso-occlusive episode",
+        "l-arginine",
+        "pediatric hematology",
+        "meta-analysis"
+      ],
+      "key_findings": [
+        "l-arginine 組的 time to VOE resolution 較短，MD -14.25 hours（95% CI -19.42 to -9.08；P = .002；I2 = 0%），trial sequential analysis 亦支持此結果，可作為兒童急性 VOE 補充治療的合理依據，但仍需大型 RCT 再次確認。",
+        "l-arginine 組的 posttreatment pain score 較低，SMD -0.58（95% CI -1.13 to -0.04；P = .04；I2 = 0%），效應量屬中等，但信賴區間上限接近 0，臨床上宜視為輔助止痛的參考，不宜高估其止痛效果。",
+        "l-arginine 組的 LOS 較短，MD -1.21 days（95% CI -2.13 to -0.30；P = .02；I2 = 0%），對病床週轉與資源規劃有實際意義。",
+        "l-arginine 組與對照組的 total opioid use 無顯著差異，MD -0.73 mg/kg（95% CI -2.12 to 0.66；P = .22；I2 = 60.5%），且 trial sequential analysis 無定論；其中一項試驗因無效而提早終止，目前不宜以此作為減少 opioid 用量的依據。",
+        "兩組的 serious adverse events 無差異，安全性上未見疑慮；未來研究可針對 acute chest syndrome 等次族群設計試驗，而非納入未篩選的所有 VOE 病人。"
+      ],
+      "has_abstract": true
+    }
+  ]
+}

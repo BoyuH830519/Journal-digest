@@ -1,8 +1,10 @@
 {
-  "run_at": "2026-12-14T18:53:39+08:00",
-  "new_keys": [],
+  "run_at": "2026-12-15T21:18:26+08:00",
+  "new_keys": [
+    "jama_network"
+  ],
   "status": "OK",
-  "detail": "archived 0 issue(s); data.json lists 10 issue(s)",
-  "started_at": "2026-12-14T18:51:24+08:00",
-  "trigger": "schedule"
+  "detail": "archived 1 issue(s); data.json lists 11 issue(s)",
+  "started_at": "2026-12-15T21:14:55+08:00",
+  "trigger": "workflow_dispatch"
 }
