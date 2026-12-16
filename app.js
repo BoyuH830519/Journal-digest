@@ -185,17 +185,21 @@
 
   /**
    * Index of Zotero items (as returned by GET .../items/top?tag=jd-kept):
-   * {doi: {}, pmid: {}, title: {}} each mapping identifier -> item key.
+   * {doi: {}, pmid: {}, title: {}} each mapping identifier -> item key, and
+   * added: {} mapping item key -> data.dateAdded in ms since the epoch (items whose dateAdded
+   * cannot be read are left out of it).
    * PMID comes from data.PMID when it holds digits, else from "PMID: n" in data.extra.
    * Only items with neither DOI nor PMID go into the title index, keyed by
    * publicationTitle/volume/issue/title.
    */
   function buildKeptIndex(items) {
-    var idx = { doi: {}, pmid: {}, title: {} };
+    var idx = { doi: {}, pmid: {}, title: {}, added: {} };
     (items || []).forEach(function (it) {
       var d = (it && it.data) || {};
       var key = str((it && it.key) || d.key);
       if (!key) return;
+      var added = parseUtcMs(d.dateAdded);
+      if (added !== null) idx.added[key] = added;
       var doi = normalizeDoi(d.DOI);
       if (doi) idx.doi[doi] = key;
       var m = /\d+/.exec(str(d.PMID));
@@ -214,6 +218,25 @@
   }
 
   function hasOwn(o, k) { return Object.prototype.hasOwnProperty.call(o, k); }
+
+  /**
+   * Zotero's dateAdded ("2026-12-15T03:12:44Z", always UTC) -> ms since the epoch, or null.
+   * A value without a time zone is read as UTC too, not as the browser's local time.
+   */
+  function parseUtcMs(v) {
+    var t = str(v).trim();
+    if (!/^\d{4}-\d{2}-\d{2}/.test(t)) return null;
+    if (/^\d{4}-\d{2}-\d{2}$/.test(t)) t += 'T00:00:00Z';
+    else if (!/(Z|[+-]\d{2}:?\d{2})$/i.test(t)) t = t.replace(' ', 'T') + 'Z';
+    var ms = Date.parse(t);
+    return isNaN(ms) ? null : ms;
+  }
+
+  /** When the kept item `itemKey` was added to Zotero (ms), or null when not known. */
+  function keptAddedMs(index, itemKey) {
+    if (!index || !index.added || !itemKey || !hasOwn(index.added, itemKey)) return null;
+    return index.added[itemKey];
+  }
 
   /**
    * Item key of the kept Zotero item matching `article` (in data.json `issue`), or null.
@@ -332,6 +355,64 @@
     var d = new Date(ms + 8 * 3600 * 1000);
     function p(n) { return (n < 10 ? '0' : '') + n; }
     return '' + d.getUTCFullYear() + p(d.getUTCMonth() + 1) + p(d.getUTCDate());
+  }
+
+  /**
+   * When the article was saved to Zotero (ms), or null. The kept item's dateAdded wins; else
+   * `sessionValue`, the moment this page's own item write succeeded (a number), for an item the
+   * kept list does not show yet. Anything else (true, undefined) is not a time.
+   */
+  function savedTime(index, article, issue, sessionValue) {
+    var t = keptAddedMs(index, findKept(index, article, issue));
+    if (t !== null) return t;
+    return validMs(sessionValue) ? sessionValue : null;
+  }
+
+  function validMs(ms) { return typeof ms === 'number' && isFinite(ms); }
+
+  /** 'YYYY-MM-DD 存入' (Asia/Taipei date of a save time in ms), or '存入時間不明'. */
+  function keptDayLabel(ms) {
+    if (!validMs(ms)) return '存入時間不明';
+    var y = taipeiYmd(ms);
+    return y.slice(0, 4) + '-' + y.slice(4, 6) + '-' + y.slice(6) + ' 存入';
+  }
+
+  /** The state of a saved article on its row: '已存 12/15' (Asia/Taipei), or '已存 Zotero' when the time is not known. */
+  function keptStateText(ms) {
+    if (!validMs(ms)) return '已存 Zotero';
+    var y = taipeiYmd(ms);
+    return '已存 ' + y.slice(4, 6) + '/' + y.slice(6);
+  }
+
+  /**
+   * The 已存 list's order: newest save first, articles without a time last; equal times keep
+   * their order. `items` is not changed; timeOf(item) gives ms or null.
+   */
+  function sortByKeptTime(items, timeOf) {
+    return (items || []).map(function (x, i) {
+      var t = timeOf(x);
+      return { x: x, i: i, t: validMs(t) ? t : null };
+    }).sort(function (a, b) {
+      if (a.t !== b.t) {
+        if (a.t === null) return 1;
+        if (b.t === null) return -1;
+        return b.t - a.t;
+      }
+      return a.i - b.i;
+    }).map(function (e) { return e.x; });
+  }
+
+  /** Case-insensitive A-Z compare, for the filter buttons. */
+  function compareNoCase(a, b) {
+    var x = str(a).toLowerCase();
+    var y = str(b).toLowerCase();
+    return x < y ? -1 : x > y ? 1 : 0;
+  }
+
+  /** ARTICLE_TYPES in the order of the type buttons: A-Z, case ignored, 'Other' last. */
+  function typesForDisplay() {
+    return ARTICLE_TYPES.filter(function (t) { return t !== 'Other'; }).sort(compareNoCase)
+      .concat(ARTICLE_TYPES.indexOf('Other') === -1 ? [] : ['Other']);
   }
 
   /**
@@ -562,6 +643,23 @@
     return dy < 0 && -dy > Math.abs(dx) ? 'up' : 'other';
   }
 
+  // Short journal names: chips, filter buttons, card header.
+  var JOURNAL_SHORT = {
+    nejm: 'NEJM', blood: 'Blood', leukemia: 'Leukemia', haematologica: 'Haematologica',
+    lancet_hematology: 'Lancet Haematol', bone_marrow_transplantation: 'BMT',
+    blood_advances: 'Blood Adv', ajh: 'AJH', jama_network: 'JAMA'
+  };
+  function journalShort(issue) {
+    return JOURNAL_SHORT[str(issue && issue.key).toLowerCase()] || str(issue && (issue.journal || issue.key));
+  }
+
+  /** Journals {key, name} in the order of the filter buttons: short name A-Z, case ignored. */
+  function journalsForDisplay(list) {
+    return (list || []).slice().sort(function (a, b) {
+      return compareNoCase(journalShort({ key: a.key, journal: a.name }), journalShort({ key: b.key, journal: b.name }));
+    });
+  }
+
   var Logic = {
     normalizeDoi: normalizeDoi,
     doiUrl: doiUrl,
@@ -590,6 +688,16 @@
     articleId: articleId,
     buildKeptIndex: buildKeptIndex,
     findKept: findKept,
+    parseUtcMs: parseUtcMs,
+    keptAddedMs: keptAddedMs,
+    keptDayLabel: keptDayLabel,
+    savedTime: savedTime,
+    keptStateText: keptStateText,
+    sortByKeptTime: sortByKeptTime,
+    compareNoCase: compareNoCase,
+    typesForDisplay: typesForDisplay,
+    journalShort: journalShort,
+    journalsForDisplay: journalsForDisplay,
     formatAuthors: formatAuthors,
     formatCitation: formatCitation,
     biblio: biblio,
@@ -687,14 +795,6 @@
   }
 
   // Short journal names for the chips and the card header (full name as the fallback).
-  var JOURNAL_SHORT = {
-    nejm: 'NEJM', blood: 'Blood', leukemia: 'Leukemia', haematologica: 'Haematologica',
-    lancet_hematology: 'Lancet Haematol', bone_marrow_transplantation: 'BMT',
-    blood_advances: 'Blood Adv', ajh: 'AJH', jama_network: 'JAMA'
-  };
-  function journalShort(issue) {
-    return JOURNAL_SHORT[str(issue && issue.key).toLowerCase()] || str(issue && (issue.journal || issue.key));
-  }
 
   function journalClass(key) {
     return 'j-' + str(key).toLowerCase().replace(/[^a-z0-9_-]/g, '');
@@ -739,7 +839,9 @@
 
   // Per-article transient state, keyed by articleId(); survives re-renders.
   var perArticle = {};   // id -> {noteKey, unsure, busy, msg, isError}
-  var sessionKept = {};  // id -> true (saved in this session; the kept list may not have caught up)
+  // id -> when this page's item write succeeded (ms), or true when the time is not known (saved in
+  // this session; the kept list may not have caught up). See keptTime.
+  var sessionKept = {};
 
   // Pending-note item keys survive reloads and 清除金鑰: localStorage per Zotero user ID
   // (memory fallback via lsGet/lsSet). Only the current user's entries are used.
@@ -794,6 +896,23 @@
 
   function isKept(article, issue) {
     return !!findKept(state.kept, article, issue) || hasOwn(sessionKept, articleId(article, issue));
+  }
+
+  /**
+   * When the article was saved to Zotero (ms), or null: the item's dateAdded from the kept list;
+   * for an item this page has just written and the list does not show yet, the moment the write
+   * succeeded.
+   */
+  function keptTime(article, issue) {
+    return savedTime(state.kept, article, issue, sessionKept[articleId(article, issue)]);
+  }
+
+  /** '已確認', '已存 12/15', '已存 Zotero' or '' for a card and its list row. In the 已存 list the save shows first. */
+  function stateText(ctx) {
+    var isDone = ctx.card.classList.contains('done');
+    var kept = ctx.card.classList.contains('kept');
+    if (kept && (state.keptOnly || !isDone)) return keptStateText(keptTime(ctx.article, ctx.issue));
+    return isDone ? '已確認' : '';
   }
 
   /**
@@ -1016,6 +1135,11 @@
       .then(function (items) {
         state.kept = buildKeptIndex(items);
         syncKeptButtons();
+        // The 已存 list is ordered by the save times this list carries: when they change the
+        // order or the date headings, redraw it on the article now on screen.
+        if (state.ready && state.keptOnly && keptOrderKey(flatCards()) !== keptOrderKey(state.cards)) {
+          render({ keepPosition: true });
+        }
         return state.kept;
       });
   }
@@ -1226,7 +1350,7 @@
     var isDone = isDoneId(ctx.id);
     ctx.doneBtn.textContent = isDone ? '取消確認' : '已確認';
     ctx.card.classList.toggle('done', isDone);
-    if (ctx.flag) ctx.flag.textContent = isDone ? '已確認' : ctx.card.classList.contains('kept') ? '已存 Zotero' : '';
+    if (ctx.flag) ctx.flag.textContent = stateText(ctx);
     listRowState(ctx);
   }
 
@@ -1466,7 +1590,7 @@
     setPendingNote(ctx.id, null);  // note written / found / not needed
     s.busy = false;
     s.itemKey = itemKey || '';
-    sessionKept[ctx.id] = true;  // stays kept even if the next list refresh lags
+    if (!hasOwn(sessionKept, ctx.id)) sessionKept[ctx.id] = true;  // stays kept even if the next list refresh lags
     setStatus(ctx, msg || '', false);
   }
 
@@ -1524,6 +1648,7 @@
         if (state.kept[k][id] === itemKey) delete state.kept[k][id];
       });
     });
+    delete state.kept.added[itemKey];
   }
 
   /**
@@ -1717,7 +1842,7 @@
                 throw new ApiError('object', pr.code, pr.message);
               }
               ssDel(tokKey);
-              sessionKept[ctx.id] = true;
+              sessionKept[ctx.id] = Date.now();  // its save time until the kept list shows dateAdded
               setStatus(ctx, '書目已存，寫入筆記中…', false);
               return postNote(ctx, pr.key);
             });
@@ -2001,6 +2126,7 @@
     state.issues.forEach(function (i) {
       if (seen.every(function (s) { return s.key !== i.key; })) seen.push({ key: i.key, name: i.journal || i.key });
     });
+    seen = journalsForDisplay(seen);  // A-Z by short name; 全部 stays first
     box.appendChild(chip('全部', !state.journals.length, 'all', function () { state.journals = []; render(); }));
     seen.forEach(function (j) {
       // The short name, as on the chips above the cards; the full name shows on hover.
@@ -2017,7 +2143,7 @@
     typeBox.replaceChildren();
     var allTypes = ARTICLE_TYPES.reduce(function (n, t) { return n + (counts[t] || 0); }, 0);
     typeBox.appendChild(chip('全部', !state.types.length, 'all', function () { state.types = []; render(); }, allTypes));
-    ARTICLE_TYPES.forEach(function (t) {
+    typesForDisplay().forEach(function (t) {  // A-Z, Other last; 全部 stays first
       typeBox.appendChild(chip(t, state.types.indexOf(t) !== -1, '', function () {
         toggleIn(state.types, t);
         render();
@@ -2187,6 +2313,23 @@
    * opts.keepPosition: stay on the article now on screen (or the nearest one that is left);
    * otherwise start at the first card.
    */
+  /** The articles to show, in order: as in data.json, or in the 已存 list newest save first. */
+  function flatCards() {
+    var flat = [];
+    filterArticles(state.issues, filterOpts(true)).forEach(function (g) {
+      g.articles.forEach(function (a) { flat.push({ article: a, issue: g.issue }); });
+    });
+    if (state.keptOnly) flat = sortByKeptTime(flat, function (x) { return keptTime(x.article, x.issue); });
+    return flat;
+  }
+
+  /** Order and date headings of a list of {article, issue}, to tell whether the 已存 list must be redrawn. */
+  function keptOrderKey(list) {
+    return list.map(function (x) {
+      return articleId(x.article, x.issue) + '\t' + keptDayLabel(keptTime(x.article, x.issue));
+    }).join('\n');
+  }
+
   function render(opts) {
     var o = opts || {};
     var box = $('cards');
@@ -2201,10 +2344,7 @@
     box.replaceChildren();
     state.cards = [];
     state.cardsById = {};
-    var flat = [];
-    filterArticles(state.issues, filterOpts(true)).forEach(function (g) {
-      g.articles.forEach(function (a) { flat.push({ article: a, issue: g.issue }); });
-    });
+    var flat = flatCards();
     if (!flat.length) {
       var total = state.issues.reduce(function (n, i) { return n + (i.articles || []).length; }, 0);
       var filtered = state.journals.length || state.types.length || state.query.trim();
@@ -2243,7 +2383,12 @@
     return journalShort(i) + (v ? ' ' + v + (n ? '(' + n + ')' : '') : '');
   }
 
-  /** One row per card, in the order of the cards, under a heading per issue. */
+  /** Heading of a card's group in the list: its issue, or in the 已存 list the day it was saved. */
+  function groupLabel(c) {
+    return state.keptOnly ? keptDayLabel(keptTime(c.article, c.issue)) : issueLabel(c.issue);
+  }
+
+  /** One row per card, in the order of the cards, under a heading per issue (in the 已存 list: per day saved). */
   function renderList() {
     var box = $('list');
     if (!box) return;
@@ -2255,10 +2400,13 @@
     head.appendChild(el('span', 'list-n', state.cards.length + ' 篇'));
     box.appendChild(head);
     var last = null;
+    var lastLabel = null;
     state.cards.forEach(function (c) {
-      if (c.issue !== last) {
+      var label = groupLabel(c);
+      if (state.keptOnly ? label !== lastLabel : c.issue !== last) {
         last = c.issue;
-        box.appendChild(el('div', 'list-group', issueLabel(c.issue)));
+        lastLabel = label;
+        box.appendChild(el('div', 'list-group', label));
       }
       var row = el('button', 'list-row ' + journalClass(c.issue.key));
       row.type = 'button';
@@ -2286,8 +2434,7 @@
     var row = listRows[ctx.id];
     if (!row) return;
     var s = row.querySelector('.list-state');
-    var isDone = ctx.card.classList.contains('done');
-    s.textContent = isDone ? '已確認' : ctx.card.classList.contains('kept') ? '已存 Zotero' : '';
+    s.textContent = stateText(ctx);
   }
 
   /** Mark the row of the card on screen and keep it in view in the list. */
