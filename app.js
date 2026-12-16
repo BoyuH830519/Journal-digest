@@ -660,6 +660,17 @@
     });
   }
 
+  /**
+   * Groups {issue, articles} (from filterArticles) in the order of the cards and the list column:
+   * by the journal's short name A-Z, case ignored, as the filter buttons; the issues of one
+   * journal keep their order in data.json (newest first). The input is not changed.
+   */
+  function groupsForDisplay(groups) {
+    return (groups || []).map(function (g, i) { return { g: g, i: i }; }).sort(function (a, b) {
+      return compareNoCase(journalShort(a.g.issue), journalShort(b.g.issue)) || a.i - b.i;
+    }).map(function (e) { return e.g; });
+  }
+
   var Logic = {
     normalizeDoi: normalizeDoi,
     doiUrl: doiUrl,
@@ -698,6 +709,7 @@
     typesForDisplay: typesForDisplay,
     journalShort: journalShort,
     journalsForDisplay: journalsForDisplay,
+    groupsForDisplay: groupsForDisplay,
     formatAuthors: formatAuthors,
     formatCitation: formatCitation,
     biblio: biblio,
@@ -2313,10 +2325,13 @@
    * opts.keepPosition: stay on the article now on screen (or the nearest one that is left);
    * otherwise start at the first card.
    */
-  /** The articles to show, in order: as in data.json, or in the 已存 list newest save first. */
+  /**
+   * The articles to show, in order: journals A-Z by short name (issues of a journal as in
+   * data.json), or in the 已存 list newest save first.
+   */
   function flatCards() {
     var flat = [];
-    filterArticles(state.issues, filterOpts(true)).forEach(function (g) {
+    groupsForDisplay(filterArticles(state.issues, filterOpts(true))).forEach(function (g) {
       g.articles.forEach(function (a) { flat.push({ article: a, issue: g.issue }); });
     });
     if (state.keptOnly) flat = sortByKeptTime(flat, function (x) { return keptTime(x.article, x.issue); });
