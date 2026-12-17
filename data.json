@@ -1,6 +1,1431 @@
 {
-  "generated_at": "2026-12-17T05:18:34+08:00",
+  "generated_at": "2026-12-17T11:23:08+08:00",
   "issues": [
+    {
+      "key": "nejm",
+      "journal": "New England Journal of Medicine",
+      "issn": "0028-4793",
+      "volume": "395",
+      "issue": "24",
+      "archived_at": "2026-12-17T11:23:08+08:00",
+      "articles": [
+        {
+          "title": "Accelerating Early-Phase Clinical Trials — Lessons from Australia for U.S. Regulatory Reform",
+          "authors": [
+            "Edward R. Scheffer Cliff",
+            "Michael J. Dickinson",
+            "Luciana L. Borio",
+            "Aaron S. Kesselheim"
+          ],
+          "authors_struct": [
+            {
+              "family": "Cliff",
+              "given": "Edward R. Scheffer"
+            },
+            {
+              "family": "Dickinson",
+              "given": "Michael J."
+            },
+            {
+              "family": "Borio",
+              "given": "Luciana L."
+            },
+            {
+              "family": "Kesselheim",
+              "given": "Aaron S."
+            }
+          ],
+          "doi": "10.1056/nejmp2608888",
+          "pmid": "43183159",
+          "url": "https://doi.org/10.1056/nejmp2608888",
+          "page": "2391-2394",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Sevabertinib and Acquired Resistance in HER2 -Mutant Non–Small-Cell Lung Cancer",
+          "authors": [
+            "Xiuning Le",
+            "Lin Wu",
+            "Gennaro Daniele",
+            "Tsung-Ying Yang",
+            "Shun Lu",
+            "Herbert Loong",
+            "Yuki Shinno",
+            "Lin Li",
+            "Silvia Novello",
+            "Yong Fang",
+            "Xiaorong Dong",
+            "Gerrina Ruiter",
+            "Jun Zhao",
+            "Nicolas Girard",
+            "Liyun Miao",
+            "Seigo Katakura",
+            "Kazumi Nishino",
+            "Ingel Demedts",
+            "Pasi A. Jänne",
+            "Koichi Goto",
+            "Hye Ryun Kim",
+            "Boon Cher Goh",
+            "Daniel S.W. Tan",
+            "Rui Li",
+            "Andreas Schlicker",
+            "Vadim Bernard-Gauthier",
+            "Paolo Grassi",
+            "Tae Min Kim",
+            "Arsela Prelaj"
+          ],
+          "authors_struct": [
+            {
+              "family": "Le",
+              "given": "Xiuning"
+            },
+            {
+              "family": "Wu",
+              "given": "Lin"
+            },
+            {
+              "family": "Daniele",
+              "given": "Gennaro"
+            },
+            {
+              "family": "Yang",
+              "given": "Tsung-Ying"
+            },
+            {
+              "family": "Lu",
+              "given": "Shun"
+            },
+            {
+              "family": "Loong",
+              "given": "Herbert"
+            },
+            {
+              "family": "Shinno",
+              "given": "Yuki"
+            },
+            {
+              "family": "Li",
+              "given": "Lin"
+            },
+            {
+              "family": "Novello",
+              "given": "Silvia"
+            },
+            {
+              "family": "Fang",
+              "given": "Yong"
+            },
+            {
+              "family": "Dong",
+              "given": "Xiaorong"
+            },
+            {
+              "family": "Ruiter",
+              "given": "Gerrina"
+            },
+            {
+              "family": "Zhao",
+              "given": "Jun"
+            },
+            {
+              "family": "Girard",
+              "given": "Nicolas"
+            },
+            {
+              "family": "Miao",
+              "given": "Liyun"
+            },
+            {
+              "family": "Katakura",
+              "given": "Seigo"
+            },
+            {
+              "family": "Nishino",
+              "given": "Kazumi"
+            },
+            {
+              "family": "Demedts",
+              "given": "Ingel"
+            },
+            {
+              "family": "Jänne",
+              "given": "Pasi A."
+            },
+            {
+              "family": "Goto",
+              "given": "Koichi"
+            },
+            {
+              "family": "Kim",
+              "given": "Hye Ryun"
+            },
+            {
+              "family": "Goh",
+              "given": "Boon Cher"
+            },
+            {
+              "family": "Tan",
+              "given": "Daniel S.W."
+            },
+            {
+              "family": "Li",
+              "given": "Rui"
+            },
+            {
+              "family": "Schlicker",
+              "given": "Andreas"
+            },
+            {
+              "family": "Bernard-Gauthier",
+              "given": "Vadim"
+            },
+            {
+              "family": "Grassi",
+              "given": "Paolo"
+            },
+            {
+              "family": "Kim",
+              "given": "Tae Min"
+            },
+            {
+              "family": "Prelaj",
+              "given": "Arsela"
+            }
+          ],
+          "doi": "10.1056/nejmoa2612603",
+          "pmid": "",
+          "url": "https://doi.org/10.1056/nejmoa2612603",
+          "page": "2424-2435",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Medicaid Work Requirements — A Catch-22 for Patients with Cancer",
+          "authors": [
+            "Patricia Mae G. Santos",
+            "Benjamin D. Sommers"
+          ],
+          "authors_struct": [
+            {
+              "family": "Santos",
+              "given": "Patricia Mae G."
+            },
+            {
+              "family": "Sommers",
+              "given": "Benjamin D."
+            }
+          ],
+          "doi": "10.1056/nejmp2613982",
+          "pmid": "43183158",
+          "url": "https://doi.org/10.1056/nejmp2613982",
+          "page": "2389-2391",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma",
+          "authors": [
+            "Georgina V. Long",
+            "Muhammad A. Khattak",
+            "Helen J. Gogas",
+            "Dirk Schadendorf",
+            "Ana Arance",
+            "Matteo S. Carlino",
+            "Piotr Rutkowski",
+            "Gareth Rivalland",
+            "Antoni Ribas",
+            "Janice M. Mehnert",
+            "Patrick A. Ott",
+            "Reinhard Dummer",
+            "Paola Queirolo",
+            "Christoffer Gebhardt",
+            "Caroline Dutriaux",
+            "Carlos Rojas",
+            "Yuanbin Chen",
+            "Lisa M. Tachiki",
+            "Ronnie Shapira-Frommer",
+            "Oliver Bechter",
+            "Ryan J. Sullivan",
+            "Alexander M.M. Eggermont",
+            "Laureen S. Ojalvo",
+            "Michelle Brown",
+            "Jinchun Zhang",
+            "Dmitri O. Grebennik",
+            "Mizuho Fukunaga-Kalabis",
+            "Paolo A. Ascierto",
+            "Michele Del Vecchio"
+          ],
+          "authors_struct": [
+            {
+              "family": "Long",
+              "given": "Georgina V."
+            },
+            {
+              "family": "Khattak",
+              "given": "Muhammad A."
+            },
+            {
+              "family": "Gogas",
+              "given": "Helen J."
+            },
+            {
+              "family": "Schadendorf",
+              "given": "Dirk"
+            },
+            {
+              "family": "Arance",
+              "given": "Ana"
+            },
+            {
+              "family": "Carlino",
+              "given": "Matteo S."
+            },
+            {
+              "family": "Rutkowski",
+              "given": "Piotr"
+            },
+            {
+              "family": "Rivalland",
+              "given": "Gareth"
+            },
+            {
+              "family": "Ribas",
+              "given": "Antoni"
+            },
+            {
+              "family": "Mehnert",
+              "given": "Janice M."
+            },
+            {
+              "family": "Ott",
+              "given": "Patrick A."
+            },
+            {
+              "family": "Dummer",
+              "given": "Reinhard"
+            },
+            {
+              "family": "Queirolo",
+              "given": "Paola"
+            },
+            {
+              "family": "Gebhardt",
+              "given": "Christoffer"
+            },
+            {
+              "family": "Dutriaux",
+              "given": "Caroline"
+            },
+            {
+              "family": "Rojas",
+              "given": "Carlos"
+            },
+            {
+              "family": "Chen",
+              "given": "Yuanbin"
+            },
+            {
+              "family": "Tachiki",
+              "given": "Lisa M."
+            },
+            {
+              "family": "Shapira-Frommer",
+              "given": "Ronnie"
+            },
+            {
+              "family": "Bechter",
+              "given": "Oliver"
+            },
+            {
+              "family": "Sullivan",
+              "given": "Ryan J."
+            },
+            {
+              "family": "Eggermont",
+              "given": "Alexander M.M."
+            },
+            {
+              "family": "Ojalvo",
+              "given": "Laureen S."
+            },
+            {
+              "family": "Brown",
+              "given": "Michelle"
+            },
+            {
+              "family": "Zhang",
+              "given": "Jinchun"
+            },
+            {
+              "family": "Grebennik",
+              "given": "Dmitri O."
+            },
+            {
+              "family": "Fukunaga-Kalabis",
+              "given": "Mizuho"
+            },
+            {
+              "family": "Ascierto",
+              "given": "Paolo A."
+            },
+            {
+              "family": "Del Vecchio",
+              "given": "Michele"
+            }
+          ],
+          "doi": "10.1056/nejmoa2609762",
+          "pmid": "43013837",
+          "url": "https://doi.org/10.1056/nejmoa2609762",
+          "page": "2401-2411",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Clinical trial",
+          "tldr": "Phase 3 double-blind 試驗隨機分派 1137 位完全切除 stage IIB 至 IV cutaneous melanoma 病人，按 2:1 分為 intismeran-pembrolizumab 組（757 位）與 placebo-pembrolizumab 組（380 位）。24 個月 RFS 在 intismeran-pembrolizumab 組為 82.2%，placebo-pembrolizumab 組為 70.0%（P<0.001），6 個月後 HR 為 0.42（95% CI 0.30 to 0.58）。可見術後加入 intismeran 能顯著延長高風險 melanoma 的 RFS 與 DMFS。",
+          "tags": [
+            "melanoma",
+            "neoantigen therapy",
+            "adjuvant immunotherapy",
+            "recurrence-free survival"
+          ],
+          "key_findings": [
+            "RFS 在 intismeran-pembrolizumab 組為 82.2%，placebo-pembrolizumab 組為 70.0%（P<0.001）；piecewise HR 在 6 個月前為 0.99（95% CI 0.66 to 1.49），6 個月後為 0.42（95% CI 0.30 to 0.58）。前 6 個月 HR 接近 1，獲益集中於之後，提示此療法需要較長追蹤才能顯現效果，未來試驗的評估期應設定得更長。",
+            "DMFS 在 24 個月時，intismeran-pembrolizumab 組為 88.5%，placebo-pembrolizumab 組為 80.2%（P = 0.002）；piecewise HR 在 6 個月前為 1.01（95% CI 0.58 to 1.79），6 個月後為 0.50（95% CI 0.34 to 0.73）。遠端轉移的降低同樣集中於 6 個月後，支持 intismeran 在術後抑制遠端轉移的作用，DMFS 可作為後續試驗的重要次要終點。",
+            "Grade 3 以上 AE 在 intismeran-pembrolizumab 組為 23.6%，placebo-pembrolizumab 組為 20.3%；intismeran-pembrolizumab 組有 8 位病人（1.1%）死於不良事件，其中 5 位死亡發生在 intismeran 給藥前。毒性增加幅度有限，但給藥前已有死亡，提示需嚴格檢視基線狀態與給藥時機，臨床使用時仍應密切監測。",
+            "本試驗以 completely resected high-risk melanoma 為族群，採 double-blind 設計，中位追蹤 24.6 個月，是 individualized neoantigen therapy 合併 pembrolizumab 的第三期隨機證據，可作為術後輔助治療臨床討論與後續 combination 試驗設計的依據。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy",
+          "authors": [
+            "Ahmad Masri",
+            "Martin S. Maron",
+            "Ankit Bhatia",
+            "Maria Luisa Peña-Peña",
+            "Mark V. Sherrid",
+            "Estevao Lanna Figueiredo",
+            "Michael Arad",
+            "Roberto Barriales-Villa",
+            "Lubna Choudhury",
+            "Brian L. Claggett",
+            "Caroline J. Coats",
+            "Edileide de Barros Correia",
+            "Juan Pablo Costabel",
+            "Perry M. Elliott",
+            "Jorge E. Silva Enciso",
+            "Pablo Garcia-Pavia",
+            "Junbo Ge",
+            "Sheila M. Hegde",
+            "Gregory D. Lewis",
+            "Renato D. Lopes",
+            "Matthew W. Martinez",
+            "Mathew S. Maurer",
+            "Zi Michael Miao",
+            "Michelle Michels",
+            "Sumeet S. Mitter",
+            "Jesus E. Pino Moreno",
+            "Iacopo Olivotto",
+            "Anjali T. Owens",
+            "Steen H. Poulsen",
+            "Florian Rader",
+            "Ethan J. Rowin",
+            "P. Christian Schulze",
+            "Robert Sepp",
+            "Nikhil Sikand",
+            "Scott D. Solomon",
+            "John A. Spertus",
+            "Charles Teale",
+            "Xiaoyan Zhao",
+            "Punag H. Divanji",
+            "Stephen B. Heitner",
+            "Daniel L. Jacoby",
+            "Stuart Kupfer",
+            "Fady I. Malik",
+            "Joel Salazar-Mendiguchía",
+            "Amy Wohltman",
+            "Shu Zhuo",
+            "Carolyn Y. Ho"
+          ],
+          "authors_struct": [
+            {
+              "family": "Masri",
+              "given": "Ahmad"
+            },
+            {
+              "family": "Maron",
+              "given": "Martin S."
+            },
+            {
+              "family": "Bhatia",
+              "given": "Ankit"
+            },
+            {
+              "family": "Peña-Peña",
+              "given": "Maria Luisa"
+            },
+            {
+              "family": "Sherrid",
+              "given": "Mark V."
+            },
+            {
+              "family": "Figueiredo",
+              "given": "Estevao Lanna"
+            },
+            {
+              "family": "Arad",
+              "given": "Michael"
+            },
+            {
+              "family": "Barriales-Villa",
+              "given": "Roberto"
+            },
+            {
+              "family": "Choudhury",
+              "given": "Lubna"
+            },
+            {
+              "family": "Claggett",
+              "given": "Brian L."
+            },
+            {
+              "family": "Coats",
+              "given": "Caroline J."
+            },
+            {
+              "family": "Correia",
+              "given": "Edileide de Barros"
+            },
+            {
+              "family": "Costabel",
+              "given": "Juan Pablo"
+            },
+            {
+              "family": "Elliott",
+              "given": "Perry M."
+            },
+            {
+              "family": "Silva Enciso",
+              "given": "Jorge E."
+            },
+            {
+              "family": "Garcia-Pavia",
+              "given": "Pablo"
+            },
+            {
+              "family": "Ge",
+              "given": "Junbo"
+            },
+            {
+              "family": "Hegde",
+              "given": "Sheila M."
+            },
+            {
+              "family": "Lewis",
+              "given": "Gregory D."
+            },
+            {
+              "family": "Lopes",
+              "given": "Renato D."
+            },
+            {
+              "family": "Martinez",
+              "given": "Matthew W."
+            },
+            {
+              "family": "Maurer",
+              "given": "Mathew S."
+            },
+            {
+              "family": "Miao",
+              "given": "Zi Michael"
+            },
+            {
+              "family": "Michels",
+              "given": "Michelle"
+            },
+            {
+              "family": "Mitter",
+              "given": "Sumeet S."
+            },
+            {
+              "family": "Pino Moreno",
+              "given": "Jesus E."
+            },
+            {
+              "family": "Olivotto",
+              "given": "Iacopo"
+            },
+            {
+              "family": "Owens",
+              "given": "Anjali T."
+            },
+            {
+              "family": "Poulsen",
+              "given": "Steen H."
+            },
+            {
+              "family": "Rader",
+              "given": "Florian"
+            },
+            {
+              "family": "Rowin",
+              "given": "Ethan J."
+            },
+            {
+              "family": "Schulze",
+              "given": "P. Christian"
+            },
+            {
+              "family": "Sepp",
+              "given": "Robert"
+            },
+            {
+              "family": "Sikand",
+              "given": "Nikhil"
+            },
+            {
+              "family": "Solomon",
+              "given": "Scott D."
+            },
+            {
+              "family": "Spertus",
+              "given": "John A."
+            },
+            {
+              "family": "Teale",
+              "given": "Charles"
+            },
+            {
+              "family": "Zhao",
+              "given": "Xiaoyan"
+            },
+            {
+              "family": "Divanji",
+              "given": "Punag H."
+            },
+            {
+              "family": "Heitner",
+              "given": "Stephen B."
+            },
+            {
+              "family": "Jacoby",
+              "given": "Daniel L."
+            },
+            {
+              "family": "Kupfer",
+              "given": "Stuart"
+            },
+            {
+              "family": "Malik",
+              "given": "Fady I."
+            },
+            {
+              "family": "Salazar-Mendiguchía",
+              "given": "Joel"
+            },
+            {
+              "family": "Wohltman",
+              "given": "Amy"
+            },
+            {
+              "family": "Zhuo",
+              "given": "Shu"
+            },
+            {
+              "family": "Ho",
+              "given": "Carolyn Y."
+            }
+          ],
+          "doi": "10.1056/nejmoa2603021",
+          "pmid": "42663312",
+          "url": "https://doi.org/10.1056/nejmoa2603021",
+          "page": "2412-2423",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Clinical trial",
+          "tldr": "ACACIA-HCM 是 phase 3 雙盲隨機試驗，對象為 symptomatic nonobstructive HCM 病人，分派 aficamten 組 258 位、placebo 組 259 位。第 36 週時 aficamten 組 KCCQ-CSS 變化 11.4 分，placebo 組 8.4 分（LS mean difference 3.0 分，95% CI 0.5 to 5.5，P = 0.02）；peak oxygen uptake 的 LS mean difference 為 0.67 ml per kilogram per minute（P = 0.003）。結論是 aficamten 同時改善運動能力與病人自覺健康狀態，而此類病人目前尚無已證實的藥物治療。",
+          "tags": [
+            "nonobstructive HCM",
+            "cardiac myosin inhibitor",
+            "aficamten",
+            "exercise capacity",
+            "phase 3 trial"
+          ],
+          "key_findings": [
+            "Peak oxygen uptake 方面，aficamten 組第 36 週變化為 0.64 ml per kilogram of body weight per minute（95% CI 0.32 to 0.95），placebo 組為 -0.03 ml per kilogram per minute（95% CI -0.35 to 0.28），LS mean difference 0.67（95% CI 0.22 to 1.11，P = 0.003）。客觀運動能力改善，顯示獲益不只來自主觀症狀，後續試驗可將 peak oxygen uptake 納入重要的功能性 endpoint。",
+            "KCCQ-CSS 方面，aficamten 組變化 11.4 分（95% CI 9.6 to 13.2），placebo 組變化 8.4 分（95% CI 6.6 to 10.2），LS mean difference 3.0 分（95% CI 0.5 to 5.5，P = 0.02）。病人自覺症狀與日常功能改善，可作為 nonobstructive HCM 的治療目標，但差距幅度有限，臨床評估時應與運動能力改善一併考量。",
+            "可逆性 LVEF 降至 less than 50%：aficamten 組 27 位（10.5%），placebo 組 2 位（0.8%）。臨床使用 aficamten 需以超音波定期追蹤 LVEF，並建立 LVEF 下降時調整或暫停劑量的處置規範，以平衡療效與心臟功能風險。",
+            "Serious adverse events：aficamten 組 52 位（20.2%），placebo 組 38 位（14.7%）。安全性訊號不可忽略，處方前需評估心臟功能，並將症狀改善的獲益與不良事件風險審慎權衡。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Case 36-2026: A 70-Year-Old Man with Hypertension and Acute Kidney Injury",
+          "authors": [
+            "David W. Goldstein",
+            "Nicole M. Wilson",
+            "Petra Simic",
+            "Flavia V. Castelino"
+          ],
+          "authors_struct": [
+            {
+              "family": "Goldstein",
+              "given": "David W."
+            },
+            {
+              "family": "Wilson",
+              "given": "Nicole M."
+            },
+            {
+              "family": "Simic",
+              "given": "Petra"
+            },
+            {
+              "family": "Castelino",
+              "given": "Flavia V."
+            }
+          ],
+          "doi": "10.1056/nejmcpc2603187",
+          "pmid": "",
+          "url": "https://doi.org/10.1056/nejmcpc2603187",
+          "page": "2462-2471",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Interpreting Aficamten in Nonobstructive Hypertrophic Cardiomyopathy — Should the “P” in P Value Stand for “Patient”?",
+          "authors": [
+            "Milind Y. Desai"
+          ],
+          "authors_struct": [
+            {
+              "family": "Desai",
+              "given": "Milind Y."
+            }
+          ],
+          "doi": "10.1056/nejme2610380",
+          "pmid": "",
+          "url": "https://doi.org/10.1056/nejme2610380",
+          "page": "2478-2480",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Phyllodes Tumor of the Breast",
+          "authors": [
+            "Qianrui Xu",
+            "Xiangyun Zong"
+          ],
+          "authors_struct": [
+            {
+              "family": "Xu",
+              "given": "Qianrui"
+            },
+            {
+              "family": "Zong",
+              "given": "Xiangyun"
+            }
+          ],
+          "doi": "10.1056/nejmicm2608494",
+          "pmid": "",
+          "url": "https://doi.org/10.1056/nejmicm2608494",
+          "page": "",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Weekly Survodutide Treatment of Adults with Obesity",
+          "authors": [],
+          "doi": "10.1056/nejmc2612296",
+          "pmid": "",
+          "url": "https://doi.org/10.1056/nejmc2612296",
+          "page": "2490-2492",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Atacicept in IgA Nephropathy — Phase 3 Trial Final Efficacy Analysis",
+          "authors": [
+            "Jonathan Barratt",
+            "Robert M. Brenner",
+            "Sean J. Barbour",
+            "Kirk N. Campbell",
+            "Tom Doan",
+            "Necmi Eren",
+            "Jürgen Floege",
+            "Marshall W. Fordyce",
+            "Vivekanand Jha",
+            "Zeeshan Khawaja",
+            "Beom Seok Kim",
+            "Adrian Liew",
+            "Bart Maes",
+            "Atanu Pal",
+            "Roberto Pecoits-Filho",
+            "Richard K.S. Phoon",
+            "Dana V. Rizk",
+            "Hitoshi Suzuki",
+            "Vladimír Tesař",
+            "Hernán Trimarchi",
+            "Xuelian Wei",
+            "Lixi Yu",
+            "Hong Zhang",
+            "Richard Lafayette"
+          ],
+          "authors_struct": [
+            {
+              "family": "Barratt",
+              "given": "Jonathan"
+            },
+            {
+              "family": "Brenner",
+              "given": "Robert M."
+            },
+            {
+              "family": "Barbour",
+              "given": "Sean J."
+            },
+            {
+              "family": "Campbell",
+              "given": "Kirk N."
+            },
+            {
+              "family": "Doan",
+              "given": "Tom"
+            },
+            {
+              "family": "Eren",
+              "given": "Necmi"
+            },
+            {
+              "family": "Floege",
+              "given": "Jürgen"
+            },
+            {
+              "family": "Fordyce",
+              "given": "Marshall W."
+            },
+            {
+              "family": "Jha",
+              "given": "Vivekanand"
+            },
+            {
+              "family": "Khawaja",
+              "given": "Zeeshan"
+            },
+            {
+              "family": "Kim",
+              "given": "Beom Seok"
+            },
+            {
+              "family": "Liew",
+              "given": "Adrian"
+            },
+            {
+              "family": "Maes",
+              "given": "Bart"
+            },
+            {
+              "family": "Pal",
+              "given": "Atanu"
+            },
+            {
+              "family": "Pecoits-Filho",
+              "given": "Roberto"
+            },
+            {
+              "family": "Phoon",
+              "given": "Richard K.S."
+            },
+            {
+              "family": "Rizk",
+              "given": "Dana V."
+            },
+            {
+              "family": "Suzuki",
+              "given": "Hitoshi"
+            },
+            {
+              "family": "Tesař",
+              "given": "Vladimír"
+            },
+            {
+              "family": "Trimarchi",
+              "given": "Hernán"
+            },
+            {
+              "family": "Wei",
+              "given": "Xuelian"
+            },
+            {
+              "family": "Yu",
+              "given": "Lixi"
+            },
+            {
+              "family": "Zhang",
+              "given": "Hong"
+            },
+            {
+              "family": "Lafayette",
+              "given": "Richard"
+            }
+          ],
+          "doi": "10.1056/nejmoa2610103",
+          "pmid": "42911181",
+          "url": "https://doi.org/10.1056/nejmoa2610103",
+          "page": "2436-2447",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Clinical trial",
+          "tldr": "ORIGIN 3 randomized phase 3 trial 最終分析，431 位 biopsy-confirmed IgA nephropathy 病人隨機分配，每週皮下注射 atacicept 150 mg 或 placebo。第 52 週 atacicept 組 eGFR 變化為 -0.11 ml per minute per 1.73 m2，placebo 組為 -5.69 ml per minute per 1.73 m2，mean difference 5.58 ml per minute per 1.73 m2（95% CI, 3.68 to 7.48；P<0.001）。Atacicept 能減緩並穩定 eGFR 下降，支持其用於 IgAN 的疾病修飾治療。",
+          "tags": [
+            "IgA nephropathy",
+            "Atacicept",
+            "eGFR slope",
+            "Phase 3 randomized trial",
+            "Kidney disease progression"
+          ],
+          "key_findings": [
+            "第 52 週 eGFR 的 mean difference 為 5.58 ml per minute per 1.73 m2（95% CI, 3.68 to 7.48；P<0.001），atacicept 組為 -0.11 ml per minute per 1.73 m2（95% CI, -1.44 to 1.22），placebo 組為 -5.69 ml per minute per 1.73 m2（95% CI, -7.04 to -4.35）。此為 final prespecified efficacy 分析中的 secondary endpoint，顯示 eGFR 差異在 52 週即可觀察到，可作為 IgAN 試驗中早期評估腎功能的參考。",
+            "第 104 週的 annualized eGFR slope 在 atacicept 組為 -0.60 ml per minute per 1.73 m2 per year（95% CI, -1.62 to 0.41），placebo 組為 -5.60 ml per minute per 1.73 m2 per year（95% CI, -6.64 to -4.57），difference 為 5.00 ml per minute per 1.73 m2 per year（95% CI, 3.55 to 6.45；P<0.001）。Atacicept 組 eGFR 下降速度明顯減緩，顯示保護效果可維持至 104 週，對 IgAN 病人的長期預後具有臨床意義。",
+            "Composite kidney-disease progression 在 atacicept 組為 11 位病人（5.1%），placebo 組為 38 位病人（17.8%），hazard ratio 0.24（95% CI, 0.12 to 0.48；P<0.001）。Atacicept 組無人進展至 dialysis、transplantation 或死亡，placebo 組則有 7 位病人發生此類事件，顯示 atacicept 有望降低 IgAN 進展至 ESKD 的風險。",
+            "Adverse events 在 atacicept 組為 160 of 214 patients（74.8%），placebo 組為 167 of 214 patients（78.0%）；serious adverse events 在 atacicept 組為 7.0%，placebo 組為 15.4%，placebo 組另有 1 位病人死亡。安全性上 atacicept 的嚴重不良事件發生率低於 placebo，但仍需長期追蹤以確認其 long-term safety。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease",
+          "authors": [
+            "Abdoul Habib Beavogui",
+            "Seydou Doumbia",
+            "Mark Kieh",
+            "Bailah Leigh",
+            "Samba Sow",
+            "Edouard Lhomme",
+            "Safaa Ben-Farhat",
+            "Natasha Dubois-Cauwelaert",
+            "Céline Roy",
+            "Waly Diouf",
+            "Sesay Idrissa",
+            "Samba Diarra",
+            "Niouma Pascal Millimouno",
+            "Fatoumata Abdoulaye Diallo",
+            "Michael Kamara",
+            "Ilo Dicko",
+            "Stephen B. Kennedy",
+            "Hélène Espérou",
+            "Edward M. Choi",
+            "Ange-Marie D. Kpetigo",
+            "Eric D’Ortenzio",
+            "Alpha Diallo",
+            "Solange Lancrey-Javal",
+            "Benjamin Hamzé",
+            "Christine Schwimmer",
+            "Aurélie Wiedemann",
+            "Ahidjo Ayouba",
+            "Martine Peeters",
+            "H. Clifford Lane",
+            "Elisabeth Higgs",
+            "Deborah Watson-Jones",
+            "Yazdan Yazdanpanah",
+            "Brian Greenwood",
+            "Laura Richert",
+            "Yves Levy"
+          ],
+          "authors_struct": [
+            {
+              "family": "Beavogui",
+              "given": "Abdoul Habib"
+            },
+            {
+              "family": "Doumbia",
+              "given": "Seydou"
+            },
+            {
+              "family": "Kieh",
+              "given": "Mark"
+            },
+            {
+              "family": "Leigh",
+              "given": "Bailah"
+            },
+            {
+              "family": "Sow",
+              "given": "Samba"
+            },
+            {
+              "family": "Lhomme",
+              "given": "Edouard"
+            },
+            {
+              "family": "Ben-Farhat",
+              "given": "Safaa"
+            },
+            {
+              "family": "Dubois-Cauwelaert",
+              "given": "Natasha"
+            },
+            {
+              "family": "Roy",
+              "given": "Céline"
+            },
+            {
+              "family": "Diouf",
+              "given": "Waly"
+            },
+            {
+              "family": "Idrissa",
+              "given": "Sesay"
+            },
+            {
+              "family": "Diarra",
+              "given": "Samba"
+            },
+            {
+              "family": "Millimouno",
+              "given": "Niouma Pascal"
+            },
+            {
+              "family": "Diallo",
+              "given": "Fatoumata Abdoulaye"
+            },
+            {
+              "family": "Kamara",
+              "given": "Michael"
+            },
+            {
+              "family": "Dicko",
+              "given": "Ilo"
+            },
+            {
+              "family": "Kennedy",
+              "given": "Stephen B."
+            },
+            {
+              "family": "Espérou",
+              "given": "Hélène"
+            },
+            {
+              "family": "Choi",
+              "given": "Edward M."
+            },
+            {
+              "family": "Kpetigo",
+              "given": "Ange-Marie D."
+            },
+            {
+              "family": "D’Ortenzio",
+              "given": "Eric"
+            },
+            {
+              "family": "Diallo",
+              "given": "Alpha"
+            },
+            {
+              "family": "Lancrey-Javal",
+              "given": "Solange"
+            },
+            {
+              "family": "Hamzé",
+              "given": "Benjamin"
+            },
+            {
+              "family": "Schwimmer",
+              "given": "Christine"
+            },
+            {
+              "family": "Wiedemann",
+              "given": "Aurélie"
+            },
+            {
+              "family": "Ayouba",
+              "given": "Ahidjo"
+            },
+            {
+              "family": "Peeters",
+              "given": "Martine"
+            },
+            {
+              "family": "Lane",
+              "given": "H. Clifford"
+            },
+            {
+              "family": "Higgs",
+              "given": "Elisabeth"
+            },
+            {
+              "family": "Watson-Jones",
+              "given": "Deborah"
+            },
+            {
+              "family": "Yazdanpanah",
+              "given": "Yazdan"
+            },
+            {
+              "family": "Greenwood",
+              "given": "Brian"
+            },
+            {
+              "family": "Richert",
+              "given": "Laura"
+            },
+            {
+              "family": "Levy",
+              "given": "Yves"
+            }
+          ],
+          "doi": "10.1056/nejmc2609139",
+          "pmid": "",
+          "url": "https://doi.org/10.1056/nejmc2609139",
+          "page": "2481-2483",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Personal Neoantigens and Cancer",
+          "authors": [
+            "Edward F. Fritsch",
+            "Catherine J. Wu"
+          ],
+          "authors_struct": [
+            {
+              "family": "Fritsch",
+              "given": "Edward F."
+            },
+            {
+              "family": "Wu",
+              "given": "Catherine J."
+            }
+          ],
+          "doi": "10.1056/nejme2613049",
+          "pmid": "",
+          "url": "https://doi.org/10.1056/nejme2613049",
+          "page": "2475-2478",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Blinatumomab in Pediatric Acute Lymphoblastic Leukemia",
+          "authors": [],
+          "doi": "10.1056/nejmc2613618",
+          "pmid": "",
+          "url": "https://doi.org/10.1056/nejmc2613618",
+          "page": "2488-2490",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Finerenone in Persons with Chronic Kidney Disease without Diabetes",
+          "authors": [],
+          "doi": "10.1056/nejmc2612076",
+          "pmid": "",
+          "url": "https://doi.org/10.1056/nejmc2612076",
+          "page": "2486-2488",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Polyendocrine Metabolic Ovarian Syndrome",
+          "authors": [
+            "Helena J. Teede"
+          ],
+          "authors_struct": [
+            {
+              "family": "Teede",
+              "given": "Helena J."
+            }
+          ],
+          "doi": "10.1056/nejmcp2609888",
+          "pmid": "",
+          "url": "https://doi.org/10.1056/nejmcp2609888",
+          "page": "2448-2460",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Hepatopathic Brain Arteriovenous Malformations",
+          "authors": [
+            "Kevin Akeret",
+            "Benjamin Beyersdorf",
+            "Eric M. Cohen",
+            "Mohammad Hassan A. Noureldine",
+            "Faizan Kareem",
+            "Maxim Mokin",
+            "Zsolt Kulcsar",
+            "Waldo R. Guerrero",
+            "Menno R. Germans",
+            "Kunal Vakharia",
+            "Harry van Loveren",
+            "Luca Regli",
+            "Siviero Agazzi"
+          ],
+          "authors_struct": [
+            {
+              "family": "Akeret",
+              "given": "Kevin"
+            },
+            {
+              "family": "Beyersdorf",
+              "given": "Benjamin"
+            },
+            {
+              "family": "Cohen",
+              "given": "Eric M."
+            },
+            {
+              "family": "Noureldine",
+              "given": "Mohammad Hassan A."
+            },
+            {
+              "family": "Kareem",
+              "given": "Faizan"
+            },
+            {
+              "family": "Mokin",
+              "given": "Maxim"
+            },
+            {
+              "family": "Kulcsar",
+              "given": "Zsolt"
+            },
+            {
+              "family": "Guerrero",
+              "given": "Waldo R."
+            },
+            {
+              "family": "Germans",
+              "given": "Menno R."
+            },
+            {
+              "family": "Vakharia",
+              "given": "Kunal"
+            },
+            {
+              "family": "van Loveren",
+              "given": "Harry"
+            },
+            {
+              "family": "Regli",
+              "given": "Luca"
+            },
+            {
+              "family": "Agazzi",
+              "given": "Siviero"
+            }
+          ],
+          "doi": "10.1056/nejmc2610882",
+          "pmid": "",
+          "url": "https://doi.org/10.1056/nejmc2610882",
+          "page": "2484-2486",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Metoclopramide-Induced Parkinsonism",
+          "authors": [
+            "Anthony Khoo"
+          ],
+          "authors_struct": [
+            {
+              "family": "Khoo",
+              "given": "Anthony"
+            }
+          ],
+          "doi": "10.1056/nejmicm2607939",
+          "pmid": "43183191",
+          "url": "https://doi.org/10.1056/nejmicm2607939",
+          "page": "",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "article_type": "Case report",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "What Attention Denies",
+          "authors": [
+            "Mark Earnest"
+          ],
+          "authors_struct": [
+            {
+              "family": "Earnest",
+              "given": "Mark"
+            }
+          ],
+          "doi": "10.1056/nejmp2607683",
+          "pmid": "43183183",
+          "url": "https://doi.org/10.1056/nejmp2607683",
+          "page": "2397-2399",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "MASLD at a Crossroads — Rethinking the Boundaries of Specialty Care",
+          "authors": [
+            "Gyorgy Baffy",
+            "Jonathan A. Dranoff"
+          ],
+          "authors_struct": [
+            {
+              "family": "Baffy",
+              "given": "Gyorgy"
+            },
+            {
+              "family": "Dranoff",
+              "given": "Jonathan A."
+            }
+          ],
+          "doi": "10.1056/nejmp2612437",
+          "pmid": "43183173",
+          "url": "https://doi.org/10.1056/nejmp2612437",
+          "page": "2394-2397",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Skin Findings in Classic Ehlers–Danlos Syndrome",
+          "authors": [
+            "Yanyan Niu",
+            "Yan Lu"
+          ],
+          "authors_struct": [
+            {
+              "family": "Niu",
+              "given": "Yanyan"
+            },
+            {
+              "family": "Lu",
+              "given": "Yan"
+            }
+          ],
+          "doi": "10.1056/nejmicm2607708",
+          "pmid": "",
+          "url": "https://doi.org/10.1056/nejmicm2607708",
+          "page": "2461-2461",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        }
+      ]
+    },
     {
       "key": "jama_network",
       "journal": "JAMA Network",
